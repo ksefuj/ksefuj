@@ -6,6 +6,32 @@ validator, none).
 
 ---
 
+## 2026-11-23 → 2026-11-30 (partial run, GitHub only; `Last checked` not updated)
+
+Official hosts were unreachable again (proxy refused CONNECT with HTTP 403): ksef.podatki.gov.pl,
+api.sejm.gov.pl, legislacja.rcl.gov.pl, dziennikustaw.gov.pl, www.gov.pl, isap.sejm.gov.pl,
+www.sejm.gov.pl; eureka.mf.gov.pl, www.podatki.gov.pl and crd.gov.pl did not connect
+(`pnpm update-schemas`: every download `fetch failed`, bundled schemas kept). Law, MF guidance and
+schemas were not checked; this is not a "no changes" entry. The UD477 Senate vote (69th sitting,
+25–26.11.2026) and the token regulation draft (RCL 12416152) remain unverified. CIRFMF issues were
+not readable (GitHub API refused for repos not attached); git history was read.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-api **2.10.1** (TEST 25.11, DEMO 26.11, PROD 01.12.2026): `rev2` token endpoints on DEMO
+  30.12.2026 and PROD 01.01.2027 „ze względu na obowiązujące rozporządzenie”; GET
+  `/invoices/ksef/{ksefNumber}` returns `acquisitionDate` and `permanentStorageDate` headers;
+  `collectiveIdentifierNumbers` 1–10 items in OpenAPI; token endpoint descriptions/examples edited
+  (2026-11-24, no value changes). https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md.
+  Impact: briefs `tokeny-ksef-po-2026.md` (fact 18), `api-ksef-zmiany-cirfmf.md` (fact 12),
+  WATCHLIST, root `CLAUDE.md` token bullet; posts: blog/tokeny-ksef-po-2026 flagged in the backlog;
+  validator: none.
+- ksef-client-java, ksef-client-csharp, ksef-pdf-generator, ksef-schematy, ksef-latarnia: no commits
+  since 2026-11-23 (newest: csharp 2.10.0 of 2026-11-18, java 3.0.30 of 2026-11-10, pdf 1.1.48 of
+  2026-11-06). Impact: none.
+
+---
+
 ## 2026-11-23 (targeted update: KSeF API 2.10.0 tokens, UD477 status; `Last checked` not updated)
 
 Verified live from a local run on 2026-11-23: ksef-api `api-changelog.md` and `open-api.json`, issue
