@@ -42,6 +42,21 @@ KSeF changes). KSeF regulation Dz.U. 2025 poz. 1815, amended by Dz.U. 2026 poz. 
 | Schemas (CRD)                          | https://crd.gov.pl (FA(3) and related schemas)                                                                                  | New schema versions; check with `pnpm update-schemas`                                                          |
 | Tax interpretations (EUREKA)           | https://eureka.mf.gov.pl                                                                                                        | Interpretacje ogólne and notable individual rulings on KSeF                                                    |
 
+## Beyond KSeF: ZUS, GUS, business formalities, income tax (added 2026-12-03)
+
+The site covers general accounting topics for JDG and small firms since 2026-12-03 (see
+`apps/web/content/README.md`). Same tier rules: statute first, then the competent authority.
+
+| Source                              | URL                                                                                            | What to look for                                                                                                                                              |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ZUS news and contribution amounts   | https://www.zus.pl/o-zus/aktualnosci, https://www.zus.pl/baza-wiedzy/skladki-wskazniki-odsetki | New contribution bases and amounts (published around January/February), changes to wakacje składkowe, ulga na start, mały ZUS plus, health contribution rules |
+| podatki.gov.pl (PIT, CIT, VAT news) | https://www.podatki.gov.pl/aktualnosci/                                                        | Deadlines (forms of taxation, PIT-28/36/36L, VAT limits), new explanations, objaśnienia podatkowe                                                             |
+| biznes.gov.pl (CEIDG, formalities)  | https://www.biznes.gov.pl/pl/portal/aktualnosci                                                | CEIDG changes, PKD 2025 transition (deadline 2026-12-31, conversion by 2027-01-31), e-Doręczenia, new obligations for JDG                                     |
+| GUS classifications                 | https://stat.gov.pl, https://klasyfikacje.stat.gov.pl                                          | PKD 2025 / PKWiU changes and correspondence keys                                                                                                              |
+| MRiT (rozwój i technologia)         | https://www.gov.pl/web/rozwoj-technologia                                                      | Bills for entrepreneurs (deregulation packages, CEIDG act changes, ZUS relief)                                                                                |
+| RCL drafts: PIT, ZUS, CEIDG         | https://legislacja.gov.pl                                                                      | Government drafts touching the PIT, ryczałt, social-insurance or CEIDG acts: stage and versions                                                               |
+| Minimum wage and contribution base  | Dz.U. (rozporządzenie w sprawie minimalnego wynagrodzenia), MRPiPS                             | Next year's minimum wage (published by 15 September), which drives ZUS bases and mały ZUS                                                                     |
+
 ## Official GitHub (Centrum Informatyki Resortu Finansów, github.com/CIRFMF)
 
 | Repo                        | What to look for                                                                                                                                                                                                                                                                                                                                                                            |
