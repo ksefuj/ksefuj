@@ -253,13 +253,15 @@ only, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16). On 2
     **30.12.2026**, **PROD** 01.12.2026 / **01.01.2027**, and the sentence „Ze względu na
     obowiązujące rozporządzenie nowe endpointy tokenów `rev2` zostaną udostępnione na środowiskach
     DEMO i PROD w późniejszych terminach niż pozostałe funkcjonalności wersji 2.10.1.” Other 2.10.1
-    items: GET `/invoices/ksef/{ksefNumber}` returns response headers `acquisitionDate` (date the
-    KSeF number was assigned) and `permanentStorageDate`; OpenAPI adds `minItems` 1 / `maxItems` 10
-    to `collectiveIdentifierNumbers` in POST `/collective-identifiers/invoices`. The 2.10.0 entry
-    above it still shows DEMO „-” and PROD „-”. The OpenAPI text for the old `POST /tokens` still
-    says „Token wygenerowany od 07.11.2026 jest ważny przez 90 dni” (unchanged; fact 16(c)); the
-    2026-11-24 commits changed only descriptions and examples of the token endpoints (`rev2`
-    `validTo` default 90 days, max 365 after `validFrom`, unchanged). Source:
+    items: GET `/invoices/ksef/{ksefNumber}` returns response headers for the date the KSeF number
+    was assigned and the permanent storage date (named `acquisitionDate` / `permanentStorageDate` on
+    2026-11-26; renamed on 2026-12-01 to `x-ms-meta-acquisition-date` /
+    `x-ms-meta-permanent-storage-date`, plus `x-ms-meta-hash`); OpenAPI adds `minItems` 1 /
+    `maxItems` 10 to `collectiveIdentifierNumbers` in POST `/collective-identifiers/invoices`. The
+    2.10.0 entry above it still shows DEMO „-” and PROD „-”. The OpenAPI text for the old
+    `POST /tokens` still says „Token wygenerowany od 07.11.2026 jest ważny przez 90 dni” (unchanged;
+    fact 16(c)); the 2026-11-24 commits changed only descriptions and examples of the token
+    endpoints (`rev2` `validTo` default 90 days, max 365 after `validFrom`, unchanged). Source:
     https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md (git history read 2026-11-30, last
     commit c67c589 of 2026-11-26). Confidence: HIGH that the changelog says this; it is a schedule
     in technical documentation, not law, and it says nothing about Aplikacja Podatnika.

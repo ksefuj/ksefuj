@@ -20,8 +20,9 @@ invoices if monthly sales documented by them are at most 10 000 zł (incl. tax);
 invoices (art. 145n) are also allowed until then. The financial penalty of art. 106ni (up to 100% of
 tax, 18.7% of the total when no tax is shown) applies from January 1, 2027 in the law in force, but
 MF announced on 2026-09-16 a deferral to the end of 2027; government bill UD477 (Sejm druk 3245),
-passed by the Sejm without amendments on 2026-11-06 (437/1/1), moves it to January 1, 2028. Not yet
-law: it awaits the Senate, the President and publication (entry into force 2026-12-31). Details:
+passed by the Sejm without amendments on 2026-11-06 (437/1/1), moves it to January 1, 2028. The
+Senate made no amendments (2026-11-26); sent to the President 2026-11-27. Not yet law as of
+2026-12-03: it awaits signature and publication (entry into force 2026-12-31). Details:
 `docs/knowledge-base/briefs/sankcje-ksef-ud477.md`. The XML schema is published by the Ministry of
 Finance.
 

@@ -1,7 +1,8 @@
 # Research Brief: Kary za błędy w KSeF: art. 106ni i projekt UD477
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-11-07 **For
-content:** update of posts that say "kary od 1 stycznia 2027" (see CONTENT IMPACT in the PR)
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-03 (process
+status only) **For content:** update of posts that say "kary od 1 stycznia 2027" (see CONTENT IMPACT
+in the PR)
 
 **Target query:** "kary KSeF od kiedy", "sankcje KSeF 2027", "UD477"
 
@@ -9,8 +10,9 @@ content:** update of posts that say "kary od 1 stycznia 2027" (see CONTENT IMPAC
 financial penalty of art. 106ni applies from 1 January 2027. The Ministry of Finance announced on
 2026-09-16 that it will defer it to the end of 2027; the government bill UD477 (Sejm print 3245),
 which moves art. 106ni ust. 1–3 and 5–7 to 1 January 2028, was passed by the Sejm on 2026-11-06
-without amendments (437 for, 1 against, 1 abstaining) and now goes to the Senate. It is not yet law
-(no Senate vote, no signature, not published).
+without amendments (437 for, 1 against, 1 abstaining); the Senate made no amendments on 2026-11-26
+and the act went to the President on 2026-11-27. It is not yet law as of 2026-12-03 (no signature
+recorded, not published in Dz.U.).
 
 **What changes the answer:** whether the act passed by the Sejm gets through the Senate and the
 President and is published in Dziennik Ustaw before 31 December 2026 (entry into force: 31 December
@@ -80,6 +82,10 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
      Senate sittings: 69. (25–26.11.2026), 70. (8–9.12.2026), 71. (16–18.12.2026); the agenda of the
      69th is not published. Sources: https://www.senat.gov.pl/prace/druki/ ,
      https://www.senat.gov.pl/prace/posiedzenia/ Confidence: HIGH (absence as of the check date)
+   - **Senate and President (checked 2026-12-03).** Senate position 2026-11-26: „nie wniósł
+     poprawek”; act sent to the President 2026-11-27. No signature stage and no Dz.U. entry as of
+     2026-12-03. Source: https://api.sejm.gov.pl/sejm/term10/processes/3245 , ELI search
+     https://api.sejm.gov.pl/eli/acts/search?publisher=DU&year=2026 Confidence: HIGH
 6. **Content of UD477 (draft text):**
    - art. 2 pkt 1: in art. 106ni ust. 1 pkt 2 the words „lub 3" are struck;
    - art. 2 pkt 2: new art. 23 pkt 5 of the 2023 amending act: art. 1 pkt 24 „w zakresie art. 106ni
@@ -102,11 +108,9 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
 
 ## Unsettled Questions
 
-- Will the act be passed by the Senate, signed and published by 31 December 2026? Do NOT state 2028
-  as law until it is published; say "Sejm uchwalił 6 listopada 2026 r., ustawa czeka na Senat i
-  Prezydenta".
-- The Senate druk number, Senate vote and any Senate amendments (which would send the act back to
-  the Sejm) are unknown as of 2026-11-07.
+- Will the act be signed and published by 31 December 2026? Do NOT state 2028 as law until it is
+  published; say "Sejm uchwalił 6 listopada 2026 r., Senat przyjął bez poprawek, ustawa czeka na
+  podpis Prezydenta" (as of 2026-12-03).
 - The official text after third reading (3245_u3.pdf) was not retrievable (HTTP 404); re-check and
   quote from it once available. sejm.gov.pl pages return 403 to non-browser clients.
 - Does the deferral to 2028 also move art. 106ni ust. 4 (penalty for not issuing offline24 invoice
@@ -140,8 +144,8 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
   invoice outside KSeF is a formal defect (MF FAQ Q4), and the deduction right is kept if art. 86 is
   met (Q1).
 - „Kary to art. 106gc": wrong, art. 106ni.
-- „Sejm uchwalił, więc kary są od 2028": not yet. As of 2026-11-07 the act still needs the Senate,
-  the President's signature and publication.
+- „Sejm uchwalił, więc kary są od 2028": not yet. As of 2026-12-03 the Senate has passed it without
+  amendments (2026-11-26), but it still needs the President's signature and publication.
 - „PiS chciał zwolnić z KSeF firmy wystawiające faktury do 10 000 zł miesięcznie" (press summaries):
   the amendment text (druk 3286-A) covers mikroprzedsiębiorcy (Prawo przedsiębiorców, art. 7 ust. 1
   pkt 1) from 1.12.2026 to 31.12.2027, with no 10 000 zł threshold. It was rejected.
