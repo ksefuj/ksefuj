@@ -40,6 +40,7 @@ what is not yet settled.
       the `rev2` token endpoints for DEMO on 30.12.2026 and PROD on 01.01.2027 (source:
       https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md)
 - [ ] **UPDATE** certyfikaty-vs-tokeny-ksef: the table row for an office serving many clients says
+- [x] **UPDATE** certyfikaty-vs-tokeny-ksef: the table row for an office serving many clients says
       „certyfikat typ 1 (lub token)”; a token works only in the one context it was generated in and
       the office cannot use a client's token, so „lub token” needs „jeden token na każdy kontekst
       klienta” (PL, EN, UK) (source:
