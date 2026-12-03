@@ -8,6 +8,9 @@
 - **npm package**: @ksefuj/validator
 - **GitHub**: github.com/ksefuj/ksefuj
 - **License**: Apache 2.0 — permissive open source
+- **Content scope**: started as KSeF-only; since 2026-12-03 the blog and guides cover general
+  accounting, tax, ZUS and business-formality topics for JDG/freelancers/small firms too. KSeF stays
+  a core topic. Editorial rules: `apps/web/content/README.md`.
 
 ## What is KSeF
 
