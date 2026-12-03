@@ -20,8 +20,9 @@ invoices if monthly sales documented by them are at most 10 000 zł (incl. tax);
 invoices (art. 145n) are also allowed until then. The financial penalty of art. 106ni (up to 100% of
 tax, 18.7% of the total when no tax is shown) applies from January 1, 2027 in the law in force, but
 MF announced on 2026-09-16 a deferral to the end of 2027; government bill UD477 (Sejm druk 3245),
-passed by the Sejm without amendments on 2026-11-06 (437/1/1), moves it to January 1, 2028. Not yet
-law: it awaits the Senate, the President and publication (entry into force 2026-12-31). Details:
+passed by the Sejm without amendments on 2026-11-06 (437/1/1), moves it to January 1, 2028. The
+Senate made no amendments (2026-11-26); sent to the President 2026-11-27. Not yet law as of
+2026-12-03: it awaits signature and publication (entry into force 2026-12-31). Details:
 `docs/knowledge-base/briefs/sankcje-ksef-ud477.md`. The XML schema is published by the Ministry of
 Finance.
 
@@ -259,7 +260,8 @@ Follow official FA(3) specification (§2.6) decimal precision limits:
 - KSeF tokens: the regulation (Dz.U. 2025 poz. 1815 §13) ends them 2026-12-31, but MF decided to
   keep them; a draft amendment (RCL 12416152, 27 Oct 2026, not law) would keep pre-2027 tokens until
   2027-11-30. API 2.10.0 put `rev2` tokens on TEST from 2026-11-16 (old token endpoints withdrawn
-  2027-09-30); see `docs/knowledge-base/briefs/rozporzadzenie-ksef-i-tokeny.md`
+  2027-09-30); API 2.10.1 (PROD 2026-12-01) schedules `rev2` token endpoints on DEMO 2026-12-30 and
+  PROD 2027-01-01; see `docs/knowledge-base/briefs/rozporzadzenie-ksef-i-tokeny.md`
 - Documentation portal: https://ksef.podatki.gov.pl/
 - Schema namespace: `http://crd.gov.pl/wzor/2025/06/25/13775/`
 - XSD URL: `https://crd.gov.pl/wzor/2025/06/25/13775/schemat.xsd`

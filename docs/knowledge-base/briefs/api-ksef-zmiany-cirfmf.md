@@ -1,6 +1,6 @@
 # Research Brief: Zmiany w API KSeF 2.x (CIRFMF) istotne dla integratorów, kwiecień–wrzesień 2026
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-11-16 (CIRFMF
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-11-30 (CIRFMF
 GitHub git history only; issues not readable) **For content:** developer-facing posts; validator
 context. INTERNAL reference.
 
@@ -94,9 +94,17 @@ dates below are PROD unless stated.
     attached; comments until 2026-11-20. As of 2026-11-23 implemented on TEST in ksef-api 2.10.0
     (16.11.2026; DEMO/PROD not yet): old token endpoints withdrawn 30.09.2027, see
     https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md (details: brief
-    `tokeny-ksef-po-2026.md` facts 16-17). https://github.com/CIRFMF/ksef-api/issues/885 Tier 3
-    Confidence: HIGH that it was published (proposal). Details: brief `tokeny-ksef-po-2026.md`
-    fact 15.
+    `tokeny-ksef-po-2026.md` facts 16-17). Version 2.10.1 (changelog commits 2026-11-25/26): TEST
+    25.11, DEMO 26.11, PROD 01.12.2026; `rev2` token endpoints on DEMO 30.12.2026 and PROD
+    01.01.2027 „ze względu na obowiązujące rozporządzenie”; GET `/invoices/ksef/{ksefNumber}` gains
+    response headers, renamed on 2026-12-01 to `x-ms-meta-acquisition-date`,
+    `x-ms-meta-permanent-storage-date` and new `x-ms-meta-hash` (SHA-256, Base64) (fact 18 of the
+    token brief). Version 2.11.0 (changelog 2026-12-02; TEST 02.12, DEMO 08.12, PROD 10.12.2026):
+    KSeF certificates can be restricted to one context (`Nip`, `InternalId` or `PeppolId`; on DEMO
+    30.12.2026 and PROD 01.01.2027 „ze względu na obowiązujące rozporządzenie”), `/internal-ids`
+    management endpoints, direct seal authentication to own `InternalId`, GET `/tokens/limits`.
+    https://github.com/CIRFMF/ksef-api/issues/885 Tier 3 Confidence: HIGH that it was published
+    (proposal). Details: brief `tokeny-ksef-po-2026.md` fact 15.
 
 ## Unsettled Questions
 
