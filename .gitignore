@@ -60,3 +60,6 @@ pnpm-debug.log*
 # Lock files (we commit pnpm-lock.yaml)
 package-lock.json
 yarn.lock
+
+# Local agent worktrees
+.claude/worktrees/
