@@ -37,8 +37,8 @@ webinar, an accountant's email, a reader question):
 `gsc-data`) and adds a **UK/EN** item for any PL-only post with ≥50 clicks in the last 28 days.
 Translations are updates (rule 4: merge when verified), done by the `localizer` agent.
 
-**Scope.** KSeF plus general accounting, tax and business-formality topics for JDG, freelancers
-and small firms (ZUS, PIT, IKE/IKZE, CEIDG, PKD). Use the existing topics; no separate category.
+**Scope.** KSeF plus general accounting, tax and business-formality topics for JDG, freelancers and
+small firms (ZUS, PIT, IKE/IKZE, CEIDG, PKD). Use the existing topics; no separate category.
 
 Item format: `slug-idea` — PL title (working) · target query · persona · deadline · sources · notes.
 Persona: A = Ania (JDG), K = Pani Krystyna (accountant), M = Marek (developer). Source shorthand,
