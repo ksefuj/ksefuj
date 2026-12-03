@@ -30,6 +30,16 @@ what is not yet settled.
 
 ## Next up
 
+- [ ] **UPDATE** UD477 status in posts saying the act „czeka na Senat” (kary-ksef-2027-2028,
+      koniec-limitu-10000-zl, faktura-z-kasy-fiskalnej-ksef-2027, ksef-od-1-kwietnia-2026,
+      ksef-ruszyl; EN/UK twins): the Senate made no amendments on 2026-11-26 and the act went to the
+      President on 2026-11-27; not law as of 2026-12-03 (source:
+      https://api.sejm.gov.pl/sejm/term10/processes/3245)
+- [ ] **UPDATE** blog/tokeny-ksef-po-2026 (PL, EN, UK): the „what is still open” list says API
+      2.10.0 runs only on TEST with no production date; the 2.10.1 changelog (2026-11-26) schedules
+      the `rev2` token endpoints for DEMO on 30.12.2026 and PROD on 01.01.2027 (source:
+      https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md)
+- [ ] **UPDATE** certyfikaty-vs-tokeny-ksef: the table row for an office serving many clients says
 - [x] **UPDATE** certyfikaty-vs-tokeny-ksef: the table row for an office serving many clients says
       „certyfikat typ 1 (lub token)”; a token works only in the one context it was generated in and
       the office cannot use a client's token, so „lub token” needs „jeden token na każdy kontekst
