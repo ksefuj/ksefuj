@@ -13,6 +13,32 @@ Order is priority. Humans can reorder, add, or delete items freely.
   which runs the live source check that cloud runs cannot (MF, Sejm and GUS sites return 403 there).
 - **Hand-off list.** End the PR body with a `## To verify locally` list: each claim you could not
   fetch live, with the URL to check. Keep it short; the local pass works from it.
+- **Polish first.** New posts ship in PL only. Do not write EN/UK versions with a new post;
+  translations are separate backlog items, added when a PL post earns traffic (see below).
+
+## Publishing workflow
+
+One path for every post, whether it comes from this backlog, a routine, or an ad-hoc source (a
+webinar, an accountant's email, a reader question):
+
+1. **Idea → backlog.** Add an item under „Next up” (ad-hoc sources too; note the source in `notes`,
+   never publish or quote third-party material, only facts verified against primary sources).
+2. **Draft → PR.** A routine or a local session writes it on a `content/*` branch. PR body ends with
+   `## To verify locally`. Label `needs-verification` if that list has legal or tax facts.
+3. **Verify → label.** The local `ship-content-pr` pass runs the live fact check, `redaktor` and the
+   checks, then removes `needs-verification` and sets `ready-to-publish`.
+4. **Publish.**
+   - **New posts** (a new `.mdx` file) wait with `ready-to-publish` for the owner's OK. Ask once per
+     batch: `gh pr list --label ready-to-publish`. Never merge a new post without that OK.
+   - **Updates, SEO tweaks, knowledge briefs** merge as soon as they're verified and CI is green.
+5. **Record.** Tick the backlog item in the same PR.
+
+**Translations (PL first, translate on traffic).** The SEO routine reads `gsc/latest.md` (branch
+`gsc-data`) and adds a **UK/EN** item for any PL-only post with ≥50 clicks in the last 28 days.
+Translations are updates (rule 4: merge when verified), done by the `localizer` agent.
+
+**Scope.** KSeF and adjacent JDG topics (ZUS, PIT, IKE/IKZE, CEIDG) are in scope and use the
+existing topics. Keep JDG-finance posts to at most one in three of new posts.
 
 Item format: `slug-idea` — PL title (working) · target query · persona · deadline · sources · notes.
 Persona: A = Ania (JDG), K = Pani Krystyna (accountant), M = Marek (developer). Source shorthand,
