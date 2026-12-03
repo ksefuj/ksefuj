@@ -13,6 +13,40 @@ Order is priority. Humans can reorder, add, or delete items freely.
   which runs the live source check that cloud runs cannot (MF, Sejm and GUS sites return 403 there).
 - **Hand-off list.** End the PR body with a `## To verify locally` list: each claim you could not
   fetch live, with the URL to check. Keep it short; the local pass works from it.
+- **Polish first.** New posts ship in PL only. Do not write EN/UK versions with a new post;
+  translations are separate backlog items, added when a PL post earns traffic (see below).
+
+## Publishing workflow
+
+The pipeline runs on its own; nothing waits for the owner. One path for every post, whether it comes
+from this backlog, a routine, or an ad-hoc source (a webinar, an accountant's email, a reader
+question):
+
+1. **Signals → backlog.** Three inputs feed „Next up”:
+   - **Hot topics:** the weekly content scout (law changes, MF/ZUS news, deadlines in the next 1-8
+     weeks).
+   - **SEO performance:** the SEO routine reads `gsc/latest.md` (branch `gsc-data`): queries with
+     impressions but no matching post, posts slipping in position, translation candidates (below).
+   - **Useful info and guides:** evergreen how-tos for JDG, and ad-hoc sources (note the source in
+     `notes`; never publish or quote third-party material, only facts verified against primary
+     sources).
+2. **Draft → PR.** The daily content routine (or a local session) writes the first unchecked item on
+   a `content/*` branch. PR body ends with `## To verify locally`. Label `needs-verification` if
+   that list has legal or tax facts.
+3. **Verify and publish.** The local `ship-content-pr` pass runs daily on the owner's machine (live
+   sources are blocked in the cloud): live fact check, `redaktor`, checks, then it merges once CI is
+   green. New posts, updates, SEO changes and briefs all go the same way.
+4. **Record.** Tick the backlog item in the same PR.
+
+Stop and leave a PR open (with a comment saying why) only when sources contradict each other on a
+legal fact, a post's premise turns out wrong, or the change touches code, CI or design.
+
+**Translations (PL first, translate on traffic).** The SEO routine reads `gsc/latest.md` (branch
+`gsc-data`) and adds a **UK/EN** item for any PL-only post with ≥50 clicks in the last 28 days.
+Translations go through the same pipeline, written by the `localizer` agent.
+
+**Scope.** KSeF plus general accounting, tax and business-formality topics for JDG, freelancers and
+small firms (ZUS, PIT, IKE/IKZE, CEIDG, PKD). Use the existing topics; no separate category.
 
 Item format: `slug-idea` — PL title (working) · target query · persona · deadline · sources · notes.
 Persona: A = Ania (JDG), K = Pani Krystyna (accountant), M = Marek (developer). Source shorthand,

@@ -35,15 +35,17 @@ Arguments: a PR number, or nothing (= all open PRs from routines, oldest first).
 6. **CI.** Wait for checks (`gh pr checks N --watch` is fine here). A TypeScript job failing with
    „An error occurred in `next/font`” is a flaky Google Fonts fetch: rerun the failed job
    (`gh run rerun <run-id> --failed`). Any other failure: fix it.
-7. **Merge.** `gh pr merge N --merge --delete-branch`, then
+7. **Label.** `gh pr edit N --remove-label needs-verification` once the live check is done.
+8. **Merge.** `gh pr merge N --merge --delete-branch`, then
    `git worktree remove .claude/worktrees/pr-N`.
-8. **Record.** Add a one-line note to the PR (comment): what the live check changed, or "no
+9. **Record.** Add a one-line note to the PR (comment): what the live check changed, or "no
    changes".
 
-Stop and ask the user only for real decisions: a legal fact that sources contradict, a post whose
-premise turned out wrong, or a change outside content (code, CI, design).
+Never wait for the owner. Leave a PR open, with a comment saying why, only for a legal fact that
+sources contradict, a post whose premise turned out wrong, or a change outside content (code, CI,
+design).
 
 ## After the batch
 
-- Report a table: PR, verdict (merged / closed / left as draft), corrections made.
+- Report a table: PR, verdict (merged / closed / left open, with why), corrections made.
 - Prune: `git worktree prune`, `git fetch --prune`, delete merged local branches.
