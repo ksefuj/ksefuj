@@ -138,7 +138,7 @@ Dated chores, not for the daily routine's "first unchecked item" pick.
 - [ ] **2027-01-02:** remove `featured: true` from `koniec-limitu-10000-zl` and
       `kary-ksef-2027-2028` (pinned on the homepage for the run-up to 1 January 2027), and pin
       whatever matters most then.
-- [ ] **2026-12-01:** `wakacje-skladkowe-zus`: the description, opening paragraph and dates table
+- [x] **2026-12-01:** `wakacje-skladkowe-zus`: the description, opening paragraph and dates table
       still lead with the December 2026 window (apply by 30 November). Once it has closed, lead with
       January 2027 (apply 1 to 31 December 2026), drop the December 2026 row and refresh „Stan
       prawny". Brief `wakacje-skladkowe.md`.
