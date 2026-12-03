@@ -19,8 +19,9 @@ sprawdza tylko zapis liczby (kropka, max 6 miejsc po przecinku), nie jej zgodno�
 - **Faktura przed obowiązkiem podatkowym** (np. z góry): kurs sprzed `P_1` (art. 31a ust. 2).
   Fakt 3.
 - **Obowiązek powstaje z wystawieniem faktury** (budowlanka, najem/leasing, media, stała obsługa
-  prawna i biurowa, WDT): opcja kursu sprzed `P_1` (art. 31a ust. 1a); spóźniona faktura przesuwa
-  obowiązek (art. 19a ust. 7, art. 20 ust. 1). Fakty 5, 13.
+  prawna i biurowa, WDT): obowiązek = dzień wystawienia = `P_1`, więc kurs sprzed `P_1` wynika z
+  ust. 1 (art. 31a ust. 1a nie obowiązuje, patrz „Live verification”); spóźniona faktura przesuwa
+  obowiązek (art. 19a ust. 7, art. 20 ust. 1). Fakty 4, 5, 13.
 - **Usługa rozliczana okresami** (abonament, retainer): obowiązek z upływem okresu (art. 19a ust.
   3). Fakt 13.
 - **Wybór kursu EBC** (art. 31a ust. 1 zd. 2) lub **zasad z podatku dochodowego** (ust. 2a-2d, 12
@@ -39,6 +40,24 @@ HTTP 403). **Nothing below was fetched live in this session.** Every fact comes 
 mainly `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 775 read in full 2026-08-12; FAQ MF retrieved
 2026-08-12), the XSD and broszura conversion in `packages/validator/`, and the MF example files in
 `test-fixtures/official-examples/`.
+
+### Live verification (2026-12-03, local, sources fetched)
+
+- **Art. 31a ust. 1a does not exist and ust. 2 has two sentences.** Dz.U. 2026 poz. 1263
+  (api.sejm.gov.pl `DU/2026/1263/text.pdf`, s. 43-44) has art. 31a ust. 1, 2, 2a-2d, 3-5 only; ust.
+  2 = the pre-2026 wording, zd. 2 „Przepis ust. 1 zdanie drugie stosuje się odpowiednio” (the ECB
+  option). The ust. 1a and three-sentence ust. 2 quoted below from Dz.U. 2025 poz. 775 (footnotes
+  32-34: art. 1 pkt 3 of the 2023 KSeF act, Dz.U. 2023 poz. 1598) never entered into force: Dz.U.
+  2025 poz. 1203, art. 2 pkt 1 lit. b, „uchyla się pkt 3” of art. 1 of the 2023 act.
+  `kurs-waluty-art-31a.md` („poz. 1203 does not touch art. 31a”) is wrong on this point. Facts 3 and
+  5 below are corrected accordingly.
+- Re-checked verbatim in Dz.U. 2026 poz. 1263: art. 19a ust. 3, 5 pkt 3-4, 7, 8; art. 20 ust. 1;
+  art. 21 ust. 1; art. 31a ust. 1, 2, 2a-2d; art. 31b ust. 1-2; art. 106j ust. 1 pkt 5, ust. 3; art.
+  106na ust. 1; art. 106nda ust. 10, 16; art. 106nf ust. 9; art. 106nh ust. 4.
+- FAQ MF pyt. 18-19, Podręcznik cz. II (06.08.2026) pkt 1.4, 1.6.1, 1.6.2, 2.5, 2.13.1, 2.13.4,
+  broszura FA(3) pkt 2.5-2.6 and the live XSD (identical to the bundled copy) re-read; no changes.
+- NBP API reachable: EUR Table A 2026-11-24 = 4.4633 (228/A/NBP/2026), 2026-12-01 = 4.4522
+  (233/A/NBP/2026).
 
 ### Which VAT Act text to cite
 
@@ -79,8 +98,12 @@ mainly `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 775 read in full 2026-08-12; FA
    średniego danej waluty obcej ogłoszonego przez Narodowy Bank Polski na ostatni dzień roboczy
    poprzedzający dzień wystawienia faktury.” Zd. 2 adds the `P_1`-based option for structured
    invoices (same wording as ust. 1a); zd. 3: „Przepis ust. 1 zdanie drugie stosuje się
-   odpowiednio.” „Przed” = strictly before; at day granularity same-day issue changes nothing
-   (`kurs-waluty-art-31a.md` Answer 2). Tier 1. HIGH. K: yes, A: yes (faktura z góry).
+   odpowiednio.” **Superseded (2026-12-03):** this version never entered into force; in Dz.U. 2026
+   poz. 1263 ust. 2 reads „…przeliczenia na złote dokonuje się według kursu […] na ostatni dzień
+   roboczy poprzedzający dzień wystawienia faktury. Przepis ust. 1 zdanie drugie stosuje się
+   odpowiednio.” The ECB cross-reference is **zd. 2**. „Przed” = strictly before; at day granularity
+   same-day issue changes nothing (`kurs-waluty-art-31a.md` Answer 2). Tier 1. HIGH. K: yes, A: yes
+   (faktura z góry).
 4. **W KSeF dniem wystawienia jest `P_1` w każdym trybie.** Online: „Fakturę ustrukturyzowaną uznaje
    się za wystawioną w dniu jej przesłania do Krajowego Systemu e-Faktur” (art. 106na ust. 1, s.
    133), and `P_1` cannot be later than the send date (KSeF rejects „Data P_1 z przyszłości”,
@@ -100,7 +123,9 @@ mainly `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 775 read in full 2026-08-12; FA
    później niż następnego dnia po dniu, o którym mowa w art. 106e ust. 1 pkt 1. Przepis ust. 1
    zdanie drugie stosuje się odpowiednio.” Scope is a criterion, not a list; verified members: art.
    19a ust. 5 pkt 3 and 4, art. 20 ust. 1 (WDT). Tier 1. HIGH (text); the meaning of the proviso is
-   UNSETTLED (see below). K: yes, A: only if najem/budowlanka/WDT.
+   UNSETTLED (see below). K: yes, A: only if najem/budowlanka/WDT. **Superseded (2026-12-03): not
+   law.** Repealed before entry into force by Dz.U. 2025 poz. 1203 art. 2 pkt 1 lit. b; absent from
+   Dz.U. 2026 poz. 1263. Do not cite.
 6. **Zasady z podatku dochodowego (ust. 2a-2d), opcja na min. 12 miesięcy.** Ust. 2a, s. 43: „Kwoty
    stosowane do określenia podstawy opodatkowania określone w walucie obcej mogą być przeliczane
    przez podatnika na złote zgodnie z zasadami przeliczania przychodu określonego w walucie obcej
@@ -249,9 +274,8 @@ mainly `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 775 read in full 2026-08-12; FA
   invoice before tax point. Finding #8 of `kurs-waluty-art-31a.md` (explainer stated the ust. 2 rule
   as ust. 1) is **stale; fixed**. It still asserts NBP working-day publication without a source.
 - `apps/web/content/pl/blog/terminy-ksef-data-wystawienia.mdx` l. 134 cites the ECB option as „art.
-  31a ust. 2 zd. 2 w zw. z ust. 1 zd. 2”. In the current ust. 2 the ECB cross-reference is the
-  **third** sentence („Przepis ust. 1 zdanie drugie stosuje się odpowiednio”); zd. 2 is the `P_1`
-  option. Flag to the Copywriter.
+  31a ust. 2 zd. 2 w zw. z ust. 1 zd. 2”. **Correct** per Dz.U. 2026 poz. 1263 (verified
+  2026-12-03); an earlier version of this note wrongly called it zd. 3.
 - `apps/web/content/pl/validator/podatek-w-pln-faktura-walutowa.mdx` cites ISAP for the 2025 text
   (`WDU20250000775`); the new post should cite Dz.U. 2026 poz. 1263.
 - `kurs-waluty-art-31a.md` gap findings #3-#5 are stale: `semantic.ts` now skips KOR/KOR_ZAL/KOR_ROZ
@@ -282,8 +306,8 @@ mainly `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 775 read in full 2026-08-12; FA
 
 ## Warning: Common Misconceptions
 
-- **„Kurs z dnia poprzedzającego datę wystawienia faktury”** as the rule: that is ust. 2 (exception)
-  or the ust. 1a option; the rule is the tax point (ust. 1).
+- **„Kurs z dnia poprzedzającego datę wystawienia faktury”** as the rule: that is ust. 2
+  (exception); the rule is the tax point (ust. 1).
 - **„Kurs od daty nadania numeru KSeF”:** no, `P_1` in every mode (fact 4).
 - **„KSeF sprawdzi kurs”:** only the format is constrained (fact 11).
 - **„Korekta = nowy kurs z dnia korekty”:** no, art. 31b ust. 1 (fact 17).
@@ -291,9 +315,8 @@ mainly `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 775 read in full 2026-08-12; FA
 - **„Kurs wpisuje się w nagłówku `Fa/KursWaluty`”:** no such field (fact 7).
 - **„KursUmowny = kurs do VAT”:** no (fact 10).
 - **„art. 31a §1”:** statutes use „ust.”.
-- **Stale (KSeF 1.0 / pre-1.02.2026):** the old ust. 2 („wystawia… dokonuje się”) had no `P_1`
-  option for structured invoices, and art. 31a ust. 1a did not exist. Content written before 2026-02
-  may lack both.
+- **„Art. 31a ust. 1a” / „ust. 2 zd. 3”:** never in force (repealed by Dz.U. 2025 poz. 1203 before
+  1.02.2026); appear only in the forward-looking footnoted text of Dz.U. 2025 poz. 775.
 
 ## Not fetched live in this session
 

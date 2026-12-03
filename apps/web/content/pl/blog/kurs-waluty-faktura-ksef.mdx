@@ -1,6 +1,6 @@
 ---
 title: "Kurs waluty na fakturze w KSeF bierzesz z NBP"
-description: "VAT z faktury w euro czy dolarach przeliczasz po kursie średnim NBP z dnia roboczego przed obowiązkiem podatkowym. KSeF sprawdza tylko zapis kursu."
+description: "VAT z faktury w euro czy dolarach przeliczasz po kursie średnim NBP z dnia roboczego przed powstaniem obowiązku podatkowego. KSeF sprawdza tylko zapis kursu."
 date: 2026-11-26
 section: blog
 locale: pl
@@ -30,7 +30,7 @@ related:
   - "blog/terminy-ksef-data-wystawienia"
 ---
 
-Do faktury w walucie obcej bierzesz kurs średni NBP z ostatniego dnia roboczego przed dniem, w którym powstał obowiązek podatkowy, a jeśli wystawiasz fakturę wcześniej, z ostatniego dnia roboczego przed datą wystawienia. KSeF przyjmie każdy kurs zapisany w poprawnym formacie, bo sprawdza zgodność pliku ze schematem FA(3), a nie wartość kursu, więc za nią odpowiadasz sam.
+Do faktury w walucie obcej bierzesz kurs średni NBP z ostatniego dnia roboczego przed dniem, w którym powstał obowiązek podatkowy, a jeśli wystawiasz fakturę wcześniej, z ostatniego dnia roboczego przed datą wystawienia. KSeF przyjmie każdy kurs zapisany w poprawnym formacie, bo sprawdza zgodność pliku ze schematem FA(3), a nie wartość kursu. Za wartość odpowiadasz sam.
 
 Stan prawny na 26 listopada 2026 r.
 
@@ -40,7 +40,7 @@ Tylko podatek. Kwoty netto, brutto i ceny zostają w walucie faktury, a w złoty
 
 Tomasz, tłumacz na JDG, wystawia polskiej agencji fakturę na 1 000 EUR netto ze stawką 23%. Netto, VAT 230 EUR i brutto 1 230 EUR wpisuje w euro. Osobno podaje VAT w złotych: 230 EUR razy kurs NBP. Kurs dla konkretnej daty sprawdzisz w [kalkulatorze kursów walut](/waluty).
 
-Przy stawkach 0% (WDT, eksport), „zw”, „np I”, „np II” i „oo” **na fakturze nie ma pola na podatek w złotych**. Tak jest u Ołeny, programistki z Ukrainy, która fakturuje firmę z Wiednia ze stawką „np II”: jej faktura w euro nie ma kwoty VAT w PLN. Jak przeliczyć podstawę takiej sprzedaży do ewidencji, ustal z księgową. <Source href="https://crd.gov.pl/wzor/2025/06/25/13775/schemat.xsd" label="Schemat FA(3), pola P_14_1W–P_14_4W" />
+Przy stawkach 0% (WDT, eksport), „zw”, „np I”, „np II” i „oo” **na fakturze nie ma pola na podatek w złotych**. Tak jest u Ołeny, programistki z Ukrainy, która wystawia faktury firmie z Wiednia ze stawką „np II”: jej faktura w euro nie ma kwoty VAT w PLN. Ustal z księgową, jak przeliczyć podstawę takiej sprzedaży do ewidencji. <Source href="https://crd.gov.pl/wzor/2025/06/25/13775/schemat.xsd" label="Schemat FA(3), pola P_14_1W–P_14_4W" />
 
 Co jeszcze wpisać na fakturze dla zagranicznego klienta, opisujemy [w tekście o fakturach dla firm spoza Polski](/blog/faktura-zagraniczna-ksef).
 
@@ -54,7 +54,7 @@ Przykład: Tomasz kończy tłumaczenie w środę 25 listopada 2026 r., a faktur�
 
 Jeśli wystawiasz fakturę przed powstaniem obowiązku podatkowego, stosujesz art. 31a ust. 2: kurs z ostatniego dnia roboczego przed dniem wystawienia faktury. Gdy Tomasz 2 grudnia (środa) wystawi fakturę za tłumaczenie, które odda 10 grudnia, bierze kurs z wtorku 1 grudnia. <Source href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263" label="Ustawa o VAT, art. 31a ust. 2" />
 
-Dniem wystawienia jest data z pola `P_1` na fakturze, także w trybie offline24, przy niedostępności i awarii KSeF (art. 106nda ust. 10, art. 106nh ust. 4 i art. 106nf ust. 9 ustawy o VAT), a nie dzień, w którym system nadał numer. <Source href="https://api.sejm.gov.pl/eli/acts/DU/2025/1203" label="Dz.U. 2025 poz. 1203, art. 106nda ust. 10" /> <Source href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. II, pkt 1.4" /> Jak ustala się tę datę w każdym trybie, piszemy [w tekście o dacie wystawienia faktury w KSeF](/blog/terminy-ksef-data-wystawienia).
+Dniem wystawienia jest data z pola `P_1` na fakturze, także w trybie offline24, przy niedostępności i awarii KSeF (art. 106nda ust. 10, art. 106nh ust. 4 i art. 106nf ust. 9 ustawy o VAT), a nie dzień, w którym system nadał numer. <Source href="https://api.sejm.gov.pl/eli/acts/DU/2025/1203" label="Dz.U. 2025 poz. 1203, art. 106nda ust. 10" /> <Source href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. II, pkt 1.4" /> O tym, jak ustala się tę datę w każdym trybie, piszemy [w tekście o dacie wystawienia faktury w KSeF](/blog/terminy-ksef-data-wystawienia).
 
 ### Kiedy powstaje obowiązek podatkowy?
 
@@ -64,13 +64,13 @@ Od tej daty zależy kurs. W tych przypadkach nie jest to dzień wykonania usług
 - **Najem, dzierżawa, leasing, media, telekomunikacja, stała obsługa prawna i biurowa** (art. 19a ust. 5 pkt 4) oraz **usługi budowlane** (art. 19a ust. 5 pkt 3): obowiązek powstaje z wystawieniem faktury, a gdy faktura się spóźni, z upływem terminu na jej wystawienie (ust. 7). Przy WDT obowiązek też powstaje z wystawieniem faktury, ale najpóźniej 15. dnia miesiąca po miesiącu dostawy (art. 20 ust. 1).
 - **Metoda kasowa:** obowiązek powstaje z dniem zapłaty, a przy nabywcy, który nie jest czynnym podatnikiem VAT, najpóźniej 180. dnia od dostawy lub wykonania usługi (art. 21 ust. 1).
 
-Przy sprzedaży, w której obowiązek powstaje z wystawieniem faktury, art. 31a ust. 1a pozwala wziąć kurs z ostatniego dnia roboczego przed datą `P_1`, jeśli faktura ustrukturyzowana zostanie wystawiona najpóźniej następnego dnia po tej dacie. <Source href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263" label="Ustawa o VAT, art. 19a, 20, 21 i 31a ust. 1a" />
+Gdy obowiązek powstaje z wystawieniem faktury, a faktura nie jest spóźniona, bierzesz więc kurs z ostatniego dnia roboczego przed datą `P_1`. <Source href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263" label="Ustawa o VAT, art. 19a, 20, 21 i 31a ust. 1" />
 
 ## Czy musi to być kurs NBP?
 
 Nie. Ustawa daje dwie inne możliwości:
 
-- **Kurs Europejskiego Banku Centralnego** (art. 31a ust. 1 zd. 2): ostatni kurs opublikowany przez EBC na ostatni dzień przed powstaniem obowiązku podatkowego. Waluty inne niż euro przeliczasz wtedy przez ich kurs do euro. Przy fakturze wystawionej z góry tę możliwość daje art. 31a ust. 2 zd. 3.
+- **Kurs Europejskiego Banku Centralnego** (art. 31a ust. 1 zd. 2): ostatni kurs opublikowany przez EBC na ostatni dzień przed powstaniem obowiązku podatkowego. Waluty inne niż euro przeliczasz wtedy przez ich kurs do euro. Przy fakturze wystawionej z góry tę możliwość daje art. 31a ust. 2 zd. 2.
 - **Zasady z podatku dochodowego** (art. 31a ust. 2a–2d): przeliczasz kwoty z faktury tak jak przychód w PIT lub CIT. Jeśli je wybierzesz, stosujesz je co najmniej przez 12 kolejnych miesięcy.
 
 Gdy dostajesz od kontrahenta fakturę, której kurs nie zgadza się z tabelą NBP, to nie musi być błąd: wystawca mógł wybrać jedną z tych metod. <Source href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263" label="Ustawa o VAT, art. 31a ust. 1, 2 i 2a–2d" />
@@ -83,7 +83,7 @@ Reguła jest ta sama, zmienia się tylko data. Przy zaliczce obowiązek podatkow
 
 ## Jaki kurs na fakturze korygującej?
 
-Ten sam co na fakturze pierwotnej. Art. 31b ust. 1 każe przeliczać korektę po kursie przyjętym przed zmianą, a nie po kursie z dnia korekty. Wyjątek to zbiorcza korekta rabatu (art. 106j ust. 3): wtedy możesz wziąć kurs NBP z ostatniego dnia roboczego albo kurs EBC z ostatniego dnia przed wystawieniem korekty (art. 31b ust. 2). <Source href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263" label="Ustawa o VAT, art. 31b i 106j ust. 3" />
+Taki sam jak na fakturze pierwotnej. Art. 31b ust. 1 każe przeliczać korektę po kursie przyjętym przed zmianą, a nie po kursie z dnia korekty. Wyjątek to zbiorcza korekta rabatu (art. 106j ust. 3): wtedy możesz wziąć kurs NBP z ostatniego dnia roboczego albo kurs EBC z ostatniego dnia przed wystawieniem korekty (art. 31b ust. 2). <Source href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263" label="Ustawa o VAT, art. 31b i 106j ust. 3" />
 
 ## Dla programistów i księgowych: gdzie wpisać kurs w XML FA(3)?
 
@@ -129,4 +129,4 @@ Jeśli w twoim pliku faktury walutowej brakuje podatku w złotych, [opis tego os
 
 ## Co zrobić, gdy kurs na wysłanej fakturze jest zły?
 
-Faktury wysłanej do KSeF nie zmienisz, więc błędny kurs albo podatek w złotych poprawiasz fakturą korygującą (art. 106j ust. 1 pkt 5 ustawy o VAT). Podręcznik KSeF zaleca, żeby przy zmianie kursu pokazać w korekcie także wiersze sprzed zmiany (`StanPrzed`). <Source href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. II, pkt 1.6.2 i 2.13.4" /> Jak wystawić taką korektę w KSeF krok po kroku, opisujemy [w tekście o fakturze korygującej](/blog/faktura-korygujaca-ksef).
+Faktury wysłanej do KSeF nie zmienisz, więc błędny kurs albo podatek w złotych poprawiasz fakturą korygującą (art. 106j ust. 1 pkt 5 ustawy o VAT). Podręcznik KSeF zaleca, żeby przy zmianie kursu pokazać w korekcie także wiersze sprzed zmiany (`StanPrzed`). <Source href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. II, pkt 1.6.2 i 2.13.4" /> Taką korektę w KSeF krok po kroku opisujemy [w tekście o fakturze korygującej](/blog/faktura-korygujaca-ksef).

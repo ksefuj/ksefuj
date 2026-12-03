@@ -19,11 +19,12 @@ what is not yet settled.
 
 ## Next up
 
-- [ ] **UPDATE** terminy-ksef-data-wystawienia: the „Kurs waluty” paragraph cites the ECB option for
-      invoices issued before the tax point as „art. 31a ust. 2 zd. 2 w zw. z ust. 1 zd. 2”; zd. 2 is
-      the option to use the rate from before `P_1`, the ECB reference is ust. 2 zd. 3. Check EN/UK
-      too (source: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263, art. 31a ust.
-      2; brief `kurs-waluty-faktura-ksef.md`)
+- [ ] **UPDATE (KB)** `docs/knowledge-base/briefs/kurs-waluty-art-31a.md`: treats art. 31a ust. 1a
+      and a three-sentence ust. 2 as in force since 1.02.2026. They never entered into force (Dz.U.
+      2025 poz. 1203 art. 2 pkt 1 lit. b repealed art. 1 pkt 3 of the 2023 KSeF act); Dz.U. 2026
+      poz. 1263 has neither. Fix the brief and check `currency-date.ts` comments (source:
+      https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf, art. 31a; brief
+      `kurs-waluty-faktura-ksef.md` „Live verification”)
 - [ ] **UPDATE** certyfikaty-vs-tokeny-ksef: the table row for an office serving many clients says
       „certyfikat typ 1 (lub token)”; a token works only in the one context it was generated in and
       the office cannot use a client's token, so „lub token” needs „jeden token na każdy kontekst
