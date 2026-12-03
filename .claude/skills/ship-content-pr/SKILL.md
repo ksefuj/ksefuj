@@ -35,21 +35,17 @@ Arguments: a PR number, or nothing (= all open PRs from routines, oldest first).
 6. **CI.** Wait for checks (`gh pr checks N --watch` is fine here). A TypeScript job failing with
    „An error occurred in `next/font`” is a flaky Google Fonts fetch: rerun the failed job
    (`gh run rerun <run-id> --failed`). Any other failure: fix it.
-7. **Gate.** `gh pr edit N --remove-label needs-verification --add-label ready-to-publish`. If the
-   PR adds a new post (any new `.mdx` under `apps/web/content/`), stop here: new posts need the
-   owner's OK (see „Publishing workflow” in `docs/content-backlog.md`). Otherwise go on.
+7. **Label.** `gh pr edit N --remove-label needs-verification` once the live check is done.
 8. **Merge.** `gh pr merge N --merge --delete-branch`, then
    `git worktree remove .claude/worktrees/pr-N`.
 9. **Record.** Add a one-line note to the PR (comment): what the live check changed, or "no
    changes".
 
-Stop and ask the user only for real decisions: a legal fact that sources contradict, a post whose
-premise turned out wrong, or a change outside content (code, CI, design).
+Never wait for the owner. Leave a PR open, with a comment saying why, only for a legal fact that
+sources contradict, a post whose premise turned out wrong, or a change outside content (code, CI,
+design).
 
 ## After the batch
 
-- Report a table: PR, verdict (merged / ready-to-publish / closed / left as draft), corrections
-  made.
-- List every `ready-to-publish` PR (`gh pr list --label ready-to-publish`) with its title, so the
-  owner can approve the batch in one reply („ship 233, 240”).
+- Report a table: PR, verdict (merged / closed / left open, with why), corrections made.
 - Prune: `git worktree prune`, `git fetch --prune`, delete merged local branches.
