@@ -172,6 +172,24 @@ matching queries.
       already gets this intent.
 - [x] `zaw-fa-ksef` — ZAW-FA: kiedy jest potrzebny · „ZAW-FA KSeF" · A, K · P3
 
+## Beyond KSeF: accounting, ZUS, formalities
+
+Since 2026-12-03 the site covers general topics for the same readers (see
+`apps/web/content/README.md`). The daily routine takes these after „Next up” is empty, or earlier
+when a deadline makes one urgent. Ideas below are UNVERIFIED: the researcher confirms every fact
+against Tier 1–3 sources (statute, ZUS, GUS, podatki.gov.pl, biznes.gov.pl) first.
+
+- [ ] `skladki-zus-2027` — Ile wyniosą składki ZUS w 2027 r. · „składki ZUS 2027” · A · when the
+      2027 amounts are announced · zus.pl, the minimum-wage regulation · link
+      `wakacje-skladkowe-zus`
+- [ ] `zmiana-formy-opodatkowania-2027` — Do kiedy zmienić formę opodatkowania na 2027 r. · „zmiana
+      formy opodatkowania 2027” · A · deadline 20 February 2027 (verify) · PIT act, ryczałt act,
+      podatki.gov.pl · link `ryczalt-ksef`
+- [ ] `limit-zwolnienia-vat-2027` — Limit zwolnienia z VAT w 2027 r. · „limit zwolnienia VAT 2027” ·
+      A · before January · VAT act art. 113 · link `zwolniony-z-vat-ksef`
+- [ ] **UK/EN** for `wakacje-skladkowe-zus` once its 2027 update lands (large Ukrainian JDG
+      audience; PKD 2025 already has UK)
+
 ## Scheduled maintenance
 
 Dated chores, not for the daily routine's "first unchecked item" pick.

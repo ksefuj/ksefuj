@@ -10,25 +10,31 @@ FAQ. Content is written in **MDX** (Markdown with optional React components).
 
 ## Editorial philosophy
 
-**ksefuj.to is a KSeF knowledge portal first. The validator is a useful tool, not the editorial
-lens.**
+**ksefuj.to is a knowledge portal for Polish sole traders (JDG), freelancers and small firms: KSeF,
+invoicing, VAT and income tax, ZUS, and business formalities (CEIDG, PKD, deadlines). The validator
+is a useful tool, not the editorial lens.**
 
-Most readers arrive with a KSeF question — not a validator question. They use Fakturownia, wFirma,
-iFirma, Comarch, or another platform that handles KSeF integration for them. They are not building
-XML by hand.
+KSeF remains a core topic, but it is not the boundary. Since 2026-12-03 the site also covers general
+accounting and tax topics for the same audience (e.g. PKD 2025, wakacje składkowe, IKE/IKZE): wider
+search demand, same readers. Pick a topic because Ania or Pani Krystyna has the question, not
+because it touches KSeF, and never bend a non-KSeF topic toward KSeF or the validator.
+
+Most readers arrive with a practical question, not a validator question. For KSeF they use
+Fakturownia, wFirma, iFirma, Comarch, or another platform that handles the integration for them.
+They are not building XML by hand.
 
 Write every piece of content with this in mind:
 
 - **Platform-agnostic.** Guides and blog posts should be useful regardless of which software the
   reader uses. Describe processes and concepts, not tool-specific UI flows.
-- **Knowledge-first.** Explain what KSeF does, why fields exist, what happens in the system. Give
-  readers a mental model, not just instructions.
+- **Knowledge-first.** Explain how the system works (KSeF, CEIDG, ZUS, the tax office), why a rule
+  exists, what happens next. Give readers a mental model, not just instructions.
 - **Mention the validator only when genuinely useful.** The right moment: "your software returned a
   validation error and you want to diagnose it." Not: as a mandatory step in every guide, or as a
   CTA at the end of unrelated content. It's a niche developer/power-user tool.
-- **Don't oversell.** ksefuj.to earns trust by being the most helpful KSeF resource on the internet
-  — not by pushing its own product on every page. If the guide is excellent, readers will discover
-  the validator naturally.
+- **Don't oversell.** ksefuj.to earns trust by being the most helpful resource for its readers — not
+  by pushing its own product on every page. If the guide is excellent, readers will discover the
+  validator naturally.
 - **XML details are advanced content.** Sections explaining FA(3) XML structure (field names,
   element order, Adnotacje values) are useful for developers and accountants debugging errors — not
   for the average JDG user. Keep them in dedicated technical guides or clearly marked "dla
