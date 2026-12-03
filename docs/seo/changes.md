@@ -5,6 +5,35 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-11-20
+
+Digest: `gsc-data` 2026-11-20 (GSC 2026-10-21 to 2026-11-17: 219 clicks, 17,092 impressions, CTR
+1.28%, avg position 6.7; previous 28 days 112 clicks, CTR 1.26%). Manual run. No title or
+description changes: the four pages considered are all inside the 28-day gate.
+
+- **Pages:** `/guides/logowanie-ksef`, `/blog/najczestsze-bledy-walidacji-fa3`,
+  `/blog/faktura-zagraniczna-ksef`, `/en/blog/corrective-invoice-ksef`
+  - **Change:** none.
+  - **Why not:** the login guide and the FA(3) errors post had title and description rewritten on
+    2026-11-07 (eligible 2026-12-05); the foreign-buyer post has `updated: 2026-11-02` and a body
+    edit on 2026-11-13; the EN corrective post was retitled on 2026-10-26 (eligible 2026-11-23).
+  - **Baseline to compare:** login guide 1,952 impr, 6 clicks, CTR 0.31%, pos 7.8; errors post 1,766
+    impr, 6 clicks, CTR 0.34%; foreign-buyer post 1,094 impr, 16 clicks, CTR 1.46%, pos 5.1; EN
+    corrective post 1,180 impr, 9 clicks, CTR 0.76%, pos 6.5.
+
+- **Check:** hreflang and canonicals for wrong-locale ranking (the open question from 2026-11-13).
+  - **Pairs checked:** `/blog/fa2-vs-fa3-ksef` and `/en/blog/fa2-vs-fa3-ksef` (EN takes „fa3",
+    „fa.3"), `/guides/logowanie-ksef` and `/en/guides/ksef-login` („ksef logowanie" split),
+    `/blog/oplata-za-wpis-ceidg-oszustwo` and `/uk/blog/oplata-za-zapys-ceidg-shakhraistvo` („ceidg"
+    on the UK page).
+  - **Result:** no defect. In production every URL is 200, self-canonical, with reciprocal hreflang
+    (pl/en/uk where the translation exists, `x-default` = PL) and the right `<html lang>`;
+    `localeDetection` is off, so `Accept-Language` causes no redirect. All 141 content files have a
+    reciprocal `translations` map. The sitemap carries no `xhtml:link` alternates; hreflang is
+    on-page only.
+  - **Conclusion:** the wrong-locale ranking is Google's choice for language-neutral tokens, not a
+    markup problem. Do not re-check hreflang on later runs unless the metadata code changes.
+
 ## 2026-11-14
 
 Digest: `gsc-data` 2026-11-13 (GSC 2026-10-14 to 2026-11-10: 159 clicks, 13,391 impressions, CTR
