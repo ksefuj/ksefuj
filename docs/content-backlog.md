@@ -30,6 +30,12 @@ what is not yet settled.
 
 ## Next up
 
+- [ ] **UPDATE (KB)** `docs/knowledge-base/briefs/kurs-waluty-art-31a.md`: treats art. 31a ust. 1a
+      and a three-sentence ust. 2 as in force since 1.02.2026. They never entered into force (Dz.U.
+      2025 poz. 1203 art. 2 pkt 1 lit. b repealed art. 1 pkt 3 of the 2023 KSeF act); Dz.U. 2026
+      poz. 1263 has neither. Fix the brief and check `currency-date.ts` comments (source:
+      https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf, art. 31a; brief
+      `kurs-waluty-faktura-ksef.md` „Live verification”)
 - [ ] **UPDATE** UD477 status in posts saying the act „czeka na Senat” (kary-ksef-2027-2028,
       koniec-limitu-10000-zl, faktura-z-kasy-fiskalnej-ksef-2027, ksef-od-1-kwietnia-2026,
       ksef-ruszyl; EN/UK twins): the Senate made no amendments on 2026-11-26 and the act went to the
@@ -142,7 +148,7 @@ matching queries.
 - [x] `kontekst-logowania-ksef` — Kontekst logowania w KSeF · „kontekst logowania KSeF" · A · FAQ
 - [x] `faktura-vat-rr-ksef` — Faktura VAT RR w KSeF · „VAT RR KSeF" · A · APP
 - [ ] `di-bfk-jpk-v7` — Oznaczenia DI i BFK w JPK_V7 · „JPK_V7 BFK DI" · K · FAQ
-- [ ] `kurs-waluty-faktura-ksef` — Kurs waluty na fakturze w KSeF · „faktura w walucie KSeF kurs" ·
+- [x] `kurs-waluty-faktura-ksef` — Kurs waluty na fakturze w KSeF · „faktura w walucie KSeF kurs" ·
       K · existing brief `docs/knowledge-base/briefs/kurs-waluty-art-31a.md` · The `/waluty` tool
       already gets this intent.
 - [ ] `zaw-fa-ksef` — ZAW-FA: kiedy jest potrzebny · „ZAW-FA KSeF" · A, K · P3
