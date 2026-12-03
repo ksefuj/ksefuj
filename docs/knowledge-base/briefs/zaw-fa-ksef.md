@@ -130,8 +130,10 @@ electronically, without ZAW-FA (cz. I, p. 57).
 9. **Permissions from ZAW-FA work only after the tax office enters the data into the system; a
    confirmation e-mail goes to the addresses given in the form.** Source: cz. I pp. 58-61 (our guide
    cites p. 33 for the e-mail); FAQ KSeF 2.0 pyt. 16 (via `uprawnienia-ksef-ksiegowa.md` fact 13).
-   Tier 2/3. Confidence: HIGH. **No processing time is stated in the KB** (OPEN; do not give a
-   number of days).
+   Tier 2/3. Confidence: HIGH. **Processing time (live 2026-12-03):** cz. I p. 60: „Zawiadomienie
+   jest wprowadzane do systemu niezwłocznie po jego otrzymaniu”, after a formal check (e.g.
+   signatures of the required number of representatives); FAQ KSeF 2.0 („Od kiedy nadane uprawnienia
+   zaczynają działać?”): post adds the delivery time. No number of days is given.
 10. **To change the person named in ZAW-FA: first a ZAW-FA with purpose „odebranie uprawnień” for
     person A, then „nadanie” for person B. Revoking A does not revoke permissions that A granted to
     others.** Source: cz. I p. 60 (via `uprawnienia-ksef-ksiegowa.md` fact 14). Tier 2. HIGH.
@@ -155,12 +157,20 @@ electronically, without ZAW-FA (cz. I, p. 57).
 13. **AP has „Pobierz odcisk palca” (sign a file with the certificate, „Przekaż plik”); for another
     person (e.g. accountant) the fingerprint is entered in the electronic grant form (identifier
     „Brak”, date of birth, ID document).** Source: AP manual pp. 16-17, 139 (via
-    `uprawnienia-ksef-ksiegowa.md` fact 16). Tier 2. HIGH. Krystyna: yes.
+    `uprawnienia-ksef-ksiegowa.md` fact 16). Tier 2. HIGH. Krystyna: yes. **Live 2026-12-03:** the
+    identifier field offers NIP, PESEL or „Brak” (AP Tabela 26), so „Brak” is not automatic. 13a.
+    **Seal fingerprint (live 2026-12-03):** a qualified seal whose certificate lacks the taxpayer's
+    NIP (e.g. issued abroad) can be used after its SHA-256 fingerprint is registered in ZAW-FA
+    (purpose 4, part D, no part C). Source: Dz.U. 2025 poz. 1815 § 6 ust. 5; ZAW-FA(3) footnote 5;
+    cz. I pp. 33-34 (Przykład 9), 65-66; FAQ KSeF 2.0 „Czym jest zgłaszanie odcisku palca”. Tier
+    1/2. HIGH.
 
 ### G. KSeF 1.0 carry-over, cost, deadlines, penalties
 
-14. **Validity in KSeF 2.0 of a ZAW-FA (or ZAW-FA(2)) filed for KSeF 1.0: not in KB.** No brief
-    discusses migration of KSeF 1.0 permissions. OPEN. Do not claim either way.
+14. **Validity in KSeF 2.0 of a ZAW-FA filed for KSeF 1.0 (live 2026-12-03): it carries over.** FAQ
+    KSeF 2.0 „Czy uprawnienia nadane pracownikom firmy w KSeF 1.0 będą ważne w systemie KSeF 2.0?”:
+    KSeF 1.0 permissions do not work in KSeF 2.0, „za wyjątkiem uprawnień nadanych na podstawie
+    ZAW-FA i tzw. uprawnień właścicielskich”. Tier 3. HIGH.
 15. **Fee for ZAW-FA: not in KB.** (e-Doręczenia to a public body cost 0 zł, `e-doreczenia-jdg.md`
     fact 14, Tier 1/3, but that concerns the channel, not ZAW-FA.) OPEN.
 16. **Deadline to file ZAW-FA / penalty for not filing: none found in KB.** The KSeF penalty of art.
@@ -185,11 +195,11 @@ electronically, without ZAW-FA (cz. I, p. 57).
 - **„podpis lub pieczęć bez NIP/PESEL”.** `faq/dostep-i-uprawnienia.mdx` („gdy jego podpis lub
   pieczęć nie zawierają numeru NIP lub PESEL”), `blog/certyfikaty-vs-tokeny-ksef.mdx` and
   `blog/ksef-checklist-przygotowanie.mdx` („pieczęć zawiera tylko NIP”) extend the fingerprint case
-  to seals. Every primary-cited brief speaks only of a qualified **signature** (certificate) without
-  NIP/PESEL (facts 5, 12). The seal claim is not supported in the KB. Flag for the Judge.
+  to seals. **Resolved live 2026-12-03:** the seal case exists (fact 13a); the published wording is
+  loose rather than wrong (signature: neither NIP nor PESEL; seal: no NIP).
 - **„ZAW-FA covers only the taxpayer's own signature (or the single named person's)”.**
-  `guides/uprawnienia-ksef-ksiegowa.mdx` cites cz. I pp. 33 and 57; no brief records the „jedyna
-  osoba wskazana w zawiadomieniu” part. MEDIUM; verify against cz. I before reuse.
+  `guides/uprawnienia-ksef-ksiegowa.mdx` cites cz. I pp. 33 and 57. **Confirmed live 2026-12-03:**
+  cz. I p. 33 and ZAW-FA(3) footnote 13 cover the signature of the person named in part C.
 - **FAQ numbering:** FAQ question numbers are per-section and unstable in the KB (see
   `faktura-po-angielsku-ksef.md` note); prefer question titles when citing FAQ KSeF 2.0 pyt. 16.
 - **Cz. II extract edition:** KROK 1 wording comes from the 2026-02-01 edition; a 2026-08-06 edition
@@ -197,13 +207,17 @@ electronically, without ZAW-FA (cz. I, p. 57).
 
 ## Unsettled Questions (OPEN, do not answer definitively)
 
-1. Full official name of the ZAW-FA(3) zawiadomienie; version history (ZAW-FA(1)/(2)).
+1. Full official name (live 2026-12-03): „Zawiadomienie o nadaniu lub odebraniu uprawnień do
+   korzystania z Krajowego Systemu e-Faktur”; ZAW-FA(3) applies from 1.02.2026 (cz. I p. 59).
+   Purposes: 1 nadanie, 2 odebranie, 3 odebranie wszelkich nadanych uprawnień, 4 zgłoszenie danych
+   unikalnych (ZAW-FA(3) field 6). Filed with „właściwy naczelnik urzędu skarbowego”. Older
+   versions: OPEN.
 2. Verbatim text of § 5 of Dz.U. 2025 poz. 1815; whether art. 106m (or another VAT Act article) is
    the statutory delegation; whether § 4 is relevant.
 3. Which tax office is competent (naczelnik US właściwy dla podatnika?), and who must sign a
    company's ZAW-FA (representation per KRS?).
-4. How long the tax office takes to enter the data.
-5. Whether ZAW-FA filed for KSeF 1.0 stays effective in KSeF 2.0.
+4. How long the tax office takes to enter the data: „niezwłocznie”, no days (fact 9, resolved).
+5. Whether ZAW-FA filed for KSeF 1.0 stays effective in KSeF 2.0: yes (fact 14, resolved).
 6. Fee, deadline, penalty: none found.
 7. Which non-natural persons MF names (fundacja, stowarzyszenie, JST, wspólnota, spółka cywilna).
    Note: the KB has no fact on spółka cywilna in this context.
@@ -254,3 +268,14 @@ HTTP 403. Nothing below was re-read today; all facts come from KB briefs verifie
 - MF notice on ZAW-FA(3) in e-US (gov.pl); FAQ KSeF 2.0 pyt. 6, 8, 14, 16, 28; FAQ „Najczęstsze
   pytania” pyt. 17-19
 - Podręcznik KSeF 2.0 cz. II, pkt 1.5 (KB extract of the 2026-02-01 edition)
+
+## Live check 2026-12-03
+
+Fetched live: Dz.U. 2025 poz. 1815 (text PDF, § 3, § 5, § 6 ust. 4-5, ZAW-FA(3) form and footnotes),
+Dz.U. 2026 poz. 169 (changes only § 13 and § 15, nothing on ZAW-FA), Podręcznik KSeF 2.0 cz. I
+(06.08.2026) pp. 32-34, 56-68, Podręcznik Aplikacji Podatnika (06.08.2026) pp. 16-17, 137-139, 145,
+MF notice on ZAW-FA(3) in e-US (10.02.2026), FAQ KSeF 2.0, FAQ „Najczęstsze pytania”. Additional
+facts: the electronic grant to an office lets it delegate to staff only with „z prawem do dalszego
+przekazywania uprawnienia” (FAQ „Najczęstsze pytania”); § 5 ust. 4 excludes JST units, VAT group
+members and branches from ZAW-FA; an organ egzekucyjny files ZAW-FA regardless of a seal (§ 5 ust. 1
+zd. 2).

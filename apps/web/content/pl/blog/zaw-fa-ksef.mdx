@@ -2,7 +2,7 @@
 title: "ZAW-FA w KSeF składa firma bez pieczęci, nie JDG"
 description: "ZAW-FA składa firma, która nie jest osobą fizyczną i nie ma pieczęci kwalifikowanej. JDG i jej księgowa zwykle dostają dostęp do KSeF bez zawiadomienia."
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-03
 section: blog
 locale: pl
 slug: "zaw-fa-ksef"
@@ -13,7 +13,7 @@ related:
   - "guides/uprawnienia-ksef-ksiegowa"
   - "blog/e-doreczenia-jdg"
 sources:
-  - label: "Podręcznik KSeF 2.0, cz. I: Rozpoczęcie korzystania z KSeF (06.08.2026), s. 33, 56–61, 66"
+  - label: "Podręcznik KSeF 2.0, cz. I: Rozpoczęcie korzystania z KSeF (06.08.2026), s. 33–34, 56–66"
     url: "https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
   - label: "Rozporządzenie w sprawie korzystania z KSeF, Dz.U. 2025 poz. 1815, § 5 ust. 1"
     url: "https://api.sejm.gov.pl/eli/acts/DU/2025/1815"
@@ -33,7 +33,7 @@ translations:
 
 ZAW-FA składa firma, która nie jest osobą fizyczną i nie może zalogować się do KSeF pieczęcią kwalifikowaną: wskazuje w nim jedną osobę, która dostaje dostęp do KSeF w jej imieniu. Jeśli prowadzisz JDG, zawiadomienia zwykle nie składasz, a dostęp dla księgowej nadajesz elektronicznie, też bez ZAW-FA.
 
-Stan prawny na 27 listopada 2026 r. Opieramy się na rozporządzeniu w sprawie korzystania z KSeF (Dz.U. 2025 poz. 1815) i podręczniku KSeF 2.0 z 6 sierpnia 2026 r. MF pisze w nim, że zawiadomienia używa się „wyłącznie w określonych sytuacjach”, a uprawnienia co do zasady nadaje się w Aplikacji Podatnika KSeF 2.0 albo w programie połączonym z KSeF.
+Stan prawny na 3 grudnia 2026 r. Opieramy się na rozporządzeniu w sprawie korzystania z KSeF (Dz.U. 2025 poz. 1815) i podręczniku KSeF 2.0 z 6 sierpnia 2026 r. MF pisze w nim, że zawiadomienia używa się „wyłącznie w określonych sytuacjach”, a uprawnienia co do zasady nadaje się w Aplikacji Podatnika KSeF 2.0 albo w programie połączonym z KSeF.
 
 ## Kiedy firma musi złożyć ZAW-FA?
 
@@ -41,7 +41,9 @@ Firma, która nie jest osobą fizyczną, na przykład spółka z o.o., nie ma w�
 
 Ta osoba nie musi figurować w KRS. Dostaje m.in. zarządzanie uprawnieniami, wystawianie faktur i dostęp do faktur firmy. Kolejne osoby, np. pracowników czy biuro rachunkowe, dodaje już sama, elektronicznie.
 
-Joanna prowadzi sklep internetowy jako spółka z o.o., która nie ma pieczęci kwalifikowanej. Spółka wskazuje w ZAW-FA Joannę. Gdy uprawnienia zaczną działać, Joanna loguje się swoim sposobem (przez login.gov.pl albo podpisem kwalifikowanym) i wpisuje NIP spółki, czyli wybiera [kontekst, w którym działa](/blog/kontekst-logowania-ksef). Potem sama nadaje dostęp księgowej i magazynierowi, który wystawia faktury.
+Joanna prowadzi sklep internetowy jako spółka z o.o., która nie ma pieczęci kwalifikowanej. Spółka wskazuje w ZAW-FA Joannę. Gdy uprawnienia zaczną działać, Joanna loguje się jako osoba fizyczna (przez login.gov.pl albo podpisem kwalifikowanym) i wpisuje NIP spółki, czyli wybiera [kontekst, w którym działa](/blog/kontekst-logowania-ksef). Potem sama nadaje dostęp księgowej i magazynierowi, który wystawia faktury.
+
+ZAW-FA złoży też firma, której pieczęć kwalifikowana nie zawiera jej NIP, np. pieczęć wydana za granicą. Zgłasza w nim odcisk palca pieczęci i dopiero wtedy może się nią logować. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. I, s. 34" />
 
 ## Czy JDG składa ZAW-FA?
 
@@ -51,9 +53,9 @@ Wyjątek jest jeden: **własny podpis kwalifikowany, którego certyfikat nie zaw
 
 ## Czy księgowa potrzebuje ZAW-FA?
 
-Nie. Ania daje dostęp biuru pani Krystyny w Aplikacji Podatnika: Uprawnienia, Nadaj uprawnienie, a dla biura opcja „Podmiotowi do wystawiania i przeglądania faktur”, w której podaje NIP, nazwę i zakres. Może to też zrobić w programie do fakturowania połączonym z KSeF, jeśli program to obsługuje.
+Nie. Ania nadaje dostęp biuru pani Krystyny w Aplikacji Podatnika: wybiera Uprawnienia, Nadaj uprawnienie i opcję „Podmiotowi do wystawiania i przeglądania faktur”, a potem podaje NIP biura, jego nazwę i zakres uprawnień. Może to też zrobić w programie do fakturowania połączonym z KSeF, jeśli program to obsługuje.
 
-Gdy biuro dostało uprawnienia po NIP, pracownikom przydziela je samo biuro. Ania może też nadać uprawnienie wprost pani Krystynie, opcją „Osobie fizycznej do pracy w KSeF”. Jeśli podpis kwalifikowany pani Krystyny nie zawiera ani NIP, ani PESEL, Ania wpisuje w tym formularzu jego odcisk palca, z identyfikatorem „Brak”, datą urodzenia i dokumentem tożsamości pani Krystyny. Odcisk pani Krystyna pobierze w Aplikacji Podatnika funkcją „Pobierz odcisk palca”. ZAW-FA nie jest do tego potrzebne. Inaczej jest, gdy pani Krystyna loguje się takim podpisem do własnej JDG: wtedy, jak każda JDG, zgłasza go zawiadomieniem.
+Jeśli Ania zaznaczy przy tym „z prawem do dalszego przekazywania uprawnienia”, biuro samo przekaże uprawnienia swoim pracownikom. Ania może też nadać uprawnienie wprost pani Krystynie, opcją „Osobie fizycznej do pracy w KSeF”. Jeśli podpis kwalifikowany pani Krystyny nie zawiera ani NIP, ani PESEL, Ania zaznacza w tym formularzu, że pani Krystyna ma certyfikat bez NIP i PESEL, i wpisuje odcisk palca tego podpisu oraz jej dane, m.in. datę urodzenia i dokument tożsamości. Odcisk pani Krystyna pobierze sama w Aplikacji Podatnika funkcją „Pobierz odcisk palca”. ZAW-FA nie jest do tego potrzebne. Inaczej jest, gdy pani Krystyna loguje się takim podpisem do własnej JDG: wtedy, jak każda JDG, zgłasza go zawiadomieniem.
 
 Spółka Joanny robi tak samo, tylko później: najpierw ZAW-FA dla Joanny, potem elektroniczne uprawnienia dla biura.
 
@@ -70,7 +72,7 @@ Aktualny formularz to ZAW-FA(3). Złożysz go w urzędzie skarbowym na jeden z t
   label="MF: formularz ZAW-FA(3) w e-US"
 />
 
-**Od 1 stycznia 2026 r. ZAW-FA wysłane przez ePUAP nie jest skuteczne.** Jeśli firma nie ma jeszcze adresu do e-Doręczeń, sprawdź, [jak założyć go bezpłatnie](/blog/e-doreczenia-jdg). W formularzu wybierasz cel (nadanie albo odebranie uprawnień) i podajesz adresy e-mail do kontaktu.
+**Od 1 stycznia 2026 r. ZAW-FA wysłane przez ePUAP nie jest skuteczne.** Jeśli firma nie ma jeszcze adresu do e-Doręczeń, sprawdź, [jak założyć go bezpłatnie](/blog/e-doreczenia-jdg). W formularzu wybierasz cel (nadanie uprawnień, ich odebranie, odebranie wszystkich nadanych uprawnień albo zgłoszenie odcisku palca podpisu lub pieczęci) i podajesz adresy e-mail do kontaktu.
 
 ZAW-FA nie składasz w Aplikacji Podatnika KSeF: tam nadaje się uprawnienia elektroniczne, a zawiadomienie trafia do urzędu skarbowego.
 
@@ -78,15 +80,17 @@ ZAW-FA nie składasz w Aplikacji Podatnika KSeF: tam nadaje się uprawnienia ele
 
 Dopiero gdy urząd skarbowy wprowadzi dane do systemu. Potwierdzenie przychodzi e-mailem na adresy z formularza.
 
-W materiałach MF, które sprawdziliśmy, nie ma informacji, ile to trwa. Nie znaleźliśmy też opłaty, terminu złożenia ani kary za brak ZAW-FA. Dopóki uprawnienia z ZAW-FA nie działają, nikt nie zaloguje się do KSeF w imieniu spółki bez pieczęci, więc radzimy złożyć zawiadomienie z zapasem, a nie w dniu sprzedaży. Materiały MF, które sprawdziliśmy, nie mówią też, czy zawiadomienie złożone jeszcze dla KSeF 1.0 działa w KSeF 2.0.
+MF pisze, że urząd wprowadza zawiadomienie do systemu niezwłocznie po otrzymaniu, ale nie podaje terminu w dniach. Jeśli wysyłasz je pocztą, doliczasz czas doręczenia. W materiałach MF, które sprawdziliśmy, nie znaleźliśmy opłaty, terminu złożenia ani kary za brak ZAW-FA. Dopóki uprawnienia z ZAW-FA nie działają, nikt nie zaloguje się do KSeF w imieniu spółki bez pieczęci, więc radzimy złożyć zawiadomienie z zapasem, a nie w dniu sprzedaży.
+
+Jeśli spółka złożyła ZAW-FA jeszcze dla KSeF 1.0, uprawnienia z niego działają w KSeF 2.0. Z uprawnień nadanych w starym systemie przeszły tylko te z ZAW-FA i uprawnienia właścicielskie. <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20" label="FAQ MF: KSeF 2.0" />
 
 ## Jak zmienić osobę wskazaną w ZAW-FA?
 
-Składasz dwa zawiadomienia: najpierw ZAW-FA z celem „odebranie uprawnień” dla dotychczasowej osoby, potem z celem „nadanie” dla nowej. Uprawnienia, które dotychczasowa osoba nadała innym, zostają. Jeśli Joanna odejdzie ze spółki, biuro rachunkowe nie straci przez to dostępu. Komu dostęp ma zniknąć, temu odbiera go elektronicznie osoba z uprawnieniem do zarządzania uprawnieniami, np. nowa osoba wskazana w ZAW-FA.
+Składasz dwa zawiadomienia: najpierw ZAW-FA z celem „odebranie uprawnień” dla dotychczasowej osoby, potem z celem „nadanie” dla nowej. Uprawnienia, które dotychczasowa osoba nadała innym, zostają. Jeśli Joanna odejdzie ze spółki, biuro rachunkowe nie straci przez to dostępu. Komu dostęp ma zniknąć, temu odbiera go elektronicznie osoba z uprawnieniem do zarządzania uprawnieniami, np. nowa osoba wskazana w ZAW-FA. Spółka może też złożyć ZAW-FA z celem „odebranie wszelkich nadanych uprawnień”: znikają wtedy wszystkie uprawnienia oprócz właścicielskich i dostęp trzeba budować od nowa.
 
 <Source
   href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
-  label="Podręcznik KSeF 2.0, cz. I, s. 60"
+  label="Podręcznik KSeF 2.0, cz. I, s. 60, 65"
 />
 
 Jeśli prowadzisz JDG albo uprawnienia z ZAW-FA już działają, zaloguj się do Aplikacji Podatnika i [nadaj dostęp swojej księgowej](/guides/uprawnienia-ksef-ksiegowa), wybierając zakres uprawnień.

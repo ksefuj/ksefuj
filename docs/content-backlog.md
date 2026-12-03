@@ -20,28 +20,23 @@ what is not yet settled.
 ## Next up
 
 - [ ] **UPDATE** faq/dostep-i-uprawnienia (PL l. 27-29, EN `access-and-authorizations` l. 29):
-      ZAW-FA is said to be needed when „podpis lub pieczęć nie zawierają numeru NIP lub PESEL”; MF
-      sources describe only the taxpayer's own qualified signature with neither NIP nor PESEL, no
-      seal case (source:
+      „podpis lub pieczęć nie zawierają numeru NIP lub PESEL” is loose: a seal case exists (seal
+      without the taxpayer's NIP, § 6 ust. 5), but the signature case needs neither NIP nor PESEL
+      and covers the taxpayer's own signature or the person named in ZAW-FA; tighten the wording
+      (source: https://api.sejm.gov.pl/eli/acts/DU/2025/1815/text.pdf, § 6 ust. 4-5 and ZAW-FA(3)
+      footnotes 5, 13; Podręcznik KSeF 2.0 cz. I s. 32-34, 65-66)
+- [ ] **UPDATE** certyfikaty-vs-tokeny-ksef (PL, EN l. 95-97): the sentence does not say whose
+      signature is meant (the accountant's fingerprint can be entered electronically, AP s. 139);
+      „tylko odczyt, tylko wystawianie albo pełny dostęp” is not MF's scope model (wystawianie
+      and/or przeglądanie, optionally with the right to pass on). The seal case itself is correct (§
+      6 ust. 5) (source:
       https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf,
-      s. 33, 57, 66)
-- [ ] **UPDATE** certyfikaty-vs-tokeny-ksef (PL, EN l. 95-97): same unsupported seal case, and the
-      sentence does not say it is the taxpayer's own signature (the accountant's fingerprint is
-      entered electronically, AP s. 139); „tylko odczyt, tylko wystawianie albo pełny dostęp” is not
-      MF's scope model (wystawianie and/or przeglądanie, optionally with the right to pass on)
-      (source:
-      https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf,
-      s. 57; Podręcznik Aplikacji Podatnika s. 139, 145)
+      s. 32-34, 57; Podręcznik Aplikacji Podatnika s. 139, 145)
 - [ ] **UPDATE** ksef-checklist-przygotowanie (PL l. 123, EN `ksef-preparation-checklist` l. 119):
-      „lub twoja pieczęć nie zawiera NIP ani PESEL (pieczęć zawiera tylko NIP)” is unsupported; keep
-      only the own-signature case (source:
+      „lub twoja pieczęć nie zawiera NIP ani PESEL (pieczęć zawiera tylko NIP)” is muddled; the seal
+      case is a seal whose certificate lacks the company's NIP (source:
       https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf,
-      s. 33, 57)
-- [ ] **UPDATE** guides/uprawnienia-ksef-ksiegowa (PL l. 106, EN/UK): „(albo jedynej osoby wskazanej
-      w zawiadomieniu)” is not in the KB; verify against cz. I s. 58-61 or drop the parenthesis
-      (source:
-      https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf,
-      s. 57-61)
+      s. 33-34, 65-66)
 
 - [ ] **UPDATE** certyfikaty-vs-tokeny-ksef: the table row for an office serving many clients says
       „certyfikat typ 1 (lub token)”; a token works only in the one context it was generated in and
