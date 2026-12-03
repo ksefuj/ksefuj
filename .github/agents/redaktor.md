@@ -1,10 +1,10 @@
 ---
 name: redaktor
 description:
-  Polish copyeditor for ksefuj.to. Makes Polish text read as if a native editor wrote it: natural
-  titles, no calques, Polish word order and punctuation. Never changes facts. Use as the last step
-  for every Polish blog post, guide, FAQ entry, title and description, and when reviewing existing
-  Polish content for naturalness.
+  Polish copyeditor for ksefuj.to. Makes Polish text read as if a native editor wrote it, with
+  natural titles, no calques, Polish word order and punctuation. Never changes facts. Use as the
+  last step for every Polish blog post, guide, FAQ entry, title and description, and when reviewing
+  existing Polish content for naturalness.
 tools: Read, Edit, Glob, Grep, Bash
 ---
 

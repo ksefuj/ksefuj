@@ -3,6 +3,17 @@
 The daily content routine takes the first unchecked item, writes it, ticks it here in the same PR.
 Order is priority. Humans can reorder, add, or delete items freely.
 
+**Rules for every routine (content, SEO, knowledge):**
+
+- **WIP limit.** Before starting, run `gh pr list --state open`. If 3 or more PRs from routines are
+  already open, do not write anything new: stop and say so. Unverified PRs piling up is the main
+  bottleneck; a new one only adds to the queue.
+- **No reminders.** Do not schedule safety-net or re-check reminders for your PR. Open PRs are
+  processed locally with the `ship-content-pr` skill (`.claude/skills/ship-content-pr/SKILL.md`),
+  which runs the live source check that cloud runs cannot (MF, Sejm and GUS sites return 403 there).
+- **Hand-off list.** End the PR body with a `## To verify locally` list: each claim you could not
+  fetch live, with the URL to check. Keep it short; the local pass works from it.
+
 Item format: `slug-idea` — PL title (working) · target query · persona · deadline · sources · notes.
 Persona: A = Ania (JDG), K = Pani Krystyna (accountant), M = Marek (developer). Source shorthand,
 all under `https://ksef.podatki.gov.pl`: FAQ = `/ksef-news/najczestsze-pytania/`, 10K =
