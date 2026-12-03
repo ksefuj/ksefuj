@@ -30,10 +30,10 @@ retitled on 2026-11-07, and the date and KSeF-number pages are under 28 days old
 - **Page:** `/blog/faktura-dla-osoby-prywatnej-ksef`
   - **Change:** description „Nie musi, także od 2027 r. Wystarczy PDF. Jeśli wystawisz ją w KSeF
     dobrowolnie, klient pobierze ją przez kod QR, bez logowania." -> „Nie musi, także od 2027 r.:
-    wystarczy PDF. Gdy wystawisz ją w KSeF, osoba prywatna pobierze ją bez logowania, z kodu QR na
-    kopii, którą jej przekażesz." Body: the opening sentence now ends „…z kodem QR, a z tego kodu
-    pobierze ją z KSeF bez logowania." (sourced in the post's QR section, Podręcznik KSeF 2.0 cz. II
-    pkt 5.3–5.7). Title unchanged: it still answers the main question.
+    wystarczy PDF. Jeśli wystawisz ją w KSeF, osoba prywatna pobierze ją bez logowania, skanując kod
+    QR, który jej przekażesz." Body: the opening sentence now ends „…z kodem QR, a po jego
+    zeskanowaniu pobierze ją z KSeF bez logowania." (sourced in the post's QR section, Podręcznik
+    KSeF 2.0 cz. II pkt 5.3–5.7). Title unchanged: it still answers the main question.
   - **Motivation:** 282 impr, 0 clicks, pos 6.7. Every visible query asks whether and how a private
     person downloads the invoice from KSeF: „czy osoba prywatna może pobrać fakturę z ksef" 6 impr,
     pos 7.0; „czy osoba fizyczna może pobrać fakturę z ksef" 3, pos 9.0; „jak pobrać fakturę z ksef
