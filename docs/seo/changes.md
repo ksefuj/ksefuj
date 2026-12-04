@@ -5,6 +5,48 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-04
+
+Digest: `gsc-data` 2026-12-04 (GSC 2026-11-04 to 2026-12-01: 442 clicks, 35,571 impressions, CTR
+1.24%, avg position 6.7; previous 28 days 141 clicks, CTR 1.20%). No crawl Problems: all 238 sitemap
+URLs 200, no broken internal links or hreflang issues; sitemap still 0 errors, 6 warnings. No title
+or description changes: the login guides and the FA(3) errors post (retitled 2026-11-07) become
+eligible tomorrow; the other low-CTR pages are under 28 days old, changed on 2026-11-24, or have
+`updated` within 28 days. The eligible ones (`/blog/terminy-ksef-data-wystawienia`,
+`/blog/wdt-dowody-stawka-0`, `/blog/nota-korygujaca-ksef`, `/en/blog/corrective-invoice-ksef`) have
+4-48 query impressions each, and the nota title already matches its top queries („nota korygująca do
+faktury poza ksef" 8 impr, pos 7.0; „noty korygujące do faktur poza ksef" 8, pos 5.6). Wrong-locale
+guide URLs that got impressions after their PL guide was published
+(`/en/guides/srodowisko-testowe-ksef` 259 impr, `/en/guides/numer-ksef-gdzie-znalezc` 199) dropped
+to 0-1 a day once the EN guides were indexed (`/en/guides/ksef-test-environment` 39 impr on
+2026-12-01, `/en/guides/where-to-find-ksef-number` 43), so no fix is needed.
+
+- **Pages:** `/blog/numer-ksef-w-przelewie`, `/en/blog/ksef-number-in-bank-transfer`,
+  `/uk/blog/nomer-ksef-u-perekazi`
+  - **Change:** body only. One sentence after the paragraph on when MPP is mandatory (art. 108a ust.
+    1a) saying the seller marks it in `P_18A`, linking `/blog/mpp-split-payment-ksef`,
+    `/en/blog/split-payment-mpp-ksef` and `/uk/blog/podilenyy-platizh-mpp-ksef`.
+  - **Motivation:** the MPP posts (published 2026-10-22) are still "Discovered - currently not
+    indexed" in all three locales, with the fewest internal links of any not-indexed URL: 3 (PL, EN)
+    and 4 (UK), of which only 2 from content (white-list and foreign-buyer posts). The bank-transfer
+    posts are indexed, have a section on split payment, and the EN one is a strong page (437 impr,
+    18 clicks, pos 4.5; PL 93 impr, pos 7.2).
+  - **Baseline to compare:** URL Inspection state of the three MPP posts (all Discovered - not
+    indexed, no impressions).
+
+### Results
+
+- **2026-10-28, Aplikacja Podatnika guides -> bank-account validator pages:** baseline was
+  `/validator/bledny-numer-rachunku-bankowego` "Discovered - currently not indexed"; EN 76 impr, pos
+  10.9; UK 2 impr, pos 5.5. Now PL "Submitted and indexed", 2 impr, pos 4.5; EN 135 impr, 0 clicks,
+  pos 20.0 (worse); UK 3 impr, pos 5.7. Indexing fixed, no traffic gain.
+- **2026-11-03, wrong-locale redirects 307 -> 308:** baseline was impressions on five redirecting
+  URLs. Now `/en/blog/usuniecie-faktury-ksef` had 8 impr on 2026-11-04 and none since; the other
+  four have none. Targets: `/en/blog/delete-invoice-ksef` 89 impr, pos 5.5;
+  `/blog/faktura-z-kasy-fiskalnej-ksef-2027` 465 impr, 10 clicks, pos 5.6;
+  `/guides/uprawnienia-ksef-ksiegowa` 97 impr, 3 clicks, pos 9.7;
+  `/uk/blog/vydalennya-rakhunku-ksef` indexed, no impressions. Worked as intended.
+
 ## 2026-11-24
 
 Digest: `gsc-data` 2026-11-23 (GSC 2026-10-24 to 2026-11-20: 262 clicks, 19,848 impressions, CTR
