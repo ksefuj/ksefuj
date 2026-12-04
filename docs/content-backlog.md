@@ -64,7 +64,13 @@ what is not yet settled.
 
 ## Next up
 
-- [ ] **UPDATE** faq/dostep-i-uprawnienia (PL l. 27-29, EN `access-and-authorizations` l. 29):
+- [ ] **UPDATE** zaw-fa-ksef (PL l. 3, 34, 40; EN/UK twins): „ZAW-FA składa firma, która nie jest
+      osobą fizyczną i nie może zalogować się pieczęcią” reads as a complete rule; § 5 ust. 4
+      excludes JST units, VAT-group members and branches, and an organ egzekucyjny files ZAW-FA
+      regardless of a seal (§ 5 ust. 1 zd. 2). Add „zwykle” or the exceptions (source:
+      https://api.sejm.gov.pl/eli/acts/DU/2025/1815/text.pdf, § 5; brief `zaw-fa-ksef.md` „Live
+      check 2026-12-03”)
+- [x] **UPDATE** faq/dostep-i-uprawnienia (PL l. 27-29, EN `access-and-authorizations` l. 29):
       „podpis lub pieczęć nie zawierają numeru NIP lub PESEL” is loose: a seal case exists (seal
       without the taxpayer's NIP, § 6 ust. 5), but the signature case needs neither NIP nor PESEL
       and covers the taxpayer's own signature or the person named in ZAW-FA; tighten the wording
