@@ -64,7 +64,7 @@ what is not yet settled.
 
 ## Next up
 
-- [ ] **UPDATE** zaw-fa-ksef (PL l. 3, 34, 40; EN/UK twins): „ZAW-FA składa firma, która nie jest
+- [x] **UPDATE** zaw-fa-ksef (PL l. 3, 34, 40; EN/UK twins): „ZAW-FA składa firma, która nie jest
       osobą fizyczną i nie może zalogować się pieczęcią” reads as a complete rule; § 5 ust. 4
       excludes JST units, VAT-group members and branches, and an organ egzekucyjny files ZAW-FA
       regardless of a seal (§ 5 ust. 1 zd. 2). Add „zwykle” or the exceptions (source:
