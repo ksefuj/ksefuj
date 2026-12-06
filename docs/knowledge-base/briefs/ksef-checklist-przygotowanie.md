@@ -247,4 +247,6 @@ not re-fetched in this run:
   carries neither NIP nor PESEL. Source: Podręcznik KSeF 2.0 cz. I s. 33, 57, 66.
 - A company registers in ZAW-FA a qualified seal whose certificate lacks its NIP. Source: Dz.U. 2025
   poz. 1815 § 6 ust. 5; ZAW-FA(3) footnote 5; cz. I s. 33-34 (Przykład 9).
-- Not cited: § 6 ust. 4 as the signature-fingerprint provision (not confirmed verbatim in the KB).
+- § 6 ust. 4 (signature of a natural-person taxpayer without NIP and PESEL, fingerprint reported in
+  ZAW-FA) confirmed verbatim in a live fetch on 2026-12-06 and added to the citation, with cz. I s.
+  57 („Jedynym wyjątkiem…”).
