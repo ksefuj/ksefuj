@@ -5,6 +5,54 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-05
+
+Digest: `gsc-data` 2026-12-04 (GSC 2026-11-04 to 2026-12-01: 442 clicks, 35,571 impressions, CTR
+1.24%, avg position 6.7). No crawl Problems: all 238 sitemap URLs 200, no broken internal links or
+hreflang issues; sitemap still 0 errors, 6 warnings. The 33 not-indexed URLs are posts and guides
+published in the last 1-5 weeks, the `/uk/blog` and `/uk/faq` listings, and the receiving-invoices
+guides (unchanged since 2026-11-24). The login guides and the FA(3) errors posts became eligible
+today. Only the PL login guide is changed: the EN login guide and the PL errors post improved after
+their 2026-11-07 retitle (see Results). `/blog/koniec-limitu-10000-zl`, `/blog/zwolniony-z-vat-ksef`
+and `/en/blog/vat-exempt-ksef` are eligible too, but have 6-16 visible queries of 1-7 impressions
+each, too thin to build a title on.
+
+- **Page:** `/guides/logowanie-ksef`
+  - **Change:** title „Logowanie do KSeF Profilem Zaufanym lub podpisem" -> „Logowanie do KSeF 2.0
+    przez Profil Zaufany" (42 characters, the brand suffix now fits); description „Do KSeF logujesz
+    się przez login.gov.pl: Profilem Zaufanym, mObywatelem, bankiem lub e-dowodem, albo podpisem
+    kwalifikowanym. Token jest dla programów." -> „Wejdź na ap.ksef.mf.gov.pl i wybierz „Zaloguj
+    przez login.gov.pl”: Profil Zaufany, mObywatel, bank lub e-dowód. Podpis kwalifikowany ma osobny
+    przycisk." Both facts are in the guide's opening (Podręcznik Aplikacji Podatnika KSeF 2.0,
+    rozdz. 4.1). `updated` unchanged.
+  - **Motivation:** 9,192 impr, 13 clicks, CTR 0.14%, pos 7.5; impressions jumped from ~200 a day to
+    700-1,600 a day since 2026-11-25. The queries are navigational: „ksef logowanie" 3,955 impr, 6
+    clicks, pos 6.7; „ksef logowanie przez profil zaufany" 856, 0, pos 8.6; „logowanie do ksef
+    profilem zaufanym" 364, 3, pos 8.6; „ksef zaloguj" 240, pos 8.2; „ksef 2.0 logowanie" 188, pos
+    8.0; „logowanie ksef 2.0" 137, pos 9.6; „logowanie do ksef 2.0" 103, pos 10.1; „ksef 2.0
+    logowanie przez profil zaufany" 97, pos 8.9. The old title lacked „2.0" (about 600 impressions
+    of queries) and the „przez profil zaufany" phrasing; the old description did not give the login
+    address these searchers want.
+  - **Baseline to compare:** the page and query figures above.
+
+### Results
+
+- **2026-11-07, login guide titles and descriptions:** baseline `/guides/logowanie-ksef` 1,019 impr,
+  7 clicks, CTR 0.69%, pos 8.1; „ksef logowanie" 213 impr, pos 9.4; „kse logowanie" 152, pos 9.2;
+  „ksef logowanie przez profil zaufany" 178, 4 clicks, pos 5.1. Now 9,192 impr, 13 clicks, CTR
+  0.14%, pos 7.5; „ksef logowanie" 3,955, pos 6.7; „kse logowanie" 162, pos 7.1; „ksef logowanie
+  przez profil zaufany" 856, 0 clicks, pos 8.6. Impressions and the head query's position up, CTR
+  down; changed again today. `/en/guides/ksef-login` baseline 690 impr, 5 clicks, CTR 0.72%, pos
+  6.6; "ksef login" 231, pos 4.8. Now 1,289 impr, 14 clicks, CTR 1.09%, pos 6.6; "ksef login" 448,
+  pos 5.2; "ksef log in" 71, pos 5.5. CTR improved.
+- **2026-11-07, FA(3) errors post title and description:** baseline 1,086 impr, CTR 0.37%; „błąd
+  walidacji co to" 117, pos 8.6; „błąd walidacji" 109, pos 6.7. Now 2,251 impr, 13 clicks, CTR
+  0.58%, pos 5.6; „błąd walidacji co to" 150, pos 5.2; „błąd walidacji" 160, pos 4.8; „błąd
+  walidacji co to znaczy" 90, pos 5.0, all 0 clicks. CTR and positions improved; the generic „błąd
+  walidacji" queries probably mostly come from outside KSeF, so no further change.
+- **2026-11-07, sole-trader, tokens and Aplikacja Podatnika pages -> login guides:** see the login
+  guide figures above; the effect cannot be separated from the same-day title changes.
+
 ## 2026-12-04
 
 Digest: `gsc-data` 2026-12-04 (GSC 2026-11-04 to 2026-12-01: 442 clicks, 35,571 impressions, CTR
