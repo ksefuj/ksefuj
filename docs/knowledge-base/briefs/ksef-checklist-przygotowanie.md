@@ -233,3 +233,18 @@ and Podręczniki (2026-10-07; [NP], cz. I/II PDFs, MF 16.09 re-read 2026-10-16);
 
 **Freshness:** 2026-10-21. Re-check UD477 stage, Dz.U. (rozporządzenie 1815, ustawa o VAT) and FAQ
 pyt. 2–3 before publishing and again on 2026-12-15 and 2027-01-02.
+
+## Update 2026-12-06: ZAW-FA wording
+
+The „Uprawnienia dla księgowej” paragraph conflated the signature and seal fingerprint cases
+(„pieczęć zawiera tylko NIP”). Corrected from the facts in `zaw-fa-ksef.md` (live check 2026-12-03),
+not re-fetched in this run:
+
+- ZAW-FA is filed **usually** by an entity that is not a natural person and has no qualified seal; §
+  5 ust. 4 excludes JST units, VAT group members and branches, and an organ egzekucyjny files it
+  regardless of a seal (§ 5 ust. 1 zd. 2). Source: Dz.U. 2025 poz. 1815 § 5.
+- A JDG files it only to register the fingerprint of its own qualified signature whose certificate
+  carries neither NIP nor PESEL. Source: Podręcznik KSeF 2.0 cz. I s. 33, 57, 66.
+- A company registers in ZAW-FA a qualified seal whose certificate lacks its NIP. Source: Dz.U. 2025
+  poz. 1815 § 6 ust. 5; ZAW-FA(3) footnote 5; cz. I s. 33-34 (Przykład 9).
+- Not cited: § 6 ust. 4 as the signature-fingerprint provision (not confirmed verbatim in the KB).

@@ -83,7 +83,7 @@ what is not yet settled.
       6 ust. 5) (source:
       https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf,
       s. 32-34, 57; Podręcznik Aplikacji Podatnika s. 139, 145)
-- [ ] **UPDATE** ksef-checklist-przygotowanie (PL l. 123, EN `ksef-preparation-checklist` l. 119):
+- [x] **UPDATE** ksef-checklist-przygotowanie (PL l. 123, EN `ksef-preparation-checklist` l. 119):
       „lub twoja pieczęć nie zawiera NIP ani PESEL (pieczęć zawiera tylko NIP)” is muddled; the seal
       case is a seal whose certificate lacks the company's NIP (source:
       https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf,
