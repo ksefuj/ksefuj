@@ -5,6 +5,33 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-06
+
+Digest: `gsc-data` 2026-12-05 (GSC 2026-11-05 to 2026-12-02: 454 clicks, 43,432 impressions, CTR
+1.05%, avg position 6.6; previous 28 days 150 clicks, CTR 1.23%). No crawl Problems: all 238 sitemap
+URLs 200, no broken internal links or hreflang issues; sitemap still 0 errors, 6 warnings. The 28
+not-indexed URLs are posts and guides published in the last 1-5 weeks, the `/uk/blog` and `/uk/faq`
+listings and the receiving-invoices guides, as on 2026-12-05. Of the low-CTR pages, the login guide
+was changed yesterday; `/blog/tokeny-ksef-po-2026`, `/en/blog/fa2-vs-fa3-ksef`,
+`/blog/faktura-zaliczkowa-ksef` and `/blog/aplikacja-mobilna-ksef` are inside the 28-day gate. The
+eligible `/blog/terminy-ksef-data-wystawienia`, `/blog/koniec-limitu-10000-zl`,
+`/en/blog/vat-exempt-ksef`, `/en/blog/most-common-fa3-validation-errors` and
+`/en/blog/corrective-invoice-ksef` have 5-31 visible query impressions each, mostly noise. No new
+Results lines: the next logged changes (2026-11-12/13) reach 28 days on 2026-12-10.
+
+- **Page:** `/guides/numer-ksef-gdzie-znalezc`
+  - **Change:** title „Numer KSeF faktury znajdziesz w KSeF, nie w XML" -> „Gdzie znaleźć numer KSeF
+    faktury? W UPO i w KSeF" (48 characters, keeps the brand suffix). Both places are in the guide's
+    opening and sections (Podręcznik AP, s. 32–33, 116–117 and 125–126). Description and `updated`
+    unchanged.
+  - **Motivation:** 716 impr, 1 click, CTR 0.14%, pos 9.5 (first seen 2026-11-11; 58-73 impr a day
+    since 2026-11-30, pos 6.8-7.6). The visible queries ask where to find the number or the invoice:
+    „skąd wziąć numer ksef" 2 impr, pos 9.0; „a skąd go wziąć" 2, pos 6.0; „ksef znajdz fv" 6, pos
+    9.8; „znajdz fv w ksef" 2, pos 9.5; „numer faktury ksef" 3, pos 8.0. The old title led with the
+    XML caveat, not the place. The EN twin (`/en/guides/where-to-find-ksef-number`, 265 impr, 5
+    clicks, pos 3.0) is not changed.
+  - **Baseline to compare:** the page and query figures above.
+
 ## 2026-12-05
 
 Digest: `gsc-data` 2026-12-04 (GSC 2026-11-04 to 2026-12-01: 442 clicks, 35,571 impressions, CTR
