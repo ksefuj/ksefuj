@@ -64,6 +64,12 @@ what is not yet settled.
 
 ## Next up
 
+- [ ] **UPDATE** certyfikaty-vs-tokeny-ksef (PL l. 60, EN/UK twins): „Na 7 października 2026 r.
+      rozporządzenia jeszcze nie zmieniono” is stale; since then a draft amendment (RCL 12416152,
+      27.10.2026, not law) would keep pre-2027 tokens to 2027-11-30, and API 2.10.1 schedules `rev2`
+      token endpoints on PROD from 2027-01-01. Re-date the status and qualify „Działa do
+      unieważnienia” (source: https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md; brief
+      `rozporzadzenie-ksef-i-tokeny.md`)
 - [x] **UPDATE** zaw-fa-ksef (PL l. 3, 34, 40; EN/UK twins): „ZAW-FA składa firma, która nie jest
       osobą fizyczną i nie może zalogować się pieczęcią” reads as a complete rule; § 5 ust. 4
       excludes JST units, VAT-group members and branches, and an organ egzekucyjny files ZAW-FA
@@ -76,7 +82,7 @@ what is not yet settled.
       and covers the taxpayer's own signature or the person named in ZAW-FA; tighten the wording
       (source: https://api.sejm.gov.pl/eli/acts/DU/2025/1815/text.pdf, § 6 ust. 4-5 and ZAW-FA(3)
       footnotes 5, 13; Podręcznik KSeF 2.0 cz. I s. 32-34, 65-66)
-- [ ] **UPDATE** certyfikaty-vs-tokeny-ksef (PL, EN l. 95-97): the sentence does not say whose
+- [x] **UPDATE** certyfikaty-vs-tokeny-ksef (PL, EN l. 95-97): the sentence does not say whose
       signature is meant (the accountant's fingerprint can be entered electronically, AP s. 139);
       „tylko odczyt, tylko wystawianie albo pełny dostęp” is not MF's scope model (wystawianie
       and/or przeglądanie, optionally with the right to pass on). The seal case itself is correct (§
@@ -104,7 +110,6 @@ what is not yet settled.
       2.10.0 runs only on TEST with no production date; the 2.10.1 changelog (2026-11-26) schedules
       the `rev2` token endpoints for DEMO on 30.12.2026 and PROD on 01.01.2027 (source:
       https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md)
-- [ ] **UPDATE** certyfikaty-vs-tokeny-ksef: the table row for an office serving many clients says
 - [x] **UPDATE** certyfikaty-vs-tokeny-ksef: the table row for an office serving many clients says
       „certyfikat typ 1 (lub token)”; a token works only in the one context it was generated in and
       the office cannot use a client's token, so „lub token” needs „jeden token na każdy kontekst

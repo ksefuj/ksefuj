@@ -2,7 +2,7 @@
 title: "Токен чи сертифікат KSeF: чим входити у 2026"
 description: "Для ручного входу вистачить Profil Zaufany. Програма для рахунків підключається до KSeF через токен або сертифікат KSeF. Що обрати у твоїй ситуації."
 date: 2026-03-29
-updated: 2026-11-24
+updated: 2026-12-07
 section: blog
 locale: uk
 slug: "sertyfikaty-proty-tokeniv-ksef"
@@ -15,6 +15,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie/"
   - label: "Підручник KSeF 2.0, ч. I"
     url: "https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
+  - label: "Підручник Aplikacja Podatnika KSeF 2.0"
+    url: "https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf"
   - label: "CIRF — сертифікати KSeF (ksef-docs)"
     url: "https://github.com/CIRFMF/ksef-docs/blob/main/certyfikaty-KSeF.md"
   - label: "Розпорядження МФ, Dz. U. 2025 poz. 1815"
@@ -92,17 +94,21 @@ translations:
 
 ## Дозволи для бухгалтера і коли потрібен ZAW-FA
 
-Дозволи, зокрема для бухгалтерської контори, надають електронно в Aplikacja Podatnika KSeF 2.0 або через API. Це основний шлях. Форма ZAW-FA, яку подають у податковій, потрібна лише тоді, коли платник не є фізичною особою й не має кваліфікованої печатки, або коли в підписі чи печатці немає NIP чи PESEL.
+Дозволи, зокрема для бухгалтерської контори, надають електронно в Aplikacja Podatnika KSeF 2.0 або через API. Це основний шлях. [Повідомлення ZAW-FA](/uk/blog/zaw-fa-ksef) у податковій зазвичай подає платник, який не є фізичною особою й не має кваліфікованої печатки. Через ZAW-FA також реєструють відбиток сертифіката, коли в кваліфікованому підписі платника або особи, зазначеної в ZAW-FA, немає ні NIP, ні PESEL, або коли кваліфікована печатка не містить NIP платника. Якщо ти надаєш дозвіл безпосередньо бухгалтерці, а в її кваліфікованому підписі немає ні NIP, ні PESEL, відбиток цього підпису вводиш без ZAW-FA, у формі «Osobie fizycznej do pracy w KSeF» (фізичній особі для роботи в KSeF) в Aplikacja Podatnika.
 
-Обсяг прав ти встановлюєш сам: лише читання, лише виставлення або повний доступ. Узгодь його з бухгалтером і не давай більше, ніж потрібно. Контора зазвичай сама попросить дозволи і проведе тебе через процес.
+Обсяг прав ти встановлюєш сам. Конторі можна надати виставлення рахунків, перегляд рахунків або обидва, кожне з правом передавати дозвіл далі або без нього. Без цього права контора не передасть доступ своїм працівникам. Узгодь обсяг із бухгалтером і не давай більше, ніж потрібно. Покроково це описано в [посібнику про доступ до KSeF для бухгалтера](/uk/guides/dostup-do-ksef-dlya-bukhgaltera). Контора зазвичай сама попросить дозволи і проведе тебе через процес.
 
 <Source
   href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001815"
-  label="Розпорядження МФ, Dz. U. 2025 poz. 1815, §4–5"
+  label="Розпорядження МФ, Dz. U. 2025 poz. 1815, § 5 і § 6 ust. 4–5"
 />
 <Source
   href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
-  label="Підручник KSeF 2.0, ч. I, §3.2.3"
+  label="Підручник KSeF 2.0, ч. I, с. 32–34, 56–60"
+/>
+<Source
+  href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf"
+  label="Підручник Aplikacja Podatnika KSeF 2.0, с. 139–145"
 />
 
 <Source
