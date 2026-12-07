@@ -5,6 +5,38 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-07
+
+Digest: `gsc-data` 2026-12-06 (GSC 2026-11-06 to 2026-12-03: 465 clicks, 45,688 impressions, CTR
+1.02%, avg position 6.8; previous 28 days 156 clicks, CTR 1.23%). No crawl Problems: all 238 sitemap
+URLs 200, no broken internal links or hreflang issues; sitemap still 0 errors, 6 warnings. The 16
+not-indexed URLs are posts and guides published in the last 1-5 weeks and the `/uk/blog` and
+`/uk/faq` listings, as before. Of the low-CTR pages, the login guide (2026-12-05) and the
+KSeF-number guide (2026-12-06) were just changed; `/blog/ryczalt-ksef` (published 2026-11-10; „ksef
+a ryczałt bez vat" 54 impr, pos 8.1; „ksef a ryczałt ewidencjonowany" 28, pos 7.9) and
+`/blog/faktura-zaliczkowa-ksef` (published 2026-11-11; „jak wystawić fakturę zaliczkową w ksef" 38
+impr, pos 8.7) reach 28 days on 2026-12-08 and 2026-12-09 and are the next candidates. The other
+eligible pages have 5-31 visible query impressions each. No new Results lines: the next logged
+changes (2026-11-12/13) reach 28 days on 2026-12-10.
+
+- **Page:** `/blog/kody-bledow-ksef`
+  - **Change:** title „Błąd 450 w KSeF znaczy co innego przy fakturze" -> „Błąd weryfikacji
+    semantyki faktury w KSeF (kod 450)" (50 characters; the brand suffix no longer fits, the name of
+    the error comes first); description „Przy fakturze 450 to błąd weryfikacji semantyki: KSeF nie
+    nadaje numeru, więc poprawiasz plik i wysyłasz go ponownie. Przy logowaniu 450 to błędny token."
+    -> „Błąd weryfikacji semantyki dokumentu faktury (kod 450) znaczy, że KSeF odrzucił plik i nie
+    nadał numeru. Popraw XML według pola details i wyślij go ponownie." Both facts are in the post's
+    opening and its 430/450 section (open-api.json; Podręcznik KSeF 2.0 cz. II pkt 1.6.1); the login
+    meaning of 450 stays in the opening and its own section. Body and `updated` unchanged.
+  - **Motivation:** 889 impr, 13 clicks, CTR 1.46%, pos 5.3 (published 2026-11-06). The biggest
+    query group is the error message users paste: „błąd weryfikacji semantyki dokumentu faktury" 47
+    impr, pos 8.8; „… w ksef" 22, pos 9.1; „błąd semantyki ksef" 10, pos 7.1; „… co to znaczy" 7,
+    pos 5.1; „ksef błąd weryfikacji semantyki dokumentu faktury" 4; „szczegóły błędu: błąd
+    weryfikacji semantyki dokumentu faktury" 3, all 0 clicks. The code queries („błąd 450 ksef" 27,
+    pos 5.9; „ksef błąd 450" 22, pos 6.5; „450 co to znaczy" 10; „kod 450 ksef" 7) keep „450" in the
+    title. The old title had neither „weryfikacji" nor „semantyki".
+  - **Baseline to compare:** the page and query figures above.
+
 ## 2026-12-06
 
 Digest: `gsc-data` 2026-12-05 (GSC 2026-11-05 to 2026-12-02: 454 clicks, 43,432 impressions, CTR
