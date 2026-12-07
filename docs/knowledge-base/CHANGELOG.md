@@ -6,6 +6,30 @@ validator, none).
 
 ---
 
+## 2026-12-03 → 2026-12-07 (partial run, GitHub only; `Last checked` not updated)
+
+Official hosts were unreachable (proxy refused CONNECT with HTTP 403 from the shell; WebFetch could
+not resolve them): ksef.podatki.gov.pl, api.sejm.gov.pl, legislacja.rcl.gov.pl,
+dziennikustaw.gov.pl, isap.sejm.gov.pl, www.sejm.gov.pl, www.gov.pl, eureka.mf.gov.pl, crd.gov.pl
+(`pnpm update-schemas`: every download `fetch failed`, bundled schemas kept). Law, MF guidance and
+schemas were not checked; this is not a "no changes" entry. UD477 (President's signature, Dz.U.) and
+the token regulation draft RCL 12416152 remain unverified since 2026-12-03. CIRFMF issues were not
+readable (GitHub API refused for unattached repos); git history was read.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-client-csharp **2.11.0** (commit 2026-12-03, tracks API 2.11.0): context-restricted
+  certificates, `/internal-ids`, `GET /tokens/limits`, invoice download with `x-ms-meta-*` headers;
+  `[Obsolete]` removed from the old token methods until `/tokens/rev2` reaches production.
+  https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md. Impact: briefs
+  `api-ksef-zmiany-cirfmf.md` (fact 11), `tokeny-ksef-po-2026.md` (fact 17(f)); posts: none;
+  validator: none.
+- ksef-api: no commits after 2026-12-02 (2.11.0, already recorded). ksef-client-java (3.0.30,
+  2026-11-10), ksef-pdf-generator (1.1.48, 2026-11-06), ksef-schematy (2026-05-11), ksef-latarnia
+  (2026-01-23): no new commits. Impact: none.
+
+---
+
 ## 2026-12-03 (local verification of the 2026-11-30 run; `Last checked` not updated)
 
 Verified live: api.sejm.gov.pl process 3245 and ELI, legislacja.gov.pl, CIRFMF/ksef-api changelog,

@@ -1,6 +1,6 @@
 # Research Brief: Zmiany w API KSeF 2.x (CIRFMF) istotne dla integratorów, kwiecień–wrzesień 2026
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-11-30 (CIRFMF
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-07 (CIRFMF
 GitHub git history only; issues not readable) **For content:** developer-facing posts; validator
 context. INTERNAL reference.
 
@@ -83,7 +83,13 @@ dates below are PROD unless stated.
     change. ksef-client-java 3.0.30 (2026-11-10, API 2.9.0): `CollectiveIdentifierManage` in
     entity/indirect permission enums, `ownerPermissions` in the personal-grants query response, and
     `ResponseHeaderObserver` for per-call capture of response headers such as `X-System-Warning`
-    (Java issue #199). No API change on the MF side.
+    (Java issue #199). No API change on the MF side. ksef-client-csharp 2.11.0 (commit 2026-12-03,
+    tracks API 2.11.0): context-restricted certificates (`ContextIdentifier`, enrollment data per
+    context, OU attribute in the CSR), `IInternalIdsClient` (`/internal-ids`),
+    `GetKsefTokenLimitsAsync` (`GET /tokens/limits`), invoice download with the `x-ms-meta-*`
+    headers, .NET 11 target; the `[Obsolete]` mark on the old token methods (`POST`/`GET /tokens`,
+    `GET /tokens/{referenceNumber}`) is removed and „zostanie przywrócone wraz z udostępnieniem
+    endpointów `/tokens/rev2` na produkcji”. No API change on the MF side.
     https://github.com/CIRFMF/ksef-client-java/blob/main/RELEASE_NOTES.md,
     https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md
 
