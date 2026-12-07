@@ -16,6 +16,10 @@ schemas were not checked; this is not a "no changes" entry. UD477 (President's s
 the token regulation draft RCL 12416152 remain unverified since 2026-12-03. CIRFMF issues were not
 readable (GitHub API refused for unattached repos); git history was read.
 
+Local verification 2026-12-07: csharp 2.11.0 release notes fetched live and confirmed. UD477:
+api.sejm.gov.pl process 3245 still ends at „Ustawę przekazano Prezydentowi do podpisu” (2026-11-27);
+the act is not in Dz.U. 2026 up to poz. 1618 (promulgated 2026-12-04). Still not law.
+
 ### Technical (API/schemas/GitHub)
 
 - ksef-client-csharp **2.11.0** (commit 2026-12-03, tracks API 2.11.0): context-restricted

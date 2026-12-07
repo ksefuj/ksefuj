@@ -246,8 +246,8 @@ only, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16). On 2
     with 15.06.2027. In 2.11.0 (commit 2026-12-03) the `[Obsolete]` mark on the old token methods
     was removed; it „zostanie przywrócone wraz z udostępnieniem endpointów `/tokens/rev2` na
     produkcji”. Source: https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md.
-    Confidence: HIGH that the sources say this on 2026-11-23; TEST only, technical documentation,
-    not law.
+    Confidence: HIGH that the sources say this on 2026-11-23 (2.11.0: 2026-12-07); TEST only,
+    technical documentation, not law.
 
 18. **API 2.10.1: dates for the `rev2` token endpoints (Tier 2/3, official MF repo).** The changelog
     entry for version 2.10.1 (commits 2026-11-25 and 2026-11-26) has a table „Data wdrożenia |
