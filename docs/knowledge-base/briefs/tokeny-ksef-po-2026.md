@@ -243,9 +243,11 @@ only, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16). On 2
     (comments read via the GitHub API 2026-11-23). (f) ksef-client-csharp 2.10.0 (commit
     2026-11-18): `rev2` token methods, `ApproveKsefTokenAsync`, `ExpireTokenApprovalAsync`; old
     token methods marked `[Obsolete]` with withdrawal 30.09.2027, old auth status/sessions methods
-    with 15.06.2027. Source:
-    https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md. Confidence: HIGH that
-    the sources say this on 2026-11-23; TEST only, technical documentation, not law.
+    with 15.06.2027. In 2.11.0 (commit 2026-12-03) the `[Obsolete]` mark on the old token methods
+    was removed; it „zostanie przywrócone wraz z udostępnieniem endpointów `/tokens/rev2` na
+    produkcji”. Source: https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md.
+    Confidence: HIGH that the sources say this on 2026-11-23 (2.11.0: 2026-12-07); TEST only,
+    technical documentation, not law.
 
 18. **API 2.10.1: dates for the `rev2` token endpoints (Tier 2/3, official MF repo).** The changelog
     entry for version 2.10.1 (commits 2026-11-25 and 2026-11-26) has a table „Data wdrożenia |
@@ -349,11 +351,13 @@ Not re-fetched (2026-10-07 baseline):
   `POST /tokens` still says „od 07.11.2026 [...] 90 dni”; no mention of 30.11.2027; facts 16-17
 - Issue 885: still open, 11 comments, last `kw-cirf` 2026-11-16 („Wylądowało 2.10.0”); fact 16(d),
   17(e)
-- ksef-client-csharp `RELEASE_NOTES.md`: 2.10.0 (commit 2026-11-18); fact 17(f)
+- ksef-client-csharp `RELEASE_NOTES.md`: 2.10.0 (commit 2026-11-18), 2.11.0 (commit 2026-12-03);
+  fact 17(f)
 
-**Freshness:** 2026-11-30 (ksef-api git history only: fact 18 added; ELI, RCL and GitHub issues not
-reachable this run, so facts 13 and the issue 885 status stay as of 2026-11-23). Previous:
-2026-11-23 (fact 17), 2026-11-21 (fact 16), 2026-11-09 (fact 15); facts 1-3 and 5-10 remain at the
-2026-10-07 baseline. Re-check when the changelog moves the `rev2` DEMO/PROD dates (30.12.2026,
-01.01.2027), when Dz.U. publishes an amendment to poz. 1815, when the RCL draft moves past
-consultation, or before 2026-12-31.
+**Freshness:** 2026-12-07 (CIRFMF git history only: csharp 2.11.0 noted in fact 17(f); no ksef-api
+commit after 2026-12-02). Previous: 2026-11-30 (ksef-api git history only: fact 18 added; ELI, RCL
+and GitHub issues not reachable this run, so facts 13 and the issue 885 status stay as of
+2026-11-23). Previous: 2026-11-23 (fact 17), 2026-11-21 (fact 16), 2026-11-09 (fact 15); facts 1-3
+and 5-10 remain at the 2026-10-07 baseline. Re-check when the changelog moves the `rev2` DEMO/PROD
+dates (30.12.2026, 01.01.2027), when Dz.U. publishes an amendment to poz. 1815, when the RCL draft
+moves past consultation, or before 2026-12-31.
