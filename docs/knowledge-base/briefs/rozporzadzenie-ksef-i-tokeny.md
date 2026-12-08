@@ -1,8 +1,9 @@
 # Research Brief: Rozporządzenie w sprawie KSeF (Dz.U. 2025 poz. 1815) i przyszłość tokenów
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-11-11 (fact 7
-draft text read on RCL; fact 6 GitHub only; ELI amendment list checked 2026-11-11) **For content:**
-updates of posts and briefs on tokens vs certificates
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-08 (API
+changelog and OpenAPI re-read live 2026-12-08; fact 7 draft text read on RCL and ELI amendment list
+checked 2026-11-11, not re-checked; see "Live check 2026-12-08") **For content:** updates of posts
+and briefs on tokens vs certificates
 
 **Target query:** "tokeny KSeF po 2026", "czy tokeny KSeF będą działać w 2027"
 
@@ -104,3 +105,85 @@ until then the regulation text in force governs.
 - „Można już zakładać, że tokeny zostają na zawsze": no; the regulation has not been amended yet.
 - „Od 2027 tokeny działają do 30.11.2027, tak mówi rozporządzenie": no; that is the draft, not the
   regulation in force.
+
+## Live check 2026-12-08
+
+**Answer in two sentences (as of 2026-12-08):** The regulation text we last verified (Dz.U. 2025
+poz. 1815 as amended by Dz.U. 2026 poz. 169, ELI checked 2026-11-11) still limits token
+authentication to 31 December 2026, and the draft that would extend pre-2027 tokens to 30 November
+2027 and add permanent 365-day KSeF tokens (fact 7) could not be re-checked for publication today.
+The official API changelog schedules the new `rev2` token endpoints for DEMO on 30.12.2026 and PROD
+on 01.01.2027 "ze względu na obowiązujące rozporządzenie", and the old token endpoints are
+deprecated with withdrawal on 30.09.2027.
+
+**What changes the answer:** publication of the amending regulation in Dziennik Ustaw (not
+verifiable from this environment, see "Not fetched live"); any later changelog entry moving the
+DEMO/PROD dates.
+
+### Confirmed live (raw.githubusercontent.com, fetched 2026-12-08)
+
+1. **API 2.10.1 deployment of `rev2` token endpoints.** Table: TEST deployed 25.11.2026 / `rev2`
+   available 25.11.2026; DEMO deployed 26.11.2026 / `rev2` available 30.12.2026; PROD deployed
+   01.12.2026 / `rev2` available 01.01.2027. Verbatim: „Ze względu na obowiązujące rozporządzenie
+   nowe endpointy tokenów `rev2` zostaną udostępnione na środowiskach DEMO i PROD w późniejszych
+   terminach niż pozostałe funkcjonalności wersji 2.10.1." Source:
+   https://raw.githubusercontent.com/CIRFMF/ksef-api/main/api-changelog.md (section „Wersja
+   2.10.1"). Tier 2/3 (official MF API repo; technical schedule, not law). Confidence: HIGH. Matches
+   CLAUDE.md.
+2. **Withdrawal of the old token endpoints: 30.09.2027 (unchanged).** Changelog 2.10.0:
+   „Dotychczasowe operacje generowania tokena, pobierania listy i statusu oznaczono jako
+   przestarzałe. Zostaną wycofane **30.09.2027 r.**" OpenAPI, POST `/tokens`, GET `/tokens`, GET
+   `/tokens/{referenceNumber}` (all `deprecated: true`): „**Wycofanie:** operacja jest przestarzała
+   i zostanie wycofana 30.09.2027." DELETE `/tokens/{referenceNumber}` and POST `/auth/ksef-token`
+   are not marked deprecated. Sources: changelog (above);
+   https://raw.githubusercontent.com/CIRFMF/ksef-api/main/open-api.json. Confidence: HIGH.
+3. **Newest release is 2.11.0; no newer entry changes token dates.** There is no 2.10.2. Version
+   2.11.0 (TEST 02.12.2026, DEMO 08.12.2026, PROD 10.12.2026) adds GET `/tokens/limits` („zwracającą
+   limit w bieżącym kontekście oraz liczbę tokenów, które można jeszcze wygenerować") and a
+   `pattern` for the token returned by POST `/tokens/rev2`; it does not change token validity or the
+   30.12.2026 / 01.01.2027 / 30.09.2027 dates. It also schedules restricting a KSeF certificate to
+   one context for DEMO 30.12.2026 and PROD 01.01.2027: „Ze względu na obowiązujące rozporządzenie
+   możliwość ograniczenia użycia certyfikatu KSeF do jednego kontekstu zostanie udostępniona na
+   środowiskach DEMO i PROD od **1 stycznia 2027 r.**" That feature corresponds to draft § 6 ust. 2c
+   (fact 7), which has entry into force 2027-01-01 in the draft. Confidence: HIGH for the changelog
+   text; LOW for any conclusion about the regulation's status (the changelog does not say whether
+   the amendment was published).
+4. **`rev2` validity (OpenAPI, unchanged since 2026-11-21).** POST `/tokens/rev2`: „`validFrom` może
+   przypadać najpóźniej 60 dni po zainicjowaniu generowania tokena."; „`validTo` może przypadać
+   najpóźniej 365 dni po `validFrom`. Jeśli nie zostanie podana, okres ważności wynosi 90 dni od
+   `validFrom`." Approval: „Na zatwierdzenie przewidziano 24 godziny od nadania statusu
+   `AwaitingApproval`." Limit: „Maksymalna liczba tokenów w kontekście to 100." Confidence: HIGH.
+5. **Old endpoint validity (OpenAPI, deprecated POST `/tokens`):** „Token wygenerowany od 08.11.2026
+   jest ważny przez 90 dni od momentu wygenerowania, o ile nie zostanie wcześniej unieważniony."
+   NOTE: brief `tokeny-ksef-po-2026.md` fact 16(c) recorded the same sentence on 2026-11-21 with
+   „07.11.2026"; today's file says „08.11.2026". The issue 885 draft dated this rule from
+   2027-01-01. Which date applies on PROD is not stated anywhere in the spec. Confidence: MEDIUM
+   (ambiguous scope). Do not present it as a production rule.
+6. **30.11.2027 limit for pre-2027 tokens: not in the API spec or changelog.** Neither
+   `api-changelog.md` nor `open-api.json` mentions „30.11.2027" or „30 listopada 2027" (text search
+   2026-12-08). The date rests only on issue #834 (2026-09-10), the issue #885 draft and the RCL
+   draft (fact 7). Confidence: HIGH that the API files are silent.
+7. `tokeny-ksef.md` in the same repo (raw, fetched 2026-12-08) contains no validity dates.
+
+### Not fetched live (2026-12-08)
+
+- ELI amendment list for the regulation: https://api.sejm.gov.pl/eli/acts/DU/2025/1815 (proxy 403;
+  last checked 2026-11-11, when only Dz.U. 2026 poz. 169 amended it). **Whether the amending
+  regulation (fact 7) was signed and published in Dziennik Ustaw after 2026-11-11 is unknown.**
+- RCL project page: https://legislacja.gov.pl/projekt/12416152 (proxy 403; draft text last read
+  2026-11-11).
+- ISAP and ksef.podatki.gov.pl (FAQ, Aplikacja Podatnika pages): proxy 403.
+- CIRFMF/ksef-api issues #885 and #834: `gh api` returned 403 ("GitHub access to this repository is
+  not enabled for this session") and the github.com issue pages returned 403. Post-2026-11-21
+  comments by MF (`kw-cirf`) were not read; any change to 30.11.2027 announced there is unknown.
+
+### Stale claims to fix in content
+
+- "Działa do unieważnienia" (about tokens): stale on the API side. `rev2` tokens have `validTo`
+  (default 90 days, max 365); the OpenAPI also gives newly generated old-endpoint tokens 90 days
+  (item 5, scope on PROD unclear); pre-2027 tokens are planned to expire 30.11.2027 (draft, fact 7,
+  not confirmed as law).
+- "Na 7 października 2026 r. rozporządzenia jeszcze nie zmieniono": out of date as a timestamp. The
+  draft was published on RCL on 2026-10-27 (fact 7). Whether it is law cannot be stated from sources
+  verified live on 2026-12-08; content should say it was a draft as of the last check (2026-11-11)
+  or have a human re-check ELI before publishing.
