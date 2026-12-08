@@ -64,7 +64,7 @@ what is not yet settled.
 
 ## Next up
 
-- [ ] **UPDATE** certyfikaty-vs-tokeny-ksef (PL l. 60, EN/UK twins): „Na 7 października 2026 r.
+- [x] **UPDATE** certyfikaty-vs-tokeny-ksef (PL l. 60, EN/UK twins): „Na 7 października 2026 r.
       rozporządzenia jeszcze nie zmieniono” is stale; since then a draft amendment (RCL 12416152,
       27.10.2026, not law) would keep pre-2027 tokens to 2027-11-30, and API 2.10.1 schedules `rev2`
       token endpoints on PROD from 2027-01-01. Re-date the status and qualify „Działa do

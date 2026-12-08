@@ -2,7 +2,7 @@
 title: "Token i certyfikat KSeF są dla programów, nie dla ciebie"
 description: "Do ręcznego logowania wystarczy Profil Zaufany. Program do fakturowania łączy się z KSeF przez token lub certyfikat KSeF."
 date: 2026-03-29
-updated: 2026-12-07
+updated: 2026-12-08
 section: blog
 locale: pl
 slug: "certyfikaty-vs-tokeny-ksef"
@@ -21,6 +21,10 @@ sources:
     url: "https://github.com/CIRFMF/ksef-docs/blob/main/certyfikaty-KSeF.md"
   - label: "Rozporządzenie MF, Dz. U. 2025 poz. 1815"
     url: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001815"
+  - label: "Projekt nowelizacji rozporządzenia, RCL nr 12416152 (26.10.2026)"
+    url: "https://legislacja.gov.pl/projekt/12416152"
+  - label: "CIRF: rejestr zmian API KSeF (wersja 2.10.1)"
+    url: "https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md"
 translations:
   pl: "certyfikaty-vs-tokeny-ksef"
   en: "certificates-vs-tokens-ksef"
@@ -55,13 +59,21 @@ Pieczęć kwalifikowana to odpowiednik podpisu dla osoby prawnej i też jest met
 
 ## Token to najprostszy dostęp dla programu
 
-Token to ciąg znaków, który generujesz w Aplikacji Podatnika i wpisujesz w konfiguracji programu. Nie wymaga infrastruktury certyfikatów. Działa do unieważnienia, ma zakres uprawnień (np. tylko wystawianie albo tylko odczyt), a unieważnisz go jednym kliknięciem, gdy zmienisz dostawcę oprogramowania.
+Token to ciąg znaków, który generujesz w Aplikacji Podatnika i wpisujesz w konfiguracji programu. Nie wymaga infrastruktury certyfikatów. Ma zakres uprawnień (np. tylko wystawianie albo tylko odczyt), a unieważnisz go jednym kliknięciem, gdy zmienisz dostawcę oprogramowania.
 
-Według rozporządzenia tokeny można stosować do 31 grudnia 2026 r. Ministerstwo Finansów zapowiedziało, że tokeny zostaną dłużej, i zamierza znowelizować rozporządzenie. Na 7 października 2026 r. rozporządzenia jeszcze nie zmieniono.
+Według rozporządzenia tokeny można stosować do 31 grudnia 2026 r. Ministerstwo Finansów chce je zachować, ale z ograniczoną ważnością. Projekt nowelizacji opublikowany 27 października 2026 r. przewiduje, że tokeny wygenerowane przed 2027 r. będą działać do 30 listopada 2027 r., a nowe najwyżej 365 dni. Od 1 stycznia 2027 r. KSeF ma nowym tokenom domyślnie nadawać 90 dni. Gdy sprawdzaliśmy to ostatnio, 8 grudnia 2026 r., był to wciąż tylko projekt, którego nie opublikowano w Dzienniku Ustaw. Dalsze zmiany opisujemy w tekście o tym, [do kiedy działają tokeny KSeF](/blog/tokeny-ksef-po-2026).
 
 <Source
   href="https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie/"
   label="MF — podsumowanie konsultacji po częściowym wdrożeniu KSeF"
+/>
+<Source
+  href="https://legislacja.gov.pl/projekt/12416152"
+  label="Projekt nowelizacji rozporządzenia, RCL nr 12416152 (26.10.2026)"
+/>
+<Source
+  href="https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md"
+  label="CIRF: rejestr zmian API KSeF (wersja 2.10.1)"
 />
 
 <Tip>

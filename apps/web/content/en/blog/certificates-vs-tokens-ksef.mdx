@@ -2,7 +2,7 @@
 title: "KSeF token or certificate: how to log in (2026)"
 description: "Profil Zaufany is enough for manual login. Invoicing software connects to KSeF with a token or a KSeF certificate. What to pick in your situation."
 date: 2026-03-29
-updated: 2026-12-07
+updated: 2026-12-08
 section: blog
 locale: en
 slug: "certificates-vs-tokens-ksef"
@@ -21,6 +21,10 @@ sources:
     url: "https://github.com/CIRFMF/ksef-docs/blob/main/certyfikaty-KSeF.md"
   - label: "MF regulation, Journal of Laws 2025, item 1815"
     url: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001815"
+  - label: "Draft amendment to the regulation, RCL no. 12416152 (26.10.2026)"
+    url: "https://legislacja.gov.pl/projekt/12416152"
+  - label: "CIRF: KSeF API changelog (version 2.10.1)"
+    url: "https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md"
 translations:
   pl: "certyfikaty-vs-tokeny-ksef"
   en: "certificates-vs-tokens-ksef"
@@ -55,13 +59,21 @@ A qualified seal is the legal-entity counterpart of the signature and is also a 
 
 ## Token: the simplest access for software
 
-A token is a string you generate in the Aplikacja Podatnika and enter in your software's settings. It needs no certificate infrastructure. It works until revoked, has a scope (for example issuing only, or read-only), and you can revoke it with one click if you switch software providers.
+A token is a string you generate in the Aplikacja Podatnika and enter in your software's settings. It needs no certificate infrastructure. It has a scope (for example issuing only, or read-only), and you can revoke it with one click if you switch software providers.
 
-Under the current regulation, tokens can be used until 31 December 2026. The Ministry of Finance has announced that tokens will stay longer and that it intends to amend the regulation. As of 7 October 2026 the change has not been made.
+Under the current regulation, tokens can be used until 31 December 2026. The Ministry of Finance wants to keep them, but with an expiry date: under a draft amendment published on 27 October 2026, tokens generated before 2027 would work until 30 November 2027, and new ones for at most 365 days (from 1 January 2027 KSeF is to give them 90 days by default). When we last checked, on 8 December 2026, this was still only a draft and had not been published in the Journal of Laws (Dziennik Ustaw). We follow further changes in [KSeF tokens: how long do they work?](/en/blog/ksef-tokens-after-2026).
 
 <Source
   href="https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie/"
   label="MF — summary of consultations after the partial KSeF rollout"
+/>
+<Source
+  href="https://legislacja.gov.pl/projekt/12416152"
+  label="Draft amendment to the regulation, RCL no. 12416152 (26.10.2026)"
+/>
+<Source
+  href="https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md"
+  label="CIRF: KSeF API changelog (version 2.10.1)"
 />
 
 <Tip>
