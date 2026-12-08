@@ -1,9 +1,8 @@
 # Research Brief: Rozporządzenie w sprawie KSeF (Dz.U. 2025 poz. 1815) i przyszłość tokenów
 
 **Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-08 (API
-changelog and OpenAPI re-read live 2026-12-08; fact 7 draft text read on RCL and ELI amendment list
-checked 2026-11-11, not re-checked; see "Live check 2026-12-08") **For content:** updates of posts
-and briefs on tokens vs certificates
+changelog, OpenAPI, ELI amendment list, RCL draft page and issues #834/#885 re-read live 2026-12-08;
+see "Live check 2026-12-08") **For content:** updates of posts and briefs on tokens vs certificates
 
 **Target query:** "tokeny KSeF po 2026", "czy tokeny KSeF będą działać w 2027"
 
@@ -108,17 +107,16 @@ until then the regulation text in force governs.
 
 ## Live check 2026-12-08
 
-**Answer in two sentences (as of 2026-12-08):** The regulation text we last verified (Dz.U. 2025
-poz. 1815 as amended by Dz.U. 2026 poz. 169, ELI checked 2026-11-11) still limits token
+**Answer in two sentences (as of 2026-12-08):** The regulation in force (Dz.U. 2025 poz. 1815 as
+amended by Dz.U. 2026 poz. 169, the only amending act on ELI on 2026-12-08) still limits token
 authentication to 31 December 2026, and the draft that would extend pre-2027 tokens to 30 November
-2027 and add permanent 365-day KSeF tokens (fact 7) could not be re-checked for publication today.
-The official API changelog schedules the new `rev2` token endpoints for DEMO on 30.12.2026 and PROD
-on 01.01.2027 "ze względu na obowiązujące rozporządzenie", and the old token endpoints are
-deprecated with withdrawal on 30.09.2027.
+2027 and add permanent 365-day KSeF tokens (fact 7) is still a draft on RCL (status „otwarty”, no
+stage after 4. Opiniowanie, last modified 27-10-2026). The official API changelog schedules the new
+`rev2` token endpoints for DEMO on 30.12.2026 and PROD on 01.01.2027 "ze względu na obowiązujące
+rozporządzenie", and the old token endpoints are deprecated with withdrawal on 30.09.2027.
 
-**What changes the answer:** publication of the amending regulation in Dziennik Ustaw (not
-verifiable from this environment, see "Not fetched live"); any later changelog entry moving the
-DEMO/PROD dates.
+**What changes the answer:** publication of the amending regulation in Dziennik Ustaw; any later
+changelog entry moving the DEMO/PROD dates.
 
 ### Confirmed live (raw.githubusercontent.com, fetched 2026-12-08)
 
@@ -165,17 +163,26 @@ DEMO/PROD dates.
    draft (fact 7). Confidence: HIGH that the API files are silent.
 7. `tokeny-ksef.md` in the same repo (raw, fetched 2026-12-08) contains no validity dates.
 
-### Not fetched live (2026-12-08)
+### Confirmed live from a local machine (2026-12-08)
 
-- ELI amendment list for the regulation: https://api.sejm.gov.pl/eli/acts/DU/2025/1815 (proxy 403;
-  last checked 2026-11-11, when only Dz.U. 2026 poz. 169 amended it). **Whether the amending
-  regulation (fact 7) was signed and published in Dziennik Ustaw after 2026-11-11 is unknown.**
-- RCL project page: https://legislacja.gov.pl/projekt/12416152 (proxy 403; draft text last read
-  2026-11-11).
-- ISAP and ksef.podatki.gov.pl (FAQ, Aplikacja Podatnika pages): proxy 403.
-- CIRFMF/ksef-api issues #885 and #834: `gh api` returned 403 ("GitHub access to this repository is
-  not enabled for this session") and the github.com issue pages returned 403. Post-2026-11-21
-  comments by MF (`kw-cirf`) were not read; any change to 30.11.2027 announced there is unknown.
+- ELI https://api.sejm.gov.pl/eli/acts/DU/2025/1815: status `IN_FORCE`, „Akty zmieniające”: only
+  DU/2026/169 (2026-02-13). The amending regulation (fact 7) has not been published in Dziennik
+  Ustaw.
+- RCL https://legislacja.gov.pl/projekt/12416152 (page updated 08.12.2026): „Status projektu:
+  otwarty”; stages 1–4 dated 27-10-2026; stages 5–12 (incl. „Skierowanie projektu do podpisu
+  ministra”, „Skierowanie aktu do ogłoszenia”) empty. Draft text („Projekt z dnia 26 października
+  2026 r.”): § 6 ust. 2d „Token KSeF jest ważny nie dłużej niż 365 dni od dnia jego wytworzenia lub
+  od wskazanej przez podatnika daty początkowej jego obowiązywania.”; § 13 ust. 1 pkt 1: „30
+  listopada 2027 r. … wytworzony przed dniem 1 stycznia 2027 r.”; § 2: entry into force 1 January
+  2027, § 1 pkt 4 (§ 13) on 31 December 2026. Cover letter dated 27 October 2026, 14-day comment
+  period.
+- CIRFMF/ksef-api #885 (open, last activity 2026-12-03) and #834 (closed 2026-11-06), via `gh api`:
+  MF (`kw-cirf`) comments after 2026-11-20 are the 2.10.1 schedule (26.11, same dates as the
+  changelog, plus „Ostrzeżenia o przestarzałych endpointach” 01.01.2027 on all environments), „DEMO
+  celowo wchodzi 30.12” (26.11) and technical replies; none changes 30.11.2027, 365 days or the
+  30.12.2026 / 01.01.2027 / 30.09.2027 dates. #834 (2026-09-10, `kw-cirf`): „ich ważność zostanie
+  ograniczona do 30 listopada 2027 r.”
+- ISAP still returns 403 to scripted requests; ELI used instead.
 
 ### Stale claims to fix in content
 
@@ -184,6 +191,5 @@ DEMO/PROD dates.
   (item 5, scope on PROD unclear); pre-2027 tokens are planned to expire 30.11.2027 (draft, fact 7,
   not confirmed as law).
 - "Na 7 października 2026 r. rozporządzenia jeszcze nie zmieniono": out of date as a timestamp. The
-  draft was published on RCL on 2026-10-27 (fact 7). Whether it is law cannot be stated from sources
-  verified live on 2026-12-08; content should say it was a draft as of the last check (2026-11-11)
-  or have a human re-check ELI before publishing.
+  draft was published on RCL on 2026-10-27 (fact 7). On 2026-12-08 it was still a draft (ELI and RCL
+  checked live); content should say it was a draft as of 8 December 2026.
