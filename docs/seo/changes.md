@@ -5,6 +5,34 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-08
+
+Digest: `gsc-data` 2026-12-07 (GSC 2026-11-07 to 2026-12-04: 487 clicks, 59,732 impressions, CTR
+0.82%, avg position 6.3; previous 28 days 158 clicks, CTR 1.23%). No crawl Problems: all 238 sitemap
+URLs 200, no broken internal links or hreflang issues; sitemap still 0 errors, 6 warnings. The 13
+not-indexed URLs are posts and guides published in the last 1-5 weeks and the `/uk/blog` and
+`/uk/faq` listings, as before. `/blog/kary-ksef-2027-2028` (200 impr, CTR 0.50%) still says the act
+„czeka na Senat”; that is a content update already in the backlog (UD477 status item), not a title
+fix. `/blog/faktura-zaliczkowa-ksef` („jak wystawić fakturę zaliczkową w ksef" 42 impr, pos 8.6)
+becomes eligible tomorrow. No new Results lines: the next logged changes (2026-11-12/13) reach 28
+days on 2026-12-10.
+
+- **Page:** `/blog/ryczalt-ksef`
+  - **Change:** title „Ryczałt nie zwalnia z KSeF. Decyduje status VAT" -> „Ryczałt, także bez VAT,
+    nie zwalnia z KSeF" (42 characters, keeps the brand suffix); description „Ryczałt to forma PIT i
+    niczego nie zmienia w KSeF. Sprawdź, czy jesteś czynnym podatnikiem VAT i komu wystawiasz
+    fakturę: to decyduje o obowiązku." -> „Ryczałt to forma PIT i nie zmienia nic w KSeF. Na
+    ryczałcie bez VAT (art. 113) fakturę dla firmy też wystawiasz w KSeF, do końca 2026 r. z limitem
+    10 000 zł." Body: one sentence at the end of the opening paragraph saying the same for ryczałt
+    bez VAT. All facts are in the post's art. 113 section (MF FAQ KSeF 2.0; Podręcznik KSeF 2.0 cz.
+    II pkt 1.3). `updated` unchanged.
+  - **Motivation:** 989 impr, 15 clicks, CTR 1.52%, pos 6.1 (published 2026-11-10, eligible today).
+    The biggest queries ask about ryczałt without VAT, which the title and opening did not mention:
+    „ksef a ryczałt bez vat" 58 impr, 0 clicks, pos 8.2; „ksef dla ryczałtowców bez vat" 6, pos 7.5;
+    „ryczałt bez vat a ksef" 1, pos 9. Others: „ksef a ryczałt ewidencjonowany" 31, pos 7.8; „ksef a
+    ryczałt" 13, pos 8.5; „ryczałt a ksef" 8, pos 9.2; „czy ryczałtowcy muszą mieć ksef" 6, pos 9.5.
+  - **Baseline to compare:** the page and query figures above.
+
 ## 2026-12-07
 
 Digest: `gsc-data` 2026-12-06 (GSC 2026-11-06 to 2026-12-03: 465 clicks, 45,688 impressions, CTR
