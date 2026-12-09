@@ -10,21 +10,50 @@ context:** ksefuj.to — free KSeF FA(3) validator
 > copy without routing them through the Copywriter. The quotes here are statutory Polish and read
 > like statutory Polish.
 
+> **CORRECTION — 2026-12-09: art. 31a ust. 1a and the three-sentence art. 31a ust. 2 never entered
+> into force.** Until this date the brief treated both (printed in Dz. U. 2025 poz. 775 under
+> footnotes 32–34 as amendments by art. 1 pkt 3 of the ustawa z 16.06.2023, Dz. U. 2023 poz. 1598)
+> as law from 1.02.2026. That was wrong. Art. 2 pkt 1 lit. b of the ustawa z 5.08.2025 (Dz. U. 2025
+> poz. 1203) reads „uchyla się pkt 3" as to art. 1 of the 2023 act, i.e. it repealed the amending
+> provision before it took effect. The current consolidated text, **Dz. U. 2026 poz. 1263, s.
+> 43–44**, has art. 31a ust. 1, 2, 2a–2d, 3–5 only. There is **no ust. 1a**, and **ust. 2 is the
+> pre-2026 two-sentence wording**, zd. 2 „Przepis ust. 1 zdanie drugie stosuje się odpowiednio" (the
+> ECB option for an invoice issued before the tax point).
+>
+> - **Sources:** https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf (art. 31a) and
+>   https://api.sejm.gov.pl/eli/acts/DU/2025/1203 (art. 2 pkt 1 lit. b).
+> - **Not fetched live on 2026-12-09:** both URLs failed from this environment (proxy:
+>   `CONNECT tunnel failed, response 403`). This correction relies on the live verification recorded
+>   in `docs/knowledge-base/briefs/kurs-waluty-faktura-ksef.md`, section „Live verification
+>   (2026-12-03, local, sources fetched)", where both texts were read.
+> - **Engineering consequence:** the validator's acceptance of the NBP rate from the last business
+>   day before `P_1` as an alternative when the inferred tax point precedes `P_1` (algorithm step
+>   5a) still stands, but **on art. 19a ust. 5 pkt 3/4 (and art. 20 ust. 1 for WDT) alone**: in
+>   those regimes the tax point is the issuance of the invoice, so art. 31a ust. 1 itself points at
+>   the day before `P_1`. It is **not** an ust. 1a election. The ECB option for an invoice issued
+>   before the tax point is **art. 31a ust. 2 zd. 2** (two-sentence version).
+> - **Not settled from the KB (UNVERIFIED):** whether the „two versions" of ust. 2c/2d (Answer 3,
+>   footnotes 36 and 38, „ust. 1–2" vs „ust. 1 lub 2") were also introduced by the repealed art. 1
+>   pkt 3 of the 2023 act. See Answer 3.
+> - Passages below that relied on ust. 1a or on the three-sentence ust. 2 are corrected in place;
+>   the never-in-force statutory text is kept only where clearly labelled, so that earlier citations
+>   of ust. 1a (in code comments, gap finding #2) can be traced.
+
 ---
 
 ## Source Corpus Used
 
-| Source                                                                        | Tier | File / URL                                                                           | Status                                                                                                                                                                     |
-| ----------------------------------------------------------------------------- | ---- | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Ustawa o VAT — tekst jednolity Dz. U. z 2025 r. poz. 775**                  | 1    | `https://api.sejm.gov.pl/eli/acts/DU/2025/775/text/T/D20250775L.pdf` (228 s.)        | **RETRIEVED AND READ IN FULL** on 2026-08-12. Printed page numbers below are from this PDF.                                                                                |
-| Ustawa z 16.06.2023 (Dz. U. poz. 1598 ze zm.) — "ustawa KSeF"                 | 1    | cited via footnotes 4, 22–34 of the tekst jednolity                                  | IN FORCE since **1.02.2026** — its versions of art. 31a and art. 29a are the current ones                                                                                  |
-| Nowelizacje po tekście jednolitym: Dz.U. 2025 poz. 894, 896, 1203, 1541, 1811 | 1    | `https://api.sejm.gov.pl/eli/acts/DU/2025/{894,896,1203,1541,1811}`                  | **CHECKED** — none of them amends art. 19a, art. 31a or art. 31b (see "Currency of the text")                                                                              |
-| FA(3) XSD (`schemat.xsd`, ns `.../2025/06/25/13775/`)                         | 2    | `packages/validator/src/schemas/schemat.xsd`                                         | CURRENT — Polish `xsd:documentation` quoted verbatim below                                                                                                                 |
-| FA(3) Information Sheet (Broszura informacyjna, marzec 2026)                  | 2    | `packages/validator/docs/fa3-information-sheet.md`                                   | CURRENT — **silent on art. 31a and on the rate reference date** (see "What the Broszura does not say"), but **§9.2 supplies the date-of-issue rule** relied on in Answer 2 |
-| Podręcznik KSeF 2.0 cz. II (brief)                                            | 2    | `docs/knowledge-base/briefs/podrecznik-ksef-20-czesc-ii.md` §1.4, §1.6.1, §2.5, §2.6 | CURRENT — no rate-date rule; §1.4 corroborates the date-of-issue rule with worked examples                                                                                 |
-| FAQ MF — Pytania i odpowiedzi KSeF 2.0                                        | 3    | `https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20`                           | RETRIEVED 2026-08-12 — q. 18 and 19 quoted; **contains no mention of art. 31a**                                                                                            |
-| Objaśnienia podatkowe MF re: SLIM VAT (kursy walut, art. 31a ust. 2a)         | 2    | `https://www.podatki.gov.pl/vat/wyjasnienia/slim-vat-objasnienia-podatkowe/`         | **NOT RETRIEVABLE** — URL returns HTTP 404. See "Unverifiable".                                                                                                            |
-| Objaśnienia podatkowe 28.01.2026 (KSeF)                                       | 2    | not in repo, not located online in this session                                      | **NOT RETRIEVED** — no claim in this brief rests on it                                                                                                                     |
+| Source                                                                        | Tier | File / URL                                                                           | Status                                                                                                                                                                                                                                                       |
+| ----------------------------------------------------------------------------- | ---- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Ustawa o VAT — tekst jednolity Dz. U. z 2025 r. poz. 775**                  | 1    | `https://api.sejm.gov.pl/eli/acts/DU/2025/775/text/T/D20250775L.pdf` (228 s.)        | **RETRIEVED AND READ IN FULL** on 2026-08-12. Printed page numbers below are from this PDF.                                                                                                                                                                  |
+| Ustawa z 16.06.2023 (Dz. U. poz. 1598 ze zm.) — "ustawa KSeF"                 | 1    | cited via footnotes 4, 22–34 of the tekst jednolity                                  | **Art. 1 pkt 3 (art. 31a amendments) REPEALED before entry into force** by Dz. U. 2025 poz. 1203 art. 2 pkt 1 lit. b (correction 2026-12-09): its art. 31a ust. 1a and three-sentence ust. 2 were never law. Its art. 29a versions: UNVERIFIED in this brief |
+| Nowelizacje po tekście jednolitym: Dz.U. 2025 poz. 894, 896, 1203, 1541, 1811 | 1    | `https://api.sejm.gov.pl/eli/acts/DU/2025/{894,896,1203,1541,1811}`                  | **CHECKED** — none amends art. 19a, 31a or 31b directly; **but poz. 1203 repeals the 2023 act's art. 31a amendments** (correction 2026-12-09, see "Currency of the text")                                                                                    |
+| FA(3) XSD (`schemat.xsd`, ns `.../2025/06/25/13775/`)                         | 2    | `packages/validator/src/schemas/schemat.xsd`                                         | CURRENT — Polish `xsd:documentation` quoted verbatim below                                                                                                                                                                                                   |
+| FA(3) Information Sheet (Broszura informacyjna, marzec 2026)                  | 2    | `packages/validator/docs/fa3-information-sheet.md`                                   | CURRENT — **silent on art. 31a and on the rate reference date** (see "What the Broszura does not say"), but **§9.2 supplies the date-of-issue rule** relied on in Answer 2                                                                                   |
+| Podręcznik KSeF 2.0 cz. II (brief)                                            | 2    | `docs/knowledge-base/briefs/podrecznik-ksef-20-czesc-ii.md` §1.4, §1.6.1, §2.5, §2.6 | CURRENT — no rate-date rule; §1.4 corroborates the date-of-issue rule with worked examples                                                                                                                                                                   |
+| FAQ MF — Pytania i odpowiedzi KSeF 2.0                                        | 3    | `https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20`                           | RETRIEVED 2026-08-12 — q. 18 and 19 quoted; **contains no mention of art. 31a**                                                                                                                                                                              |
+| Objaśnienia podatkowe MF re: SLIM VAT (kursy walut, art. 31a ust. 2a)         | 2    | `https://www.podatki.gov.pl/vat/wyjasnienia/slim-vat-objasnienia-podatkowe/`         | **NOT RETRIEVABLE** — URL returns HTTP 404. See "Unverifiable".                                                                                                                                                                                              |
+| Objaśnienia podatkowe 28.01.2026 (KSeF)                                       | 2    | not in repo, not located online in this session                                      | **NOT RETRIEVED** — no claim in this brief rests on it                                                                                                                                                                                                       |
 
 ### Currency of the text
 
@@ -33,15 +62,30 @@ downloaded all five and searched them for `31a`, `31b`, `19a`, `29a ust.`:
 
 - Dz.U. 2025 poz. 894, 896, 1541, 1811 — **zero** hits.
 - Dz.U. 2025 poz. 1203 (ustawa z 5.08.2025) — hits only on `art. 86 ust. 19a` and cross-references
-  to `art. 29a ust. 13–13c` / `ust. 14`; it does not touch art. 31a. It does, however, **add art.
-  106nda** and replace **art. 106nh ust. 1, 2 i 4**, and it amends art. 106gb/106ne/106nf. Those
-  provisions are outside art. 31a but are decisive for the date of issue — see Answer 2. (An earlier
-  version of this line said poz. 1203 "amends art. 106nda"; it **adds** it. `art. 106nda` does not
-  exist in the tekst jednolity.)
+  to `art. 29a ust. 13–13c` / `ust. 14`; ~~it does not touch art. 31a~~. **Corrected 2026-12-09:**
+  it does not amend the VAT Act's art. 31a directly (so a search for `31a` finds nothing), but its
+  art. 2 pkt 1 lit. b („uchyla się pkt 3") repeals art. 1 pkt 3 of the 2023 KSeF act — the provision
+  that would have added art. 31a ust. 1a and the three-sentence ust. 2 on 1.02.2026. It therefore
+  touches art. 31a **indirectly**: those versions never took effect (source:
+  `kurs-waluty-faktura-ksef.md` „Live verification (2026-12-03)"). The 2026-08-12 keyword scan could
+  not catch this. It does, however, **add art. 106nda** and replace **art. 106nh ust. 1, 2 i 4**,
+  and it amends art. 106gb/106ne/106nf. Those provisions are outside art. 31a but are decisive for
+  the date of issue — see Answer 2. (An earlier version of this line said poz. 1203 "amends art.
+  106nda"; it **adds** it. `art. 106nda` does not exist in the tekst jednolity.)
 
-**Conclusion (HIGH):** art. 19a, art. 31a and art. 31b as printed in Dz. U. 2025 poz. 775 are the
+~~**Conclusion (HIGH):** art. 19a, art. 31a and art. 31b as printed in Dz. U. 2025 poz. 775 are the
 text in force on 2026-08-12, taking the "new" (post-1.02.2026) variants where the tekst jednolity
-prints two.
+prints two.~~
+
+**Conclusion, corrected 2026-12-09:** for **art. 31a**, the rule "take the new (post-1.02.2026)
+variant" is **wrong**. The variants added by art. 1 pkt 3 of the 2023 act (ust. 1a; three-sentence
+ust. 2) never entered into force; the text in force is Dz. U. 2026 poz. 1263, s. 43–44: art. 31a
+ust. 1, 2 (two sentences), 2a–2d, 3–5. Art. 31a ust. 1 and the first sentence of ust. 2 read as
+quoted below. Whether the "new" ust. 2c/2d variants are in force: UNVERIFIED (see Answer 3). For
+art. 19a and art. 31b, the quotes below were re-checked verbatim against Dz. U. 2026 poz. 1263 on
+2026-12-03 for art. 19a ust. 3, 5 pkt 3–4, 7, 8 and art. 31b ust. 1–2 (`kurs-waluty-faktura-ksef.md`
+„Live verification"); other art. 19a passages were not re-checked. Page numbers below remain those
+of Dz. U. 2025 poz. 775.
 
 > **Quote hygiene:** the source PDF is justified two-column-ish text; extraction leaves double
 > spaces and soft hyphens. Quotes below are **whitespace-normalised and de-hyphenated**. No word,
@@ -74,10 +118,17 @@ Two riders that the request did not mention and that matter for the validator:
   określenia podstawy opodatkowania". On a foreign-currency invoice only the tax amount is restated
   in PLN — art. 106e ust. 11. Corroborated at Tier 3 by FAQ MF q. 19 (quoted in Answer 5).
 
-### Art. 31a ust. 1a — new since 1.02.2026, and the request did not ask about it
+### Art. 31a ust. 1a — NEVER IN FORCE (printed in the 2025 tekst jednolity, repealed before 1.02.2026)
 
-**Status: CONFIRMED.** Source: art. 31a ust. 1a — Dz. U. 2025 poz. 775, **s. 43**, added by art. 1
-pkt 3 lit. a ustawy z 16.06.2023 (footnote 32 → footnote 4), in force **1.02.2026**.
+**Status: WITHDRAWN 2026-12-09 — not law.** Earlier status line: "CONFIRMED. Source: art. 31a ust.
+1a — Dz. U. 2025 poz. 775, s. 43, added by art. 1 pkt 3 lit. a ustawy z 16.06.2023 (footnote 32 →
+footnote 4), in force 1.02.2026." The provision is printed in Dz. U. 2025 poz. 775 as a future
+amendment, but art. 1 pkt 3 of the 2023 act was repealed by Dz. U. 2025 poz. 1203 art. 2 pkt 1 lit.
+b before it took effect, and Dz. U. 2026 poz. 1263 (s. 43–44) has no ust. 1a. Do not cite it as law.
+The text and analysis below are kept **only as history**, because the validator (gap finding #2,
+algorithm step 5a) once cited it.
+
+Never-in-force text (Dz. U. 2025 poz. 775, s. 43, footnote 32):
 
 > „W przypadku dostaw towarów i świadczenia usług, dla których obowiązek podatkowy powstaje z chwilą
 > wystawienia faktury, przeliczenia na złote podatnik **może** dokonać według kursu średniego danej
@@ -86,7 +137,15 @@ pkt 3 lit. a ustawy z 16.06.2023 (footnote 32 → footnote 4), in force **1.02.2
 > wystawiona nie później niż następnego dnia po dniu, o którym mowa w art. 106e ust. 1 pkt 1.
 > Przepis ust. 1 zdanie drugie stosuje się odpowiednio."
 
-It is **optional** ("może"). Confidence: HIGH.
+~~It is **optional** ("może"). Confidence: HIGH.~~ (Moot: not law.)
+
+> **Historical analysis (2026-08-12), moot since the 2026-12-09 correction.** The scope reasoning
+> below about which regimes ust. 1a would have covered has no legal effect. What survives from it is
+> the **tax-point** facts: art. 19a ust. 5 pkt 3/4 and art. 20 ust. 1 make the issuance of the
+> invoice the tax point (subject to the art. 19a ust. 7 / art. 20 ust. 1 backstops). In those
+> regimes art. 31a **ust. 1** already points at the last business day before `P_1`; no election is
+> involved. When a backstop moves the tax point away from `P_1`, ust. 1 points at the backstop date
+> and there is **no** lawful `P_1`-based alternative.
 
 **Scope — broader than the art. 19a ust. 5 pkt 3/4 categories.** An earlier version of this brief
 described ust. 1a as "the KSeF-era accommodation for the art. 19a ust. 5 pkt 3/4 categories". That
@@ -131,7 +190,31 @@ written on the invoice, which in FA(3) is `Fa/P_1`. Confidence: HIGH (verbatim).
 prints **two** versions of ust. 2 side by side (footnotes 33 and 34), because it was consolidated
 before 1.02.2026.
 
-### Version in force from 1.02.2026 (the one to use) — art. 31a ust. 2, s. 43
+> **Corrected 2026-12-09.** The version labelled below as "in force from 1.02.2026" **never entered
+> into force** (art. 1 pkt 3 lit. b of the 2023 act was repealed by Dz. U. 2025 poz. 1203 art. 2 pkt
+> 1 lit. b). The version in force is the two-sentence wording, previously labelled "superseded"
+> here; Dz. U. 2026 poz. 1263, s. 43–44 prints it as the only art. 31a ust. 2. Headings swapped
+> accordingly.
+
+### Version in force — art. 31a ust. 2, two sentences (Dz. U. 2026 poz. 1263, s. 43–44)
+
+> „W przypadku gdy podatnik **wystawia** fakturę przed powstaniem obowiązku podatkowego, a kwoty
+> stosowane do określenia podstawy opodatkowania są określone na tej fakturze w walucie obcej,
+> przeliczenia na złote **dokonuje się** według kursu średniego danej waluty obcej ogłoszonego przez
+> Narodowy Bank Polski na ostatni dzień roboczy poprzedzający dzień wystawienia faktury. Przepis
+> ust. 1 zdanie drugie stosuje się odpowiednio."
+
+Quote taken from Dz. U. 2025 poz. 775 (pre-2026 variant). Its match with Dz. U. 2026 poz. 1263 rests
+on `kurs-waluty-faktura-ksef.md` „Live verification (2026-12-03)", which quotes zd. 2 verbatim
+(„Przepis ust. 1 zdanie drugie stosuje się odpowiednio") and the end of zd. 1 („…przeliczenia na
+złote dokonuje się według kursu […] na ostatni dzień roboczy poprzedzający dzień wystawienia
+faktury"). **Zd. 2 is the ECB option** for an invoice issued before the tax point. There is no
+`P_1`/structured-invoice option. Confidence: HIGH (via the 2026-12-03 live read; not re-fetched
+2026-12-09).
+
+### NEVER IN FORCE — three-sentence ust. 2 printed in Dz. U. 2025 poz. 775, s. 43 (footnote 34)
+
+Previously headed "Version in force from 1.02.2026 (the one to use)". Kept as history only:
 
 > „W przypadku gdy podatnik **wystawił** fakturę **przed powstaniem obowiązku podatkowego**, a kwoty
 > stosowane do określenia podstawy opodatkowania są określone na tej fakturze w walucie obcej,
@@ -145,25 +228,22 @@ before 1.02.2026.
 
 Footnote 34: „W brzmieniu ustalonym przez art. 1 pkt 3 lit. b ustawy, o której mowa w odnośniku 4."
 Footnote 4 (s. 8): „…ustawy z dnia 16 czerwca 2023 r. … (Dz. U. poz. 1598 oraz z 2024 r. poz. 852 i
-1721), która wejdzie w życie z dniem **1 lutego 2026 r.**" Confidence: HIGH.
+1721), która wejdzie w życie z dniem **1 lutego 2026 r.**" That planned date never applied to pkt 3:
+it was repealed by Dz. U. 2025 poz. 1203 art. 2 pkt 1 lit. b (correction 2026-12-09).
 
-### Superseded version (until 31.01.2026) — kept here for stale-content detection
-
-> „W przypadku gdy podatnik **wystawia** fakturę przed powstaniem obowiązku podatkowego, a kwoty
-> stosowane do określenia podstawy opodatkowania są określone na tej fakturze w walucie obcej,
-> przeliczenia na złote **dokonuje się** według kursu średniego danej waluty obcej ogłoszonego przez
-> Narodowy Bank Polski na ostatni dzień roboczy poprzedzający dzień wystawienia faktury. Przepis
-> ust. 1 zdanie drugie stosuje się odpowiednio."
-
-Difference that matters: the current version adds the **second sentence** — the optional `P_1`-based
-rate for structured invoices sent to KSeF within one day. The old version had no such option.
-Confidence: HIGH.
+~~Difference that matters: the current version adds the **second sentence** — the optional
+`P_1`-based rate for structured invoices sent to KSeF within one day. The old version had no such
+option.~~ **Corrected 2026-12-09:** the version in force has **no** `P_1`-based option; its second
+sentence is the ECB cross-reference. In the never-in-force text the ECB cross-reference was zd. 3.
+Cite the ECB option for an advance-issued invoice as **art. 31a ust. 2 zd. 2** (w zw. z ust. 1 zd.
+2).
 
 ### "Strictly before" or "on or before"?
 
-**CONFIRMED: strictly before.** The trigger is „wystawił fakturę **przed powstaniem obowiązku
-podatkowego**" — a temporal _precedence_, not "not later than". Where the two coincide, ust. 2 does
-not engage and ust. 1 governs. Confidence: HIGH (verbatim reading).
+**CONFIRMED: strictly before.** The trigger in the version in force is „wystawia fakturę **przed
+powstaniem obowiązku podatkowego**" (the never-in-force variant read „wystawił", same operative
+phrase) — a temporal _precedence_, not "not later than". Where the two coincide, ust. 2 does not
+engage and ust. 1 governs. Confidence: HIGH (verbatim reading).
 
 **But at day granularity the distinction is immaterial**, because if the issue day equals the tax
 point day, ust. 1 and ust. 2 both point at the last business day preceding that same day. The
@@ -249,11 +329,14 @@ every branch of it.
 **Consequence for the validator — the opposite of what the earlier version said:**
 
 - `Fa/P_1` **is** the art. 31a ust. 2 zd. 1 input, directly and in all modes. It is recoverable from
-  the document, at validation time, before transmission.
+  the document, at validation time, before transmission. (Ust. 2 has two sentences; „zd. 1" is the
+  NBP rule, zd. 2 the ECB cross-reference.)
 - The `min(P_1, taxPoint)` selection in `currency-date.ts` therefore rests on solid ground, and Gap
   Analysis finding #1 is withdrawn (see that table).
 - The one thing that does **not** follow from `P_1` is the _transmission_ day. Nothing in art. 31a
-  ust. 1, ust. 1a or ust. 2 keys on the transmission day, so this is immaterial to the rate check.
+  ust. 1 or ust. 2 keys on the transmission day, so this is immaterial to the rate check. (An
+  earlier version also listed „ust. 1a"; it never entered into force, see the 2026-12-09
+  correction.)
 
 **Severity:** nothing in this section bears on `CURRENCY_RATE_MISMATCH` severity either way. The
 case for WARNING-never-ERROR rests entirely on the ECB option (art. 31a ust. 1 zd. 2) and the
@@ -263,18 +346,32 @@ correction.
 > **Source-corpus note.** `art. 106nda` does **not** appear in the tekst jednolity Dz. U. 2025 poz.
 > 775 at all. It is inserted into the VAT Act by art. 2 of the ustawa z 5.08.2025 (Dz. U. 2025 poz.
 > 1203), which amends the ustawa z 16.06.2023 by adding pkt 22a; it enters into force with that act
-> on **1.02.2026** and is in force today. The same act replaced art. 106nh ust. 1, 2 and 4. The
+> on **1.02.2026** and is in force today. The same act replaced art. 106nh ust. 1, 2 and 4. ~~The
 > "Currency of the text" finding above remains correct **as to art. 19a / 31a / 31b**, which poz.
-> 1203 does not touch — but the art. 106n\* block must be read with poz. 1203 overlaid on the tekst
-> jednolity.
+> 1203 does not touch~~ **Corrected 2026-12-09:** poz. 1203 does touch art. 31a indirectly — its
+> art. 2 pkt 1 lit. b repeals art. 1 pkt 3 of the 2023 act, so art. 31a ust. 1a and the
+> three-sentence ust. 2 never took effect (see "Currency of the text"). The art. 106n\* block must
+> be read with poz. 1203 overlaid on the tekst jednolity.
 
 ---
 
 ## Answer 3 — Art. 31a ust. 2a–2d: the income-tax-rules election
 
 **Status: CONFIRMED.** Source: art. 31a ust. 2a–2d — Dz. U. 2025 poz. 775, **s. 43–44**. Note that
-ust. 2c and 2d, like ust. 2, are printed in two versions; the current ones (footnotes 36, 38) differ
-from the old ones only in citing „ust. 1–2" instead of „ust. 1 lub 2".
+ust. 2c and 2d, like ust. 2, are printed in two versions; ~~the current ones (footnotes 36, 38)~~
+the versions under footnotes 36, 38 differ from the others only in citing „ust. 1–2" instead of
+„ust. 1 lub 2".
+
+> **UNVERIFIED (2026-12-09): which ust. 2c/2d wording is in force.** The "current = footnotes 36,
+> 38" label rested on the same assumption that failed for ust. 1a and ust. 2 (taking the
+> post-1.02.2026 variant). The KB does **not** record which amending provision footnotes 36 and 38
+> cite; if it is art. 1 pkt 3 of the 2023 act (the provision that also added ust. 1a, the likely
+> reason for „ust. 1–2" spanning 1, 1a and 2), then those versions fell with pkt 3 and the „ust. 1
+> lub 2" wording is the one in force. Not settled from the KB: `kurs-waluty-faktura-ksef.md` says
+> ust. 2a–2d were re-checked in Dz. U. 2026 poz. 1263 on 2026-12-03 but quotes ust. 2c/2d only in
+> paraphrase („ust. 1-2"), not verbatim. The legal effect is the same under both wordings now that
+> ust. 1a does not exist (fall-back to the ust. 1 / ust. 2 rules). Check ust. 2c/2d verbatim in Dz.
+> U. 2026 poz. 1263 s. 43–44 before quoting either version.
 
 **ust. 2a — the election itself:**
 
@@ -288,15 +385,16 @@ from the old ones only in citing „ust. 1–2" instead of „ust. 1 lub 2".
 > „Podatnik, który wybrał zasady przeliczania, o których mowa w ust. 2a, jest obowiązany do ich
 > stosowania przez co najmniej 12 kolejnych miesięcy, licząc od miesiąca, w którym je wybrał."
 
-**ust. 2c (current version, footnote 36) — 12-month lock-out after resignation:**
+**ust. 2c (footnote 36 version; in-force status UNVERIFIED, see above) — 12-month lock-out after
+resignation:**
 
 > „W przypadku rezygnacji z zasad przeliczania, o których mowa w ust. 2a, podatnik jest obowiązany
 > do stosowania zasad przeliczania, o których mowa w ust. 1–2, przez co najmniej 12 kolejnych
 > miesięcy, licząc od miesiąca następującego po miesiącu, w którym zrezygnował z zasad przeliczania,
 > o których mowa w ust. 2a."
 
-**ust. 2d (current version, footnote 38) — fallback for transactions the PIT/CIT rules don't
-cover:**
+**ust. 2d (footnote 38 version; in-force status UNVERIFIED, see above) — fallback for transactions
+the PIT/CIT rules don't cover:**
 
 > „W przypadku gdy w okresie stosowania zasad przeliczania, o których mowa w ust. 2a, podatnik
 > dokona transakcji niepodlegającej przeliczeniu zgodnie z tymi zasadami, jest on obowiązany do
@@ -308,18 +406,19 @@ elected. Confidence: HIGH.
 
 ### What this means for validator severity
 
-There are, on a single lawful foreign-currency invoice, **at least four** rate values any of which
-may be correct, and the XML records none of the facts needed to tell them apart. Rows 2 and 4 are
+There are, on a single lawful foreign-currency invoice, **at least three** rate values any of which
+may be correct (corrected 2026-12-09 from "four": row 3 cited the never-in-force ust. 1a / ust. 2
+zd. 2 election), and the XML records none of the facts needed to tell them apart. Rows 2 and 4 are
 the load-bearing ones for severity — they remain lawful alternatives no matter how precisely the
 reference _date_ is pinned down, so no improvement in date resolution can ever make a Table-A
 mismatch conclusive:
 
-| #   | Basis                                      | Rate source                                          | Detectable from FA(3)?       |
-| --- | ------------------------------------------ | ---------------------------------------------------- | ---------------------------- |
-| 1   | art. 31a ust. 1 / ust. 2, sentence 1       | NBP Table A, day before tax point / day before `P_1` | partially (Answer 5)         |
-| 2   | art. 31a ust. 1 zd. 2 (ECB option)         | ECB reference rate, day before                       | **no**                       |
-| 3   | art. 31a ust. 1a / ust. 2 zd. 2 (election) | NBP Table A, day before `P_1`                        | **no** (election unrecorded) |
-| 4   | art. 31a ust. 2a (PIT/CIT rules election)  | whatever the taxpayer's income-tax rules give        | **no**                       |
+| #   | Basis                                                                                                                                                                                                                                             | Rate source                                          | Detectable from FA(3)? |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- | ---------------------- |
+| 1   | art. 31a ust. 1 / ust. 2 zd. 1                                                                                                                                                                                                                    | NBP Table A, day before tax point / day before `P_1` | partially (Answer 5)   |
+| 2   | art. 31a ust. 1 zd. 2; ust. 2 zd. 2 (ECB option)                                                                                                                                                                                                  | ECB reference rate, day before                       | **no**                 |
+| 3   | ~~art. 31a ust. 1a / ust. 2 zd. 2 (election)~~ **WITHDRAWN 2026-12-09** — never in force. The day-before-`P_1` NBP rate is lawful only where `P_1` is the tax point (art. 19a ust. 5 pkt 3/4, art. 20 ust. 1) or precedes it (ust. 2), i.e. row 1 | —                                                    | —                      |
+| 4   | art. 31a ust. 2a (PIT/CIT rules election)                                                                                                                                                                                                         | whatever the taxpayer's income-tax rules give        | **no**                 |
 
 **Recommended severity: WARNING, never ERROR — and the message must be phrased as "does not match
 the NBP Table A mid-rate for <date>", never as "wrong rate".** A taxpayer on the ust. 2a election or
@@ -642,7 +741,10 @@ to one recipient over a period. In FA(3) this is the invoice carrying `OkresFaKo
 period in which the correction is recognised**, not the exchange rate. They contain no rate
 provision; the rate is exclusively art. 31b. The two axes are independent. Confidence: HIGH.
 
-For completeness, the current (post-1.02.2026) in-minus timing rule, art. 29a ust. 13 (s. 41):
+For completeness, the post-1.02.2026 in-minus timing rule as printed in Dz. U. 2025 poz. 775, art.
+29a ust. 13 (s. 41). In-force status UNVERIFIED in this brief (2026-12-09): it is a 2023-act variant
+like the withdrawn art. 31a ust. 1a, and this brief has not checked it against Dz. U. 2026
+poz. 1263. It does not bear on the rate rule.
 
 > „W przypadkach, o których mowa w ust. 10 pkt 1–3, obniżenia podstawy opodatkowania, w stosunku do
 > podstawy określonej na wystawionej fakturze z wykazanym podatkiem, dokonuje się **za okres
@@ -701,10 +803,15 @@ INPUT: P_1, KodWaluty, RodzajFaktury, P_6, P_6A[], OkresFa/P_6_Do,
      else P_1                      [inferred: art. 106e ust. 1 pkt 6]
 4. reference := (P_1 < taxPoint) ? P_1 : taxPoint                       (art. 31a ust. 2 / ust. 1)
 5. accepted := { lastNbpTableA(strictly before reference) }
-   5a. if taxPoint < P_1: also accept lastNbpTableA(before P_1)         (art. 31a ust. 1a: art. 19a
-                                                                        ust. 5 pkt 3/4, art. 20 ust. 1
-                                                                        WDT, + any other regime whose
-                                                                        tax point is invoice issue)
+   5a. if taxPoint < P_1: also accept lastNbpTableA(before P_1)         (art. 31a ust. 1 read with
+                                                                        art. 19a ust. 5 pkt 3/4, art. 20
+                                                                        ust. 1 WDT: tax point = invoice
+                                                                        issuance = P_1, because the
+                                                                        inferred taxPoint (P_6) may be
+                                                                        the performance date, not the
+                                                                        tax point. NOT art. 31a ust. 1a,
+                                                                        which never entered into force;
+                                                                        corrected 2026-12-09)
    5b. if OkresFa present: also accept lastNbpTableA(before P_1)        (art. 19a ust. 5 pkt 4)
    5c. always tolerate ECB and PIT/CIT-rule values -> soft severity only (art. 31a ust. 1 zd. 2, ust. 2a)
 6. rate field to compare:
@@ -721,16 +828,16 @@ INPUT: P_1, KodWaluty, RodzajFaktury, P_6, P_6A[], OkresFa/P_6_Do,
 
 Findings only — no code was changed. Each is traceable to a quote above.
 
-| #   | Finding                                                                                                                                                                                                                                                                           | File                                                                               | Authority                                                                         |
-| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| 1   | ~~`currency-date.ts` docstring says ust. 2 uses "the issue date (`P_1`)" — wrong in offline/offline24.~~ **WITHDRAWN 2026-08-12 — NOT A FINDING.** The docstring is **correct**: „dzień wystawienia faktury" resolves to `P_1` in every transmission mode. No change needed here. | `packages/validator/src/currency-date.ts` l. 8–10                                  | art. 106na ust. 1; art. 106nda ust. 10 i 16; art. 106nh ust. 4; art. 106nf ust. 9 |
-| 2   | `currency-date.ts` does not mention art. 31a **ust. 1a** (added 1.02.2026) at all.                                                                                                                                                                                                | same                                                                               | art. 31a ust. 1a                                                                  |
-| 3   | Corrective invoices are not excluded from the NBP comparison; art. 31b ust. 1 makes the check unanswerable for them.                                                                                                                                                              | `semantic.ts` `checkCurrencyRateMismatch`                                          | art. 31b ust. 1                                                                   |
-| 4   | `KursWalutyZ` and `KursWalutyZW` are never compared — the check only reads `FaWiersz/KursWaluty`, and `ZAL` has no `FaWiersz`.                                                                                                                                                    | `semantic.ts` l. ~1463                                                             | Podręcznik cz. II §2.6                                                            |
-| 5   | Cash-method invoices (`P_16 = "1"`) are checked as if the tax point were the delivery date.                                                                                                                                                                                       | `semantic.ts`                                                                      | art. 21 ust. 1                                                                    |
-| 6   | The mismatch message asserts a single correct value; the ECB option (ust. 1 zd. 2) and the PIT/CIT election (ust. 2a) mean it is one of several lawful values.                                                                                                                    | `semantic.ts` message + `fixSuggestions` (confidence 0.95)                         | art. 31a ust. 1 zd. 2, ust. 2a                                                    |
-| 7   | `rateReferenceCandidates` already widens the accepted set when `taxPoint < P_1` (correct, art. 19a ust. 5), but not when `OkresFa` is present with `P_6_Do > P_1`-style period billing.                                                                                           | `currency-date.ts` l. 69–83                                                        | XSD `OkresFa` annotation                                                          |
-| 8   | **`/waluty` explainer states the wrong rule.** It says art. 31a "§1" gives the rate from the day before **the invoice date (`P_1`)**. That is art. 31a **ust. 2**, not ust. 1. ust. 1 keys on the tax point. Also: Polish statutes use „ust.", not „§".                           | `apps/web/src/app/[locale]/waluty/explainer.tsx` l. 9–13 (PL), 35–38 (EN), 61 (UK) | art. 31a ust. 1 vs ust. 2                                                         |
+| #   | Finding                                                                                                                                                                                                                                                                                                                              | File                                                                               | Authority                                                                         |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| 1   | ~~`currency-date.ts` docstring says ust. 2 uses "the issue date (`P_1`)" — wrong in offline/offline24.~~ **WITHDRAWN 2026-08-12 — NOT A FINDING.** The docstring is **correct**: „dzień wystawienia faktury" resolves to `P_1` in every transmission mode. No change needed here.                                                    | `packages/validator/src/currency-date.ts` l. 8–10                                  | art. 106na ust. 1; art. 106nda ust. 10 i 16; art. 106nh ust. 4; art. 106nf ust. 9 |
+| 2   | ~~`currency-date.ts` does not mention art. 31a **ust. 1a** (added 1.02.2026) at all.~~ **WITHDRAWN 2026-12-09 — NOT A FINDING.** Ust. 1a never entered into force. If any code comment or message cites ust. 1a (or a `P_1` option in ust. 2), it should cite art. 19a ust. 5 pkt 3/4 / art. 20 ust. 1 with art. 31a ust. 1 instead. | same                                                                               | Dz. U. 2025 poz. 1203 art. 2 pkt 1 lit. b; Dz. U. 2026 poz. 1263 art. 31a         |
+| 3   | Corrective invoices are not excluded from the NBP comparison; art. 31b ust. 1 makes the check unanswerable for them.                                                                                                                                                                                                                 | `semantic.ts` `checkCurrencyRateMismatch`                                          | art. 31b ust. 1                                                                   |
+| 4   | `KursWalutyZ` and `KursWalutyZW` are never compared — the check only reads `FaWiersz/KursWaluty`, and `ZAL` has no `FaWiersz`.                                                                                                                                                                                                       | `semantic.ts` l. ~1463                                                             | Podręcznik cz. II §2.6                                                            |
+| 5   | Cash-method invoices (`P_16 = "1"`) are checked as if the tax point were the delivery date.                                                                                                                                                                                                                                          | `semantic.ts`                                                                      | art. 21 ust. 1                                                                    |
+| 6   | The mismatch message asserts a single correct value; the ECB option (ust. 1 zd. 2) and the PIT/CIT election (ust. 2a) mean it is one of several lawful values.                                                                                                                                                                       | `semantic.ts` message + `fixSuggestions` (confidence 0.95)                         | art. 31a ust. 1 zd. 2, ust. 2a                                                    |
+| 7   | `rateReferenceCandidates` already widens the accepted set when `taxPoint < P_1` (correct, art. 19a ust. 5), but not when `OkresFa` is present with `P_6_Do > P_1`-style period billing.                                                                                                                                              | `currency-date.ts` l. 69–83                                                        | XSD `OkresFa` annotation                                                          |
+| 8   | **`/waluty` explainer states the wrong rule.** It says art. 31a "§1" gives the rate from the day before **the invoice date (`P_1`)**. That is art. 31a **ust. 2**, not ust. 1. ust. 1 keys on the tax point. Also: Polish statutes use „ust.", not „§".                                                                              | `apps/web/src/app/[locale]/waluty/explainer.tsx` l. 9–13 (PL), 35–38 (EN), 61 (UK) | art. 31a ust. 1 vs ust. 2                                                         |
 
 ---
 
@@ -741,22 +848,21 @@ Findings only — no code was changed. Each is traceable to a quote above.
   ust. 1 (online), art. 106nda ust. 10 (offline24), ust. 16 (online sent late), art. 106nh ust. 4
   (niedostępność), art. 106nf ust. 9 (awaria). Confirmed at Tier 1 and corroborated at Tier 2 by
   Broszura §9.2 and Podręcznik cz. II §1.4. See Answer 2.
-- **What independent work does art. 31a ust. 2 zd. 2 (and ust. 1a) do?** Now that the date of issue
-  is `P_1` in all modes, zd. 1 and zd. 2 point at the same NBP table: the last business day before
-  `P_1`. The zd. 2 proviso — „pod warunkiem że faktura ustrukturyzowana została wystawiona nie
-  później niż następnego dnia po dniu, o którym mowa w art. 106e ust. 1 pkt 1" — is either trivially
-  satisfied (if „wystawiona" carries its statutory sense, i.e. the `P_1` date itself) or a
-  transmission-timing condition (if it means „przesłana" in the art. 106na ust. 1 sense). MF has not
-  addressed which. **No operational consequence:** under either reading both limbs yield the rate
-  from the day before `P_1`, so the validator's accepted set is unchanged. Do not present zd. 2 to
-  users as a distinct election that produces a different rate.
+- ~~**What independent work does art. 31a ust. 2 zd. 2 (and ust. 1a) do?**~~ **MOOT 2026-12-09.**
+  The question assumed a `P_1`-based zd. 2 in ust. 2 and an ust. 1a, with the proviso „pod warunkiem
+  że faktura ustrukturyzowana została wystawiona nie później niż następnego dnia po dniu, o którym
+  mowa w art. 106e ust. 1 pkt 1". Neither ever entered into force (correction at the top). In the
+  ust. 2 in force, **zd. 2 is the ECB cross-reference** („Przepis ust. 1 zdanie drugie stosuje się
+  odpowiednio"), which does produce a different (ECB) rate. The validator's accepted set is
+  unchanged.
 - **`OkresFa` + art. 19a ust. 5 pkt 4:** does the taxpayer use `P_6_Do` or `P_1` as the tax point?
   The XSD maps `OkresFa` to both regimes without a discriminator. Unresolved; accept both.
 - **What did MF's SLIM VAT objaśnienia actually say about art. 31a ust. 2a?** Not retrievable (404).
-- **Objaśnienia podatkowe 28.01.2026:** not located; may address the ust. 1a / ust. 2 zd. 2 election
-  and the scope of ust. 1a. **This is the highest-value document still missing from the corpus for
-  this topic.** (It is no longer needed for the offline-mode reference date — that is settled by the
-  statute, see Answer 2.)
+- **Objaśnienia podatkowe 28.01.2026:** not located. ~~May address the ust. 1a / ust. 2 zd. 2
+  election and the scope of ust. 1a.~~ (Moot 2026-12-09: neither provision is law.) Still the
+  highest-value document missing from the corpus for this topic, e.g. on art. 31a in KSeF practice.
+  (It is no longer needed for the offline-mode reference date — that is settled by the statute, see
+  Answer 2.)
 - **Rounding tolerance.** Nothing in art. 31a prescribes a precision for the rate as recorded on the
   invoice; FA(3) permits 6 decimals (`TIlosci`), NBP publishes 4 for most currencies. The validator
   compares at 4 decimals. No statutory basis for any particular tolerance was found.
@@ -809,23 +915,32 @@ Stated explicitly, per the rules of engagement:
 
 ## Suggested Sources Section (for any future article's „Źródła" footer)
 
+- **Art. 31a (added 2026-12-09): cite the current consolidated text** — Ustawa o VAT, t.j. Dz. U. z
+  2026 r. poz. 1263, **art. 31a** (s. 43–44) —
+  https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf. Not fetched live on 2026-12-09 (proxy
+  403); read 2026-12-03 per `kurs-waluty-faktura-ksef.md`.
 - Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług (t.j. Dz. U. z 2025 r. poz. 775 ze
-  zm.), **art. 31a** (s. 43–44), **art. 31b** (s. 44), **art. 19a** (s. 28–30), **art. 29a ust.
-  13–17** (s. 41–42), **art. 20** (s. 30), **art. 106e ust. 1 pkt 1 i 6** (s. 124), **art. 106i**
-  (s. 130), **art. 106j** (s. 131), **art. 106na ust. 1** (s. 133), **art. 106nf ust. 9** (s. 136) —
+  zm.), **art. 31a** (s. 43–44; only ust. 1, ust. 2a–2b and the two-sentence ust. 2; ust. 2c/2d
+  wording UNVERIFIED — **not** ust. 1a or the three-sentence ust. 2), **art. 31b** (s. 44), **art.
+  19a** (s. 28–30), **art. 29a ust. 13–17** (s. 41–42), **art. 20** (s. 30), **art. 106e ust. 1 pkt
+  1 i 6** (s. 124), **art. 106i** (s. 130), **art. 106j** (s. 131), **art. 106na ust. 1** (s. 133),
+  **art. 106nf ust. 9** (s. 136) —
   https://api.sejm.gov.pl/eli/acts/DU/2025/775/text/T/D20250775L.pdf
 - Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych
   innych ustaw (Dz. U. z 2025 r. poz. 1203), **art. 2** — źródło **art. 106nda** (w szczególności
   ust. 10 i ust. 16, s. 5) oraz nowego brzmienia **art. 106nh ust. 1, 2 i 4** (s. 6); wejście w
-  życie 1.02.2026. Te przepisy **nie występują** w tekście jednolitym Dz. U. 2025 poz. 775 —
+  życie 1.02.2026. Te przepisy **nie występują** w tekście jednolitym Dz. U. 2025 poz. 775. Also
+  **art. 2 pkt 1 lit. b** („uchyla się pkt 3" in art. 1 of the 2023 act) — the reason art. 31a ust.
+  1a and the three-sentence ust. 2 never entered into force (added 2026-12-09) —
   https://api.sejm.gov.pl/eli/acts/DU/2025/1203
 - Broszura informacyjna FA(3) (MF, marzec 2026), **§9.2 „P_1 — Date of Issue Rules"** —
   `packages/validator/docs/fa3-information-sheet.md`
 - Podręcznik KSeF 2.0 cz. II, **§1.4** (data wystawienia, przykłady 1–3) i **§1.6.1** (przesłanki
   odrzucenia pliku) — `docs/knowledge-base/briefs/podrecznik-ksef-20-czesc-ii.md`
-- Ustawa z dnia 16 czerwca 2023 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych
+- ~~Ustawa z dnia 16 czerwca 2023 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych
   innych ustaw (Dz. U. poz. 1598 ze zm.) — źródło obecnego brzmienia art. 31a ust. 1a i ust. 2
-  (wejście w życie 1.02.2026)
+  (wejście w życie 1.02.2026)~~ **Do not cite for art. 31a (2026-12-09):** its art. 1 pkt 3 was
+  repealed before entry into force (Dz. U. 2025 poz. 1203 art. 2 pkt 1 lit. b).
 - Struktura logiczna FA(3), `schemat.xsd`, przestrzeń nazw
   `http://crd.gov.pl/wzor/2025/06/25/13775/` — dokumentacja pól `KursWaluty`, `KursWalutyZ`,
   `KursWalutyZW`, `KursWalutyZK`, `P_1`, `P_6`, `P_6A`, `OkresFa`, `P_6Z`
@@ -837,12 +952,13 @@ Stated explicitly, per the rules of engagement:
 
 ## Freshness Markers
 
-| Claim                                                                                         | Review trigger                                                                                    |
-| --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| art. 31a ust. 1a and the current ust. 2 are in force                                          | In force since 1.02.2026 — stable, but re-check if a new tekst jednolity of the VAT Act is issued |
-| No post-consolidation act amends art. 19a / 31a / 31b                                         | Re-run the ELI amendment scan whenever `Nowelizacje po tekście jednolitym` for DU/2025/775 grows  |
-| Art. 31b ust. 1 „kurs przyjęty przed zmianą"                                                  | Watch for SLIM VAT-style packages; this article is young (SLIM VAT 3 era)                         |
-| Objaśnienia podatkowe 28.01.2026 not yet in corpus                                            | **Action item** — locate and extract; may settle the art. 31a ust. 2 zd. 2 proviso question       |
-| art. 106nda i art. 106nh ust. 4 come from Dz. U. 2025 poz. 1203, not from the tekst jednolity | Re-check when the next tekst jednolity of the VAT Act consolidates the art. 106n\* block          |
-| MF SLIM VAT objaśnienia URL returns 404                                                       | Retry; MF rotates URLs on podatki.gov.pl                                                          |
-| `/waluty` explainer states the ust. 2 rule as if it were ust. 1                               | **Action item** — route a correction through the Copywriter                                       |
+| Claim                                                                                                                                                                     | Review trigger                                                                                                                                                                                                                            |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ~~art. 31a ust. 1a and the current ust. 2 are in force~~ **Corrected 2026-12-09:** art. 31a = ust. 1, 2 (two sentences), 2a–2d, 3–5 per Dz. U. 2026 poz. 1263; no ust. 1a | Re-check if a new tekst jednolity of the VAT Act is issued or an act re-adds a `P_1`-based option                                                                                                                                         |
+| Which ust. 2c/2d wording („ust. 1–2" vs „ust. 1 lub 2") is in force — UNVERIFIED                                                                                          | Read ust. 2c/2d verbatim in Dz. U. 2026 poz. 1263 s. 43–44                                                                                                                                                                                |
+| No post-consolidation act amends art. 19a / 31a / 31b                                                                                                                     | Re-run the ELI amendment scan whenever `Nowelizacje po tekście jednolitym` for DU/2025/775 grows. A keyword scan misses repeals of amending provisions (poz. 1203 art. 2 pkt 1 lit. b); also read each act's changes to the 2023 KSeF act |
+| Art. 31b ust. 1 „kurs przyjęty przed zmianą"                                                                                                                              | Watch for SLIM VAT-style packages; this article is young (SLIM VAT 3 era)                                                                                                                                                                 |
+| Objaśnienia podatkowe 28.01.2026 not yet in corpus                                                                                                                        | **Action item** — locate and extract (the ust. 2 zd. 2 proviso question is moot, 2026-12-09)                                                                                                                                              |
+| art. 106nda i art. 106nh ust. 4 come from Dz. U. 2025 poz. 1203, not from the tekst jednolity                                                                             | Re-check when the next tekst jednolity of the VAT Act consolidates the art. 106n\* block                                                                                                                                                  |
+| MF SLIM VAT objaśnienia URL returns 404                                                                                                                                   | Retry; MF rotates URLs on podatki.gov.pl                                                                                                                                                                                                  |
+| `/waluty` explainer states the ust. 2 rule as if it were ust. 1                                                                                                           | **Action item** — route a correction through the Copywriter                                                                                                                                                                               |

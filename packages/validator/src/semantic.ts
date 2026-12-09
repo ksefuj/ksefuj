@@ -1593,8 +1593,7 @@ function checkCurrencyRateMismatch(
   // A zaliczka converts at the moment the payment was received (Art. 19a ust. 8),
   // and FA(3) records that date exactly. There is no Art. 19a ust. 5 ambiguity to
   // widen for here — ust. 5 moves the tax point onto invoice issuance, which is not
-  // how an advance arises, and Art. 31a ust. 1a is keyed to that same effect — so
-  // exactly one rate is accepted rather than two.
+  // how an advance arises — so exactly one rate is accepted rather than two.
   //
   // KursWalutyZK is deliberately not checked: it records the rate adopted for the
   // invoice being corrected (Art. 31b ust. 1), not a fresh conversion.
