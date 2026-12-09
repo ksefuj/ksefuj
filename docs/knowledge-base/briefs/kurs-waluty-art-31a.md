@@ -22,19 +22,20 @@ context:** ksefuj.to — free KSeF FA(3) validator
 >
 > - **Sources:** https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf (art. 31a) and
 >   https://api.sejm.gov.pl/eli/acts/DU/2025/1203 (art. 2 pkt 1 lit. b).
-> - **Not fetched live on 2026-12-09:** both URLs failed from this environment (proxy:
->   `CONNECT tunnel failed, response 403`). This correction relies on the live verification recorded
->   in `docs/knowledge-base/briefs/kurs-waluty-faktura-ksef.md`, section „Live verification
->   (2026-12-03, local, sources fetched)", where both texts were read.
+> - **Fetched live 2026-12-09 (Judge review, PR #247):** Dz. U. 2026 poz. 1263 s. 43–44 (art. 31a
+>   verbatim: no ust. 1a, two-sentence ust. 2, ust. 2c/2d „ust. 1 lub 2"); Dz. U. 2025 poz. 1203 s.
+>   2 (art. 2 pkt 1 lit. b „uchyla się pkt 3"; act published 1.09.2025, art. 2 in force the next
+>   day); Dz. U. 2023 poz. 1598 s. 2 (art. 1 pkt 3 lit. a–d = art. 31a ust. 1a, ust. 2, ust. 2c,
+>   2d).
 > - **Engineering consequence:** the validator's acceptance of the NBP rate from the last business
 >   day before `P_1` as an alternative when the inferred tax point precedes `P_1` (algorithm step
 >   5a) still stands, but **on art. 19a ust. 5 pkt 3/4 (and art. 20 ust. 1 for WDT) alone**: in
 >   those regimes the tax point is the issuance of the invoice, so art. 31a ust. 1 itself points at
 >   the day before `P_1`. It is **not** an ust. 1a election. The ECB option for an invoice issued
 >   before the tax point is **art. 31a ust. 2 zd. 2** (two-sentence version).
-> - **Not settled from the KB (UNVERIFIED):** whether the „two versions" of ust. 2c/2d (Answer 3,
->   footnotes 36 and 38, „ust. 1–2" vs „ust. 1 lub 2") were also introduced by the repealed art. 1
->   pkt 3 of the 2023 act. See Answer 3.
+> - **Ust. 2c/2d (resolved 2026-12-09):** the „ust. 1–2" wording came from art. 1 pkt 3 lit. c and d
+>   of the 2023 act and fell with pkt 3. In force: „ust. 1 lub 2" (Dz. U. 2026 poz. 1263 s. 43–44).
+>   See Answer 3.
 > - Passages below that relied on ust. 1a or on the three-sentence ust. 2 are corrected in place;
 >   the never-in-force statutory text is kept only where clearly labelled, so that earlier citations
 >   of ust. 1a (in code comments, gap finding #2) can be traced.
@@ -81,11 +82,11 @@ prints two.~~
 variant" is **wrong**. The variants added by art. 1 pkt 3 of the 2023 act (ust. 1a; three-sentence
 ust. 2) never entered into force; the text in force is Dz. U. 2026 poz. 1263, s. 43–44: art. 31a
 ust. 1, 2 (two sentences), 2a–2d, 3–5. Art. 31a ust. 1 and the first sentence of ust. 2 read as
-quoted below. Whether the "new" ust. 2c/2d variants are in force: UNVERIFIED (see Answer 3). For
-art. 19a and art. 31b, the quotes below were re-checked verbatim against Dz. U. 2026 poz. 1263 on
-2026-12-03 for art. 19a ust. 3, 5 pkt 3–4, 7, 8 and art. 31b ust. 1–2 (`kurs-waluty-faktura-ksef.md`
-„Live verification"); other art. 19a passages were not re-checked. Page numbers below remain those
-of Dz. U. 2025 poz. 775.
+quoted below. Ust. 2c/2d in force read „ust. 1 lub 2", not „ust. 1–2" (see Answer 3). For art. 19a
+and art. 31b, the quotes below were re-checked verbatim against Dz. U. 2026 poz. 1263 on 2026-12-03
+for art. 19a ust. 3, 5 pkt 3–4, 7, 8 and art. 31b ust. 1–2 (`kurs-waluty-faktura-ksef.md` „Live
+verification"); other art. 19a passages were not re-checked. Page numbers below remain those of Dz.
+U. 2025 poz. 775.
 
 > **Quote hygiene:** the source PDF is justified two-column-ish text; extraction leaves double
 > spaces and soft hyphens. Quotes below are **whitespace-normalised and de-hyphenated**. No word,
@@ -209,8 +210,8 @@ on `kurs-waluty-faktura-ksef.md` „Live verification (2026-12-03)", which quote
 („Przepis ust. 1 zdanie drugie stosuje się odpowiednio") and the end of zd. 1 („…przeliczenia na
 złote dokonuje się według kursu […] na ostatni dzień roboczy poprzedzający dzień wystawienia
 faktury"). **Zd. 2 is the ECB option** for an invoice issued before the tax point. There is no
-`P_1`/structured-invoice option. Confidence: HIGH (via the 2026-12-03 live read; not re-fetched
-2026-12-09).
+`P_1`/structured-invoice option. Confidence: HIGH (re-fetched 2026-12-09: the quote matches Dz. U.
+2026 poz. 1263 s. 43 verbatim).
 
 ### NEVER IN FORCE — three-sentence ust. 2 printed in Dz. U. 2025 poz. 775, s. 43 (footnote 34)
 
@@ -359,19 +360,13 @@ correction.
 
 **Status: CONFIRMED.** Source: art. 31a ust. 2a–2d — Dz. U. 2025 poz. 775, **s. 43–44**. Note that
 ust. 2c and 2d, like ust. 2, are printed in two versions; ~~the current ones (footnotes 36, 38)~~
-the versions under footnotes 36, 38 differ from the others only in citing „ust. 1–2" instead of
-„ust. 1 lub 2".
+the versions under footnotes 36, 38 (never in force) differ from the others only in citing „ust.
+1–2" instead of „ust. 1 lub 2".
 
-> **UNVERIFIED (2026-12-09): which ust. 2c/2d wording is in force.** The "current = footnotes 36,
-> 38" label rested on the same assumption that failed for ust. 1a and ust. 2 (taking the
-> post-1.02.2026 variant). The KB does **not** record which amending provision footnotes 36 and 38
-> cite; if it is art. 1 pkt 3 of the 2023 act (the provision that also added ust. 1a, the likely
-> reason for „ust. 1–2" spanning 1, 1a and 2), then those versions fell with pkt 3 and the „ust. 1
-> lub 2" wording is the one in force. Not settled from the KB: `kurs-waluty-faktura-ksef.md` says
-> ust. 2a–2d were re-checked in Dz. U. 2026 poz. 1263 on 2026-12-03 but quotes ust. 2c/2d only in
-> paraphrase („ust. 1-2"), not verbatim. The legal effect is the same under both wordings now that
-> ust. 1a does not exist (fall-back to the ust. 1 / ust. 2 rules). Check ust. 2c/2d verbatim in Dz.
-> U. 2026 poz. 1263 s. 43–44 before quoting either version.
+> **RESOLVED (2026-12-09, fetched live): ust. 2c/2d in force read „ust. 1 lub 2".** The „ust. 1–2"
+> wording was art. 1 pkt 3 lit. c and d of the 2023 act (Dz. U. 2023 poz. 1598 s. 2), repealed with
+> the rest of pkt 3 by Dz. U. 2025 poz. 1203 art. 2 pkt 1 lit. b. Dz. U. 2026 poz. 1263 s. 43–44
+> prints „o których mowa w ust. 1 lub 2" in both. Quotes below are the in-force wording.
 
 **ust. 2a — the election itself:**
 
@@ -385,20 +380,19 @@ the versions under footnotes 36, 38 differ from the others only in citing „ust
 > „Podatnik, który wybrał zasady przeliczania, o których mowa w ust. 2a, jest obowiązany do ich
 > stosowania przez co najmniej 12 kolejnych miesięcy, licząc od miesiąca, w którym je wybrał."
 
-**ust. 2c (footnote 36 version; in-force status UNVERIFIED, see above) — 12-month lock-out after
-resignation:**
+**ust. 2c (in force, Dz. U. 2026 poz. 1263 s. 43) — 12-month lock-out after resignation:**
 
 > „W przypadku rezygnacji z zasad przeliczania, o których mowa w ust. 2a, podatnik jest obowiązany
-> do stosowania zasad przeliczania, o których mowa w ust. 1–2, przez co najmniej 12 kolejnych
+> do stosowania zasad przeliczania, o których mowa w ust. 1 lub 2, przez co najmniej 12 kolejnych
 > miesięcy, licząc od miesiąca następującego po miesiącu, w którym zrezygnował z zasad przeliczania,
 > o których mowa w ust. 2a."
 
-**ust. 2d (footnote 38 version; in-force status UNVERIFIED, see above) — fallback for transactions
-the PIT/CIT rules don't cover:**
+**ust. 2d (in force, Dz. U. 2026 poz. 1263 s. 44) — fallback for transactions the PIT/CIT rules
+don't cover:**
 
 > „W przypadku gdy w okresie stosowania zasad przeliczania, o których mowa w ust. 2a, podatnik
 > dokona transakcji niepodlegającej przeliczeniu zgodnie z tymi zasadami, jest on obowiązany do
-> zastosowania dla tej transakcji zasad przeliczania, o których mowa w ust. 1–2."
+> zastosowania dla tej transakcji zasad przeliczania, o których mowa w ust. 1 lub 2."
 
 **Answer to the question asked: YES, these are optional elections the taxpayer makes.** „mogą być
 przeliczane przez podatnika" is permissive; ust. 2b/2c only regulate the consequences of having
@@ -742,9 +736,9 @@ period in which the correction is recognised**, not the exchange rate. They cont
 provision; the rate is exclusively art. 31b. The two axes are independent. Confidence: HIGH.
 
 For completeness, the post-1.02.2026 in-minus timing rule as printed in Dz. U. 2025 poz. 775, art.
-29a ust. 13 (s. 41). In-force status UNVERIFIED in this brief (2026-12-09): it is a 2023-act variant
-like the withdrawn art. 31a ust. 1a, and this brief has not checked it against Dz. U. 2026
-poz. 1263. It does not bear on the rate rule.
+29a ust. 13 (s. 41). Checked 2026-12-09 against Dz. U. 2026 poz. 1263: in force, but the closing
+reservation reads „z zastrzeżeniem ust. 13a–13c" (added via Dz. U. 2025 poz. 1203 art. 2 pkt 1 lit.
+a, which rewrote art. 1 pkt 2 of the 2023 act). It does not bear on the rate rule.
 
 > „W przypadkach, o których mowa w ust. 10 pkt 1–3, obniżenia podstawy opodatkowania, w stosunku do
 > podstawy określonej na wystawionej fakturze z wykazanym podatkiem, dokonuje się **za okres
@@ -917,13 +911,12 @@ Stated explicitly, per the rules of engagement:
 
 - **Art. 31a (added 2026-12-09): cite the current consolidated text** — Ustawa o VAT, t.j. Dz. U. z
   2026 r. poz. 1263, **art. 31a** (s. 43–44) —
-  https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf. Not fetched live on 2026-12-09 (proxy
-  403); read 2026-12-03 per `kurs-waluty-faktura-ksef.md`.
+  https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf. Fetched live 2026-12-09.
 - Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług (t.j. Dz. U. z 2025 r. poz. 775 ze
-  zm.), **art. 31a** (s. 43–44; only ust. 1, ust. 2a–2b and the two-sentence ust. 2; ust. 2c/2d
-  wording UNVERIFIED — **not** ust. 1a or the three-sentence ust. 2), **art. 31b** (s. 44), **art.
-  19a** (s. 28–30), **art. 29a ust. 13–17** (s. 41–42), **art. 20** (s. 30), **art. 106e ust. 1 pkt
-  1 i 6** (s. 124), **art. 106i** (s. 130), **art. 106j** (s. 131), **art. 106na ust. 1** (s. 133),
+  zm.), **art. 31a** (s. 43–44; only ust. 1, the two-sentence ust. 2 and ust. 2a–2d in the „ust. 1
+  lub 2" wording — **not** ust. 1a or the three-sentence ust. 2), **art. 31b** (s. 44), **art. 19a**
+  (s. 28–30), **art. 29a ust. 13–17** (s. 41–42), **art. 20** (s. 30), **art. 106e ust. 1 pkt 1 i
+  6** (s. 124), **art. 106i** (s. 130), **art. 106j** (s. 131), **art. 106na ust. 1** (s. 133),
   **art. 106nf ust. 9** (s. 136) —
   https://api.sejm.gov.pl/eli/acts/DU/2025/775/text/T/D20250775L.pdf
 - Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych
@@ -955,7 +948,7 @@ Stated explicitly, per the rules of engagement:
 | Claim                                                                                                                                                                     | Review trigger                                                                                                                                                                                                                            |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ~~art. 31a ust. 1a and the current ust. 2 are in force~~ **Corrected 2026-12-09:** art. 31a = ust. 1, 2 (two sentences), 2a–2d, 3–5 per Dz. U. 2026 poz. 1263; no ust. 1a | Re-check if a new tekst jednolity of the VAT Act is issued or an act re-adds a `P_1`-based option                                                                                                                                         |
-| Which ust. 2c/2d wording („ust. 1–2" vs „ust. 1 lub 2") is in force — UNVERIFIED                                                                                          | Read ust. 2c/2d verbatim in Dz. U. 2026 poz. 1263 s. 43–44                                                                                                                                                                                |
+| Ust. 2c/2d in force read „ust. 1 lub 2" (resolved 2026-12-09, Dz. U. 2026 poz. 1263 s. 43–44)                                                                             | Re-check with the next tekst jednolity                                                                                                                                                                                                    |
 | No post-consolidation act amends art. 19a / 31a / 31b                                                                                                                     | Re-run the ELI amendment scan whenever `Nowelizacje po tekście jednolitym` for DU/2025/775 grows. A keyword scan misses repeals of amending provisions (poz. 1203 art. 2 pkt 1 lit. b); also read each act's changes to the 2023 KSeF act |
 | Art. 31b ust. 1 „kurs przyjęty przed zmianą"                                                                                                                              | Watch for SLIM VAT-style packages; this article is young (SLIM VAT 3 era)                                                                                                                                                                 |
 | Objaśnienia podatkowe 28.01.2026 not yet in corpus                                                                                                                        | **Action item** — locate and extract (the ust. 2 zd. 2 proviso question is moot, 2026-12-09)                                                                                                                                              |
