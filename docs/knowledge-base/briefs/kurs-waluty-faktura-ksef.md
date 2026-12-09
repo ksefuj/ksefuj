@@ -68,11 +68,14 @@ mainly `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 775 read in full 2026-08-12; FA
 - **KB evidence of no change:** `faktura-zaliczkowa-ksef.md` „Local verification (2026-11-11)”,
   checked against Dz.U. 2026 poz. 1263: „Art. 19a ust. 8 […] Art. 31a ust. 1 and 2 unchanged from
   the 2025 text.” `kurs-waluty-art-31a.md` „Currency of the text”: amending acts poz. 894, 896,
-  1203, 1541, 1811 of 2025 do not touch art. 19a, 31a or 31b.
-- **No KB evidence either way** that art. 31a ust. 1a, ust. 2a-2d, art. 31b, art. 19a (other than
-  ust. 8 and ust. 7 as quoted) or art. 106e ust. 11 read the same in Dz.U. 2026 poz. 1263. Not
-  re-checked. The post may quote them, but the Judge should know the verbatim text is from the 2025
-  consolidation (in force 2026-08-12 per the amendment scan).
+  1203, 1541, 1811 of 2025 do not touch art. 19a, 31a or 31b (corrected there 2026-12-09: poz. 1203
+  repealed the 2023 act's art. 31a amendments, so ust. 1a and the three-sentence ust. 2 never
+  applied).
+- **Art. 31a ust. 1a does not exist** (see „Live verification" above; repealed before entry into
+  force by Dz.U. 2025 poz. 1203 art. 2 pkt 1 lit. b). **No KB evidence either way** that ust. 2a-2d,
+  art. 31b, art. 19a (other than ust. 8 and ust. 7 as quoted) or art. 106e ust. 11 read the same in
+  Dz.U. 2026 poz. 1263. Not re-checked. The post may quote them, but the Judge should know the
+  verbatim text is from the 2025 consolidation (in force 2026-08-12 per the amendment scan).
 - UD477 (Sejm druk 3245, not law) touches art. 106ni only (`WATCHLIST.md`); nothing in KB says it
   touches art. 31a.
 
@@ -131,9 +134,9 @@ mainly `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 775 read in full 2026-08-12; FA
    przez podatnika na złote zgodnie z zasadami przeliczania przychodu określonego w walucie obcej
    wynikającymi z przepisów o podatku dochodowym, obowiązującymi tego podatnika na potrzeby
    rozliczania danej transakcji.” Ust. 2b: „…jest obowiązany do ich stosowania przez co najmniej 12
-   kolejnych miesięcy, licząc od miesiąca, w którym je wybrał.” Ust. 2c: after resigning, ust. 1-2
-   for at least 12 months from the following month. Ust. 2d: a transaction the income-tax rules
-   don't cover falls back to ust. 1-2. Tier 1. HIGH. K: yes, A: no (one sentence at most). The
+   kolejnych miesięcy, licząc od miesiąca, w którym je wybrał.” Ust. 2c: after resigning, ust. 1 lub
+   2 for at least 12 months from the following month. Ust. 2d: a transaction the income-tax rules
+   don't cover falls back to ust. 1 lub 2. Tier 1. HIGH. K: yes, A: no (one sentence at most). The
    PIT/CIT conversion rules themselves: NOT IN KB.
 
 ### B. Co wymaga FA(3) i KSeF

@@ -19,14 +19,15 @@
  * last NBP publication strictly before it.
  *
  * This resolves the *default* basis only. A taxpayer may instead elect ECB rates
- * (ust. 1 zd. 2) or income-tax conversion rules (ust. 2a, locked in for 12 months
- * by ust. 2b). Since 1 Feb 2026 they may also take the issue-date rate for supplies
- * and services "dla których obowiązek podatkowy powstaje z chwilą wystawienia
- * faktury" — which reaches beyond Art. 19a ust. 5 pkt 3/4 to Art. 20 ust. 1 WDT —
- * provided the structured invoice was issued "nie później niż następnego dnia po
- * dniu, o którym mowa w art. 106e ust. 1 pkt 1" (ust. 1a, and the same condition as
- * sentence 2 of ust. 2). FA(3) records none of these elections, so a rate that
- * disagrees with this selection is grounds for a warning, never for an error.
+ * (ust. 1 zd. 2, and ust. 2 zd. 2 for an invoice issued before the tax point) or
+ * income-tax conversion rules (ust. 2a, locked in for 12 months by ust. 2b). FA(3)
+ * records none of these elections, so a rate that disagrees with this selection is
+ * grounds for a warning, never for an error.
+ *
+ * There is no Art. 31a ust. 1a issue-date election. The 2023 KSeF act (Dz.U. 2023
+ * poz. 1598, art. 1 pkt 3) would have added one from 1 Feb 2026, but Dz.U. 2025
+ * poz. 1203 (art. 2 pkt 1 lit. b) repealed that provision before it took effect;
+ * the consolidated text Dz.U. 2026 poz. 1263 has ust. 1, 2, 2a-2d and 3-5 only.
  *
  * This module is intentionally free of XML and network concerns so both the
  * semantic validator and the web calculator can share the same selection logic.
@@ -88,8 +89,6 @@ export function resolveRateReference(
  * annotated in the XSD as covering
  * Art. 19a ust. 3 zd. 1, ust. 4 *and* ust. 5 pkt 4 — a monthly consulting retainer
  * and a monthly office rental produce identical XML with opposite tax points.
- * Art. 31a ust. 1a additionally lets the ust. 5 taxpayers elect the issue-date rate
- * outright, provided the structured invoice reached KSeF within a day.
  *
  * So when the inferred tax point precedes the issue date, both readings are
  * defensible and both rates must be accepted. Art. 19a ust. 7 can move the tax point

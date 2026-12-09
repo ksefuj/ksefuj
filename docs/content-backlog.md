@@ -64,6 +64,13 @@ what is not yet settled.
 
 ## Next up
 
+- [ ] **UPDATE** validator page `podatek-w-pln-faktura-walutowa` (PL l. 39; EN
+      `foreign-currency-invoice-vat-in-pln` l. 39, UK `podatok-v-pln-valyutnyy-rakhunok` l. 39):
+      says art. 31a „ust. 1a” allows the rate from the business day before the issue date „pod
+      pewnymi warunkami”. Ust. 1a never entered into force (Dz.U. 2025 poz. 1203 art. 2 pkt 1 lit. b
+      repealed art. 1 pkt 3 of the 2023 KSeF act); drop the clause or replace it with art. 19a ust.
+      5 (tax point at issuance) (source: https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf,
+      art. 31a; brief `kurs-waluty-art-31a.md` correction note 2026-12-09)
 - [x] **UPDATE** certyfikaty-vs-tokeny-ksef (PL l. 60, EN/UK twins): „Na 7 października 2026 r.
       rozporządzenia jeszcze nie zmieniono” is stale; since then a draft amendment (RCL 12416152,
       27.10.2026, not law) would keep pre-2027 tokens to 2027-11-30, and API 2.10.1 schedules `rev2`
@@ -95,7 +102,7 @@ what is not yet settled.
       https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf,
       s. 33-34, 65-66)
 
-- [ ] **UPDATE (KB)** `docs/knowledge-base/briefs/kurs-waluty-art-31a.md`: treats art. 31a ust. 1a
+- [x] **UPDATE (KB)** `docs/knowledge-base/briefs/kurs-waluty-art-31a.md`: treats art. 31a ust. 1a
       and a three-sentence ust. 2 as in force since 1.02.2026. They never entered into force (Dz.U.
       2025 poz. 1203 art. 2 pkt 1 lit. b repealed art. 1 pkt 3 of the 2023 KSeF act); Dz.U. 2026
       poz. 1263 has neither. Fix the brief and check `currency-date.ts` comments (source:
