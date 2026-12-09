@@ -5,6 +5,35 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-09
+
+Digest: `gsc-data` 2026-12-08 (GSC 2026-11-08 to 2026-12-05: 493 clicks, 66,683 impressions, CTR
+0.74%, avg position 6.1; previous 28 days 156 clicks, CTR 1.21%). No crawl Problems: all 238 sitemap
+URLs 200, no redirects, broken internal links or hreflang issues; sitemap still 0 errors, 6
+warnings. The 13 not-indexed URLs are posts and guides published in the last 1-5 weeks and the
+`/uk/blog` and `/uk/faq` listings, as before. `/blog/kary-ksef-2027-2028` (207 impr, CTR 0.48%)
+still says „czeka Senat”; that needs the body update in the backlog (UD477 status), not a title-only
+fix. `/blog/tokeny-ksef-po-2026` („do kiedy jest token" 115 impr, pos 9.9) has `updated` 2026-11-23
+and is inside the gate. No new Results lines: the next logged changes (2026-11-12/13) reach 28 days
+on 2026-12-10.
+
+- **Page:** `/blog/faktura-zaliczkowa-ksef`
+  - **Change:** title „Fakturę zaliczkową w KSeF wystawiasz jako ZAL" -> „Jak wystawić fakturę
+    zaliczkową w KSeF?" (39 characters, keeps the brand suffix); description „Zaliczkę dokumentujesz
+    w KSeF fakturą ZAL, a po wykonaniu usługi fakturą ROZ z numerami KSeF zaliczkowych. Zaliczka w
+    miesiącu usługi nie wymaga ZAL." -> „Fakturę zaliczkową wystawiasz w KSeF jak każdą inną, z
+    typem ZAL. Po usłudze wystawiasz ROZ z numerami KSeF zaliczkowych, chyba że zapłacono całość z
+    góry." All facts are in the post's opening and its „Klient zapłacił całość z góry" section (art.
+    106f ust. 4; Podręcznik KSeF 2.0 cz. II). Body and `updated` unchanged.
+  - **Motivation:** 627 impr, 4 clicks, CTR 0.64%, pos 6.0 (published 2026-11-11, eligible today).
+    The top query is the how-to question the title now matches: „jak wystawić fakturę zaliczkową w
+    ksef" 42 impr, 0 clicks, pos 8.6 (+ „jak wystawic fakture zaliczkowa w ksef" 5, pos 9.0). The
+    second asks whether it goes to KSeF at all, which the new description answers first: „czy
+    fakturę zaliczkową wysyłamy do ksef" 13, pos 6.4; „czy fakturę zaliczkową trzeba wysyłać do
+    ksef" 2, pos 10.5. Others: „faktura zaliczkowa ksef" 4, pos 13.5. The old description led with
+    „zaliczkę dokumentujesz", not the yes/no answer.
+  - **Baseline to compare:** the page and query figures above.
+
 ## 2026-12-08
 
 Digest: `gsc-data` 2026-12-07 (GSC 2026-11-07 to 2026-12-04: 487 clicks, 59,732 impressions, CTR
