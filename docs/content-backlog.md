@@ -7,7 +7,20 @@ Order is priority. Humans can reorder, add, or delete items freely.
 
 - **WIP limit.** Before starting, run `gh pr list --state open`. If 3 or more PRs from routines are
   already open, do not write anything new: stop and say so. Unverified PRs piling up is the main
-  bottleneck; a new one only adds to the queue.
+  bottleneck; a new one only adds to the queue. Draft PRs do not count: a draft is parked work
+  (usually a brief blocked on a missing source), not a PR waiting for verification.
+- **Two new posts a week.** Items marked **NEW** are new Polish posts. If no new post has merged in
+  the last 3 days
+  (`git log --since='3 days ago' --diff-filter=A --name-only -- apps/web/content/pl/blog apps/web/content/pl/guides`),
+  the content routine takes the first unchecked **NEW** item whose „not before” date has passed,
+  ahead of any **UPDATE** above it. Otherwise it takes the first unchecked item as usual. One
+  exception: an **UPDATE** that fixes a legal status which is wrong on a live page always goes
+  first.
+- **Title changes are rationed.** The SEO routine changes at most two titles a week and never
+  retitles a page that already has a title entry in `docs/seo/changes.md` from the last 28 days. A
+  title change needs four weeks of data to judge, and several at once cannot be told apart.
+  Descriptions and internal links are not capped. Do not retitle `guides/logowanie-ksef` to chase
+  „ksef logowanie”: those searches want the government login page, not an article.
 - **No reminders.** Do not schedule safety-net or re-check reminders for your PR. Open PRs are
   processed locally with the `ship-content-pr` skill (`.claude/skills/ship-content-pr/SKILL.md`),
   which runs the live source check that cloud runs cannot (MF, Sejm and GUS sites return 403 there).
@@ -113,6 +126,26 @@ what is not yet settled.
       ksef-ruszyl; EN/UK twins): the Senate made no amendments on 2026-11-26 and the act went to the
       President on 2026-11-27; not law as of 2026-12-03 (source:
       https://api.sejm.gov.pl/sejm/term10/processes/3245)
+- [ ] **NEW** `dzialalnosc-nierejestrowana-ksef` — Działalność nierejestrowana a KSeF od 2027 r.
+      (working title; the title must state the verified answer) · „działalność nierejestrowana KSeF”
+      · A · before 1 January 2027, when the 10 000 zł limit of art. 145m ends · FAQ, 10K, P2, VAT
+      act art. 106ga, 106gb, 113, 145m; NIP for a seller without a firm as in `najem-lokalu-ksef` l.
+      84 · reader question: „sprzedaję bez firmy; czy od stycznia muszę wystawiać faktury w KSeF?”.
+      UNVERIFIED premise: whether and when a person running działalność nierejestrowana issues
+      invoices at all, and whether KSeF then applies; if MF sources do not settle it, say what is
+      unsettled. Extends the pattern that earns the most search clicks (one situation, one answer:
+      `faktura-zagraniczna-ksef`, `najem-lokalu-ksef`, `ryczalt-ksef`). Link
+      `faktura-dla-osoby-prywatnej-ksef`, `koniec-limitu-10000-zl`, `zwolniony-z-vat-ksef`
+- [ ] **NEW** `skladki-zus-2027` — Składki ZUS 2027: ile zapłaci JDG co miesiąc · „składki ZUS 2027”
+      · A · not before 2026-12-21, and only once the 2027 amounts are official · zus.pl, the
+      minimum-wage regulation, the forecast average wage for 2027 · every amount from a Tier 1–3
+      source with the basis shown; say which amounts are not yet published instead of estimating ·
+      link `wakacje-skladkowe-zus`
+- [ ] **NEW** `zmiana-formy-opodatkowania-2027` — Do kiedy zmienisz formę opodatkowania na 2027 r.?
+      · „zmiana formy opodatkowania 2027” · A · not before 2026-12-28; deadline 20 February 2027
+      (verify) · PIT act art. 9a, ryczałt act art. 9, podatki.gov.pl, biznes.gov.pl (CEIDG) · answer
+      the deadline and the procedure only, not which form pays off (that is calculator territory) ·
+      link `ryczalt-ksef`
 - [ ] **UPDATE** blog/tokeny-ksef-po-2026 (PL, EN, UK): the „what is still open” list says API
       2.10.0 runs only on TEST with no production date; the 2.10.1 changelog (2026-11-26) schedules
       the `rev2` token endpoints for DEMO on 30.12.2026 and PROD on 01.01.2027 (source:
@@ -228,15 +261,10 @@ matching queries.
 
 Since 2026-12-03 the site covers general topics for the same readers (see
 `apps/web/content/README.md`). The daily routine takes these after „Next up” is empty, or earlier
-when a deadline makes one urgent. Ideas below are UNVERIFIED: the researcher confirms every fact
-against Tier 1–3 sources (statute, ZUS, GUS, podatki.gov.pl, biznes.gov.pl) first.
+when a deadline makes one urgent. Items with a date are moved to „Next up” as **NEW** (ZUS 2027 and
+the tax-form deadline went there on 2026-12-10). Ideas below are UNVERIFIED: the researcher confirms
+every fact against Tier 1–3 sources (statute, ZUS, GUS, podatki.gov.pl, biznes.gov.pl) first.
 
-- [ ] `skladki-zus-2027` — Ile wyniosą składki ZUS w 2027 r. · „składki ZUS 2027” · A · when the
-      2027 amounts are announced · zus.pl, the minimum-wage regulation · link
-      `wakacje-skladkowe-zus`
-- [ ] `zmiana-formy-opodatkowania-2027` — Do kiedy zmienić formę opodatkowania na 2027 r. · „zmiana
-      formy opodatkowania 2027” · A · deadline 20 February 2027 (verify) · PIT act, ryczałt act,
-      podatki.gov.pl · link `ryczalt-ksef`
 - [ ] `limit-zwolnienia-vat-2027` — Limit zwolnienia z VAT w 2027 r. · „limit zwolnienia VAT 2027” ·
       A · before January · VAT act art. 113 · link `zwolniony-z-vat-ksef`
 - [ ] **UK/EN** for `wakacje-skladkowe-zus` once its 2027 update lands (large Ukrainian JDG
