@@ -108,7 +108,7 @@ what is not yet settled.
       poz. 1263 has neither. Fix the brief and check `currency-date.ts` comments (source:
       https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf, art. 31a; brief
       `kurs-waluty-faktura-ksef.md` „Live verification”)
-- [ ] **UPDATE** UD477 status in posts saying the act „czeka na Senat” (kary-ksef-2027-2028,
+- [x] **UPDATE** UD477 status in posts saying the act „czeka na Senat” (kary-ksef-2027-2028,
       koniec-limitu-10000-zl, faktura-z-kasy-fiskalnej-ksef-2027, ksef-od-1-kwietnia-2026,
       ksef-ruszyl; EN/UK twins): the Senate made no amendments on 2026-11-26 and the act went to the
       President on 2026-11-27; not law as of 2026-12-03 (source:

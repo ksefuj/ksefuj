@@ -1,6 +1,6 @@
 # Research Brief: Kary za błędy w KSeF: art. 106ni i projekt UD477
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-03 (process
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-10 (process
 status only) **For content:** update of posts that say "kary od 1 stycznia 2027" (see CONTENT IMPACT
 in the PR)
 
@@ -11,8 +11,8 @@ financial penalty of art. 106ni applies from 1 January 2027. The Ministry of Fin
 2026-09-16 that it will defer it to the end of 2027; the government bill UD477 (Sejm print 3245),
 which moves art. 106ni ust. 1–3 and 5–7 to 1 January 2028, was passed by the Sejm on 2026-11-06
 without amendments (437 for, 1 against, 1 abstaining); the Senate made no amendments on 2026-11-26
-and the act went to the President on 2026-11-27. It is not yet law as of 2026-12-03 (no signature
-recorded, not published in Dz.U.).
+and the act went to the President on 2026-11-27. It is not yet law as of 2026-12-10 (not on the
+President's lists of signed acts, not published in Dz.U.; see the live check below).
 
 **What changes the answer:** whether the act passed by the Sejm gets through the Senate and the
 President and is published in Dziennik Ustaw before 31 December 2026 (entry into force: 31 December
@@ -86,6 +86,68 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
      poprawek”; act sent to the President 2026-11-27. No signature stage and no Dz.U. entry as of
      2026-12-03. Source: https://api.sejm.gov.pl/sejm/term10/processes/3245 , ELI search
      https://api.sejm.gov.pl/eli/acts/search?publisher=DU&year=2026 Confidence: HIGH
+   - **Live check 2026-12-10 (about 10:30 UTC).** Result: still sent to the President, **not signed,
+     not published**; the penalty date in the law in force is still 1 January 2027. What was
+     checked: (1) President's list „Ustawy podpisane w grudniu 2026 r." (3 acts, all signed
+     2026-12-07, none is UD477/druk 3245) and the November list (the act of 6 Nov 2026 on Straż
+     Graniczna, druk 3146, signed 2026-11-30; no act on VAT/KSeF from 6 Nov; the VAT act of 22 Oct
+     2026, druk 3074, signed 2026-11-13, is a different bill):
+     https://www.prezydent.pl/prawo/ustawy-podpisane/ustawy-podpisane-w-grudniu-2026-r,132344 ,
+     https://www.prezydent.pl/prawo/ustawy-podpisane/ustawy-podpisane-w-listopadzie-2026-r,129472 .
+     (2) Dziennik Ustaw 2026 via the ELI service https://eli.gov.pl/api/acts/DU/2026 (1650 items,
+     latest poz. 1650 promulgated 2026-12-09, `changeDate` up to 2026-12-10T09:26): no act amending
+     the VAT Act or the 2023 KSeF amending act dated after the Sejm vote; the only VAT-Act
+     amendments are the acts of 4 Sep (poz. 1270), 8 Oct (poz. 1446) and 22 Oct 2026 (poz. 1509),
+     all earlier. (3) **Not reachable:** the Sejm process API
+     https://api.sejm.gov.pl/sejm/term10/processes/3245 (also /processes, /eli/acts/DU/2026 on
+     api.sejm.gov.pl) returned „Connection reset by peer" on repeated attempts with and without
+     `Accept: application/json` and a browser user agent; sejm.gov.pl pages answer 302 to an error
+     page. So the Senate (26 Nov) and „sent to the President" (27 Nov) facts are carried over from
+     the 2026-12-03 check, not re-read today. The host `eli.gov.pl` answers where `api.sejm.gov.pl`
+     does not. Confidence: HIGH for „not signed per prezydent.pl lists, not in Dz.U."; MEDIUM for
+     the lists being current to the hour (the President's page lists acts per month and is updated
+     after signing). The constitutional 21-day period for the President runs from presentation (27
+     Nov), i.e. to about 18 Dec 2026 (art. 122 ust. 2 Konstytucji; not re-verified here).
+   - **Second live check 2026-12-10 (about 10:40–11:00 UTC, pre-merge fact check).** Result
+     unchanged: **not signed, not vetoed, not referred to the Constitutional Tribunal, not
+     published.** (1) Senate, read live on senat.gov.pl: agenda of the 69th sitting, item 7, „Senat
+     w dniu 26 listopada 2026 r. przyjął ustawę z dnia 6 listopada 2026 r. bez poprawek" (druki
+     sejmowe 3245, 3286, 3286-A; druki senackie 922, 922 A, 922 Z; received from the Sejm
+     2026-11-09; committee 2026-11-24 recommended no amendments):
+     https://www.senat.gov.pl/prace/posiedzenia/tematy,671,1.html . Resolution text: „przyjmuje tę
+     ustawę bez poprawek" (uchwała z 26 listopada 2026 r.):
+     https://www.senat.gov.pl/download/gfx/senat/pl/senatuchwaly/5990/plik/922uch.pdf . Vote nr 10
+     on the motion to adopt without amendments: 91 voting, 65 for, 26 against, 0 abstaining:
+     https://www.senat.gov.pl/prace/posiedzenia/glosowanie-drukuj,15087.html . (2) **Passed text now
+     read directly** from Senate druk nr 922 (the act as sent by the Marshal of the Sejm on
+     2026-11-09): art. 2 pkt 1 strikes „lub 3" in art. 106ni ust. 1 pkt 2; art. 2 pkt 2 adds art. 23
+     pkt 5 „art. 1 pkt 24 w zakresie art. 106ni ust. 1–3 i 5–7, który wchodzi w życie z dniem 1
+     stycznia 2028 r."; art. 1 pkt 3 moves art. 145e ust. 1 to 30 czerwca 2030 r.; „Art. 3. Ustawa
+     wchodzi w życie z dniem 31 grudnia 2026 r."; no change to art. 145m/145n:
+     https://www.senat.gov.pl/download/gfx/senat/pl/senatdruki/14864/druk/922.pdf . The Senate
+     legislative office opinion (17.11.2026) confirms the Sejm stages and „W toku sejmowego
+     postępowania legislacyjnego nie dokonano w projekcie opiniowanej ustawy jakichkolwiek zmian":
+     https://www.senat.gov.pl/download/gfx/senat/pl/senatekspertyzy/8205/plik/922o.pdf . So the
+     „derived, not read" caveat above no longer applies. (3) Sejm: api.sejm.gov.pl still resets
+     connections and sejm.gov.pl answers 302/403 (bot protection), so the process record was **not
+     read live**. It was read from an Internet Archive capture of the API taken 2026-12-09 13:32 UTC
+     (record `webGeneratedDate` 2026-11-27T09:27:48):
+     http://web.archive.org/web/20261209133228/https://api.sejm.gov.pl/sejm/term10/processes/3245 :
+     „Stanowisko Senatu" 2026-11-26 „nie wniósł poprawek"; „Ustawę przekazano Prezydentowi do
+     podpisu" 2026-11-27; no later stage; third-reading vote nr 65: 437 yes, 1 no, 1 abstain, 21 not
+     participating. The 27 Nov date therefore rests on the official record as mirrored on 9 Dec, not
+     on a live read. (4) President, read live: December list unchanged (3 acts, all signed
+     2026-12-07: druki 604, 1387, 2996); November list has 34 acts, none is druk 3245. „Ustawy
+     zawetowane" (latest entries 2026-11-30 and 2026-11-27) and „Wnioski do TK" (latest 2026-10-02)
+     do not mention druk 3245; the VAT act vetoed on 2026-11-18 is a different one (act of 22 Oct
+     2026, druk 3135): https://www.prezydent.pl/prawo/ustawy-zawetowane ,
+     https://www.prezydent.pl/prawo/wnioski-do-tk . (5) Dziennik Ustaw: the ELI list still ends at
+     poz. 1650, but the official site https://dziennikustaw.gov.pl/DU/rok/2026 already shows poz.
+     1651–1653 (all announced 2026-12-09; two regulations and one obwieszczenie, none is this act),
+     so the ELI list can lag the official journal by a few positions; check dziennikustaw.gov.pl for
+     publication. Nothing announced with the date 2026-12-10 at the time of the check. Confidence:
+     HIGH for Senate date/result, passed text, not signed/vetoed/published; HIGH (archived official
+     record) for „sent to the President 2026-11-27".
 6. **Content of UD477 (draft text):**
    - art. 2 pkt 1: in art. 106ni ust. 1 pkt 2 the words „lub 3" are struck;
    - art. 2 pkt 2: new art. 23 pkt 5 of the 2023 amending act: art. 1 pkt 24 „w zakresie art. 106ni
@@ -109,8 +171,9 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
 ## Unsettled Questions
 
 - Will the act be signed and published by 31 December 2026? Do NOT state 2028 as law until it is
-  published; say "Sejm uchwalił 6 listopada 2026 r., Senat przyjął bez poprawek, ustawa czeka na
-  podpis Prezydenta" (as of 2026-12-03).
+  published; say "Sejm uchwalił 6 listopada 2026 r., Senat przyjął bez poprawek 26 listopada, ustawa
+  trafiła do Prezydenta 27 listopada i na 10 grudnia nie była podpisana ani opublikowana" (as of
+  2026-12-10).
 - The official text after third reading (3245_u3.pdf) was not retrievable (HTTP 404); re-check and
   quote from it once available. sejm.gov.pl pages return 403 to non-browser clients.
 - Does the deferral to 2028 also move art. 106ni ust. 4 (penalty for not issuing offline24 invoice
@@ -144,7 +207,7 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
   invoice outside KSeF is a formal defect (MF FAQ Q4), and the deduction right is kept if art. 86 is
   met (Q1).
 - „Kary to art. 106gc": wrong, art. 106ni.
-- „Sejm uchwalił, więc kary są od 2028": not yet. As of 2026-12-03 the Senate has passed it without
+- „Sejm uchwalił, więc kary są od 2028": not yet. As of 2026-12-10 the Senate has passed it without
   amendments (2026-11-26), but it still needs the President's signature and publication.
 - „PiS chciał zwolnić z KSeF firmy wystawiające faktury do 10 000 zł miesięcznie" (press summaries):
   the amendment text (druk 3286-A) covers mikroprzedsiębiorcy (Prawo przedsiębiorców, art. 7 ust. 1
