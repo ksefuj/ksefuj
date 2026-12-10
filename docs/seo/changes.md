@@ -5,6 +5,60 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-10
+
+Digest: `gsc-data` 2026-12-09 (GSC 2026-11-09 to 2026-12-06: 495 clicks, 83,213 impressions, CTR
+0.59%, avg position 5.9; previous 28 days 158 clicks, CTR 1.22%). No crawl Problems: all 238 sitemap
+URLs 200, no broken internal links or hreflang issues; sitemap still 0 errors, 6 warnings. The 13
+not-indexed URLs are the same recent posts and guides and the `/uk/blog` and `/uk/faq` listings as
+yesterday. `/guides/logowanie-ksef` (51,962 impr, CTR 0.04%; „ksef logowanie" 41,730 impr, pos 4.7)
+was changed on 2026-12-05 and is inside the gate. `/blog/wakacje-skladkowe-zus` went from 138-183
+impressions a day (2026-11-23 to 11-26) to none since 2026-11-28, although it is 200, indexed (last
+crawl 2026-11-21), self-canonical and linked from 22 pages; no code or content cause found, so it is
+left for a human check in Search Console. `/blog/kary-ksef-2027-2028` still says „czeka Senat”; that
+is the UD477 status item in the backlog.
+
+- **Page:** `/en/guides/ksef-login`
+  - **Change:** description "KSeF login goes through login.gov.pl (Profil Zaufany, mObywatel, bank,
+    e-dowód) or a qualified signature. KSeF tokens are for software, not for you." -> "Go to
+    ap.ksef.mf.gov.pl and choose “Zaloguj przez login.gov.pl”: Profil Zaufany, mObywatel, bank or
+    e-dowód. A qualified signature has its own button." Same change as the PL guide on 2026-12-05;
+    both facts are in the guide's opening (Taxpayer Application manual, ch. 4.1). Title, body and
+    `updated` unchanged.
+  - **Motivation:** 1,344 impr, 15 clicks, CTR 1.12%, pos 7.3 (title and description last changed
+    2026-11-07). The queries are navigational and the old description did not give the address:
+    "ksef login" 453 impr, 0 clicks, pos 5.3; "ksef log in" 73, pos 5.5; "login ksef" 38, pos 4.3;
+    "ksef log" 17, pos 4.3; "ksef login gov" 16, pos 4.1; "ksef portal" 16, pos 5.9; "ksef 2.0
+    login" 9, pos 3.0, all 0 clicks.
+  - **Baseline to compare:** the page and query figures above.
+- **Page:** `/blog/nota-korygujaca-ksef`
+  - **Change:** description „Od 1 lutego 2026 r. nie ma noty korygującej, bo uchylono art. 106k
+    ustawy o VAT. Błąd zgłaszasz sprzedawcy, a on wystawia fakturę korygującą." -> „Noty korygującej
+    nie ma od 1 lutego 2026 r., także do faktur poza KSeF: art. 106k uchylono. Błąd zgłaszasz
+    sprzedawcy, a on wystawia fakturę korygującą." The out-of-KSeF fact is in the post's section
+    „Faktury poza KSeF i noty sprzed lutego 2026" (ustawa z 16.06.2023, art. 1 pkt 15 i art. 15).
+    Title, body and `updated` unchanged.
+  - **Motivation:** 461 impr, 4 clicks, CTR 0.87%, pos 5.7 (published 2026-10-16, never retitled).
+    The two biggest queries ask about invoices outside KSeF, which the title says and the old
+    description did not: „noty korygujące do faktur poza ksef" 14 impr, 0 clicks, pos 5.6; „nota
+    korygująca do faktury poza ksef" 9, pos 7.1. Others: „czy nota korygująca jeszcze obowiązuje" 3,
+    pos 10.7; „czy noty korygujące jeszcze obowiązują" 3, pos 10.7; „nota korygująca" 4, pos 5.8.
+  - **Baseline to compare:** the page and query figures above.
+
+### Results
+
+- **2026-11-12 and 2026-11-13, private-person and foreign-buyer posts -> PDF-vs-XML posts:**
+  baseline PL and UK "Discovered - currently not indexed", EN unknown to Google, 0 impressions, 1-3
+  inbound content links. Now `/blog/pusta-faktura-pdf-xml` is "Submitted and indexed" (last crawl
+  2026-12-05), still no impressions; `/en/blog/pdf-different-from-xml-ksef` and
+  `/uk/blog/pdf-ne-zbigayetsya-z-xml-ksef` are still "Discovered - currently not indexed". The
+  health crawl finds 6 (PL, EN) and 4 (UK) internal links. Partial success; no further links added
+  today.
+- **2026-11-13, EN private-person, VAT-exempt and end-of-limit posts (no change):** baseline 468,
+  433 and 335 impr, mostly Polish fragment queries. Now 123 impr, 0 clicks, pos 8.0; 177, 0, pos
+  6.6; 124, 0, pos 7.4. Impressions fell by 60-70% while the PL twins grew, which fits Google
+  sending the Polish queries to the PL pages. No title change needed.
+
 ## 2026-12-09
 
 Digest: `gsc-data` 2026-12-08 (GSC 2026-11-08 to 2026-12-05: 493 clicks, 66,683 impressions, CTR
