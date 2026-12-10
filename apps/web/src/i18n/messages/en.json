@@ -261,11 +261,11 @@
   "content": {
     "blog": {
       "title": "Blog",
-      "description": "Articles about KSeF, e-invoices, and the FA(3) schema.",
+      "description": "KSeF, invoices, taxes, ZUS and business formalities for sole traders and small businesses.",
       "empty": "New articles coming soon.",
       "readingTime": "{minutes} min read",
       "metaTitle": "KSeF and e-invoicing blog",
-      "metaDescription": "Articles about KSeF, FA(3) and e-invoices for sole traders and small businesses.",
+      "metaDescription": "Articles on KSeF, invoices, taxes, ZUS and formalities for sole traders and small businesses: what applies today and what is changing.",
       "ogImageTitle": "Blog — articles about KSeF and e-invoicing",
       "languageBadge": "PL",
       "filter": {
@@ -300,13 +300,19 @@
       "deadlines": "Obligations, deadlines and penalties",
       "access": "Login and permissions",
       "invoicing": "Issuing and receiving invoices",
-      "errors": "Errors and validation"
+      "errors": "Errors and validation",
+      "taxes": "Taxes",
+      "zus": "ZUS and contributions",
+      "formalities": "Business formalities"
     },
     "topicsShort": {
       "deadlines": "Deadlines",
       "access": "Access",
       "invoicing": "Invoices",
-      "errors": "Errors"
+      "errors": "Errors",
+      "taxes": "Taxes",
+      "zus": "ZUS",
+      "formalities": "Formalities"
     },
     "discovery": {
       "readNext": "Read next",
@@ -327,7 +333,8 @@
       "sources": "Sources",
       "breadcrumb": "Breadcrumb",
       "home": "Home",
-      "updated": "Updated {date}"
+      "updated": "Updated {date}",
+      "statusAsOf": "As of {date}"
     },
     "mdx": {
       "copy": "Copy",
@@ -384,6 +391,10 @@
         "title": "Find out when a deadline changes",
         "text": "The penalty date may still move. We’ll send a short email when any KSeF deadline or the rules change.",
         "button": "Notify me"
+      },
+      "changeAlert": {
+        "title": "We’ll let you know when this changes",
+        "text": "We’ll email only when rules or deadlines for sole traders change. Nothing else."
       },
       "sidebar": {
         "title": "KSeF changes",
@@ -543,7 +554,10 @@
         "deadlines": "Who KSeF covers, from when, and the penalties",
         "access": "How to log in and grant permissions",
         "invoicing": "How to issue, receive and correct an invoice",
-        "errors": "Why KSeF rejects an invoice and how to fix it"
+        "errors": "Why KSeF rejects an invoice and how to fix it",
+        "taxes": "Income tax, VAT and saving for retirement: what to file and when",
+        "zus": "Contributions, reliefs and payment deadlines for sole traders",
+        "formalities": "CEIDG, PKD codes and the official duties of a business"
       },
       "validatorMessages": "Validator messages"
     },

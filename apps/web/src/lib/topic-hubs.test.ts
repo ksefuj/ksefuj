@@ -88,13 +88,13 @@ describe("selectMoreInTopic", () => {
     expect(out.map((e) => e.section)).toEqual(["guides"]);
   });
 
-  it("caps at 8 and returns nothing without a topic", () => {
+  it("caps at 4 and returns nothing without a topic", () => {
     const many = Array.from({ length: 12 }, (_, i) =>
       entry(`p${i}`, { date: `2026-01-${10 + i}` }),
     );
     expect(
       selectMoreInTopic(many, { section: "blog", plSlug: "zzz", topic: "deadlines" }),
-    ).toHaveLength(8);
+    ).toHaveLength(4);
     expect(selectMoreInTopic(many, { section: "blog", plSlug: "zzz" })).toEqual([]);
   });
 });

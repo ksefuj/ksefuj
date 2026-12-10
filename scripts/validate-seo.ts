@@ -170,6 +170,7 @@ function validateTranslationCrossReferences() {
 }
 
 const RELATED_MAX = 3;
+const STATUS_CHANGE_MAX = 200;
 const RELATED_REF = /^(blog|guides)\/([a-z0-9]+(?:-[a-z0-9]+)*)$/;
 
 // Every blog post and guide needs exactly one topic from the closed list, translations must carry
@@ -217,6 +218,10 @@ function validateDiscoveryFrontmatter() {
     }
     entries.push({ relPath, locale, section, topic, plSlug: locale === "pl" ? undefined : plSlug });
 
+    if (frontmatter.status !== undefined) {
+      validateStatus(relPath, frontmatter.status);
+    }
+
     if (frontmatter.related !== undefined) {
       validateRelated(relPath, frontmatter.related, plSlug ? `${section}/${plSlug}` : undefined);
     }
@@ -233,6 +238,33 @@ function validateDiscoveryFrontmatter() {
         `Topic "${String(topic)}" differs from PL source topic "${String(plTopic)}"`,
       );
     }
+  }
+}
+
+// `status` is `{ date: YYYY-MM-DD, change: "<one short sentence>" }`; unquoted YAML dates parse
+// into `Date`s, so both forms are accepted.
+function validateStatus(relPath: string, status: unknown) {
+  const shape = 'status must be { date: YYYY-MM-DD, change: "<one short sentence>" }';
+  if (typeof status !== "object" || status === null || Array.isArray(status)) {
+    addError(relPath, shape);
+    return;
+  }
+  const { date, change, ...rest } = status as Record<string, unknown>;
+  const day = date instanceof Date ? date.toISOString().slice(0, 10) : date;
+  if (
+    typeof day !== "string" ||
+    !/^\d{4}-\d{2}-\d{2}$/.test(day) ||
+    Number.isNaN(Date.parse(day))
+  ) {
+    addError(relPath, `status.date must be a valid YYYY-MM-DD date (got ${JSON.stringify(date)})`);
+  }
+  if (typeof change !== "string" || change.trim() === "") {
+    addError(relPath, "status.change must be a non-empty sentence");
+  } else if (change.length > STATUS_CHANGE_MAX) {
+    addError(relPath, `status.change is ${change.length} characters (max ${STATUS_CHANGE_MAX})`);
+  }
+  if (Object.keys(rest).length > 0) {
+    addError(relPath, `status has unknown keys: ${Object.keys(rest).join(", ")}`);
   }
 }
 
