@@ -256,6 +256,7 @@ function validateStatus(relPath: string, status: unknown) {
     typeof day !== "string" ||
     !/^\d{4}-\d{2}-\d{2}$/.test(day) ||
     // Round-trip so that rolled-over days such as 2026-02-31 are rejected.
+    Number.isNaN(Date.parse(day)) ||
     new Date(`${day}T00:00:00Z`).toISOString().slice(0, 10) !== day
   ) {
     addError(relPath, `status.date must be a valid YYYY-MM-DD date (got ${JSON.stringify(date)})`);
