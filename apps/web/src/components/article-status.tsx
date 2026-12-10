@@ -22,6 +22,8 @@ export async function ArticleStatus({
     year: "numeric",
     month: "long",
     day: "numeric",
+    // `isoDay` parses as UTC midnight; format in UTC so the day never shifts with the host zone.
+    timeZone: "UTC",
   });
 
   return (

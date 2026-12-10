@@ -242,7 +242,8 @@ function validateDiscoveryFrontmatter() {
 }
 
 // `status` is `{ date: YYYY-MM-DD, change: "<one short sentence>" }`; unquoted YAML dates parse
-// into `Date`s, so both forms are accepted.
+// into `Date`s, so both forms are accepted. Quote the date to have an impossible day caught: an
+// unquoted one is already rolled over by the YAML parser.
 function validateStatus(relPath: string, status: unknown) {
   const shape = 'status must be { date: YYYY-MM-DD, change: "<one short sentence>" }';
   if (typeof status !== "object" || status === null || Array.isArray(status)) {
@@ -254,7 +255,8 @@ function validateStatus(relPath: string, status: unknown) {
   if (
     typeof day !== "string" ||
     !/^\d{4}-\d{2}-\d{2}$/.test(day) ||
-    Number.isNaN(Date.parse(day))
+    // Round-trip so that rolled-over days such as 2026-02-31 are rejected.
+    new Date(`${day}T00:00:00Z`).toISOString().slice(0, 10) !== day
   ) {
     addError(relPath, `status.date must be a valid YYYY-MM-DD date (got ${JSON.stringify(date)})`);
   }
