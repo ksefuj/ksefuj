@@ -2,6 +2,7 @@
 title: "Faktura w walucie obcej? Podaj VAT też w złotych"
 description: "Na fakturze w EUR czy USD kwoty są w walucie, ale VAT musi być też w złotych, w polach P_14_1W do P_14_4W. Przelicz podatek po kursie NBP i dopisz te pola."
 date: 2026-10-08
+updated: 2026-12-10
 section: validator
 locale: pl
 slug: "podatek-w-pln-faktura-walutowa"
@@ -10,7 +11,7 @@ sources:
   - label: "Broszura informacyjna FA(3), opisy pól P_13_x, P_14_x i P_14_xW"
     url: "https://ksef.podatki.gov.pl/media/nuclnu0w/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf"
   - label: "Ustawa o VAT, art. 31a i art. 106e ust. 11"
-    url: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000775"
+    url: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263"
   - label: "FAQ MF, KSeF 2.0"
     url: "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20"
   - label: "Schemat XSD FA(3)"
@@ -36,10 +37,10 @@ Kwoty sprzedaży i podatku wpisujesz w walucie, w której wystawiasz fakturę, z
   label="FAQ MF, KSeF 2.0, pytanie 19"
 />
 
-Kurs wynika z art. 31a ustawy o VAT. Co do zasady to średni kurs NBP z ostatniego dnia roboczego przed dniem powstania obowiązku podatkowego (ust. 1), a gdy wystawiasz fakturę przed tym dniem, z ostatniego dnia roboczego przed dniem jej wystawienia (ust. 2). Przepis dopuszcza też kurs Europejskiego Banku Centralnego (ust. 1 zdanie drugie) i, pod pewnymi warunkami, kurs z dnia roboczego przed datą wystawienia faktury (ust. 1a). Komunikat dotyczy tylko stawek z polami `P_13_1`–`P_13_4`: sprzedaż w stawkach 0%, zwolniona oraz ze stawką `oo`, `np I` lub `np II` nie ma pola `P_14_xW`.
+Kurs wynika z art. 31a ustawy o VAT. Co do zasady to średni kurs NBP z ostatniego dnia roboczego przed dniem powstania obowiązku podatkowego (ust. 1), a gdy wystawiasz fakturę przed tym dniem, z ostatniego dnia roboczego przed dniem jej wystawienia (ust. 2). Przepis dopuszcza też kurs Europejskiego Banku Centralnego (ust. 1 zdanie drugie). Komunikat dotyczy tylko stawek z polami `P_13_1`–`P_13_4`: sprzedaż w stawkach 0%, zwolniona oraz ze stawką `oo`, `np I` lub `np II` nie ma pola `P_14_xW`.
 
 <Source
-  href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000775"
+  href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263"
   label="Ustawa o VAT, art. 31a i art. 106e ust. 11"
 />
 

@@ -64,7 +64,7 @@ what is not yet settled.
 
 ## Next up
 
-- [ ] **UPDATE** validator page `podatek-w-pln-faktura-walutowa` (PL l. 39; EN
+- [x] **UPDATE** validator page `podatek-w-pln-faktura-walutowa` (PL l. 39; EN
       `foreign-currency-invoice-vat-in-pln` l. 39, UK `podatok-v-pln-valyutnyy-rakhunok` l. 39):
       says art. 31a „ust. 1a” allows the rate from the business day before the issue date „pod
       pewnymi warunkami”. Ust. 1a never entered into force (Dz.U. 2025 poz. 1203 art. 2 pkt 1 lit. b
