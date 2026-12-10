@@ -2,6 +2,7 @@
 title: "Foreign-currency invoice without VAT in PLN"
 description: "On an invoice in EUR or USD, amounts stay in that currency, but VAT must also be in PLN, in P_14_1W to P_14_4W. Convert it at the NBP rate and add the fields."
 date: 2026-10-08
+updated: 2026-12-10
 section: validator
 locale: en
 slug: "foreign-currency-invoice-vat-in-pln"
@@ -10,7 +11,7 @@ sources:
   - label: "MF FA(3) information brochure, descriptions of P_13_x, P_14_x and P_14_xW"
     url: "https://ksef.podatki.gov.pl/media/nuclnu0w/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf"
   - label: "Polish VAT Act (ustawa o VAT), Art. 31a and Art. 106e ust. 11"
-    url: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000775"
+    url: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263"
   - label: "MF FAQ, KSeF 2.0"
     url: "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20"
   - label: "FA(3) XSD schema"
@@ -36,10 +37,10 @@ You enter sales and tax amounts in the currency of the invoice, except for the t
   label="MF FAQ, KSeF 2.0, question 19"
 />
 
-The exchange rate follows from Art. 31a of the VAT Act. As a rule, it's the NBP (National Bank of Poland) mid-rate from the last business day before the tax point (ust. 1), or, if you issue the invoice before that day, from the last business day before the issue date (ust. 2). The provision also allows the European Central Bank rate (ust. 1, second sentence) and, under certain conditions, the rate from the business day before the invoice issue date (ust. 1a). The message only concerns the rates with fields `P_13_1`–`P_13_4`: sales at 0%, exempt sales and sales at `oo`, `np I` or `np II` have no `P_14_xW` field.
+The exchange rate follows from Art. 31a of the VAT Act. As a rule, it's the NBP (National Bank of Poland) mid-rate from the last business day before the tax point (ust. 1), or, if you issue the invoice before that day, from the last business day before the issue date (ust. 2). The provision also allows the European Central Bank rate (ust. 1, second sentence). The message only concerns the rates with fields `P_13_1`–`P_13_4`: sales at 0%, exempt sales and sales at `oo`, `np I` or `np II` have no `P_14_xW` field.
 
 <Source
-  href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000775"
+  href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263"
   label="Polish VAT Act, Art. 31a and Art. 106e ust. 11"
 />
 
