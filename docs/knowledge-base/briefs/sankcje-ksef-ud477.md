@@ -108,6 +108,46 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
      the lists being current to the hour (the President's page lists acts per month and is updated
      after signing). The constitutional 21-day period for the President runs from presentation (27
      Nov), i.e. to about 18 Dec 2026 (art. 122 ust. 2 Konstytucji; not re-verified here).
+   - **Second live check 2026-12-10 (about 10:40–11:00 UTC, pre-merge fact check).** Result
+     unchanged: **not signed, not vetoed, not referred to the Constitutional Tribunal, not
+     published.** (1) Senate, read live on senat.gov.pl: agenda of the 69th sitting, item 7, „Senat
+     w dniu 26 listopada 2026 r. przyjął ustawę z dnia 6 listopada 2026 r. bez poprawek" (druki
+     sejmowe 3245, 3286, 3286-A; druki senackie 922, 922 A, 922 Z; received from the Sejm
+     2026-11-09; committee 2026-11-24 recommended no amendments):
+     https://www.senat.gov.pl/prace/posiedzenia/tematy,671,1.html . Resolution text: „przyjmuje tę
+     ustawę bez poprawek" (uchwała z 26 listopada 2026 r.):
+     https://www.senat.gov.pl/download/gfx/senat/pl/senatuchwaly/5990/plik/922uch.pdf . Vote nr 10
+     on the motion to adopt without amendments: 91 voting, 65 for, 26 against, 0 abstaining:
+     https://www.senat.gov.pl/prace/posiedzenia/glosowanie-drukuj,15087.html . (2) **Passed text now
+     read directly** from Senate druk nr 922 (the act as sent by the Marshal of the Sejm on
+     2026-11-09): art. 2 pkt 1 strikes „lub 3" in art. 106ni ust. 1 pkt 2; art. 2 pkt 2 adds art. 23
+     pkt 5 „art. 1 pkt 24 w zakresie art. 106ni ust. 1–3 i 5–7, który wchodzi w życie z dniem 1
+     stycznia 2028 r."; art. 1 pkt 3 moves art. 145e ust. 1 to 30 czerwca 2030 r.; „Art. 3. Ustawa
+     wchodzi w życie z dniem 31 grudnia 2026 r."; no change to art. 145m/145n:
+     https://www.senat.gov.pl/download/gfx/senat/pl/senatdruki/14864/druk/922.pdf . The Senate
+     legislative office opinion (17.11.2026) confirms the Sejm stages and „W toku sejmowego
+     postępowania legislacyjnego nie dokonano w projekcie opiniowanej ustawy jakichkolwiek zmian":
+     https://www.senat.gov.pl/download/gfx/senat/pl/senatekspertyzy/8205/plik/922o.pdf . So the
+     „derived, not read" caveat above no longer applies. (3) Sejm: api.sejm.gov.pl still resets
+     connections and sejm.gov.pl answers 302/403 (bot protection), so the process record was **not
+     read live**. It was read from an Internet Archive capture of the API taken 2026-12-09 13:32 UTC
+     (record `webGeneratedDate` 2026-11-27T09:27:48):
+     http://web.archive.org/web/20261209133228/https://api.sejm.gov.pl/sejm/term10/processes/3245 :
+     „Stanowisko Senatu" 2026-11-26 „nie wniósł poprawek"; „Ustawę przekazano Prezydentowi do
+     podpisu" 2026-11-27; no later stage; third-reading vote nr 65: 437 yes, 1 no, 1 abstain, 21 not
+     participating. The 27 Nov date therefore rests on the official record as mirrored on 9 Dec, not
+     on a live read. (4) President, read live: December list unchanged (3 acts, all signed
+     2026-12-07: druki 604, 1387, 2996); November list has 34 acts, none is druk 3245. „Ustawy
+     zawetowane" (latest entries 2026-11-30 and 2026-11-27) and „Wnioski do TK" (latest 2026-10-02)
+     do not mention druk 3245; the VAT act vetoed on 2026-11-18 is a different one (act of 22 Oct
+     2026, druk 3135): https://www.prezydent.pl/prawo/ustawy-zawetowane ,
+     https://www.prezydent.pl/prawo/wnioski-do-tk . (5) Dziennik Ustaw: the ELI list still ends at
+     poz. 1650, but the official site https://dziennikustaw.gov.pl/DU/rok/2026 already shows poz.
+     1651–1653 (all announced 2026-12-09; two regulations and one obwieszczenie, none is this act),
+     so the ELI list can lag the official journal by a few positions; check dziennikustaw.gov.pl for
+     publication. Nothing announced with the date 2026-12-10 at the time of the check. Confidence:
+     HIGH for Senate date/result, passed text, not signed/vetoed/published; HIGH (archived official
+     record) for „sent to the President 2026-11-27".
 6. **Content of UD477 (draft text):**
    - art. 2 pkt 1: in art. 106ni ust. 1 pkt 2 the words „lub 3" are struck;
    - art. 2 pkt 2: new art. 23 pkt 5 of the 2023 amending act: art. 1 pkt 24 „w zakresie art. 106ni
