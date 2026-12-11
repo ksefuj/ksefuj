@@ -59,7 +59,8 @@ legal fact, a post's premise turns out wrong, or the change touches code, CI or 
 Translations go through the same pipeline, written by the `localizer` agent.
 
 **Scope.** KSeF plus general accounting, tax and business-formality topics for JDG, freelancers and
-small firms (ZUS, PIT, IKE/IKZE, CEIDG, PKD). Use the existing topics; no separate category.
+small firms (ZUS, PIT, IKE/IKZE, CEIDG, PKD). File non-KSeF posts under the topics `taxes`, `zus` or
+`formalities` (see `apps/web/content/README.md`), not under the KSeF topics.
 
 Item format: `slug-idea` — PL title (working) · target query · persona · deadline · sources · notes.
 Persona: A = Ania (JDG), K = Pani Krystyna (accountant), M = Marek (developer). Source shorthand,
