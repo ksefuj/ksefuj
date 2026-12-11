@@ -5,6 +5,38 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-11
+
+Digest: `gsc-data` 2026-12-10 (GSC 2026-11-10 to 2026-12-07: 506 clicks, 94,886 impressions, CTR
+0.53%, avg position 5.8; previous 28 days 152 clicks, CTR 1.16%). No crawl Problems: all 238 sitemap
+URLs 200, no redirects, broken internal links or hreflang issues; sitemap still 0 errors, 6
+warnings. The 12 not-indexed URLs are the same recent posts and guides and the `/uk/blog` and
+`/uk/faq` listings as yesterday. Most low-CTR pages are inside the 28-day gate (login guides,
+tokens, ryczałt, error codes, KSeF number, advance invoice, private person, corrective invoice, and
+the posts published since 2026-11-13). Eligible but skipped: `/blog/najczestsze-bledy-walidacji-fa3`
+(generic „błąd walidacji" queries, see 2026-12-05 Results), `/blog/terminy-ksef-data-wystawienia` (8
+visible query impressions), `/blog/koniec-limitu-10000-zl` (32), `/en/blog/fa2-vs-fa3-ksef` (bare
+„fa3”/„fa.3”/„fa 3” queries, 0 clicks even at pos 2-3, intent unclear).
+`/blog/wakacje-skladkowe-zus` still has 0 impressions since 2026-11-28 while indexed (last crawl
+2026-11-21) and self-canonical; left for the human check noted on 2026-12-10. No new Results lines:
+the 2026-11-14 changes reach 28 days tomorrow.
+
+- **Page:** `/blog/aplikacja-mobilna-ksef`
+  - **Change:** title „Aplikacja mobilna KSeF wystawi fakturę tylko w zł" -> „Aplikacja mobilna KSeF
+    wystawi i pobierze fakturę" (49 characters; no brand suffix); description „Darmowa aplikacja MF
+    wystawia i odbiera faktury w KSeF, ale wystawi tylko podstawowe faktury krajowe w złotych i
+    skoryguje tylko własne." -> „Darmowa aplikacja MF na Androida i iOS: wystawisz w niej fakturę w
+    KSeF i pobierzesz zakupową. Wystawia jednak tylko podstawowe faktury krajowe w złotych." All
+    facts are in the post's opening and its login and purchase-invoice sections (Podręcznik
+    Aplikacji Mobilnej KSeF 10.2026, pkt 1.1, 3, 4, 6.9). Body and `updated` unchanged.
+  - **Motivation:** 291 impr, 1 click, CTR 0.34%, pos 8.8 (published 2026-11-09, never retitled).
+    The queries ask what the app is and whether it works on a phone for receiving invoices, while
+    the old title led with a limitation: „ksef aplikacja mobilna" 30 impr, 0 clicks, pos 10.0; „jak
+    pobrac fakture z ksef na telefonie" 7, pos 8.4; „aplikacja ksef na telefon" 5, pos 25.8;
+    „aplikacja mobilna ksef" 5, pos 24.2; „aplikacja do faktur ksef" 5, pos 21.2; „mobilna faktura"
+    5, pos 8.2.
+  - **Baseline to compare:** the page and query figures above.
+
 ## 2026-12-10
 
 Digest: `gsc-data` 2026-12-09 (GSC 2026-11-09 to 2026-12-06: 495 clicks, 83,213 impressions, CTR
