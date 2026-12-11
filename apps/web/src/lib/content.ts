@@ -29,6 +29,11 @@ export interface Frontmatter {
    * this file that explains it. Ids are declared per file because headings are translated.
    */
   anchors?: Record<string, string>;
+  /**
+   * Blog posts and guides: the legal state the article reflects and what changed last. Rendered
+   * as a quiet "As of {date}" line under the meta row. Absent means nothing is rendered.
+   */
+  status?: { date: string; change: string };
   /** Pins the item on the homepage. */
   featured?: boolean;
   sources?: Array<{ label: string; url: string }>;

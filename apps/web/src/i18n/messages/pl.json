@@ -261,11 +261,11 @@
   "content": {
     "blog": {
       "title": "Blog",
-      "description": "Artykuły o KSeF, e-fakturach i schemacie FA(3).",
+      "description": "KSeF, faktury, podatki, ZUS i formalności dla JDG i małych firm.",
       "empty": "Wkrótce pojawią się nowe artykuły.",
       "readingTime": "{minutes} min czytania",
       "metaTitle": "Blog o KSeF i e-fakturach",
-      "metaDescription": "Piszemy o KSeF, FA(3) i e-fakturach dla JDG i małych firm.",
+      "metaDescription": "Artykuły o KSeF, fakturach, podatkach, ZUS i formalnościach dla JDG i małych firm. Co obowiązuje dziś i co się zmienia.",
       "ogImageTitle": "Blog — artykuły o KSeF i e-fakturach",
       "languageBadge": "PL",
       "filter": {
@@ -300,13 +300,19 @@
       "deadlines": "Obowiązek, terminy i kary",
       "access": "Logowanie i uprawnienia",
       "invoicing": "Wystawianie i odbieranie faktur",
-      "errors": "Błędy i walidacja"
+      "errors": "Błędy i walidacja",
+      "taxes": "Podatki",
+      "zus": "ZUS i składki",
+      "formalities": "Formalności firmy"
     },
     "topicsShort": {
       "deadlines": "Terminy",
       "access": "Dostęp",
       "invoicing": "Faktury",
-      "errors": "Błędy"
+      "errors": "Błędy",
+      "taxes": "Podatki",
+      "zus": "ZUS",
+      "formalities": "Formalności"
     },
     "discovery": {
       "readNext": "Czytaj dalej",
@@ -327,7 +333,8 @@
       "sources": "Źródła",
       "breadcrumb": "Ścieżka nawigacji",
       "home": "Strona główna",
-      "updated": "Zaktualizowano {date}"
+      "updated": "Zaktualizowano {date}",
+      "statusAsOf": "Stan na {date}"
     },
     "mdx": {
       "copy": "Kopiuj",
@@ -384,6 +391,10 @@
         "title": "Dowiedz się, gdy termin się zmieni",
         "text": "Termin kar może się jeszcze przesunąć. Wyślemy krótki e-mail, gdy zmieni się któryś termin albo przepisy KSeF.",
         "button": "Powiadom mnie"
+      },
+      "changeAlert": {
+        "title": "Damy znać, gdy to się zmieni",
+        "text": "Napiszemy tylko wtedy, gdy zmienią się przepisy albo terminy dla jednoosobowych firm. Poza tym nie wysyłamy nic."
       },
       "sidebar": {
         "title": "Zmiany w KSeF",
@@ -543,7 +554,10 @@
         "deadlines": "Kogo obejmuje KSeF, od kiedy i jakie są kary",
         "access": "Jak się zalogować i nadać uprawnienia",
         "invoicing": "Jak wystawić, odebrać i skorygować fakturę",
-        "errors": "Dlaczego KSeF odrzuca fakturę i jak to naprawić"
+        "errors": "Dlaczego KSeF odrzuca fakturę i jak to naprawić",
+        "taxes": "PIT, VAT i oszczędzanie na emeryturę: co i kiedy rozliczyć",
+        "zus": "Składki, ulgi i terminy płatności dla przedsiębiorcy",
+        "formalities": "CEIDG, kody PKD i urzędowe obowiązki firmy"
       },
       "validatorMessages": "Komunikaty walidatora"
     },

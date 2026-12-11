@@ -90,10 +90,13 @@ export default async function BlogListPage({ params }: Props) {
           section={section}
           variant="lead"
           headingLevel="h2"
+          showUpdated
           track={track}
         />
       ),
-      card: <ContentRow item={entry} locale={locale} section={section} headingLevel="h2" />,
+      card: (
+        <ContentRow item={entry} locale={locale} section={section} headingLevel="h2" showUpdated />
+      ),
     };
   };
 

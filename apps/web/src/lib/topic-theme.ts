@@ -19,6 +19,9 @@ export const TOPIC_THEME: Record<ContentTopic, TopicTheme> = {
   access: { accent: "#0f766e", tint: "#f0fdfa", cover: "#134e4a" },
   invoicing: { accent: "#b45309", tint: "#fffbeb", cover: "#451a03" },
   errors: { accent: "#be123c", tint: "#fff1f2", cover: "#4c0519" },
+  taxes: { accent: "#047857", tint: "#ecfdf5", cover: "#022c22" },
+  zus: { accent: "#0369a1", tint: "#f0f9ff", cover: "#082f49" },
+  formalities: { accent: "#7e22ce", tint: "#faf5ff", cover: "#3b0764" },
 };
 
 /** Neutral fallback for content without a topic (e.g. validator explanations). */
