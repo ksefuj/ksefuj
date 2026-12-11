@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "ksefuj.to — KSeF FA(3) validator",
-    "description": "Free KSeF FA(3) invoice validator. Drop XML, check errors. Your data never leaves your browser.",
-    "ogTitle": "ksefuj.to — KSeF FA(3) validator",
-    "ogDescription": "Free KSeF invoice validator. Your file never leaves the browser.",
-    "ogImageTitle": "Free KSeF FA(3) invoice validator"
+    "title": "ksefuj.to — KSeF, taxes and ZUS for sole traders in Poland",
+    "description": "Articles and guides on KSeF, Polish taxes, ZUS and business formalities for sole traders, freelancers and small firms. Plus free invoice tools, no sign-up.",
+    "ogTitle": "ksefuj.to — KSeF, taxes and ZUS for sole traders in Poland",
+    "ogDescription": "The rules and formalities of running a business in Poland, in plain language. Plus free invoice tools.",
+    "ogImageTitle": "KSeF, taxes and ZUS for sole traders"
   },
   "notFound": {
     "title": "Page not found",
@@ -482,14 +482,14 @@
   },
   "landing": {
     "meta": {
-      "title": "Free KSeF FA(3) invoice validator — ksefuj.to",
-      "description": "Validate KSeF FA(3) invoices online. XSD schema and business rules validation. Free, no registration. Your data never leaves the browser."
+      "title": "KSeF, taxes and ZUS for sole traders in Poland — ksefuj.to",
+      "description": "KSeF, Polish taxes, ZUS and business formalities in plain language, for sole traders, freelancers and small firms. Plus free invoice tools, no sign-up."
     },
     "hero": {
-      "title": "Free KSeF FA(3) invoice validator",
-      "lead": "Drop in your invoice XML file and see what needs fixing before you send it to KSeF.",
-      "eyebrow": "KSeF rules, deadlines and tools for businesses and accountants",
-      "trust": "Based on the law and Ministry of Finance documents · invoices never leave your browser · open source · free"
+      "title": "KSeF, taxes and ZUS in plain English",
+      "lead": "We explain what you need to sort out for your business and by when.",
+      "eyebrow": "For sole traders, freelancers, small firms and accountants",
+      "trust": "Written from the law and official documents · free, no sign-up"
     },
     "newsletter": {
       "title": "KSeF newsletter",
@@ -505,6 +505,7 @@
       "title": "KSeF calendar",
       "intro": "The key KSeF dates and what follows from them. Each one links to an article that explains it.",
       "uncertainBadge": "may change",
+      "nextLabel": "Next key date",
       "status": {
         "inDays": "in {days, plural, one {# day} other {# days}}",
         "inDaysUncertain": "in {days, plural, one {# day} other {# days}}",
@@ -715,10 +716,10 @@
     ]
   },
   "validatorPage": {
-    "title": "Check your invoice before sending it to KSeF",
-    "intro": "Drop in your invoice XML file and we'll show you what to fix. We check that the invoice meets the official Ministry of Finance requirements and that the amounts and NBP exchange rate are right.",
+    "title": "Free KSeF FA(3) invoice validator",
+    "intro": "Drop in your invoice XML file and see what needs fixing before you send it to KSeF. We check that the invoice meets the official Ministry of Finance requirements and that the amounts and NBP exchange rate are right.",
     "privacy": "Your file never leaves your browser.",
-    "metaTitle": "KSeF FA(3) invoice XML validator online — ksefuj.to",
+    "metaTitle": "Free KSeF FA(3) invoice XML validator online — ksefuj.to",
     "metaDescription": "Check your KSeF FA(3) invoice XML before sending it: MF requirements, amounts and NBP rate. Free, no sign-up. Your file never leaves your browser.",
     "ogImageTitle": "Check your invoice before sending it to KSeF",
     "backToValidator": "Validator",
@@ -731,13 +732,6 @@
     },
     "previewLinkText": "Just want to view an invoice or save it as a PDF?",
     "previewLink": "Open the preview"
-  },
-  "heroDropZone": {
-    "title": "Drop your invoice XML file here",
-    "hint": "or choose from your computer",
-    "privacy": "Your file never leaves your browser.",
-    "openValidator": "Open the validator",
-    "opening": "Opening the validator…"
   },
   "invoicePreview": {
     "actions": {

@@ -82,6 +82,19 @@ export function getMilestoneStatus(milestone: Pick<Milestone, "date">, now: Date
 }
 
 /**
+ * The nearest milestone that has not passed yet (today counts), or `undefined` once all are behind
+ * us. Drives the "next deadline" banner under the homepage masthead.
+ */
+export function getNextMilestone(
+  now: Date,
+  milestones: readonly Milestone[] = KSEF_MILESTONES,
+): Milestone | undefined {
+  return [...milestones]
+    .sort((a, b) => a.date.localeCompare(b.date))
+    .find((milestone) => getMilestoneStatus(milestone, now).phase !== "past");
+}
+
+/**
  * i18n key (under `landing.calendar.status`) for a milestone's status line. Uncertain milestones
  * never claim to be in force: once their date passes the reader is sent to check the current law.
  */

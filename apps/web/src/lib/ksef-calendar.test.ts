@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   getMilestoneStatus,
+  getNextMilestone,
   KSEF_MILESTONES,
   type Milestone,
   PENALTIES_RANGE_END,
@@ -103,5 +104,26 @@ describe("timelinePercent", () => {
     );
     expect([...positions].sort((a, b) => a - b)).toEqual(positions);
     expect(positions[positions.length - 1]).toBeLessThan(100);
+  });
+});
+
+describe("getNextMilestone", () => {
+  it("returns the nearest milestone that has not passed", () => {
+    expect(getNextMilestone(at("2026-12-11T10:00:00Z"))?.id).toBe("reliefsEnd");
+    expect(getNextMilestone(at("2026-03-15T10:00:00Z"))?.id).toBe("allTaxpayers");
+  });
+
+  it("keeps a milestone on its own day and moves on the day after (Polish time)", () => {
+    expect(getNextMilestone(at("2026-12-31T12:00:00Z"))?.id).toBe("reliefsEnd");
+    expect(getNextMilestone(at("2026-12-31T23:30:00Z"))?.id).toBe("penalties");
+  });
+
+  it("returns undefined once every milestone is in the past", () => {
+    expect(getNextMilestone(at("2027-01-02T10:00:00Z"))).toBeUndefined();
+  });
+
+  it("does not depend on the order of the list", () => {
+    const shuffled = [...KSEF_MILESTONES].reverse();
+    expect(getNextMilestone(at("2026-12-11T10:00:00Z"), shuffled)?.id).toBe("reliefsEnd");
   });
 });

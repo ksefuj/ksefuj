@@ -13,6 +13,20 @@ function absoluteUrl(urlOrPath: string): string {
 }
 
 /**
+ * Generate WebSite JSON-LD structured data for the homepage (Polish has no URL prefix).
+ */
+export function buildWebSiteSchema(description: string, locale: string): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: PUBLISHER.name,
+    url: locale === "pl" ? BASE_URL : `${BASE_URL}/${locale}`,
+    description,
+    inLanguage: locale,
+  };
+}
+
+/**
  * Generate BlogPosting JSON-LD structured data for blog posts.
  */
 export function buildArticleSchema(

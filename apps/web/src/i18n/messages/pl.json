@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "ksefuj.to — walidator KSeF FA(3)",
-    "description": "Darmowy walidator faktur KSeF FA(3). Wrzuć XML, sprawdź błędy. Twoje dane nie opuszczają przeglądarki.",
-    "ogTitle": "ksefuj.to — walidator KSeF FA(3)",
-    "ogDescription": "Darmowy walidator faktur KSeF. Twój plik nie opuszcza przeglądarki.",
-    "ogImageTitle": "Darmowy walidator faktur KSeF FA(3)"
+    "title": "ksefuj.to — KSeF, podatki i ZUS dla JDG i małych firm",
+    "description": "Artykuły i poradniki o KSeF, podatkach, ZUS i formalnościach dla JDG, freelancerów i małych firm. A także darmowe narzędzia do faktur, bez rejestracji.",
+    "ogTitle": "ksefuj.to — KSeF, podatki i ZUS dla JDG i małych firm",
+    "ogDescription": "Piszemy prostym językiem o przepisach i formalnościach w firmie. Do faktur dajemy darmowe narzędzia.",
+    "ogImageTitle": "KSeF, podatki, ZUS dla JDG i małych firm"
   },
   "notFound": {
     "title": "Nie znaleziono strony",
@@ -482,14 +482,14 @@
   },
   "landing": {
     "meta": {
-      "title": "Darmowy walidator faktur KSeF FA(3) — ksefuj.to",
-      "description": "Sprawdź poprawność faktury KSeF FA(3) online: zgodność ze schematem XSD i wymaganiami MF. Za darmo i bez rejestracji. Twoje dane nie opuszczają przeglądarki."
+      "title": "KSeF, podatki i ZUS dla JDG i małych firm — ksefuj.to",
+      "description": "Piszemy prostym językiem o KSeF, podatkach, ZUS i formalnościach dla JDG, freelancerów i małych firm. Do faktur dajemy darmowe narzędzia, bez rejestracji."
     },
     "hero": {
-      "title": "Darmowy walidator faktur KSeF FA(3)",
-      "lead": "Wrzuć plik XML z fakturą i zobacz, co trzeba poprawić, zanim wyślesz go do KSeF.",
-      "eyebrow": "Przepisy, terminy i narzędzia KSeF dla firm i księgowych",
-      "trust": "Na podstawie przepisów i dokumentów MF · faktury nie opuszczają przeglądarki · cały kod jest publiczny · za darmo"
+      "title": "KSeF, podatki i ZUS. Z urzędowego na nasze",
+      "lead": "Wyjaśniamy, co musisz załatwić w firmie i do kiedy.",
+      "eyebrow": "Dla JDG, freelancerów, małych firm i księgowych",
+      "trust": "Piszemy na podstawie przepisów i oficjalnych dokumentów · za darmo i bez rejestracji"
     },
     "newsletter": {
       "title": "Newsletter o KSeF",
@@ -505,6 +505,7 @@
       "title": "Kalendarz KSeF",
       "intro": "Najważniejsze terminy KSeF i to, co z nich wynika. Przy każdym znajdziesz artykuł z wyjaśnieniem.",
       "uncertainBadge": "może się zmienić",
+      "nextLabel": "Najbliższy termin",
       "status": {
         "inDays": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
         "inDaysUncertain": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
@@ -715,10 +716,10 @@
     ]
   },
   "validatorPage": {
-    "title": "Sprawdź fakturę przed wysyłką do KSeF",
-    "intro": "Wrzuć plik XML z fakturą, a pokażemy, co trzeba poprawić. Sprawdzamy, czy faktura spełnia oficjalne wymagania MF i czy zgadzają się kwoty oraz kurs NBP.",
+    "title": "Darmowy walidator faktur KSeF FA(3)",
+    "intro": "Wrzuć plik XML z fakturą i zobacz, co trzeba poprawić, zanim wyślesz go do KSeF. Sprawdzamy, czy faktura spełnia oficjalne wymagania MF i czy zgadzają się kwoty oraz kurs NBP.",
     "privacy": "Twój plik nie opuszcza przeglądarki.",
-    "metaTitle": "Walidator XML faktur KSeF FA(3) online — ksefuj.to",
+    "metaTitle": "Darmowy walidator XML faktur KSeF FA(3) online — ksefuj.to",
     "metaDescription": "Sprawdź plik XML faktury KSeF FA(3) przed wysyłką: wymagania MF, kwoty i kurs NBP. Za darmo, bez rejestracji. Twój plik nie opuszcza przeglądarki.",
     "ogImageTitle": "Sprawdź fakturę przed wysyłką do KSeF",
     "backToValidator": "Walidator",
@@ -731,13 +732,6 @@
     },
     "previewLinkText": "Chcesz tylko obejrzeć fakturę albo zapisać ją jako PDF?",
     "previewLink": "Otwórz podgląd"
-  },
-  "heroDropZone": {
-    "title": "Wrzuć plik XML z fakturą",
-    "hint": "albo wybierz z dysku",
-    "privacy": "Twój plik nie opuszcza przeglądarki.",
-    "openValidator": "Otwórz walidator",
-    "opening": "Otwieramy walidator…"
   },
   "invoicePreview": {
     "actions": {
