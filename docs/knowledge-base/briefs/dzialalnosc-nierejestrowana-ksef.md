@@ -269,8 +269,8 @@ bo kończy się limit 10 000 zł z art. 145m, a do jej wystawienia potrzebny jes
     invoice without tax (the exempt seller's case) „do 18,7 % kwoty należności ogółem". MF announced
     2026-09-16 deferral to end of 2027. UD477 (druk 3245) moves art. 106ni ust. 1–3, 5–7 to
     1.01.2028: passed by the Sejm 2026-11-06 without amendments (437/1/1), Senate no amendments
-    2026-11-26, sent to the President 2026-11-27; **not signed and not in Dz.U. as of 2026-12-10**
-    (entry into force 2026-12-31 once published).
+    2026-11-26, sent to the President 2026-11-27; **not in Dz.U. as of 2026-12-10** (signature
+    status not verifiable from the Sejm API) (entry into force 2026-12-31 once published).
     - Source: Tier 1, Dz.U. 2026 poz. 1263 art. 106ni, https://api.sejm.gov.pl/eli/acts/DU/2026/1263
       ; Tier 3,
       https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
@@ -304,6 +304,33 @@ bo kończy się limit 10 000 zł z art. 145m, a do jej wystawienia potrzebny jes
     watch). The post should avoid amounts for the nierejestrowana limit, or a human must verify art.
     5 locally. Note: the VAT 240 000 zł limit (fact 2) and the nierejestrowana revenue limit are
     different limits; the KB does not state their relation.
+
+## Live verification (2026-12-11)
+
+Fetched live on 2026-12-11; overrides "Live: no" above where it conflicts.
+
+- UD477: Sejm process 3245 ends at „Ustawę przekazano Prezydentowi do podpisu" (2026-11-27). Dz.U.
+  2026 list (api.sejm.gov.pl/eli/acts/DU/2026, last pos. 1660 of 2026-12-10): not published.
+- Dz.U. 2026 poz. 1263: art. 106b ust. 2, ust. 3 pkt 2 (3 months, incl. payment), 106ga ust. 2 pkt 4
+  and ust. 4, 106ni (100% / 18,7%, from 1.01.2027), 113 ust. 1, 5, 9, 13 (pkt 2 lit. a–d: prawnicze,
+  doradztwo, jubilerskie, ściąganie długów; pkt 1 lit. a → załącznik nr 12 incl. CN 7113 artykuły
+  biżuteryjne z metalu szlachetnego), 145m, 145n: confirmed. Poz. 1270 (from 1.01.2027) changes in
+  art. 106b ust. 3 pkt 2 only „art. 117 pkt 1" → „art. 117 ust. 1 pkt 1" and adds art. 113 ust. 1a
+  (art. 13 ust. 3 counted into the limit; 2026 sales under old rules, art. 5). Poz. 1446 and 1509 do
+  not touch 106b, 106ga, 106ni, 113 ust. 1–13, 145m, 145n.
+- Podręcznik cz. II (06.08.2026) s. 8–12 verbatim: NIP exception for nierejestrowana with VAT
+  registration or kasa rejestrująca; „obowiązek wystąpienia o NIP u tych podmiotów, wystąpi
+  zasadniczo dopiero 1 stycznia 2027 r., ponieważ [art. 145m limit]"; registration „ze statusem »VAT
+  zwolniony«"; NIP within 3 days; rachunek „co do zasady, do czynności nieobjętych VAT", three
+  categories (art. 6, podmioty niedziałające jako podatnicy, rolnicy ryczałtowi).
+- FAQ KSeF 2.0: no hit for „nierejestrowan"; „Czynności zwolnione z VAT są dokumentowane fakturą …
+  nie rachunkiem"; „NIP sprzedawcy jest obowiązkowy"; „Osoba fizyczna (podatnik) posiadający NIP ma
+  dostęp do KSeF automatycznie".
+- MF Najczęstsze pytania: consumer invoices not counted in 10 000 zł; once exceeded, all later
+  invoices in KSeF even if a later month stays under.
+- Podręcznik cz. I pkt 3.2.1: owner permissions automatic, login via Węzeł krajowy or qualified
+  signature. Podręcznik Aplikacji Podatnika rozdz. 4.1: choose login.gov.pl or certificate, then
+  enter the context (NIP), then Profil Zaufany / mObywatel / bankowość / e-dowód.
 
 ## Unsettled Questions (do not answer definitively)
 
