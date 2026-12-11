@@ -126,7 +126,7 @@ what is not yet settled.
       ksef-ruszyl; EN/UK twins): the Senate made no amendments on 2026-11-26 and the act went to the
       President on 2026-11-27; not law as of 2026-12-03 (source:
       https://api.sejm.gov.pl/sejm/term10/processes/3245)
-- [ ] **NEW** `dzialalnosc-nierejestrowana-ksef` — Działalność nierejestrowana a KSeF od 2027 r.
+- [x] **NEW** `dzialalnosc-nierejestrowana-ksef` — Działalność nierejestrowana a KSeF od 2027 r.
       (working title; the title must state the verified answer) · „działalność nierejestrowana KSeF”
       · A · before 1 January 2027, when the 10 000 zł limit of art. 145m ends · FAQ, 10K, P2, VAT
       act art. 106ga, 106gb, 113, 145m; NIP for a seller without a firm as in `najem-lokalu-ksef` l.
