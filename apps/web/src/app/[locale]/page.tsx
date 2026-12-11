@@ -4,7 +4,8 @@ import { type FaqItem, StructuredData } from "./structured-data";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { HeroSection } from "./sections/hero-section";
-import { HeroDropZone } from "./sections/hero-drop-zone";
+import { HeroNewsletter } from "./sections/hero-newsletter";
+import { NextDeadlineSection } from "./sections/next-deadline-section";
 import { CalendarSection } from "./sections/calendar-section";
 import { TopicsSection } from "./sections/topics-section";
 import { RecentSection } from "./sections/recent-section";
@@ -51,7 +52,7 @@ export default async function Home({ params }: Props) {
 
   return (
     <>
-      <StructuredData description={t("meta.description")} faqItems={faqItems} />
+      <StructuredData description={t("meta.description")} locale={locale} faqItems={faqItems} />
 
       <SiteHeader locale={locale} languagePicker={<LanguagePicker currentLocale={locale} />} />
 
@@ -62,12 +63,13 @@ export default async function Home({ params }: Props) {
           lead={t("landing.hero.lead")}
           trust={t("landing.hero.trust")}
         >
-          <HeroDropZone />
+          <HeroNewsletter locale={locale} />
         </HeroSection>
 
-        <CalendarSection locale={locale} />
-        <TopicsSection locale={locale} />
+        <NextDeadlineSection locale={locale} />
         <RecentSection locale={locale} />
+        <TopicsSection locale={locale} />
+        <CalendarSection locale={locale} />
         <ToolsSection locale={locale} />
         <NewsletterSection locale={locale} />
         <AboutSection locale={locale} />

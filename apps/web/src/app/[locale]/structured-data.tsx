@@ -1,3 +1,5 @@
+import { buildWebSiteSchema } from "@/lib/structured-data";
+
 export interface FaqItem {
   question: string;
   answer: string;
@@ -5,24 +7,12 @@ export interface FaqItem {
 
 interface StructuredDataProps {
   description: string;
+  locale: string;
   faqItems: FaqItem[];
 }
 
-export function StructuredData({ description, faqItems }: StructuredDataProps) {
-  const softwareApplication = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "ksefuj.to",
-    url: "https://ksefuj.to",
-    description,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "PLN",
-    },
-  };
+export function StructuredData({ description, locale, faqItems }: StructuredDataProps) {
+  const webSite = buildWebSiteSchema(description, locale);
 
   const faqPage = {
     "@context": "https://schema.org",
@@ -42,7 +32,7 @@ export function StructuredData({ description, faqItems }: StructuredDataProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(softwareApplication).replace(/</g, "\\u003c"),
+          __html: JSON.stringify(webSite).replace(/</g, "\\u003c"),
         }}
       />
       <script

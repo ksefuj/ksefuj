@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import * as amplitude from "@amplitude/analytics-browser";
 import { useTranslations } from "next-intl";
@@ -11,7 +11,6 @@ import { Badge } from "@/components/badge";
 import { XmlDropZone } from "@/components/xml-drop-zone";
 import { ValidationIssuesList } from "@/components/validation-issues-list";
 import { isPreviewableResult } from "@/lib/invoice-preview/previewable";
-import { consumePendingFiles } from "@/lib/file-handoff";
 import { fetchCurrencyRateTable } from "@/lib/nbp";
 import { cn } from "@/lib/utils";
 
@@ -288,15 +287,6 @@ export function Validator({ locale, issueHelpLinks, issueHelpAnchors }: Validato
     },
     [locale, t],
   );
-
-  // Files dropped on the homepage hero arrive through the in-memory hand-off store
-  useEffect(() => {
-    const pending = consumePendingFiles();
-    if (pending) {
-      amplitude.track("validator_handoff_consumed", { locale, fileCount: pending.files.length });
-      void handleFiles(pending.files, pending.skipped);
-    }
-  }, [handleFiles, locale]);
 
   const onFilesSelected = (xmlFiles: File[], info: { skipped: number }) => {
     void handleFiles(xmlFiles, info.skipped);
