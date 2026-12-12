@@ -5,6 +5,43 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-12
+
+Digest: `gsc-data` 2026-12-11 (GSC 2026-11-11 to 2026-12-08: 522 clicks, 97,363 impressions, CTR
+0.54%, avg position 5.8; previous 28 days 159 clicks, CTR 1.19%). No crawl Problems: all 239 sitemap
+URLs 200, no broken internal links or hreflang issues; sitemap still 0 errors, 6 warnings. The 12
+not-indexed URLs are the same recent posts and guides and the `/uk/blog` and `/uk/faq` listings as
+yesterday. No title changes: six titles changed between 2026-12-05 and 2026-12-11, over the
+backlog's two-a-week ration. Eligible low-CTR pages with too little query data to act on:
+`/blog/wdt-dowody-stawka-0` (575 impr, 14 visible query impressions),
+`/blog/terminy-ksef-data-wystawienia` (854, 11), `/en/blog/most-common-fa3-validation-errors` (628,
+13). `/blog/pkd-2025-zmiana-kodow`, `/blog/ikze-na-ryczalcie` and `/guides/zmiana-pkd-ceidg` were
+published 2026-12-03 and `/blog/kontekst-logowania-ksef` on 2026-11-16, so all are inside the gate.
+
+- **Page:** `/en/guides/where-to-find-ksef-number`
+  - **Change:** description "KSeF assigns the 35-character number itself. Sellers see it after
+    sending and in the UPO; buyers see it in the invoice list and under the QR code." -> "A KSeF
+    number has 35 characters, e.g. 5265877635-20250826-0100001AF629-AF: the seller's NIP, a date and
+    a code. Find it in the UPO or the KSeF invoice list." The example and its parts are in the
+    guide's section "What a KSeF number looks like" (CIRFMF/ksef-api `numer-ksef.md`). Title, body
+    and `updated` unchanged.
+  - **Motivation:** 464 impr, 6 clicks, CTR 1.29%, pos 4.1 (published 2026-11-07, never changed).
+    Its queries ask what the number looks like, which the old description did not show: "ksef
+    number" 80 impr, 2 clicks, pos 2.7; "ksef number format" 8, 0 clicks, pos 1.0; "ksef id" 7, pos
+    4.0; "ksef number example" 6, pos 2.7. The section anchor
+    `#what-a-ksef-number-looks-like-and-what-it-tells-you` alone had 19 impr, pos 5.6.
+  - **Baseline to compare:** the page and query figures above.
+
+### Results
+
+- **2026-11-14, login guides opening names ap.ksef.mf.gov.pl (body only):** baseline
+  `/guides/logowanie-ksef` 1,018 impr, 4 clicks, CTR 0.39%, pos 7.9; `/en/guides/ksef-login` 855, 6,
+  0.70%, pos 6.4; `/uk/guides/vkhid-do-ksef` 8 impr, pos 2.1. Now 62,997 impr, 25 clicks, CTR 0.04%,
+  pos 5.2; 1,330, 14, 1.05%, pos 7.6; 2 impr, pos 6.0. Clicks rose 6x (PL) and 2x (EN), but
+  impressions grew 60x on navigational „ksef logowanie" searches (50,867 impr, pos 4.7, CTR 0.02%)
+  that want the government login page, so CTR fell. The PL description (2026-12-05) and EN
+  description (2026-12-10) changed since, so the effect cannot be separated. No further change.
+
 ## 2026-12-11
 
 Digest: `gsc-data` 2026-12-10 (GSC 2026-11-10 to 2026-12-07: 506 clicks, 94,886 impressions, CTR
