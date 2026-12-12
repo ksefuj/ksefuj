@@ -354,10 +354,38 @@ Not re-fetched (2026-10-07 baseline):
 - ksef-client-csharp `RELEASE_NOTES.md`: 2.10.0 (commit 2026-11-18), 2.11.0 (commit 2026-12-03);
   fact 17(f)
 
-**Freshness:** 2026-12-07 (CIRFMF git history only: csharp 2.11.0 noted in fact 17(f); no ksef-api
-commit after 2026-12-02). Previous: 2026-11-30 (ksef-api git history only: fact 18 added; ELI, RCL
-and GitHub issues not reachable this run, so facts 13 and the issue 885 status stay as of
-2026-11-23). Previous: 2026-11-23 (fact 17), 2026-11-21 (fact 16), 2026-11-09 (fact 15); facts 1-3
-and 5-10 remain at the 2026-10-07 baseline. Re-check when the changelog moves the `rev2` DEMO/PROD
-dates (30.12.2026, 01.01.2027), when Dz.U. publishes an amendment to poz. 1815, when the RCL draft
-moves past consultation, or before 2026-12-31.
+**Freshness:** 2026-12-12 (raw `api-changelog.md`, `open-api.json`, ELI, RCL and issue 885, all
+live; see the last section). Previous: 2026-12-07 (CIRFMF git history only: csharp 2.11.0 noted in
+fact 17(f); no ksef-api commit after 2026-12-02). Previous: 2026-11-30 (ksef-api git history only:
+fact 18 added; ELI, RCL and GitHub issues not reachable this run, so facts 13 and the issue 885
+status stay as of 2026-11-23). Previous: 2026-11-23 (fact 17), 2026-11-21 (fact 16), 2026-11-09
+(fact 15); facts 1-3 and 5-10 remain at the 2026-10-07 baseline. Re-check when the changelog moves
+the `rev2` DEMO/PROD dates (30.12.2026, 01.01.2027), when Dz.U. publishes an amendment to poz. 1815,
+when the RCL draft moves past consultation, or before 2026-12-31.
+
+## Verified live on 2026-12-12
+
+- ksef-api `api-changelog.md` (raw): newest entry 2.11.0 (TEST 02.12.2026, DEMO 08.12.2026, PROD
+  10.12.2026; adds `GET /tokens/limits`; single-context KSeF certificates on DEMO 30.12.2026 / PROD
+  01.01.2027 „ze względu na obowiązujące rozporządzenie”). 2.10.1 table unchanged (TEST
+  25.11.2026/`rev2` 25.11.2026; DEMO 26.11.2026/`rev2` 30.12.2026; PROD 01.12.2026/`rev2`
+  01.01.2027): „Ze względu na obowiązujące rozporządzenie nowe endpointy tokenów `rev2` zostaną
+  udostępnione na środowiskach DEMO i PROD w późniejszych terminach niż pozostałe funkcjonalności
+  wersji 2.10.1.” 2.10.0: old token endpoints withdrawn 30.09.2027; facts 16, 18
+- ksef-api `open-api.json` (raw): deprecated `POST /tokens` now reads „Token wygenerowany od
+  08.11.2026 jest ważny przez 90 dni od momentu wygenerowania, o ile nie zostanie wcześniej
+  unieważniony.” (07.11.2026 as read 2026-11-21/23; the MF post still says 7 listopada). `rev2`
+  unchanged: `validTo` max 365 days after `validFrom`, default 90; 24 h approval from
+  `AwaitingApproval`; max 100 tokens per context. Neither file mentions 30.11.2027; facts 16-18
+- Not reachable from the cloud routine (proxy 403), verified locally the same day (2026-12-12):
+  - ELI `DU/2025/1815`: status „obowiązujący”; „Akty zmieniające” lists only `DU/2026/169`. ELI
+    search of DU 2026 titles with „Krajowego Systemu e-Faktur” returns only poz. 169; fact 13
+  - RCL 12416152 (service updated 11.12.2026 16:53): „Status projektu: otwarty”; only Uzgodnienia,
+    Konsultacje publiczne and Opiniowanie carry dates (27-10-2026); stages 5-12 (committees, Komisja
+    Prawnicza, signature, publication) empty; fact 13
+  - Issue 885: open, 22 comments, last 2026-12-03 (none after 2026-12-08); no CIRF comment changes
+    30.11.2027, 365 days or the 24 h approval; the 24 h extension requests (Dzimmi, Dzyszla,
+    2026-11-06) have no visible answer
+  - Changelog nuance: the 2.11.0 table gives single-context certificates DEMO 30.12.2026 / PROD
+    01.01.2027, but the prose under it says „na środowiskach DEMO i PROD od 1 stycznia 2027 r.”; the
+    post follows the table („w tych samych terminach” as `rev2`)
