@@ -147,7 +147,7 @@ what is not yet settled.
       (verify) · PIT act art. 9a, ryczałt act art. 9, podatki.gov.pl, biznes.gov.pl (CEIDG) · answer
       the deadline and the procedure only, not which form pays off (that is calculator territory) ·
       link `ryczalt-ksef`
-- [ ] **UPDATE** blog/tokeny-ksef-po-2026 (PL, EN, UK): the „what is still open” list says API
+- [x] **UPDATE** blog/tokeny-ksef-po-2026 (PL, EN, UK): the „what is still open” list says API
       2.10.0 runs only on TEST with no production date; the 2.10.1 changelog (2026-11-26) schedules
       the `rev2` token endpoints for DEMO on 30.12.2026 and PROD on 01.01.2027 (source:
       https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md)
