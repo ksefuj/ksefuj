@@ -1,11 +1,36 @@
 # Research Brief: Ścisła walidacja XML w KSeF od 19.10.2026
 
 **Requested by:** human (content backlog item `ksef-scisla-walidacja-xml-19-10`) **Date:**
-2026-10-07 (updated 2026-11-08, 2026-11-22) **Freshness:** 2026-11-22 (stan repo CIRFMF/ksef-api:
-HEAD `d4460b6`, 2026-11-17; metadane issues przez GitHub search API; strony MF nieodczytane na żywo,
-zob. „Update 2026-11-22") **For content:** „KSeF od 19.10.2026 odrzuci XML z instrukcjami" (PL),
-„Strict XML validation in KSeF from 19 Oct 2026" (EN); aktualizacja opublikowanego posta
-`apps/web/content/pl/blog/ksef-scisla-walidacja-xml.mdx`
+2026-10-07 (updated 2026-11-08, 2026-11-22, 2026-12-13) **Freshness:** 2026-12-13 (stan repo
+CIRFMF/ksef-api: HEAD `5e35900`, 2026-12-07; issue #718 przez WebFetch github.com; strony MF
+nieodczytane na żywo, zob. „Update 2026-12-13") **For content:** „KSeF od 19.10.2026 odrzuci XML z
+instrukcjami" (PL), „Strict XML validation in KSeF from 19 Oct 2026" (EN); aktualizacja
+opublikowanego posta `apps/web/content/pl/blog/ksef-scisla-walidacja-xml.mdx`
+
+## Update 2026-12-13
+
+Ponowne sprawdzenie warunku z backlogu (termin re-checku 2026-12-06). Stan na 2026-12-13:
+
+- **Dwie nowe wersje API bez zmian w walidacji XML.** Płytki klon CIRFMF/ksef-api: HEAD `5e35900`
+  (2026-12-07). `api-changelog.md` ma wersje 2.10.1 (TEST 25.11, DEMO 26.11, PROD 01.12.2026;
+  endpointy tokenów `rev2` na DEMO 30.12.2026 i PROD 01.01.2027; nagłówki `x-ms-meta-*` w GET
+  `/invoices/ksef/{ksefNumber}`) oraz 2.11.0 (TEST 02.12, DEMO 08.12, PROD 10.12.2026; ograniczenie
+  certyfikatu KSeF do jednego kontekstu od 01.01.2027 na DEMO/PROD, identyfikatory wewnętrzne, GET
+  `/tokens/limits`). Wpisy powyżej 2.9.0 nie zawierają słów „XML”, „Unicode”, „BOM” ani „odrzuc”;
+  jedyne „walidacja” dotyczy numeru KSeF w identyfikatorach zbiorczych. Wpis 2.4.0 nadal podaje
+  16.07.2026.
+- **`faktury/weryfikacja-faktury.md` bez zmian treści.** Nadal data 09.04.2026, ta sama lista
+  wymagań i zdanie „Niespełnienie któregokolwiek z powyższych wymagań spowoduje odrzucenie faktury”,
+  bez daty dla PROD.
+- **`open-api.json`:** `SystemWarning` i `/sessions/{referenceNumber}/invoices/failed` nadal są.
+- **Issue #718 bez nowych komentarzy.** WebFetch github.com 2026-12-13: otwarte, ostatni widoczny
+  komentarz kw-cirf z 2026-06-24 (przesunięcie na 19.10.2026); tablica „Deployed (DEMO)”. Strona
+  pokazuje „5 remaining items” (zwinięte komentarze), więc nie da się w 100% wykluczyć ukrytego
+  wpisu. api.github.com i `gh api` dla repo CIRFMF: 403 w tej sesji.
+- **Nieodczytane na żywo:** komunikaty techniczne https://ksef.podatki.gov.pl/komunikaty-techniczne/
+  (proxy CONNECT 403). W poście zdanie o komunikatach datowane na ostatnie sprawdzenie (22.11).
+- **Wniosek:** warunek z backlogu nadal **nie jest spełniony**. W poście zmienić datę stanu (22.11 →
+  13.12) i odwołanie do najnowszych wersji changelogu (2.10.1, 2.11.0, obie na PROD).
 
 ## Update 2026-11-22
 
