@@ -5,6 +5,34 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-13
+
+Digest: `gsc-data` 2026-12-12 (GSC 2026-11-12 to 2026-12-09: 537 clicks, 99,862 impressions, CTR
+0.54%, avg position 5.8; previous 28 days 159 clicks, CTR 1.18%). No crawl Problems: all 239 sitemap
+URLs 200, no broken internal links or hreflang issues; sitemap still 0 errors, 6 warnings. The 11
+not-indexed URLs are the same recent posts and guides and the `/uk/blog` and `/uk/faq` listings as
+yesterday. No title changes: at least three titles changed in the last seven days (2026-12-08,
+12-09, 12-11), over the backlog's two-a-week ration. No description changes: the eligible low-CTR
+pages have too little or unclear query data (`/blog/wdt-dowody-stawka-0` 15 visible query
+impressions, `/blog/terminy-ksef-data-wystawienia` 16, `/blog/procedura-sme-zwolnienie-vat-ue` 13,
+`/en/blog/most-common-fa3-validation-errors` 14; `/en/guides/fa3-xml-validation` 73 of its 83 on the
+unclear „khayii xml"; `/en/blog/fa2-vs-fa3-ksef` bare „fa3" variants, see 2026-12-11). No new
+Results lines: every change from 2026-11-15 or earlier already has one.
+
+- **Pages:** `/en/blog/end-of-10000-pln-limit`, `/en/blog/corrective-note-ksef`
+  - **Change:** body only. One sentence each linking
+    `/en/blog/correcting-invoice-issued-outside-ksef-2027`: in the end-of-limit post after the
+    paragraph on the issue date deciding 2026 vs 2027, in the corrective-note post at the end of the
+    first paragraph of „Invoices outside KSeF and notes from before February 2026". The claim (a
+    correction for a business from 1 January 2027 should go through KSeF, also for a 2026 PDF
+    original) is the linked post's own conclusion and example (art. 145m, 145n, 106ga). Title,
+    description and `updated` unchanged.
+  - **Motivation:** `/en/blog/correcting-invoice-issued-outside-ksef-2027` is "URL is unknown to
+    Google" four weeks after publication, and the health crawl finds only 2 internal links to it
+    (`/en/blog` and `/en/blog/corrective-invoice-ksef`). Its PL twin
+    `/blog/korekta-faktury-poza-ksef-2027` is indexed (177 impr, pos 5.9).
+  - **Baseline to compare:** URL Inspection state (unknown to Google), 2 inbound internal links.
+
 ## 2026-12-12
 
 Digest: `gsc-data` 2026-12-11 (GSC 2026-11-11 to 2026-12-08: 522 clicks, 97,363 impressions, CTR
