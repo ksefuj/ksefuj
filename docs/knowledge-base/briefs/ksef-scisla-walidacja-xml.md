@@ -2,9 +2,9 @@
 
 **Requested by:** human (content backlog item `ksef-scisla-walidacja-xml-19-10`) **Date:**
 2026-10-07 (updated 2026-11-08, 2026-11-22, 2026-12-13) **Freshness:** 2026-12-13 (stan repo
-CIRFMF/ksef-api: HEAD `5e35900`, 2026-12-07; issue #718 przez WebFetch github.com; strony MF
-nieodczytane na żywo, zob. „Update 2026-12-13") **For content:** „KSeF od 19.10.2026 odrzuci XML z
-instrukcjami" (PL), „Strict XML validation in KSeF from 19 Oct 2026" (EN); aktualizacja
+CIRFMF/ksef-api: HEAD `5e35900`, 2026-12-07; issue #718 przez `gh api`; komunikaty techniczne MF
+odczytane na żywo 2026-12-13, zob. „Update 2026-12-13") **For content:** „KSeF od 19.10.2026 odrzuci
+XML z instrukcjami" (PL), „Strict XML validation in KSeF from 19 Oct 2026" (EN); aktualizacja
 opublikowanego posta `apps/web/content/pl/blog/ksef-scisla-walidacja-xml.mdx`
 
 ## Update 2026-12-13
@@ -23,12 +23,14 @@ Ponowne sprawdzenie warunku z backlogu (termin re-checku 2026-12-06). Stan na 20
   wymagań i zdanie „Niespełnienie któregokolwiek z powyższych wymagań spowoduje odrzucenie faktury”,
   bez daty dla PROD.
 - **`open-api.json`:** `SystemWarning` i `/sessions/{referenceNumber}/invoices/failed` nadal są.
-- **Issue #718 bez nowych komentarzy.** WebFetch github.com 2026-12-13: otwarte, ostatni widoczny
-  komentarz kw-cirf z 2026-06-24 (przesunięcie na 19.10.2026); tablica „Deployed (DEMO)”. Strona
-  pokazuje „5 remaining items” (zwinięte komentarze), więc nie da się w 100% wykluczyć ukrytego
-  wpisu. api.github.com i `gh api` dla repo CIRFMF: 403 w tej sesji.
-- **Nieodczytane na żywo:** komunikaty techniczne https://ksef.podatki.gov.pl/komunikaty-techniczne/
-  (proxy CONNECT 403). W poście zdanie o komunikatach datowane na ostatnie sprawdzenie (22.11).
+- **Issue #718 bez nowych komentarzy.** `gh api` 2026-12-13 (weryfikacja lokalna): otwarte, 28
+  komentarzy, `updated_at` 2026-06-24T13:15:51Z; ostatni komentarz kw-cirf z 2026-06-24
+  (przesunięcie na 19.10.2026). Nic później.
+- **Komunikaty techniczne** https://ksef.podatki.gov.pl/komunikaty-techniczne/ (odczyt na żywo
+  2026-12-13): najnowszy komunikat nadal z 18.11.2026 („Możliwe utrudnienia w dostępie do faktur w
+  Krajowym Systemie e-Faktur”); brak komunikatu o walidacji XML. W poście zdanie o komunikatach
+  datowane na 13.12.
+- **Historia `faktury/weryfikacja-faktury.md`:** ostatni commit `f1f68ba` z 2026-04-21.
 - **Wniosek:** warunek z backlogu nadal **nie jest spełniony**. W poście zmienić datę stanu (22.11 →
   13.12) i odwołanie do najnowszych wersji changelogu (2.10.1, 2.11.0, obie na PROD).
 
