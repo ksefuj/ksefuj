@@ -1,6 +1,6 @@
 # Research Brief: Kary za błędy w KSeF: art. 106ni i projekt UD477
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-10 (process
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-14 (process
 status only) **For content:** update of posts that say "kary od 1 stycznia 2027" (see CONTENT IMPACT
 in the PR)
 
@@ -148,6 +148,17 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
      publication. Nothing announced with the date 2026-12-10 at the time of the check. Confidence:
      HIGH for Senate date/result, passed text, not signed/vetoed/published; HIGH (archived official
      record) for „sent to the President 2026-11-27".
+   - **Live check 2026-12-14 (about 08:40–09:30 local).** Result unchanged: **not signed, not
+     published.** (1) https://api.sejm.gov.pl/sejm/term10/processes/3245 read live (reachable
+     today): last dated stage „Ustawę przekazano Prezydentowi do podpisu" 2026-11-27, then an
+     undated „Uchwalono" end node; `ELI` and `address` empty. (2) ELI list
+     https://api.sejm.gov.pl/eli/acts/DU/2026 : 1661 items, latest poz. 1661 promulgated 2026-12-10;
+     VAT-Act amendments since 2026-10-07 are only poz. 1446 (act of 8.10.2026) and poz. 1509 (act of
+     22.10.2026), neither touches art. 106a–106s, 108g or 145m/145n. (3) President's list „Ustawy
+     podpisane w grudniu 2026 r." (page dated 11.12.2026): 10 acts signed 7 and 11 Dec 2026, none is
+     druk 3245; „Ustawy zawetowane": no entry for druk 3245. The 21-day period from presentation (27
+     Nov) ends about 18 Dec 2026 (art. 122 ust. 2 Konstytucji; computed, not stated by a source).
+     Confidence: HIGH.
 6. **Content of UD477 (draft text):**
    - art. 2 pkt 1: in art. 106ni ust. 1 pkt 2 the words „lub 3" are struck;
    - art. 2 pkt 2: new art. 23 pkt 5 of the 2023 amending act: art. 1 pkt 24 „w zakresie art. 106ni

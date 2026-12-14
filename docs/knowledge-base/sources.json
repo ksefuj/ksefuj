@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "ignoreCitations": [
+    {
+      "file": "docs/knowledge-base/briefs/broszura-fa3-wydania.md",
+      "url": "https://ksef.podatki.gov.pl/media/0ivha0ua/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf",
+      "reason": "Documents past FA(3) brochure editions on purpose."
+    },
+    {
+      "file": "docs/knowledge-base/briefs/broszura-fa3-wydania.md",
+      "url": "https://ksef.podatki.gov.pl/media/jknpcymf/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3-04032026.pdf",
+      "reason": "Documents past FA(3) brochure editions on purpose."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ksef-downloads",
+      "kind": "listing",
+      "url": "https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "documents": {
+        "https://ksef.podatki.gov.pl/media/043nowdx/grafika-upo-v012026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/043nowdx/grafika-upo-v012026.pdf",
+          "text": "Opis elementów składowych UPO_KSeF",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "2d8b83db470ba6851524c9540ceb880eb07bc793e4a7e94fe748fb7279ebfc2c",
+          "contentLength": 309320,
+          "lastModified": "Mon, 09 Feb 2026 09:21:19 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/2brlwcj3/srody-z-ksef_modul-vi_aplikacja-mobilna_ksef.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/2brlwcj3/srody-z-ksef_modul-vi_aplikacja-mobilna_ksef.pdf",
+          "text": "Moduł 6: Bezpłatne narzędzia KSeF — Aplikacja mobilna KSeF — prezentacja (PDF 2,73 MB)",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "70849da5b7bf6723604aed52c239ff48df91257746b1245f85e4d1564911c055",
+          "contentLength": 2864083,
+          "lastModified": "Thu, 27 Nov 2025 14:21:58 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/2qybmm1r/srody-z-ksef_modul-ii_uwierzytelnienie-i-autoryzacja-w-ksef-oraz-nadawanie-uprawnien.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/2qybmm1r/srody-z-ksef_modul-ii_uwierzytelnienie-i-autoryzacja-w-ksef-oraz-nadawanie-uprawnien.pdf",
+          "text": "Moduł 2: Uwierzytelnienie i autoryzacja w KSeF oraz nadawanie uprawnień — prezentacja",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "3349ac0421be2eec3de8b3f6ef76dae71cfeae73a96c245a3796c27ea96351c1",
+          "contentLength": 1210642,
+          "lastModified": "Thu, 16 Oct 2025 08:33:21 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/3bpfs1fq/jak-uzyskac-dostep-do-ksef-msp-jdg.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/3bpfs1fq/jak-uzyskac-dostep-do-ksef-msp-jdg.pdf",
+          "text": "Ulotka - Jak uzyskać dostęp do KSeF MŚP JDG",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "48f11f3a90b60a266fe419f31ca7b78ac5041483fbe93a46938969a2c18d210f",
+          "contentLength": 170447,
+          "lastModified": "Mon, 26 Jan 2026 10:31:52 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/3joeacjv/srody-z-ksef_modul-iii_wystawianie-i-otrzymywanie-faktur.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/3joeacjv/srody-z-ksef_modul-iii_wystawianie-i-otrzymywanie-faktur.pdf",
+          "text": "Moduł 3: Wystawianie i otrzymywanie faktur w KSeF — prezentacja",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "1bbd975cc5c3a5e04c48c10df442f84da943b8edcee3247cac23dd43652b3943",
+          "contentLength": 1730262,
+          "lastModified": "Thu, 23 Oct 2025 09:22:53 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/3u2dkvmj/ksef_odbior_infografiki_a4_poziom_03.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/3u2dkvmj/ksef_odbior_infografiki_a4_poziom_03.pdf",
+          "text": "Ulotka - Jak odebrać fakturę w KSeF? JDG MŚP",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "330fc3082c501b76e061cb6478f93d75dc90c2db1de96983d53f2b99d9810425",
+          "contentLength": 201454,
+          "lastModified": "Fri, 23 Jan 2026 13:19:15 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/3zepeeek/srody-z-ksef_modul-v_jst_gv_rr.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/3zepeeek/srody-z-ksef_modul-v_jst_gv_rr.pdf",
+          "text": "Moduł 5: Nadawanie uprawnień oraz wystawianie faktur w KSeF przez JST i GV oraz rolników ryczałtowych — prezentacja (PDF 1,65 MB)",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "b371b9dff8620a189e4057ba527e3a2b3fc05464f1e608c909a16459a2b151b1",
+          "contentLength": 1733250,
+          "lastModified": "Thu, 27 Nov 2025 13:58:43 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/5hfiaoix/srody-z-ksef_modul-iv_mcu_wersja-28112025.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/5hfiaoix/srody-z-ksef_modul-iv_mcu_wersja-28112025.pdf",
+          "text": "Moduł 4: Moduł Certyfikatów i Uprawnień — prezentacja zaktualizowana 28.11.2025 r. (PDF 5,98 MB)",
+          "edition": "2025-11-28",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "7028e4111f7fc5f1b812641b5ca8ad30c2fa1752dfa8f35ff08699773d5ed5ef",
+          "contentLength": 6269703,
+          "lastModified": "Fri, 28 Nov 2025 13:47:49 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/cf0pmve4/podrecznik-uzytkownika-aplikacji-mobilnej-ksef-29102026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/cf0pmve4/podrecznik-uzytkownika-aplikacji-mobilnej-ksef-29102026.pdf",
+          "text": "Podręcznik użytkownika Aplikacji mobilnej KSeF",
+          "edition": "2026-10-29",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "be61102a1cb8d7e5ba3df96e1c5a69b361c32be7745cda2f0458ad371f1ab7c1",
+          "contentLength": 6292458,
+          "lastModified": "Tue, 27 Oct 2026 14:04:25 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf",
+          "text": "Podręcznik KSeF 2 0 cz I rozpoczęcie korzystania z KSeF",
+          "edition": "2026-08-06",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "df2c2ab10f4ae7c98bc7da4601c33bac0d7ad17c8755b7856b680596acf9f123",
+          "contentLength": 1397620,
+          "lastModified": "Fri, 07 Aug 2026 08:31:45 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/e5cia0ey/przykladowe-pliki-dla-struktury-logicznej-e-faktury-fa-3.zip": {
+          "url": "https://ksef.podatki.gov.pl/media/e5cia0ey/przykladowe-pliki-dla-struktury-logicznej-e-faktury-fa-3.zip",
+          "text": "Przykładowe pliki dla struktury logicznej e-Faktury FA(3)",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "41ebd3c57144951c65d68a36fbe433285b5791a86a8bd46cb059503e3f8b1e10",
+          "contentLength": 200512,
+          "lastModified": "Thu, 20 Nov 2025 13:06:16 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/f2hnwjk2/information-sheet-on-the-fa-3-logical-structure.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/f2hnwjk2/information-sheet-on-the-fa-3-logical-structure.pdf",
+          "text": "Information sheet on the FA(3) logical structure version 1",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "9497a5b8c496e1de2fbc88e3ecfd6bb6189e443fc3e98a5d7e10f7e874cc05ae",
+          "contentLength": 3353682,
+          "lastModified": "Wed, 26 Aug 2026 11:47:36 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/g11aaqqt/grafika_elementy-numeru-ksef.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/g11aaqqt/grafika_elementy-numeru-ksef.pdf",
+          "text": "Elementy składowe numeru KSeF",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "9a4bc6837b3386e28b3b8bc48ef4b85fccf4cda437a74da4a9fc6925f036de75",
+          "contentLength": 145353,
+          "lastModified": "Wed, 05 Nov 2025 09:18:29 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/gj4jtkqw/podrecznik-ksef-20-cz-iv-ksef-w-jst-i-gv-oraz-pozostale-modele-uprawnien-06082026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/gj4jtkqw/podrecznik-ksef-20-cz-iv-ksef-w-jst-i-gv-oraz-pozostale-modele-uprawnien-06082026.pdf",
+          "text": "Podręcznik KSeF 2.0 cz. IV KSeF w JST i GV oraz pozostałe modele uprawnień",
+          "edition": "2026-08-06",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "d5b306f245754dbcc3f0d97bd04cb05b0c13a72a11732f755cce1b9bdcb421d6",
+          "contentLength": 612252,
+          "lastModified": "Fri, 07 Aug 2026 08:31:59 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/gx5fihfr/ksef-kod-qr-dla-faktury-wystawionej-online.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/gx5fihfr/ksef-kod-qr-dla-faktury-wystawionej-online.pdf",
+          "text": "Kod QR dla faktury wystawionej ONLINE",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "9c1996ab77c21e841ca340ce4042f54de49f875f8995a785736a55466ae797cd",
+          "contentLength": 152871,
+          "lastModified": "Thu, 02 Oct 2025 12:26:42 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/k5fhegbz/srody-z-ksef_-modul-viii-e-mikrofirma-powiazana-z-ksef-oraz-dodatkowe-funkcjonalnosci-ksef.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/k5fhegbz/srody-z-ksef_-modul-viii-e-mikrofirma-powiazana-z-ksef-oraz-dodatkowe-funkcjonalnosci-ksef.pdf",
+          "text": "Moduł 8: Bezpłatne narzędzia KSeF — e-mikrofirma powiązana z KSeF, dodatkowe funkcjonalności KSeF — prezentacja (PDF 2,41 MB)",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "7ece7714cc7e7ba4cd40adf8ba16c91dd0801fe3e303d96fe5ab70dd59658cab",
+          "contentLength": 2527924,
+          "lastModified": "Fri, 12 Dec 2025 11:28:46 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/leoddwew/srody-z-ksef_modul-vii-bezplatne-narzedzia-ksef_aplikacja-podatnika-ksef.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/leoddwew/srody-z-ksef_modul-vii-bezplatne-narzedzia-ksef_aplikacja-podatnika-ksef.pdf",
+          "text": "Moduł 7: Bezpłatne narzędzia KSeF — Aplikacja Podatnika KSeF — prezentacja (PDF 3,74 MB)",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "9458aaa8344228d119340aae6854bb1933a860447c17c6c63e05f675b2df6c4b",
+          "contentLength": 3916707,
+          "lastModified": "Fri, 12 Dec 2025 11:29:25 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/nc4iqf42/ksef-kody-qr-dla-faktury-wystawionej-offline.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/nc4iqf42/ksef-kody-qr-dla-faktury-wystawionej-offline.pdf",
+          "text": "Kod QR dla faktury wystawionej OFFLINE",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "32e5760831bc2f6f9a138c27a962a499837ba77f2ead69845595de3b6ef9e3ae",
+          "contentLength": 167581,
+          "lastModified": "Thu, 02 Oct 2025 12:26:42 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/nuclnu0w/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/nuclnu0w/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf",
+          "text": "Broszura informacyjna struktury logicznej e-Faktury FA(3)",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "a1ac223ce47a4047380337457a63e7f324180c75f2aa25004d0cc1bf4f6a7b6b",
+          "contentLength": 3597883,
+          "lastModified": "Wed, 26 Aug 2026 11:56:19 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/ocgbq2xp/ksef-w-pigulce.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/ocgbq2xp/ksef-w-pigulce.pdf",
+          "text": "KSeF w pigułce – prezentacja",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "a6c750a6d91a8b13f3a7c93e459415d752c9634b226804210e227c9a5e536beb",
+          "contentLength": 3273814,
+          "lastModified": "Thu, 15 Jan 2026 09:56:52 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/omem3la2/grafika-ksef-identyfikator-zbiorczy-09112026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/omem3la2/grafika-ksef-identyfikator-zbiorczy-09112026.pdf",
+          "text": "Elementy składowe identyfikatora zbiorczego KSeF",
+          "edition": "2026-11-09",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "15573a43387cc5dbade9ddf0cf88f0d197ed3646d9a6d540653736871f8aafd9",
+          "contentLength": 373292,
+          "lastModified": "Mon, 09 Nov 2026 11:35:37 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/oxaev3up/ksef_dostep_pracownicy-i-ksiegowi.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/oxaev3up/ksef_dostep_pracownicy-i-ksiegowi.pdf",
+          "text": "Ulotka - Dostęp do KSeF. Pracownicy i księgowi",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "07a41a7b88d39b637dd824c6c85b9051d2160ebcf61fad8bbb84671cccf9ef6b",
+          "contentLength": 203093,
+          "lastModified": "Fri, 23 Jan 2026 18:37:11 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf",
+          "text": "Podręcznik KSeF 2.0 cz. III dodatkowe funkcjonalności w KSeF",
+          "edition": "2026-11-06",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "ae5d0b2d83247b4456c347083edc98026b9803bf4094c6e212f36cfc5965415a",
+          "contentLength": 3649967,
+          "lastModified": "Fri, 06 Nov 2026 11:59:34 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf",
+          "text": "Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0",
+          "edition": "2026-08-06",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "d1d135d95aafcfb0cbc730eff3def6727d0c6831323a4379fd2b7587b89bbf98",
+          "contentLength": 5522899,
+          "lastModified": "Fri, 07 Aug 2026 07:40:53 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf",
+          "text": "Podręcznik KSeF 2.0 cz. II wystawianie i otrzymywanie faktur w KSeF",
+          "edition": "2026-08-06",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "eff14bd573271cea0b2dea8283c9fb54bad3e3261c4abf0168f993cd37b90db0",
+          "contentLength": 1861961,
+          "lastModified": "Fri, 07 Aug 2026 08:31:50 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/sklgsx10/podrecznik-ksef-w-organizacjach-pozarzadowych-v10-19022026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/sklgsx10/podrecznik-ksef-w-organizacjach-pozarzadowych-v10-19022026.pdf",
+          "text": "Podręcznik KSeF w organizacjach pozarządowych",
+          "edition": "v10 2026-02-19",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "7c8f824ee8bbbe2987ca4fc2483bf79fc73760a15c78d99e85f1ac6553c8be3a",
+          "contentLength": 1562531,
+          "lastModified": "Thu, 19 Feb 2026 13:47:49 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/tayom5lp/srody-z-ksef_modul-i_podstawowe-informacje-o-ksef.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/tayom5lp/srody-z-ksef_modul-i_podstawowe-informacje-o-ksef.pdf",
+          "text": "M oduł 1: Podstawowe informacje o KSeF — prezentacja",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "1d3b84c8679bd6de68275135167b649b948d6bac0df566037041ce4a29ad6144",
+          "contentLength": 1746252,
+          "lastModified": "Thu, 16 Oct 2025 08:33:18 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/vvzfzmna/jpk_vat-z-deklaracja-stosowanie-znacznikow_v11.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/vvzfzmna/jpk_vat-z-deklaracja-stosowanie-znacznikow_v11.pdf",
+          "text": "JPK_VAT z deklaracją - stosowanie znaczników",
+          "edition": "v11",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "85d0b430883e42981f7be8f942210dbcf856b9477d42f45a0602db3b3aaec222",
+          "contentLength": 175253,
+          "lastModified": "Thu, 30 Jul 2026 09:55:10 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/xp2dhszg/tabela-tryby-wystawiania-faktur-24022026.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/xp2dhszg/tabela-tryby-wystawiania-faktur-24022026.pdf",
+          "text": "Tryby wystawiania faktur tabela wersja 1.3",
+          "edition": "2026-02-24",
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "835312a1a559e0169021171970834e1499dc3bb7904e2e7af289dc006c3e6afe",
+          "contentLength": 398750,
+          "lastModified": "Tue, 24 Feb 2026 08:30:27 GMT"
+        },
+        "https://ksef.podatki.gov.pl/media/xpwnx22d/broszura-informacyjna-struktury-logicznej-fa_rr.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/xpwnx22d/broszura-informacyjna-struktury-logicznej-fa_rr.pdf",
+          "text": "Broszura informacyjna struktury logicznej FA_RR(1)",
+          "edition": null,
+          "firstSeen": "2026-12-14T07:42:50.405Z",
+          "checkedAt": "2026-12-14T07:46:54.905Z",
+          "sha256": "5a34741a30eb90af7f498315e88b7d77e360a42440b2181e8abf06dd957c71bc",
+          "contentLength": 1087238,
+          "lastModified": "Mon, 16 Nov 2026 10:04:59 GMT"
+        }
+      },
+      "retired": {}
+    },
+    {
+      "id": "ksef-ap-test-version",
+      "kind": "listing",
+      "url": "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/",
+      "checkedAt": "2026-12-14T08:13:58.317Z",
+      "documents": {
+        "https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf",
+          "text": "Instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF 2.0 wersja testowa",
+          "edition": null,
+          "firstSeen": "2026-12-14T08:13:58.317Z",
+          "checkedAt": "2026-12-14T08:13:58.317Z",
+          "sha256": "3c20120d852fb04b219f6673daa59069cc88e4b48c02149ed647986f357bc2e8",
+          "contentLength": 622988,
+          "lastModified": "Mon, 03 Nov 2025 14:08:46 GMT"
+        }
+      },
+      "retired": {}
+    },
+    {
+      "id": "ksef-faq-20",
+      "kind": "page",
+      "url": "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/",
+      "startMarker": "Przejdź do stopki",
+      "endMarker": "Opracowanie: Redakcja Portalu Podatkowego",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "hash": "ade68772fef027e506394e94557963c2bc592410a9f44785c33b417b33b923de",
+      "textLength": 141194,
+      "changedAt": "2026-12-14T07:45:15.245Z"
+    },
+    {
+      "id": "ksef-faq-news",
+      "kind": "page",
+      "url": "https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/",
+      "startMarker": "Przejdź do stopki",
+      "endMarker": "Opracowanie: Redakcja Portalu Podatkowego",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "hash": "96cbc044ac6f293a5af9fd9d33622b83baedbac59b0d80f3619e4ea8a9467aa7",
+      "textLength": 14975,
+      "changedAt": "2026-12-14T07:42:50.405Z"
+    },
+    {
+      "id": "ksef-legal-basis",
+      "kind": "page",
+      "url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/podstawy-prawne-oraz-kluczowe-terminy/",
+      "startMarker": "Przejdź do stopki",
+      "endMarker": "Opracowanie: Redakcja Portalu Podatkowego",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "hash": "fafe7596a9eadd451db3fc612124f3be0a16f33e4e8c5de3e1f523527323399f",
+      "textLength": 7488,
+      "changedAt": "2026-12-14T07:42:50.405Z"
+    },
+    {
+      "id": "ksef-technical-notices",
+      "kind": "page",
+      "url": "https://ksef.podatki.gov.pl/komunikaty-techniczne/",
+      "startMarker": "Przejdź do stopki",
+      "endMarker": "Opracowanie: Redakcja Portalu Podatkowego",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "hash": "90936c5930a3b725d8efab1b003257d53bdf3edd3071c955b62059aed0fd2194",
+      "textLength": 1538,
+      "changedAt": "2026-12-14T07:42:50.405Z"
+    },
+    {
+      "id": "ksef-home-news",
+      "kind": "page",
+      "url": "https://ksef.podatki.gov.pl/",
+      "startMarker": "Przejdź do stopki",
+      "endMarker": "Opracowanie: Redakcja Portalu Podatkowego",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "hash": "163045d41d7e1a0d7df3e7b49e550d30fa056cbb7149cd44405d8ca8402a9c7c",
+      "textLength": 2752,
+      "changedAt": "2026-12-14T07:42:50.405Z"
+    },
+    {
+      "id": "podatki-news",
+      "kind": "page",
+      "url": "https://www.podatki.gov.pl/aktualnosci/",
+      "startMarker": "Liczba wyników : ",
+      "endMarker": "Liczba wyników na stronie",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "hash": "ec13c0ad535c94d476289ed2a0b593ffc68ebcdc7b093a568e9b0224a86abeea",
+      "textLength": 539,
+      "changedAt": "2026-12-14T07:42:50.405Z"
+    },
+    {
+      "id": "zus-news",
+      "kind": "page",
+      "url": "https://www.zus.pl/o-zus/aktualnosci",
+      "startMarker": "Aktualności\nAktualności\n",
+      "endMarker": "10 Pozycji na stronie",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "hash": "cb636cb50619ffd94f8d80feb99d83ef9d88de7d5aa8b996d89ce56f1c0aaf76",
+      "textLength": 843,
+      "changedAt": "2026-12-14T07:45:15.245Z"
+    },
+    {
+      "id": "ksef-api-changelog",
+      "kind": "github",
+      "repo": "CIRFMF/ksef-api",
+      "path": "api-changelog.md",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "commitSha": "c5256362f48750718fc4518df757a6ead15701c1",
+      "commitDate": "2026-12-07T14:24:38Z",
+      "commitMessage": "openapi: add token pattern to rev2 generation response",
+      "heading": "Zmiany w API 2.0",
+      "version": "Wersja 2.11.0"
+    },
+    {
+      "id": "ksef-api-invoice-verification",
+      "kind": "github",
+      "repo": "CIRFMF/ksef-api",
+      "path": "faktury/weryfikacja-faktury.md",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "commitSha": "f1f68ba6076e349a337d0d1cffd85fe28dee09a5",
+      "commitDate": "2026-04-21T11:18:49Z",
+      "commitMessage": "docs: minor wording and formatting updates",
+      "heading": "Weryfikacja XML",
+      "version": null
+    },
+    {
+      "id": "sejm-eli-du",
+      "kind": "eli",
+      "publisher": "DU",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "maxPos": {
+        "2026": 1661
+      }
+    },
+    {
+      "id": "fa3-schema-xsd",
+      "kind": "hash",
+      "url": "https://crd.gov.pl/wzor/2025/06/25/13775/schemat.xsd",
+      "checkedAt": "2026-12-14T07:46:54.905Z",
+      "sha256": "b646b6b525f51adf1bb2545f111fc8ca6e7aa6dd2f98948f1667d3695c06d958",
+      "contentLength": 19256,
+      "lastModified": null
+    }
+  ]
+}

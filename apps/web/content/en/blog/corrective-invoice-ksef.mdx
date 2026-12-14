@@ -2,7 +2,7 @@
 title: "Correcting a KSeF invoice: 6 steps with XML"
 description: "You can't edit or delete a KSeF invoice. Issue a KOR correction citing the original's KSeF number, with amounts as the difference: −500 zł, not 4,500 zł."
 date: 2026-04-02
-updated: 2026-10-17
+updated: 2026-12-14
 section: blog
 locale: en
 slug: "corrective-invoice-ksef"
@@ -14,6 +14,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/media/nuclnu0w/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf"
   - label: "FAQ MF — KSeF 2.0"
     url: "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20"
+  - label: "MF: Good practices in KSeF (10.12.2026, in Polish)"
+    url: "https://ksef.podatki.gov.pl/dobre-praktyki-w-ksef/"
   - label: "FA(3) XSD Schema"
     url: "https://crd.gov.pl/wzor/2025/06/25/13775/"
   - label: "Art. 106j Polish VAT Act (corrective invoices), consolidated text Dz.U. 2026 poz. 1263"
@@ -37,9 +39,14 @@ The legal basis is Art. 106j of the Polish VAT Act. Since 1 February 2026 [corre
 
 ## What you can and can't correct
 
-A correction can fix almost anything: net, VAT and gross amounts, quantity, price, VAT rate, description of goods or services, date of supply, the buyer's or seller's name and address. The exception is the **buyer's or seller's NIP** (tax identification number). If you entered the wrong company's NIP, you need a zero-value correction and a new invoice (see [below](#zero-value-correction-when-the-buyers-nip-is-wrong)).
+A correction can fix almost anything: net, VAT and gross amounts, quantity, price, VAT rate, description of goods or services, date of supply, the buyer's or seller's name and address. The exception is a **wrong NIP** (tax identification number). If you entered the wrong company's NIP as the buyer, you need a zero-value correction and a new invoice (see [below](#zero-value-correction-when-the-buyers-nip-is-wrong)). MF also names a zero-value correction for, among others, a wrong currency, a full return of goods and a refund of the whole advance.
 
-When you correct a name or address, the full details from the original go in `Podmiot2K` (buyer) or `Podmiot1K` (seller), and the corrected details in `Podmiot2` or `Podmiot1`.
+When you correct a name or address, the full details from the original go in `Podmiot2K` (buyer) or `Podmiot1K` (seller), and the corrected details in `Podmiot2` or `Podmiot1`. When you correct only non-amount data (name, address, date of supply, payment term), you leave out `P_13_x` and `P_14_x` and enter `0.00` in `P_15`. You do not repeat the amounts from the original.
+
+<Source
+  href="https://ksef.podatki.gov.pl/dobre-praktyki-w-ksef/"
+  label="MF: Good practices in KSeF"
+/>
 
 <Source
   href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf"
@@ -104,12 +111,16 @@ A correction has more required fields than a regular invoice, so it's easier to 
 
 ## Zero-value correction when the buyer's NIP is wrong
 
-An ordinary correction can't replace a wrong buyer's or seller's NIP with the right one. You issue two documents:
+An ordinary correction can't replace a wrong buyer's NIP with the right one. You issue two documents:
 
-1. **A zeroing correction**: every amount negated and equal to the original, so original plus correction comes to 0 zł.
+1. **A zeroing correction**: every amount negated and equal to the original, so original plus correction comes to 0 zł. In `P_13_x`, `P_14_x` and `P_15` you enter the differences with a minus sign, not `0.00`: according to MF, zeros in the totals do not make a zero-value correction. <Source href="https://ksef.podatki.gov.pl/dobre-praktyki-w-ksef/" label="MF: Good practices in KSeF" />
 2. **A new invoice** with the right NIP and amount.
 
+A wrong seller's NIP is rarer. According to the KSeF 2.0 Manual, it can happen only when you have permissions to issue invoices in several contexts (on behalf of several taxpayers) and issue the invoice in the context of a taxpayer who did not make the sale. You can't fix this in `Podmiot1K` either: the Manual requires a correction to zero values. <Source href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf" label="KSeF 2.0 Manual, part II, section 2.13.8, p. 60" />
+
 Here you need two documents rather than one, and many programs can't do it in one click. A zeroing correction doesn't cancel the invoice: both documents stay in KSeF (the system stores invoices for 10 years from the end of the year of issue) and their sum is zero. If you received such an invoice from someone else, see [what to do about a fake invoice in KSeF](/en/blog/fake-invoices-ksef).
+
+You do not issue a zero-value correction because a correct invoice lacks optional data, or because the buyer dislikes a format that complies with FA(3), even if the buyer demands it. <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/" label="MF FAQ KSeF 2.0, Q49" />
 
 ## Correcting an invoice without a KSeF number
 

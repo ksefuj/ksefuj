@@ -2,7 +2,7 @@
 title: "Od kiedy trzeba wpisać numer KSeF w przelewie?"
 description: "Od 1 stycznia 2027 r., płacąc czynnemu podatnikowi VAT za fakturę z KSeF, wpisujesz w tytule jej numer KSeF. Za kilka faktur podajesz identyfikator zbiorczy."
 date: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-14
 section: blog
 locale: pl
 slug: "numer-ksef-w-przelewie"
@@ -13,6 +13,10 @@ sources:
     url: "https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf"
   - label: "MF: Numer KSeF i zbiorczy identyfikator"
     url: "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/"
+  - label: "MF: Identyfikator zbiorczy (10.12.2026)"
+    url: "https://ksef.podatki.gov.pl/identyfikator-zbiorczy/"
+  - label: "Podręcznik KSeF 2.0, cz. III (06.11.2026), pkt 6.3.1"
+    url: "https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf"
   - label: "MF: Podstawy prawne oraz kluczowe terminy"
     url: "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/podstawy-prawne-oraz-kluczowe-terminy/"
   - label: "MF: FAQ KSeF 2.0"
@@ -35,7 +39,7 @@ translations:
 
 Od **1 stycznia 2027 r.** czynny podatnik VAT, który płaci przelewem za fakturę z KSeF innemu czynnemu podatnikowi VAT, musi wpisać w tytule przelewu numer KSeF tej faktury. Za kilka faktur jednego sprzedawcy w jednym przelewie wpisuje się identyfikator zbiorczy nadany przez KSeF. Do końca 2026 r. obowiązek jest odroczony, a liczy się data płatności, nie data faktury.
 
-Stan prawny na 7 października 2026 r.
+Stan prawny na 14 grudnia 2026 r.
 
 <Source
   href="https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf"
@@ -50,7 +54,7 @@ Art. 108g obejmuje płatności, w których spełnione są trzy warunki naraz:
 - płatność dotyczy faktur ustrukturyzowanych oraz faktur wystawionych w trybach offline24 i offline przy niedostępności KSeF,
 - płaci się poleceniem przelewu lub innym instrumentem płatniczym, w którym można podać tytuł.
 
-Obowiązek ma też podmiot trzeci, który płaci za faktury wystawione nabywcy. Przy poleceniu zapłaty numer podaje wystawca faktury, nie nabywca. Gdy nabywca albo odbiorca przelewu nie jest czynnym podatnikiem VAT, obowiązku nie ma. Jeśli Ania jest zwolniona z VAT, jako płacąca nie ma obowiązku z art. 108g. Jeśli jest czynnym podatnikiem VAT i płaci w styczniu 2027 r. za fakturę z KSeF od drukarni, która też jest czynnym podatnikiem, wpisuje numer w tytule.
+Obowiązek ma też podmiot trzeci, np. faktor, który płaci za faktury wystawione nabywcy. Przelew na rachunek komornika po zajęciu wierzytelności nie jest według MF płatnością za fakturę, więc art. 108g go nie obejmuje. <Source href="https://ksef.podatki.gov.pl/identyfikator-zbiorczy/" label="MF: Identyfikator zbiorczy, pyt. 8–9" /> Przy poleceniu zapłaty numer podaje wystawca faktury, nie nabywca. Gdy nabywca albo odbiorca przelewu nie jest czynnym podatnikiem VAT, obowiązku nie ma. Jeśli Ania jest zwolniona z VAT, jako płacąca nie ma obowiązku z art. 108g. Jeśli jest czynnym podatnikiem VAT i płaci w styczniu 2027 r. za fakturę z KSeF od drukarni, która też jest czynnym podatnikiem, wpisuje numer w tytule.
 
 W tekście jednolitym przy art. 108g nie ma kary ani dodatkowego zobowiązania.
 
@@ -62,9 +66,9 @@ Numeru nie ma w pliku XML i nie jest to numer z pola P_2: KSeF zwraca go w UPO. 
 
 ## Jeden przelew za kilka faktur
 
-Zbiorczy identyfikator to numer, który obejmuje co najmniej dwie faktury ustrukturyzowane jednego sprzedawcy. Żeby go uzyskać, deklaruje się listę numerów KSeF. Może to zrobić wystawca albo odbiorca, w Aplikacji Podatnika albo w programie połączonym z API KSeF. KSeF pozwala też sprawdzić, jakie numery obejmuje dany identyfikator. Ma 35 znaków, a MF podaje wzór `9999999999-IZ202602-FFFFFFFFFFFF-FF`. <Source href="https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/" label="MF: Numer KSeF i zbiorczy identyfikator" />
+Zbiorczy identyfikator to numer, który obejmuje co najmniej dwie faktury ustrukturyzowane jednego sprzedawcy. Żeby go uzyskać, deklaruje się listę numerów KSeF. Może to zrobić wystawca, odbiorca albo np. podmiot trzeci związany z fakturą, w programie połączonym z API KSeF. MF zapowiada tę funkcję także w Aplikacji Podatnika. KSeF pozwala też sprawdzić, jakie numery obejmuje dany identyfikator. Ma 35 znaków, a MF podaje wzór `9999999999-IZ202602-FFFFFFFFFFFF-FF`. <Source href="https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/" label="MF: Numer KSeF i zbiorczy identyfikator" />
 
-Pani Krystyna w styczniu 2027 r. płaci za klienta trzy faktury tego samego dostawcy. MF przewiduje wtedy identyfikator zbiorczy: Pani Krystyna deklaruje w KSeF trzy numery, dostaje identyfikator i wpisuje go w tytule jednego przelewu. Limitu liczby faktur w jednym identyfikatorze nie podajemy, bo źródła, które sprawdziliśmy, go nie wskazują.
+Pani Krystyna w styczniu 2027 r. płaci za klienta trzy faktury tego samego dostawcy. MF przewiduje wtedy identyfikator zbiorczy: pani Krystyna deklaruje w KSeF trzy numery, dostaje identyfikator i wpisuje go w tytule jednego przelewu. Jeden identyfikator obejmuje od 2 do 500 faktur (limit można zwiększyć na uzasadniony wniosek), a w Aplikacji Podatnika, gdy funkcja się tam pojawi, najwyżej 50. Ta sama faktura może trafić do najwyżej 132 identyfikatorów w ramach jednego kontekstu. <Source href="https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf" label="Podręcznik KSeF 2.0, cz. III (06.11.2026), pkt 6.3.1, s. 74–75" /> Pole tytułu przelewu ma zwykle 140 znaków, więc zmieszczą się w nim trzy numery KSeF lub identyfikatory oddzielone przecinkami. <Source href="https://ksef.podatki.gov.pl/identyfikator-zbiorczy/" label="MF: Identyfikator zbiorczy, pyt. 25" />
 
 ## Numer KSeF przy podzielonej płatności (art. 108a)
 
@@ -82,13 +86,12 @@ Przy kilku fakturach jednego dostawcy z okresu od jednego dnia do miesiąca MPP 
 
 ## Odroczenie kar a termin dla przelewów
 
-MF zapowiedziało 16 września 2026 r. przedłużenie odroczenia kar za błędy w KSeF do końca 2027 r. <Source href="https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r" label="MF: przedłużenie odroczenia kar do końca 2027 r." /> Odroczenie wprowadza ustawa z projektu UD477, którą Sejm uchwalił 6 listopada 2026 r. Senat przyjął ją bez poprawek 26 listopada, a 27 listopada trafiła do prezydenta. Do 10 grudnia 2026 r. nie została podpisana ani opublikowana w Dzienniku Ustaw, więc nie jest jeszcze prawem. Według niej art. 106ni ust. 1–3 i 5–7 stosowano by dopiero od 1 stycznia 2028 r. <Source href="https://legislacja.rcl.gov.pl/projekt/12414954" label="Projekt UD477 (RCL)" /> Art. 106ni dotyczy kar za wystawianie i wysyłanie faktur, nie płatności. Projekt (wersja z 22 września 2026 r.) nie zmienia art. 108g ani art. 108a, więc termin dla nich się nie zmienia: 1 stycznia 2027 r. Strona MF o podstawach prawnych nadal mówi o odroczeniu „do końca 2026 r.” <Source href="https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/podstawy-prawne-oraz-kluczowe-terminy/" label="MF: Podstawy prawne oraz kluczowe terminy" />
+MF zapowiedziało 16 września 2026 r. przedłużenie odroczenia kar za błędy w KSeF do końca 2027 r. <Source href="https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r" label="MF: przedłużenie odroczenia kar do końca 2027 r." /> Odroczenie wprowadza ustawa z projektu UD477, którą Sejm uchwalił 6 listopada 2026 r. Senat przyjął ją bez poprawek 26 listopada, a 27 listopada trafiła do prezydenta. Do 14 grudnia 2026 r. nie została podpisana ani opublikowana w Dzienniku Ustaw, więc nie jest jeszcze prawem. Według niej art. 106ni ust. 1–3 i 5–7 stosowano by dopiero od 1 stycznia 2028 r. <Source href="https://legislacja.rcl.gov.pl/projekt/12414954" label="Projekt UD477 (RCL)" /> Art. 106ni dotyczy kar za wystawianie i wysyłanie faktur, nie płatności. Projekt (wersja z 22 września 2026 r.) nie zmienia art. 108g ani art. 108a, więc dla nich termin zostaje bez zmian: 1 stycznia 2027 r. MF pisze, że odroczenia obowiązku podawania numeru KSeF lub identyfikatora zbiorczego nie planuje. <Source href="https://ksef.podatki.gov.pl/identyfikator-zbiorczy/" label="MF: Identyfikator zbiorczy, pyt. 2" /> Strona MF o podstawach prawnych nadal mówi o odroczeniu „do końca 2026 r.” <Source href="https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/podstawy-prawne-oraz-kluczowe-terminy/" label="MF: Podstawy prawne oraz kluczowe terminy" />
 
 <Warning>
   Nie ustaliliśmy, co wpisać przy fakturze offline, której sprzedawca jeszcze nie wysłał do KSeF,
   gdy nie ma ogłoszonej awarii: numeru nie ma, a wyjątek z ust. 4 dotyczy tylko awarii. Źródła nie
-  rozstrzygają też, jak oznaczyć jeden przelew z fakturami ustrukturyzowanymi i spoza KSeF, ani jak
-  banki pokażą pole na numer o długości 35 znaków.
+  rozstrzygają też, jak oznaczyć jeden przelew z fakturami ustrukturyzowanymi i spoza KSeF.
 </Warning>
 
 Przed styczniem 2027 r. zapytaj dostawcę programu księgowego, czy pokaże numer KSeF przy fakturze zakupowej i wygeneruje identyfikator zbiorczy. Resztę przygotowań porządkuje [lista przygotowań do KSeF](/blog/ksef-checklist-przygotowanie), a zasady dla jednoosobowych firm opisuje [KSeF dla JDG](/blog/ksef-dla-jdg).

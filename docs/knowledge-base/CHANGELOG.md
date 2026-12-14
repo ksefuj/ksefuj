@@ -6,6 +6,78 @@ validator, none).
 
 ---
 
+## 2026-10-07 → 2026-12-14 (full run of the MF downloads page, FAQ, law and CIRFMF; `Last checked` updated)
+
+All official hosts reachable from a local machine (curl, pdftotext, `gh api`, api.sejm.gov.pl).
+Scope of this entry: MF downloads page (except Podręcznik cz. I, II, IV and the AP manual, handled
+in a parallel run), FAQ pages, portal news, law, CIRFMF.
+
+### Law
+
+- **UD477** (druk 3245): still „Ustawę przekazano Prezydentowi do podpisu” (2026-11-27); not on the
+  President's December list (page of 2026-12-11), not vetoed, not in Dz.U. (ELI to poz. 1661,
+  2026-12-10). Not law. The 21-day signature period ends about 2026-12-18. Impact: root `CLAUDE.md`
+  unchanged; brief `sankcje-ksef-ud477.md` (live check added).
+- **New VAT-Act amendments since 2026-10-07:** Dz.U. 2026 poz. 1446 (act of 8.10.2026: export,
+  import art. 33a/33b, art. 41, 138i) and poz. 1509 (act of 22.10.2026: art. 2, 7a, 19a, 22a, 28k,
+  109 ust. 11b–11e, 145o; mostly from 2027-01-01 / 2028-07-01). Neither touches art. 106a–106s, 108g
+  or 145m/145n. Impact: none for KSeF briefs.
+- **Token regulation draft RCL 12416152:** unchanged (stages 2–4 dated 27-10-2026); KSeF regulation
+  still amended only by Dz.U. 2026 poz. 169. Impact: `rozporzadzenie-ksef-i-tokeny.md` (re-check
+  line).
+- **JPK_VAT markers, Tier 1, first extracted:** Dz.U. 2025 poz. 1800 (regulation of 12.12.2025): OFF
+  (art. 106nf ust. 1, no KSeF number on the filing day), BFK (electronic or paper invoice), DI
+  (dowód inny niż faktura); załącznik cz. II pkt 15: DI and later correction for offline24 / 106nh
+  invoices „udostępniana nabywcy w sposób inny niż przy użyciu Krajowego Systemu e-Faktur”. Impact:
+  new brief `jpk-vat-znaczniki-ksef.md`.
+
+### MF guidance and documentation
+
+- **JPK_VAT marker guide v1.1** (2026-07-30, never processed): full sales/purchase case lists for
+  NrKSeF, OFF, BFK, DI; v1.1 removed BFK for import of goods (art. 33a). FAQ „Najczęstsze pytania”
+  pyt. 9 (2026-04-29) still lists that case (contradiction logged in the brief). Impact: new brief
+  `jpk-vat-znaczniki-ksef.md`; `awaria-ksef-offline.md` fact 7 verified (correct but incomplete: OFF
+  for tryb awaryjny and the correction condition were missing); pointers in
+  `faktura-poza-ksef-odliczenie-vat.md` (25), `numer-ksef-gdzie-znalezc.md` (21),
+  `korekta-faktury-spoza-ksef-2027.md` (22). Posts: guide `awaria-ksef-offline` (PL/EN/UK l. 88)
+  matches the sources except the DI-correction condition.
+- **Podręcznik KSeF 2.0 cz. III, file 06.11.2026** (cover „październik 2026”): change log lists only
+  chapter 6 (identyfikator zbiorczy). New: 2–500 invoices per identifier (more on request), 50 in
+  Aplikacja Podatnika, max 132 identifiers per invoice per context, optional
+  amount/currency/description (512 chars), permission „obsługa identyfikatorów zbiorczych” from
+  draft RCL 12416152. The 06.08.2026 file is gone (404). Impact: `numer-ksef-w-przelewie.md` (update
+  section); post `numer-ksef-w-przelewie` (PL/EN l. 67, „limit not stated”) is outdated.
+- **FAQ KSeF 2.0 modified 2026-11-10** (vs 2026-09-11): new section on payments with KSeF number /
+  identifier (25 Q&A, also published as page „Identyfikator zbiorczy”, 2026-12-10), incl. „nie jest
+  planowane odroczenie” of art. 108g; general pyt. 24–25; invoicing pyt. 46–50 (optional fields, no
+  „do zera” correction for missing optional data, no duty to send XML/visualisation in parallel to a
+  NIP buyer); offline pyt. 11. „Numer KSeF i zbiorczy identyfikator” modified 2026-11-10. Impact:
+  `numer-ksef-w-przelewie.md`.
+- **New page „Dobre praktyki w KSeF” (2026-12-10):** corrective invoices („do zera” also for wrong
+  currency; differences not 0,00; non-amount correction P_15 = 0,00 without P_13/P_14), no notes,
+  templates. Impact: `faktura-korygujaca-ksef.md` (update section).
+- **FA_RR(1) information sheet „listopad 2026”** (2026-11-16, never processed): consistent with the
+  VAT RR brief except Tabela 2 s. 8 „wersjaSchemy: 1-0E” vs XSD 14189 fixed „1-1E”. Impact:
+  `faktura-vat-rr-ksef.md` (update section).
+- **Mobile app manual 2026-10-29 (v2.4.0):** already read in `aplikacja-mobilna-ksef.md` (local
+  verification 2026-11-11); recorded in WATCHLIST now.
+- **Unchanged:** FA(3) information sheet PL (2026-08-26, 173 pp.) and EN (174 pp.); Tabela trybów
+  24.02.2026; UPO graphic v01/2026; collective identifier graphic (file 09.11.2026, content as in
+  `numer-ksef-w-przelewie.md` fact 6); „Najczęstsze pytania” 29.04.2026; legal-basis page
+  29.05.2026. Technical notices since 2026-10-07: 13.10 (download outage, already in
+  `awaria-ksef-offline.md`), 18.11 (TEST/DEMO certificate service maintenance 19.11). Never
+  referenced in the repo but older than the baseline: graphic „elementy numeru KSeF” (2025-11-05),
+  QR graphics (2025-10-02), NGO manual v1.0 (2026-02-19), „KSeF w pigułce” (2026-01-15), leaflets
+  (January 2026), Środy z KSeF modules, sample FA(3) files ZIP.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-api: no version after 2.11.0; 2026-12-07 commits add a `pattern` for the `rev2` token string
+  to the 2.11.0 entry and clarify CSR text. No other CIRFMF repo changed after 2026-12-03. Impact:
+  `api-ksef-zmiany-cirfmf.md`; validator: none.
+
+---
+
 ## 2026-12-03 → 2026-12-07 (partial run, GitHub only; `Last checked` not updated)
 
 Official hosts were unreachable (proxy refused CONNECT with HTTP 403 from the shell; WebFetch could

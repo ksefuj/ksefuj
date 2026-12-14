@@ -151,3 +151,73 @@ odroczony.
 **Freshness:** 2026-10-07. Re-check: Dz.U. (zmiany art. 17 ustawy z 16.06.2023 lub art. 108g),
 projekt UD477, strona MF „Podstawy prawne oraz kluczowe terminy", FAQ MF, pytanie o termin numeru w
 przelewie.
+
+## Update 2026-12-14: identyfikator zbiorczy (cz. III 06.11.2026, nowe FAQ MF)
+
+**Requested by:** Orchestrator (source refresh) **Date:** 2026-12-14. All sources fetched live on
+this date.
+
+**Sources:** [CZ3] Podręcznik KSeF 2.0 cz. III, edition file 06.11.2026 (cover „Warszawa,
+październik 2026 r.”, 103 pp.; change log „Październik 2026 r.: 6. (str. 70-78) Aktualizacja treści
+rozdziału dot. identyfikatorów zbiorczych”, the only entry for this edition; the 06.08.2026 file is
+no longer online (404), so no text diff was possible):
+https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf.
+[IZ] MF page „Identyfikator zbiorczy” (opublikowano 10.12.2026), 25 Q&A, identical to the new
+section „Płatność z numerem KSeF/Identyfikatorem zbiorczym od 1 stycznia 2027 r.” of FAQ KSeF 2.0
+(zmodyfikowano 10.11.2026; absent from the 2026-09-30 Wayback snapshot):
+https://ksef.podatki.gov.pl/identyfikator-zbiorczy/ ,
+https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/ . [NK] MF „Numer KSeF i zbiorczy
+identyfikator” (zmodyfikowano 10.11.2026, was 06.02.2026 in fact 6):
+https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/ . All
+Tier 2/3 guidance; the law (art. 108g, art. 108a) is unchanged (Dz.U. checked to poz. 1661,
+2026-12-10).
+
+### New facts
+
+N1. **No deferral planned.** [IZ] pyt. 2: „Nie, nie jest planowane odroczenie obowiązku podawania
+numeru KSeF lub zbiorczego identyfikatora podczas płatności za e-Fakturę.” Answers the last
+Unsettled Question above (as MF intent, not law). Confidence: HIGH. Ania: yes.
+
+N2. **Limits.** [CZ3] pkt 6.3.1 s. 74: „Jeden identyfikator zbiorczy może obejmować od 2 do
+maksymalnie 500 faktur. Limit będzie mógł zostać zwiększony na uzasadniony, indywidualny wniosek
+użytkownika.”; s. 75: „W Aplikacji Podatnika KSeF jeden identyfikator obejmie maksymalnie 50 numerów
+KSeF.”; one invoice in at most 132 identifiers per context (s. 74, 77). Same in [NK] and [IZ] pyt.
+13–14. Replaces the Unsettled Question „Limit liczby faktur w jednym identyfikatorze zbiorczym”. The
+published post `numer-ksef-w-przelewie` (PL/EN, l. 67) says it does not state a limit „bo źródła,
+które sprawdziliśmy, go nie wskazują” — now outdated. Confidence: HIGH.
+
+N3. **Who can generate / decode.** [CZ3] s. 74: anyone with permission „do dostępu do faktur,
+wystawiania faktur lub uprawnienie do obsługi identyfikatorów zbiorczych”, footnote 8: the last
+permission comes from the draft amendment RCL 12416152, „Proces legislacyjny w toku”. [NK]:
+„wystawca, jak i np. odbiorca faktur czy podmiot trzeci związany z fakturą”. Extends fact 6
+(„wystawca albo odbiorca”). Same seller (Podmiot1) on all invoices; buyers may differ ([CZ3] s. 74;
+[IZ] pyt. 3–4). Confidence: HIGH (the third permission: draft law, MEDIUM).
+
+N4. **Optional data and immutability.** Optional amount, currency code and invoice description
+„maks. 512 znaków” when generating ([CZ3] s. 78; [NK]; [IZ] pyt. 20); no edit or deletion after
+generation ([IZ] pyt. 5–6); no identifier made of identifiers ([IZ] pyt. 16). Confidence: HIGH.
+
+N5. **Payment-title length.** [IZ] pyt. 25: title field „zwykle 140 znaków, co oznacza, że w jednym
+tytule zmieszczą się trzy 35-znakowe identyfikatory zbiorcze lub numery KSeF, oddzielone
+przecinkami”; separate transfers with one number each are allowed; in MPP collective payments
+„będzie podawany zawsze identyfikator zbiorczy (zgodnie z art. 108a ust. 3c pkt 2 ustawy o VAT)”.
+Partly answers the Unsettled Question about banks (field size stated by MF as typical, not per
+bank). Confidence: HIGH (guidance).
+
+N6. **Edge cases (MF answers, [IZ]):** payment to a bailiff after seizure: „art. 108g ustawy o VAT
+nie ma zastosowania” (pyt. 8); factor paying for the buyer must give the number (pyt. 9); the
+third-party payer must be an active VAT taxpayer too (pyt. 10); KSeF outage blocking identifier
+generation → give the KSeF numbers or pay later with an identifier (pyt. 11); emergency-mode (art.
+106nf) invoices: no obligation even after the number is assigned (pyt. 12; consistent with fact 11);
+VAT-exempt payer or VAT-exempt seller: no obligation (pyt. 17–18); status checked on the payment day
+in the Wykaz (pyt. 19); invoice received 23.12.2026, paid 2.01.2027 → obligation applies (pyt. 21);
+KSeF number, identifier and P_2 may all be given together (pyt. 22). Confidence: HIGH (guidance).
+
+N7. **Seller does not need the buyer to send anything.** [IZ] pyt. 7: the identifier „będzie
+widoczny dla sprzedawcy”, who decodes it in KSeF. Confidence: HIGH.
+
+### Still unsettled
+
+- Offline invoice not yet sent to KSeF and no announced failure (first Unsettled Question above):
+  not answered by [CZ3] or [IZ].
+- Mixed transfer (KSeF and non-KSeF invoices): not answered.

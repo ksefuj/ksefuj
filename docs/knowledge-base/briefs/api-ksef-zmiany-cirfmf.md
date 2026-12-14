@@ -1,6 +1,6 @@
 # Research Brief: Zmiany w API KSeF 2.x (CIRFMF) istotne dla integratorów, kwiecień–wrzesień 2026
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-07 (CIRFMF
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-14 (CIRFMF
 GitHub git history only; issues not readable) **For content:** developer-facing posts; validator
 context. INTERNAL reference.
 
@@ -111,6 +111,14 @@ dates below are PROD unless stated.
     management endpoints, direct seal authentication to own `InternalId`, GET `/tokens/limits`.
     https://github.com/CIRFMF/ksef-api/issues/885 Tier 3 Confidence: HIGH that it was published
     (proposal). Details: brief `tokeny-ksef-po-2026.md` fact 15.
+    - **Checked 2026-12-14 (`gh api`):** no version after 2.11.0 in `api-changelog.md`. Commits
+      after 2026-12-02: c525636 (2026-12-07) adds to the 2.11.0 entry „Dodano wzorzec (pattern)
+      określający format właściwości token w odpowiedzi POST `/tokens/rev2`” (OpenAPI `pattern` for
+      the token string); 5e35900 (2026-12-07) only clarifies CSR validation text in `open-api.json`
+      (context restriction via CSR attribute `OU` = `{prefiks}-{identyfikator}`, prefixes `nip`,
+      `internalid`, …). No other CIRFMF repo has commits after 2026-12-03. Open issues of note
+      (community, not MF answers): #910 IZ generation fails for hours after sending on DEMO (71001),
+      #909 `rev2` token pattern vs example.
 
 ## Unsettled Questions
 

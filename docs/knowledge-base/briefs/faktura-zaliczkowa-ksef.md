@@ -108,9 +108,10 @@ Tags per fact: **Conf.** HIGH/MEDIUM/LOW · **Live: no** (all) · personas **K /
    Conf. HIGH. K, M
 8. **`P_15` na fakturze zaliczkowej = kwota zapłaty dokumentowana fakturą.** [XSD] l. 2633: „W
    przypadku faktur zaliczkowych - kwota zapłaty dokumentowana fakturą." [CZ2] pkt 2.14 table:
-   Zaliczkowa → „Kwota otrzymanej zapłaty (wartość zaliczki)". [BRO] §9.4: "For advance invoices =
-   payment amount." Published validator page `brak-p15-kwota-naleznosci-ogolem` already says so.
-   Conf. HIGH. K, M, A
+   Zaliczkowa → „kwota otrzymanej lub planowanej do otrzymania zapłaty (wartość zaliczki)
+   dokumentowana fakturą" (wyd. 6.08.2026, s. 61; corrected 2026-12-14, earlier extract dropped „lub
+   planowanej do otrzymania"). [BRO] §9.4: "For advance invoices = payment amount." Published
+   validator page `brak-p15-kwota-naleznosci-ogolem` already says so. Conf. HIGH. K, M, A
 9. **Kilka zaliczek na jednej fakturze: `ZaliczkaCzesciowa`, max 31 wystąpień, każda z `P_6Z`
    (data), `P_15Z` (kwota) i opcjonalnym `KursWalutyZW`.** [XSD] l. 3008 (`maxOccurs="31"`),
    annotation: „Dane dla przypadków faktur dokumentujących otrzymanie więcej niż jednej płatności, o
