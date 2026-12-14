@@ -2,7 +2,7 @@
 title: "Logowanie do KSeF 2.0 przez Profil Zaufany"
 description: "Wejdź na ap.ksef.mf.gov.pl i wybierz „Zaloguj przez login.gov.pl”: Profil Zaufany, mObywatel, bank lub e-dowód. Podpis kwalifikowany ma osobny przycisk."
 date: 2026-10-07
-updated: 2026-10-26
+updated: 2026-12-14
 section: guides
 locale: pl
 slug: "logowanie-ksef"
@@ -23,10 +23,12 @@ sources:
     url: "https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/"
   - label: "MF: komunikaty techniczne KSeF"
     url: "https://ksef.podatki.gov.pl/komunikaty-techniczne/"
-  - label: "CIRFMF ksef-docs: uwierzytelnianie"
-    url: "https://github.com/CIRFMF/ksef-docs/blob/main/uwierzytelnianie.md"
+  - label: "CIRFMF ksef-api: uwierzytelnianie"
+    url: "https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"
   - label: "CIRFMF ksef-api: zgłoszenie 834 (tokeny po 2026)"
     url: "https://github.com/CIRFMF/ksef-api/issues/834"
+  - label: "CIRFMF ksef-api: certyfikaty KSeF (wniosek po tokenie niemożliwy)"
+    url: "https://github.com/CIRFMF/ksef-api/blob/main/certyfikaty-KSeF.md"
 translations:
   pl: "logowanie-ksef"
   en: "ksef-login"
@@ -56,7 +58,7 @@ potrzebne są uprawnienia w kontekście tej firmy.
 
 <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20" label="FAQ MF: KSeF 2.0" />
 <Source
-  href="https://github.com/CIRFMF/ksef-docs/blob/main/uwierzytelnianie.md"
+  href="https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"
   label="CIRFMF: uwierzytelnianie"
 />
 
@@ -150,11 +152,15 @@ uwierzytelnieniu tokenem certyfikatu KSeF nie wygenerujesz.
 
 <Source
   href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
-  label="Podręcznik KSeF 2.0, cz. I, s. 42"
+  label="Podręcznik KSeF 2.0, cz. I, s. 41–44"
 />
 <Source
-  href="https://github.com/CIRFMF/ksef-docs/blob/main/uwierzytelnianie.md"
+  href="https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"
   label="CIRFMF: uwierzytelnianie"
+/>
+<Source
+  href="https://github.com/CIRFMF/ksef-api/blob/main/certyfikaty-KSeF.md"
+  label="CIRFMF ksef-api: certyfikaty KSeF"
 />
 
 ### Co z tokenami po 31 grudnia 2026 r.

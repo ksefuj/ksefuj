@@ -274,7 +274,9 @@ Checked from a normal network; supersedes facts 18, 24, 25 and the related unset
 - **API base path:** live `openapi.json` `servers` are `https://api-demo.ksef.mf.gov.pl/v2` and
   `https://api.ksef.mf.gov.pl/v2`.
 - **AP TEST login:** „Instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF 2.0 wersja testowa"
-  (v1.0, 03.11.2025),
+  (v1.0, 03.11.2025) (not on „Pliki do pobrania”, but still linked from the MF page
+  https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/
+  and resolving, verified 2026-12-14; no other current MF source states these login details),
   https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf:
   TEST offers „Zaloguj uwierzytelnieniem testowym" (server-side signing with a test certificate;
   enter context and NIP/PESEL), not available on DEMO/PROD; „Logowanie Profilem Zaufanym możliwe

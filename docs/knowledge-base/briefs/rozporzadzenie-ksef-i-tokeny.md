@@ -183,6 +183,12 @@ changelog entry moving the DEMO/PROD dates.
   30.12.2026 / 01.01.2027 / 30.09.2027 dates. #834 (2026-09-10, `kw-cirf`): „ich ważność zostanie
   ograniczona do 30 listopada 2027 r.”
 - ISAP still returns 403 to scripted requests; ELI used instead.
+- **Re-checked live 2026-12-14:** RCL page (updated 14.12.2026 07:12) unchanged: „Status projektu:
+  otwarty”, stages 2–4 „Data ostatniej modyfikacji: 27-10-2026”, stages 5–12 empty. Dz.U. 2026 (ELI,
+  to poz. 1661 of 2026-12-10): the only regulation on „korzystania z Krajowego Systemu e-Faktur” is
+  poz. 169. Still a draft. MF now cites this draft as the source of the „uprawnienie do obsługi
+  identyfikatorów zbiorczych” in Podręcznik cz. III (06.11.2026) pkt 6.3.1, footnote 8 („Proces
+  legislacyjny w toku”) and on „Numer KSeF i zbiorczy identyfikator” (zmodyfikowano 10.11.2026).
 
 ### Stale claims to fix in content
 

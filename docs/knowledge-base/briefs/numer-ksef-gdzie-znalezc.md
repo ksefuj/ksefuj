@@ -138,11 +138,11 @@ return 403 from this environment); the KB brief named in the fact holds the orig
     `faktura-dla-osoby-prywatnej-ksef.md` (Answer) [KB] Confidence: HIGH
 15. **Offline:** offline24 i niedostępność dostają numer po wysłaniu (data otrzymania = data nadania
     numeru, art. 106nda ust. 11); przed nadaniem numeru sprzedawca może wydać „potwierdzenie
-    transakcji" z dwoma kodami QR, które nie jest fakturą; tryb awaryjny (art. 106nf): faktura poza
-    KSeF z dwoma kodami, potem wysłana do KSeF; awaria całkowita (art. 106ng): faktury nie trafiają
-    do KSeF, numeru brak (LOW, wniosek KB). — `awaria-ksef-offline.md` fakty 4, 6;
-    `faktura-korygujaca-ksef.md` fakt 6; `podrecznik-ksef-20-czesc-ii.md` §1.6.6 [KB] Confidence:
-    HIGH (poza 106ng)
+    transakcji" z dwoma kodami QR, które nie jest fakturą; tryb awaryjny (art. 106nf): faktura w
+    sposób uzgodniony, poza KSeF z dwoma kodami albo w KSeF (cz. II pkt 1.6.6), potem wysłana do
+    KSeF; awaria całkowita (art. 106ng): faktury nie trafiają do KSeF, numeru brak (LOW, wniosek
+    KB). — `awaria-ksef-offline.md` fakty 4, 6; `faktura-korygujaca-ksef.md` fakt 6;
+    `podrecznik-ksef-20-czesc-ii.md` §1.6.6 [KB] Confidence: HIGH (poza 106ng)
 16. **Faktura odrzucona nie ma numeru i nie jest wystawiona:** „Faktura odrzucona (status 4xx) nie
     dostaje numeru KSeF i nie jest wystawiona"; poprawia się plik i wysyła ponownie (cz. II pkt
     1.6.1). Offline odrzucona technicznie → korekta techniczna (`hashOfCorrectedInvoice`), po której
@@ -196,6 +196,11 @@ return 403 from this environment); the KB brief named in the fact holds the orig
     `awaria-ksef-offline.md` fakt 7; `mf-faq-podreczniki-2026.md` fakt 1 (FAQ Q8/Q9) [KB]
     Confidence: HIGH (that it applies), oznaczenie dla faktur zakupowych spoza KSeF NOT IN KB. Ania:
     low (robi to program / księgowa).
+    - **Update 2026-12-14:** markers now extracted from the regulation (Dz.U. 2025 poz. 1800) and MF
+      zestawienie v1.1 in `jpk-vat-znaczniki-ksef.md`: also OFF (tryb awaryjny art. 106nf ust. 1
+      without a number, no correction duty); the DI correction duty is tied to invoices
+      „udostępniana nabywcy w sposób inny niż przy użyciu Krajowego Systemu e-Faktur”; purchase-side
+      BFK cases listed there (facts 12–13).
 
 ### F. Stary format 36 znaków
 

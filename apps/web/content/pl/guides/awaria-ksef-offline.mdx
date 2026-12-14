@@ -2,7 +2,7 @@
 title: "Awaria KSeF nie blokuje wystawiania faktur"
 description: "Przy ogłoszonej awarii KSeF wysyłasz fakturę w 7 dni roboczych od jej końca, w offline24 najpóźniej następnego dnia roboczego, przy awarii całkowitej wcale."
 date: 2026-10-07
-updated: 2026-12-10
+updated: 2026-12-14
 section: guides
 locale: pl
 slug: "awaria-ksef-offline"
@@ -25,6 +25,10 @@ sources:
     url: "https://ksef.podatki.gov.pl/komunikaty-techniczne/"
   - label: "MF: broszura JPK_VAT z deklaracją od 1 lutego 2026, s. 18"
     url: "https://www.podatki.gov.pl/media/wgbkrejs/broszura-jpk_vat-z-deklaracj%C4%85-od-1-lutego-2026-r.pdf"
+  - label: "Rozporządzenie MFiG z 12.12.2025 (Dz.U. 2025 poz. 1800), znaczniki w JPK_VAT"
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2025/1800/text.pdf"
+  - label: "MF: JPK_VAT z deklaracją, stosowanie znaczników, wersja 1.1 (30.07.2026)"
+    url: "https://ksef.podatki.gov.pl/media/vvzfzmna/jpk_vat-z-deklaracja-stosowanie-znacznikow_v11.pdf"
   - label: "Latarnia KSeF (publiczne API statusu, repozytorium MF)"
     url: "https://github.com/CIRFMF/ksef-latarnia"
   - label: "MF: przedłużenie odroczenia kar (16.09.2026)"
@@ -81,15 +85,19 @@ Kody QR są wymagane tylko wtedy, gdy fakturę udostępniasz poza KSeF, czyli na
 
 ## Awaria, niedostępność i awaria całkowita
 
-W trybie awaryjnym i podczas niedostępności robisz to samo co w offline24, ale terminy są inne. Różnica dla Pani Krystyny: w niedostępności liczy się dzień po jej zakończeniu, w awarii masz 7 dni roboczych od końca awarii.
+W trybie awaryjnym i podczas niedostępności robisz to samo co w offline24, ale terminy są inne. Różnica dla pani Krystyny: w niedostępności liczy się dzień po jej zakończeniu, w awarii masz 7 dni roboczych od końca awarii.
 
 Faktura offline24 wystawiona tuż przed ogłoszeniem awarii podlega art. 106nha. Jeśli ogłoszono zwykłą awarię (art. 106ne ust. 1), stosuje się terminy z art. 106nf. Jeśli ogłoszono awarię całkowitą (ust. 3), takiej faktury do KSeF nie wysyłasz.
 
-Awaria całkowita jest wyjątkiem. Faktury z tego okresu nie trafiają do KSeF, a w pliku JPK oznaczasz je BFK. Faktura offline24 lub z niedostępności ma w JPK znacznik DI tylko wtedy, gdy w dniu składania pliku nie ma jeszcze numeru KSeF. Gdy numer już jest, ujmujesz ją z numerem (NrKSeF), a wcześniejsze DI poprawiasz na numer. Faktura z trybu awaryjnego (art. 106nf), która w dniu składania pliku nie ma numeru KSeF, dostaje znacznik OFF.
+Awaria całkowita jest wyjątkiem. Faktury z tego okresu nie trafiają do KSeF, a w pliku JPK oznaczasz je BFK. Fakturę, która w dniu składania pliku ma już numer KSeF, wykazujesz z tym numerem (NrKSeF) bez względu na tryb. Faktura offline24 lub z niedostępności bez numeru w tym dniu dostaje znacznik DI. Jeśli udostępniłeś ją nabywcy poza KSeF, np. jako PDF, po otrzymaniu numeru korygujesz ewidencję i zamieniasz DI na numer. Faktura z trybu awaryjnego (art. 106nf) bez numeru w dniu składania pliku dostaje znacznik OFF, a jej ewidencji po nadaniu numeru korygować nie musisz.
 
 <Source
-  href="https://www.podatki.gov.pl/media/wgbkrejs/broszura-jpk_vat-z-deklaracj%C4%85-od-1-lutego-2026-r.pdf"
-  label="MF: broszura JPK_VAT z deklaracją, s. 18"
+  href="https://api.sejm.gov.pl/eli/acts/DU/2025/1800/text.pdf"
+  label="Rozporządzenie MFiG z 12.12.2025 (Dz.U. 2025 poz. 1800), załącznik cz. II pkt 15"
+/>
+<Source
+  href="https://ksef.podatki.gov.pl/media/vvzfzmna/jpk_vat-z-deklaracja-stosowanie-znacznikow_v11.pdf"
+  label="MF: JPK_VAT, stosowanie znaczników, wersja 1.1, s. 1–2"
 />
 
 ## Skąd wiedzieć, że to awaria
@@ -141,7 +149,7 @@ Drugie pytanie to program. W Aplikacji Podatnika KSeF 2.0 wystawiasz według MF 
 
 ## Kary za spóźnienie i ich status
 
-Art. 106ni ust. 1 pkt 3 przewiduje karę za niewysłanie w terminie faktury offline24, awaryjnej albo z niedostępności, do 100% VAT z faktury, a bez VAT do 18,7% kwoty należności ogółem. Przepisy te wchodzą w życie 1 stycznia 2027 r. MF zapowiedziało 16 września 2026 r. odroczenie kar do 31 grudnia 2027 r. Projekt UD477 przesuwa art. 106ni ust. 1–3 i 5–7 na 1 stycznia 2028 r. (art. 2 pkt 2 projektu), ale wymaga to zmiany ustawy. Projekt trafił do Sejmu jako druk nr 3245, a 6 listopada 2026 r. Sejm uchwalił ustawę. Senat przyjął ją bez poprawek 26 listopada, a 27 listopada trafiła do prezydenta. Do 10 grudnia 2026 r. nie została podpisana ani opublikowana w Dzienniku Ustaw, więc nie jest jeszcze prawem. Już dziś obowiązuje natomiast ust. 4: za spóźnienie z art. 106nda ust. 2, 106nf ust. 4 czy 106nh ust. 2 nie grozi postępowanie w sprawie przestępstwa lub wykroczenia skarbowego.
+Art. 106ni ust. 1 pkt 3 przewiduje karę za niewysłanie w terminie faktury offline24, awaryjnej albo z niedostępności, do 100% VAT z faktury, a bez VAT do 18,7% kwoty należności ogółem. Przepisy te wchodzą w życie 1 stycznia 2027 r. MF zapowiedziało 16 września 2026 r. odroczenie kar do 31 grudnia 2027 r. Projekt UD477 przesuwa art. 106ni ust. 1–3 i 5–7 na 1 stycznia 2028 r. (art. 2 pkt 2 projektu), ale wymaga to zmiany ustawy. Projekt trafił do Sejmu jako druk nr 3245, a 6 listopada 2026 r. Sejm uchwalił ustawę. Senat przyjął ją bez poprawek 26 listopada, a 27 listopada trafiła do prezydenta. Do 14 grudnia 2026 r. nie została podpisana ani opublikowana w Dzienniku Ustaw, więc nie jest jeszcze prawem. Już dziś obowiązuje natomiast ust. 4: za spóźnienie z art. 106nda ust. 2, 106nf ust. 4 czy 106nh ust. 2 nie grozi postępowanie w sprawie przestępstwa lub wykroczenia skarbowego.
 
 <Source
   href="https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r"

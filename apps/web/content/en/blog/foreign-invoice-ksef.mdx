@@ -2,7 +2,7 @@
 title: "Invoicing a foreign buyer in KSeF"
 description: "EU buyer: KodUE + NrVatUE, not NIP. Non-EU: KodKraju + NrID. Plus the np I, np II, 0 WDT and 0 EX rates and ready-to-use XML examples."
 date: 2026-03-30
-updated: 2026-11-02
+updated: 2026-12-14
 section: blog
 locale: en
 slug: "foreign-invoice-ksef"
@@ -112,7 +112,7 @@ A client from the USA, Switzerland, Canada or the UK (not in the EU since Brexit
 - **`KodKraju`**: ISO country code (`US`, `GB`, `CH`, `NO`)
 - **`NrID`**: the foreign identification number (EIN in the US, UTR in the UK, UID in Switzerland)
 
-`KodKraju` appears twice: in `DaneIdentyfikacyjne` (tax identification) and in `Adres` (registered address). Both are required.
+`KodKraju` appears twice: in `DaneIdentyfikacyjne` (tax identification) and in `Adres` (registered address). In `Adres` it is required. In `DaneIdentyfikacyjne` the schema and the KSeF 2.0 Manual (Part II, section 2.1.5) treat it as optional, but the Manual's example of a correct entry includes it. MF advises against attaching the country code to the number in `NrID` (`CH9999999999` instead of `CH` and `9999999999`).
 
 <XmlExample copyable>
   ```xml

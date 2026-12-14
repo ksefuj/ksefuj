@@ -2,7 +2,7 @@
 title: "Wystaw fakturę korygującą w KSeF w 6 krokach"
 description: "Faktury w KSeF nie edytujesz. Wystawiasz korektę KOR z numerem KSeF oryginału i kwotami jako różnicą: −500 zł, nie 4 500 zł. Błędny NIP wymaga korekty do zera."
 date: 2026-04-02
-updated: 2026-10-17
+updated: 2026-12-14
 section: blog
 locale: pl
 slug: "faktura-korygujaca-ksef"
@@ -13,6 +13,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/media/nuclnu0w/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf"
   - label: "FAQ MF — KSeF 2.0"
     url: "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20"
+  - label: "MF: Dobre praktyki w KSeF (10.12.2026)"
+    url: "https://ksef.podatki.gov.pl/dobre-praktyki-w-ksef/"
   - label: "Schemat XSD FA(3)"
     url: "https://crd.gov.pl/wzor/2025/06/25/13775/"
   - label: "Art. 106j ustawy o VAT (t.j. Dz.U. 2026 poz. 1263)"
@@ -36,9 +38,14 @@ Podstawą jest art. 106j ustawy o VAT. Od 1 lutego 2026 r. nie ma już [not kory
 
 ## Co możesz skorygować, a czego nie
 
-Korektą poprawisz prawie wszystko: kwoty netto, VAT i brutto, ilość, cenę, stawkę VAT, opis towaru lub usługi, datę sprzedaży, nazwę i adres nabywcy lub sprzedawcy. Wyjątkiem jest **NIP nabywcy lub sprzedawcy**. Jeśli wpisałeś NIP innej firmy, potrzebujesz korekty zerującej i nowej faktury (opisujemy to [niżej](#korekta-do-zera-gdy-nip-nabywcy-jest-pomylony)).
+Korektą poprawisz prawie wszystko: kwoty netto, VAT i brutto, ilość, cenę, stawkę VAT, opis towaru lub usługi, datę sprzedaży, nazwę i adres nabywcy lub sprzedawcy. Wyjątkiem jest **błędny NIP**. Jeśli wpisałeś NIP innej firmy jako nabywcy, potrzebujesz korekty zerującej i nowej faktury (opisujemy to [niżej](#korekta-do-zera-gdy-nip-nabywcy-jest-pomylony)). MF wskazuje korektę do zera także m.in. przy błędnej walucie, całkowitym zwrocie towaru i zwrocie całej zaliczki.
 
-Gdy poprawiasz nazwę lub adres, pełne dane z oryginału podajesz w `Podmiot2K` (nabywca) albo `Podmiot1K` (sprzedawca), a dane poprawione w `Podmiot2` lub `Podmiot1`.
+Gdy poprawiasz nazwę lub adres, pełne dane z oryginału podajesz w `Podmiot2K` (nabywca) albo `Podmiot1K` (sprzedawca), a dane poprawione w `Podmiot2` lub `Podmiot1`. Jeśli korygujesz tylko dane inne niż kwoty (nazwę, adres, datę sprzedaży, termin płatności), pomijasz `P_13_x` i `P_14_x`, a w `P_15` wpisujesz `0.00`. Kwot z oryginału nie powtarzasz.
+
+<Source
+  href="https://ksef.podatki.gov.pl/dobre-praktyki-w-ksef/"
+  label="MF: Dobre praktyki w KSeF"
+/>
 
 <Source
   href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf"
@@ -103,12 +110,16 @@ Korekta ma więcej wymaganych pól niż zwykła faktura, więc łatwiej coś prz
 
 ## Korekta do zera, gdy NIP nabywcy jest pomylony
 
-Błędnego NIP-u nabywcy ani sprzedawcy nie zmienisz zwykłą korektą na inny, prawidłowy. Musisz wystawić dwa dokumenty:
+Błędnego NIP-u nabywcy nie zmienisz zwykłą korektą na inny, prawidłowy. Musisz wystawić dwa dokumenty:
 
-1. **Korektę zerującą**: wszystkie kwoty ze znakiem minus, równe oryginałowi, tak że oryginał plus korekta daje 0 zł.
+1. **Korektę zerującą**: wszystkie kwoty ze znakiem minus, równe oryginałowi, tak że oryginał plus korekta daje 0 zł. W `P_13_x`, `P_14_x` i `P_15` wpisujesz różnice ze znakiem minus, nie `0.00`: według MF zera w podsumowaniach nie są korektą do zera. <Source href="https://ksef.podatki.gov.pl/dobre-praktyki-w-ksef/" label="MF: Dobre praktyki w KSeF" />
 2. **Nową fakturę** z prawidłowym NIP-em i kwotą.
 
+Błędny NIP sprzedawcy to rzadszy przypadek. Według Podręcznika KSeF 2.0 zdarza się tylko wtedy, gdy masz uprawnienia do wystawiania faktur w kilku kontekstach (w imieniu kilku podatników) i wystawisz fakturę w kontekście podatnika, który tej sprzedaży nie dokonał. Tego też nie poprawisz w `Podmiot1K`: Podręcznik wymaga korekty do wartości zerowych. <Source href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. II, pkt 2.13.8, s. 60" />
+
 Wiele programów nie zrobi tego jednym kliknięciem. Korekta zerująca nie anuluje faktury: oryginał i korekta zostają w KSeF (system przechowuje faktury przez 10 lat od końca roku wystawienia), a ich suma wynosi zero. Jeśli taką fakturę dostałeś od kogoś innego, zobacz [co robić z fałszywą fakturą w KSeF](/blog/falszywe-faktury-ksef).
+
+Poprawnej faktury nie korygujesz do zera tylko dlatego, że brakuje na niej danych nieobowiązkowych albo nabywcy nie odpowiada ich format zgodny z FA(3), nawet jeśli nabywca tego żąda. <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/" label="FAQ MF KSeF 2.0, pyt. 49" />
 
 ## Korekta faktury bez numeru KSeF
 

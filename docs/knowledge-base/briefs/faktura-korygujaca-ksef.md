@@ -160,3 +160,30 @@ KSeF; wtedy `NrKSeFN` = 1 ([CZ2] pkt 4.1.3, 2.13.6; [BRO] opis pól `NrKSeF`/`Nr
 - „Faktura offline nie ma numeru KSeF": after sending it does; correction uses `NrKSeF` (fact 6).
 - „Każda faktura FA(2) → `NrKSeFN`": no source supports it; field descriptions point to `NrKSeF`
   (fact 4).
+
+## Update 2026-12-14: MF „Dobre praktyki w KSeF” (new page, 10.12.2026)
+
+**Source:** MF, „Dobre praktyki w KSeF”, opublikowano 10.12.2026, Tier 3:
+https://ksef.podatki.gov.pl/dobre-praktyki-w-ksef/ (fetched 2026-12-14). Adds MF guidance; nothing
+here contradicts the facts above.
+
+- **Korekta „do zera” cases.** „Faktura korygująca „do zera” jest wystawiana w wyjątkowych
+  sytuacjach, np. gdy: wystawiłeś w KSeF fakturę na błędnego nabywcę (błędny NIP), otrzymałeś zwrot
+  towaru od kontrahenta (w całości), zwracasz klientowi 100% zaliczki, wskazałeś w fakturze błędną
+  walutę.” The wrong-currency case is new in the KB.
+- **How to fill a „do zera” correction.** P_13_x, P_14_x and P_15: „wskaż kwoty różnicy (ze znakiem
+  minus)”; „Wskazanie wartości „0,00” w podsumowaniach kwot netto i VAT oraz w kwocie należności
+  ogółem nie oznacza, że wystawiłeś fakturę korygującą „do zera”.” Lines: differences with minus, or
+  „stan przed (korektą) oraz stan (po korekcie)”, the latter used in Aplikacja Podatnika.
+- **Correction of non-amount data** (name/address other than NIP, sale date, payment term): „pomiń
+  pola P*13*(…) […] oraz P*14*(…)”; „w polu P_15 […] wskaż „0,00” , ponieważ kwota nie ulega
+  zmianie”; „Nie powielaj w podsumowaniach kwot netto i VAT oraz w kwocie należności ogółem – kwot,
+  które podałeś w fakturze pierwotnej.” Podmiot1K / Podmiot2K when seller or buyer data change.
+- **No notes, no cancellation.** „Wystawionej w KSeF faktury nie możesz anulować, edytować lub
+  usunąć z systemu. […] Nie jest również możliwe wystawianie przez nabywców not korygujących.”
+  (consistent with `nota-korygujaca-ksef.md`).
+- **Templates.** MF warns against issuing a basic invoice from a template of an earlier corrective
+  or advance invoice (risk of carrying over DaneFaKorygowanej or order data).
+- Validator relevance (for maintainers, not a content claim): the MF rule „P_15 = 0,00 and no
+  P_13_x/P_14_x” for non-amount corrections and „differences, not 0,00” for „do zera” corrections
+  are candidate semantic checks; not checked against `packages/validator` in this run.

@@ -234,8 +234,8 @@ K / A.
   agreement, approval procedure) or the pkt 17 link.
 - **Art. 106d ust. 2** (third-party issuing): only the repo FA(3) sheet §8.1 mentions it (fact 4).
 - **Art. 145m:** KB verbatim from the 2026-10-16 live read (fact 27), not re-fetched.
-- **Podręcznik KSeF 2.0 cz. III** (06.08.2026),
-  https://ksef.podatki.gov.pl/media/3ikdk3qm/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06082026.pdf:
+- **Podręcznik KSeF 2.0 cz. III** (06.11.2026; the 06.08.2026 file is gone),
+  https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf:
   never extracted, blocked. Nothing here is attributed to it.
 - **Podręcznik KSeF 2.0 cz. II** (06.08.2026), **AP manual** (06.08.2026), **mobile app manual**
   (29.10.2026): used via KB briefs only (facts 17, 23–26, 28).
@@ -271,7 +271,7 @@ K / A.
 - Podręcznik KSeF 2.0 cz. II (pkt 1.6, 1.6.2, 2.12, 6.3):
   https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/
 - Podręcznik KSeF 2.0 cz. III (samofakturowanie; not yet extracted, cite only after reading):
-  https://ksef.podatki.gov.pl/media/3ikdk3qm/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06082026.pdf
+  https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf
 
 ## Warning: Common Misconceptions
 

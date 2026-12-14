@@ -283,3 +283,28 @@ Fetched live in this run (git clone, commit `d4460b6`, 2026-11-17): `uprawnienia
 - FA_RR(1) schema version 1-1E (fact 10–11): check `faktury/schemy/RR/` and `api-changelog.md` for a
   new version.
 - Art. 145m (U3): expires 2026-12-31.
+
+## Update 2026-12-14: MF FA_RR(1) information sheet (listopad 2026) and JPK markers
+
+**Source:** MF, „Faktura VAT RR. Broszura informacyjna dotycząca struktury logicznej FA_RR(1)”,
+„Warszawa, listopad 2026 r.” (PDF created 2026-11-16, 60 pp.), Tier 2, first processed today:
+https://ksef.podatki.gov.pl/media/xpwnx22d/broszura-informacyjna-struktury-logicznej-fa_rr.pdf
+
+- **Consistent with this brief:** VAT RR in KSeF from 1.04.2026 at the farmer's choice; once the
+  farmer names the buyer, the buyer „do czasu odwołania tego wskazania […] jest obowiązany do
+  wystawiania faktur VAT RR i faktur VAT RR KOREKTA przy użyciu KSeF; obowiązek ten nie dotyczy
+  jednak […] w przypadku ogłoszonej awarii KSeF lub niedostępności systemu” (s. 3–4); schema „Pliki
+  wzoru nr: 2026/03/06/14189”, FA(3) does not apply (s. 4); issuable in Aplikacja Podatnika KSeF and
+  in software integrated with the API (s. 4); NIP of the farmer in Podmiot1 is required: „Bez
+  wskazania NIP w Podmiot1 nie jest możliwe wystawienie przez nabywcę […]” (s. 9; fact 12).
+- **Contradiction (schema version):** Tabela 2, s. 8: „KodFormularza […] kodSystemowy: FA_RR (1) -
+  wersjaSchemy: 1-0E.” The XSD at https://crd.gov.pl/wzor/2026/03/06/14189/schemat.xsd (fetched
+  2026-12-14) has `wersjaSchemy` fixed „1-1E”, as in fact 11 and API changelog 2.2.1 (fact 10:
+  „Schema `FA_RR (1) 1-1E` będzie obowiązywać na środowisku PROD od 01.04”). The XSD governs what
+  KSeF accepts; do not copy „1-0E” from the brochure. Status: documented, MF has not corrected the
+  brochure.
+- **JPK (see `jpk-vat-znaczniki-ksef.md`):** purchase register marker „VAT RR” for a VAT RR invoice
+  and VAT RR KOREKTA (Dz.U. 2025 poz. 1800, § 11 ust. 8 pkt 2 lit. b); the KSeF number of a VAT RR
+  invoice is entered if assigned by the filing day, and then „nie wykazuje się oznaczenia „DI””
+  (załącznik cz. II pkt 14); MF zestawienie v1.1 s. 4: DI for „dokumentów VAT-RR wystawionych poza
+  KSeF”.
