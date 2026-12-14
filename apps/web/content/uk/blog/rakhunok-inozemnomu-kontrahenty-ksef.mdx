@@ -2,7 +2,7 @@
 title: "Рахунок іноземному покупцеві в KSeF"
 description: "Покупець з ЄС: KodUE + NrVatUE, не NIP. Поза ЄС: KodKraju + NrID. Ставки np I, np II, 0 WDT, 0 EX і готові приклади XML."
 date: 2026-03-30
-updated: 2026-11-02
+updated: 2026-12-14
 section: blog
 locale: uk
 slug: "rakhunok-inozemnomu-kontrahenty-ksef"
@@ -111,7 +111,7 @@ sources:
 - **`KodKraju`**: код країни за ISO (`US`, `GB`, `CH`, `NO`)
 - **`NrID`**: іноземний ідентифікаційний номер (EIN у США, UTR у Великій Британії, UID у Швейцарії)
 
-`KodKraju` з'являється двічі: в `DaneIdentyfikacyjne` (податкова ідентифікація) і в `Adres` (місцезнаходження). Обидва поля обов'язкові.
+`KodKraju` з'являється двічі: в `DaneIdentyfikacyjne` (податкова ідентифікація) і в `Adres` (місцезнаходження). В `Adres` поле обов'язкове. В `DaneIdentyfikacyjne` схема і Посібник KSeF 2.0 (ч. II, п. 2.1.5) вважають його факультативним, але приклад правильного запису в Посібнику його містить. МФ не рекомендує дописувати код країни до номера в `NrID` (`CH9999999999` замість `CH` і `9999999999`).
 
 <XmlExample copyable>
   ```xml

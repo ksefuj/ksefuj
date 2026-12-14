@@ -2,7 +2,7 @@
 title: "Вхід до KSeF: Profil Zaufany чи підпис"
 description: "До KSeF входиш через Profil Zaufany на login.gov.pl або кваліфікованим підписом. Токен і сертифікат KSeF потрібні програмам, а не тобі."
 date: 2026-10-07
-updated: 2026-10-26
+updated: 2026-12-14
 section: guides
 locale: uk
 slug: "vkhid-do-ksef"
@@ -23,10 +23,12 @@ sources:
     url: "https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/"
   - label: "МФ: технічні повідомлення KSeF"
     url: "https://ksef.podatki.gov.pl/komunikaty-techniczne/"
-  - label: "CIRFMF ksef-docs: автентифікація"
-    url: "https://github.com/CIRFMF/ksef-docs/blob/main/uwierzytelnianie.md"
+  - label: "CIRFMF ksef-api: автентифікація"
+    url: "https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"
   - label: "CIRFMF ksef-api: звернення 834 (токени після 2026)"
     url: "https://github.com/CIRFMF/ksef-api/issues/834"
+  - label: "CIRFMF ksef-api: сертифікати KSeF (запит після токена неможливий)"
+    url: "https://github.com/CIRFMF/ksef-api/blob/main/certyfikaty-KSeF.md"
 translations:
   pl: "logowanie-ksef"
   en: "ksef-login"
@@ -60,7 +62,7 @@ mObywatel є державним мобільним застосунком, а e-
 
 <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20" label="FAQ МФ: KSeF 2.0" />
 <Source
-  href="https://github.com/CIRFMF/ksef-docs/blob/main/uwierzytelnianie.md"
+  href="https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"
   label="CIRFMF: автентифікація"
 />
 
@@ -157,11 +159,15 @@ mObywatel, документи KSeF не визначають.
 
 <Source
   href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
-  label="Посібник KSeF 2.0, ч. I, с. 42"
+  label="Посібник KSeF 2.0, ч. I, с. 41–44"
 />
 <Source
-  href="https://github.com/CIRFMF/ksef-docs/blob/main/uwierzytelnianie.md"
+  href="https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"
   label="CIRFMF: автентифікація"
+/>
+<Source
+  href="https://github.com/CIRFMF/ksef-api/blob/main/certyfikaty-KSeF.md"
+  label="CIRFMF ksef-api: сертифікати KSeF"
 />
 
 ### Що буде з токенами після 31 грудня 2026

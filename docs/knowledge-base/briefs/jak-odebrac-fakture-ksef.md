@@ -245,9 +245,11 @@ II pkt 3.1, 5.2, 6.2; cz. I s. 20).
     - Source: cz. II pkt 1.6.6, 1.8 (s. 22–26, 31–32 per `awaria-ksef-offline.md` fakt 6).
       Confidence: HIGH.
 
-22. **Tryb awaryjny (art. 106nf):** faktura „wydawana nabywcy poza KSeF z dwoma kodami QR"; do KSeF
-    w 7 dni roboczych od końca awarii. **Awaria całkowita (art. 106ng):** faktur nie przesyła się do
-    KSeF.
+22. **Tryb awaryjny (art. 106nf):** faktura wydawana nabywcy „w sposób uzgodniony (niezależnie od
+    statusu nabywcy)": poza KSeF z dwoma kodami QR albo w KSeF, wtedy sprzedawca „może dodatkowo
+    wydać" potwierdzenie transakcji (cz. II pkt 1.6.6, s. 26–27, wyd. 6.08.2026; corrected
+    2026-12-14, earlier extract said always outside KSeF with two QR codes); do KSeF w 7 dni
+    roboczych od końca awarii. **Awaria całkowita (art. 106ng):** faktur nie przesyła się do KSeF.
     - Source: cz. II pkt 1.6.6; `awaria-ksef-offline.md` fakt 3. Confidence: HIGH.
     - **NOT IN KB:** the date of receipt for a domestic NIP buyer of an awaria (106nf) or awaria
       całkowita (106ng) invoice. Do not state.
@@ -288,16 +290,24 @@ II pkt 3.1, 5.2, 6.2; cz. I s. 20).
     - Source: cz. II pkt 6.3, 1.6.2, 1.6.3, 1.6.4. Confidence: HIGH. Ania-relevant: yes.
       Corrections: link `/blog/faktura-korygujaca-ksef`.
 
-26. **Ukrycie faktury i zgłoszenie faktury scamowej:** cz. II (01.02.2026) mówi, że nabywca „może
-    skorzystać z opcji ukrycia faktury lub zgłoszenia faktury scamowej", wdrażanych „kilka miesięcy
-    po uruchomieniu KSeF 2.0", opisanych w cz. III.
-    - Source: cz. II pkt 6.3 (KB extract text). Confidence: HIGH that MF announced them.
-    - **NOT SETTLED:** availability date and mechanics. Podręcznik cz. III is NOT extracted in the
-      KB; `faktury-scamowe.md` marks all cz. III claims MEDIUM / not read. The published post
-      `/blog/falszywe-faktury-ksef` states „Od 1 kwietnia 2026" reporting in AP, one report per
-      invoice, only the buyer, withdrawable — none of this is backed by a KB extract of an MF
-      document. `mf-faq-podreczniki-2026.md` notes §6.3 changed in the 06.08.2026 edition (content
-      of the change not recorded). Link the post; do not restate its details as MF facts.
+26. **Ukrycie faktury i zgłoszenie faktury scamowej:** cz. II w wydaniu z 06.08.2026 (pkt 6.3,
+    s. 98) mówi tylko, że nabywca „będzie mógł skorzystać ewentualnie z opcji ukrycia faktury",
+    opisanej w cz. III; „Zostanie ona wdrożona produkcyjnie kilka miesięcy po uruchomieniu KSeF 2.0
+    w wersji produkcyjnej". Wydanie lutowe dodawało „lub w uzasadnionych sytuacjach – opcji
+    zgłoszenia faktury scamowej"; sierpniowe to usunęło.
+    - Source: cz. II pkt 6.3 (06.08.2026, verified 2026-12-14). Confidence: HIGH for the hiding
+      announcement; cz. II is no longer a source for scam reporting.
+    - **2026-12-14:** reporting is live and hiding is not, per [CZ3] 06.11.2026 pkt 7 (s. 78–80) and
+      AP manual 06.08.2026 pkt 5.3.3 (s. 117–123), verified live 2026-12-14; MF FAQ KSeF 2.0 pyt.
+      26: „Usługa zgłaszania faktur scamowych jest dostępna w Aplikacji Podatnika KSeF 2.0 i stale
+      rozwijana. Usługa ukrywania faktur zostanie udostępniona w kolejnych wersjach systemu." cz.
+      III pkt 7.2 says an invoice issued by mistake („w tym na niewłaściwego nabywcę") is not a scam
+      invoice, which explains why cz. II 6.3 names only hiding for the wrong-NIP case. Start date of
+      reporting: not stated. The published post `/blog/falszywe-faktury-ksef` states „Od 1 kwietnia
+      2026" reporting in AP, one report per invoice, only the buyer, withdrawable — none of this is
+      backed by a KB extract of an MF document. The 06.08.2026 change to §6.3 is the deletion of the
+      scam-reporting phrase (`podrecznik-ksef-20-czesc-ii.md` §6.3). Link the post; do not restate
+      its details as MF facts.
     - Whether a scam invoice in Ania's KSeF has tax effect for her: `faktury-scamowe.md` fakty
       2.1–2.2, MEDIUM, art. 88 not read. NOT SETTLED.
 

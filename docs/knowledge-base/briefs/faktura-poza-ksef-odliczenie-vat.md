@@ -377,6 +377,14 @@ KSeF (art. 106na ust. 3) ([CZ2] pkt 1.7, 5.1).
       Rozporządzenie JPK_VAT text; [NP] pyt. 8/9 verbatim. Backlog has a separate item
       `di-bfk-jpk-v7` (docs/content-backlog.md). Do not state BFK for out-of-KSeF purchase invoices
       in this post.
+    - **Update 2026-12-14:** now extracted in `jpk-vat-znaczniki-ksef.md` (Dz.U. 2025 poz. 1800; MF
+      zestawienie znaczników v1.1; [NP] pyt. 8/9 verbatim). Purchase-side BFK per MF v1.1 s. 3:
+      cash-register invoices and receipts treated as invoices (both „do 31 grudnia 2026 r.”),
+      bad-debt relief corrections, WNT / import of services invoices, art. 17 ust. 1 pkt 5; general
+      rule in the MF JPK brochure s. 43: BFK „w przypadku braku obowiązkowego wystawiania faktur
+      przy użyciu Krajowego Systemu e-Faktur”. A purchase invoice from a seller who ignored the KSeF
+      obligation is still not named in any MF source (that brief, A2): the restriction above stays
+      for that case.
 
 ---
 

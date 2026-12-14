@@ -246,7 +246,8 @@ not re-fetched in this run:
 - A JDG files it only to register the fingerprint of its own qualified signature whose certificate
   carries neither NIP nor PESEL. Source: Podręcznik KSeF 2.0 cz. I s. 33, 57, 66.
 - A company registers in ZAW-FA a qualified seal whose certificate lacks its NIP. Source: Dz.U. 2025
-  poz. 1815 § 6 ust. 5; ZAW-FA(3) footnote 5; cz. I s. 33-34 (Przykład 9).
+  poz. 1815 § 6 ust. 5; ZAW-FA(3) footnote 5; cz. I s. 34-35 (pkt 2.3; Przykład 9 is on s. 35; s. 33
+  is Przykład 8, the signature case).
 - § 6 ust. 4 (signature of a natural-person taxpayer without NIP and PESEL, fingerprint reported in
   ZAW-FA) confirmed verbatim in a live fetch on 2026-12-06 and added to the citation, with cz. I s.
   57 („Jedynym wyjątkiem…”).

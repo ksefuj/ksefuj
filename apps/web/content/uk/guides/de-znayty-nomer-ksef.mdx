@@ -2,6 +2,7 @@
 title: "Номер KSeF шукай у KSeF, а не в XML"
 description: "Номер KSeF має 35 знаків, і його присвоює система. Продавець бачить його після надсилання й в UPO, покупець у списку рахунків і під QR-кодом."
 date: 2026-11-07
+updated: 2026-12-14
 section: guides
 locale: uk
 slug: "de-znayty-nomer-ksef"
@@ -84,7 +85,7 @@ translations:
 
 ## Навіщо тобі номер KSeF
 
-**Банківський переказ.** З 1 січня 2027 р. активний платник VAT (czynny podatnik VAT), оплачуючи іншому активному платнику VAT рахунок із KSeF, вписує в призначення платежу його номер KSeF (ст. 108g закону про ПДВ). За кілька рахунків одного продавця вказує зведений ідентифікатор, який генерує продавець або покупець у програмі, під'єднаній до KSeF. Мінфін анонсує цю функцію й в Aplikacja Podatnika. У разі розщепленого платежу (split payment) номер вписують у повідомлення переказу (ст. 108a ust. 3 pkt 3). <Source href="https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/" label="Мінфін: номер KSeF і зведений ідентифікатор" /> Винятки й подробиці описуємо в статті про [номер KSeF у призначенні платежу](/uk/blog/nomer-ksef-u-perekazi).
+**Банківський переказ.** З 1 січня 2027 р. активний платник VAT (czynny podatnik VAT), оплачуючи іншому активному платнику VAT рахунок із KSeF, вписує в призначення платежу його номер KSeF (ст. 108g закону про ПДВ). За кілька рахунків одного продавця вказує зведений ідентифікатор, який може згенерувати продавець, покупець або, наприклад, третя особа, пов'язана з рахунком, у програмі, під'єднаній до KSeF. Мінфін анонсує цю функцію й в Aplikacja Podatnika. У разі розщепленого платежу (split payment) номер вписують у повідомлення переказу (ст. 108a ust. 3 pkt 3). <Source href="https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/" label="Мінфін: номер KSeF і зведений ідентифікатор" /> Винятки й подробиці описуємо в статті про [номер KSeF у призначенні платежу](/uk/blog/nomer-ksef-u-perekazi).
 
 **Коригувальний рахунок.** У коригуванні ти вказуєш номер KSeF рахунку, який виправляєш (поле `NrKSeFFaKorygowanej`, разом із позначкою `NrKSeF` = 1). Так само рахунок, що закриває авансові платежі, вказує номери KSeF авансових рахунків. <Source href="https://ksef.podatki.gov.pl/media/nuclnu0w/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf" label="Брошура FA(3), с. 69–70 і 84–85" /> <Source href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf" label="Посібник KSeF 2.0, ч. II, п. 4.1.1–4.1.2" /> Усе коригування крок за кроком описуємо в статті про [коригувальний рахунок у KSeF](/uk/blog/koryguvalna-faktura-ksef).
 

@@ -162,8 +162,8 @@ electronically, without ZAW-FA (cz. I, p. 57).
     **Seal fingerprint (live 2026-12-03):** a qualified seal whose certificate lacks the taxpayer's
     NIP (e.g. issued abroad) can be used after its SHA-256 fingerprint is registered in ZAW-FA
     (purpose 4, part D, no part C). Source: Dz.U. 2025 poz. 1815 § 6 ust. 5; ZAW-FA(3) footnote 5;
-    cz. I pp. 33-34 (Przykład 9), 65-66; FAQ KSeF 2.0 „Czym jest zgłaszanie odcisku palca”. Tier
-    1/2. HIGH.
+    cz. I pp. 34-35 (pkt 2.3; Przykład 9 on p. 35), 65-66; FAQ KSeF 2.0 „Czym jest zgłaszanie
+    odcisku palca”. Tier 1/2. HIGH.
 
 ### G. KSeF 1.0 carry-over, cost, deadlines, penalties
 

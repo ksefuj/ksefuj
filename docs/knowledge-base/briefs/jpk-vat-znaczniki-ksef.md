@@ -1,0 +1,215 @@
+# Research Brief: Znaczniki NrKSeF, OFF, BFK i DI w JPK_VAT z deklaracją
+
+**Requested by:** Orchestrator (source refresh 2026-12-14) **Date:** 2026-12-14 **Freshness:**
+2026-12-14 (all sources below fetched live on this date) **For content:** reference for posts that
+mention JPK markers (`awaria-ksef-offline`, backlog item `di-bfk-jpk-v7`, posts on invoices outside
+KSeF) **Target personas:** Pani Krystyna (biuro rachunkowe), JDG owners who file their own JPK_V7
+
+**Target query:** „JPK_V7 BFK DI OFF" / „jaki znacznik w JPK faktura offline"
+
+**Answer in two sentences:** W JPK_V7M(3)/V7K(3) przy każdej fakturze podaje się numer KSeF, a gdy w
+dniu złożenia ewidencji go nie ma, jedno z oznaczeń: OFF (faktura z trybu awaryjnego, art. 106nf
+ust. 1), BFK (faktura elektroniczna lub papierowa wystawiona poza KSeF) albo DI (dowód inny niż
+faktura) (rozporządzenie, Dz.U. 2025 poz. 1800; MF „stosowanie znaczników” v1.1, s. 1–4). Faktury
+offline24 i z niedostępności bez numeru KSeF oznacza się DI i po uzyskaniu numeru koryguje
+ewidencję, przy czym rozporządzenie wiąże ten obowiązek z fakturą „udostępnianą nabywcy w sposób
+inny niż przy użyciu Krajowego Systemu e-Faktur”; faktur OFF korygować nie trzeba.
+
+**What changes the answer:**
+
+- Czy faktura ma numer KSeF na dzień złożenia/przesłania ewidencji: jeśli tak, zawsze NrKSeF, we
+  wszystkich trybach (zestawienie v1.1 s. 1; broszura JPK s. 17).
+- Tryb: awaryjny (106nf) → OFF; offline24 (106nda) i niedostępność (106nh ust. 1) → DI; awaria
+  całkowita (106ng) → BFK (strona sprzedaży).
+- Strona ewidencji: listy przypadków BFK i DI różnią się dla sprzedaży i zakupów (fakty 6–9).
+- Okres: przypadki BFK „w lutym lub marcu 2026”, „w 2026 r.” oraz faktury z kas (do 31.12.2026) są
+  przejściowe.
+
+## Sources (all Tier noted; page = PDF page)
+
+- **[R1800] Tier 1.** Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 grudnia 2025 r. w
+  sprawie zmiany rozporządzenia zmieniającego rozporządzenie w sprawie szczegółowego zakresu danych
+  zawartych w deklaracjach podatkowych i w ewidencji w zakresie podatku od towarów i usług, Dz.U.
+  2025 poz. 1800 (ogłoszone 17.12.2025, wchodzi w życie dzień po ogłoszeniu):
+  https://api.sejm.gov.pl/eli/acts/DU/2025/1800/text.pdf. It rewrites the changes made by the
+  regulation of 29.12.2023 (Dz.U. 2024 poz. 13 i 947) to the base regulation of 15.10.2019 (Dz.U.
+  2019 poz. 1988): § 10 ust. 5 (sales markers), § 11 ust. 8 (purchase markers), załącznik część II
+  pkt 14–15. Section numbers § 10 / § 11 taken from Dz.U. 2024 poz. 13 § 1 pkt 3 („w § 10”) and pkt
+  4 („w § 11”).
+- **[ZN] Tier 3.** MF, „JPK_VAT z deklaracją – stosowanie w części ewidencyjnej znaczników w polu
+  „Dane z faktur lub oznaczenia dotyczące występowania faktur w Krajowym Systemie e-Faktur” –
+  zestawienie przypadków”, Wersja 1.1 (PDF created 2026-07-30, 4 pp.):
+  https://ksef.podatki.gov.pl/media/vvzfzmna/jpk_vat-z-deklaracja-stosowanie-znacznikow_v11.pdf
+  (byte-identical copy:
+  https://www.podatki.gov.pl/media/o1jppu0e/jpk_vat-z-deklaracja-stosowanie-znacznikow_v11.pdf).
+  Earlier v1.0 (PDF 2026-03-31):
+  https://www.podatki.gov.pl/media/lzafohup/jpk_vat-z-deklaracja-stosowanie-znacznikow.pdf.
+- **[BJPK] Tier 2/3.** MF, „Broszura informacyjna dot. struktury JPK_VAT z deklaracją [JPK_V7M(3),
+  JPK_V7K(3)]”, Warszawa, styczeń 2026 (85 pp.):
+  https://www.podatki.gov.pl/media/wgbkrejs/broszura-jpk_vat-z-deklaracj%C4%85-od-1-lutego-2026-r.pdf
+  — s. 17–18 (sprzedaż), s. 42–43 (zakupy).
+- **[NP] Tier 3.** MF FAQ „Najczęstsze pytania”, pyt. 8 i 9 (opublikowano 15.04.2026, zmodyfikowano
+  29.04.2026): https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/
+
+## Key Facts (ready to use)
+
+### A. The four values (Tier 1)
+
+1. **Sales register markers.** LAW. [R1800] new § 10 ust. 5: „Ewidencja zawiera następujące
+   oznaczenia dla: 1) faktur: a) „OFF” – faktura, o której mowa w art. 106nf ust. 1 ustawy, która na
+   dzień złożenia ewidencji nie posiada numeru identyfikującego tę fakturę w Krajowym Systemie
+   e-Faktur, b) „BFK” – faktura elektroniczna oraz faktura w postaci papierowej, c) „FP” – faktura,
+   o której mowa w art. 106h ust. 1 ustawy; 2) innych dowodów sprzedaży: a) „DI” – dowód inny niż
+   faktura, b) „RO” – zbiorczy dowód sprzedaży z kas rejestrujących, c) „WEW” – dowód wewnętrzny.”
+   (PDF s. 2). Confidence: HIGH. Krystyna: yes. JDG: yes.
+2. **Purchase register markers.** LAW. [R1800] new § 11 ust. 8: OFF and BFK worded as in fact 1,
+   plus „MK” (metoda kasowa); „2) innych dowodów nabycia: a) „DI” – dowód inny niż faktura, b) „VAT
+   RR” – faktura VAT RR […] i faktura VAT RR KOREKTA, c) „WEW” – dowód wewnętrzny.” (PDF s. 2).
+   Confidence: HIGH.
+3. **KSeF number in the register if assigned by the filing day.** LAW. [R1800] załącznik cz. II pkt
+   14: „Numer identyfikujący w Krajowym Systemie e-Faktur fakturę, fakturę VAT RR […] i fakturę VAT
+   RR KOREKTA jest wykazywany w ewidencji, o ile został on nadany i nastąpiło to do dnia przesłania
+   ewidencji.” Same point: VAT RR with a KSeF number gets no „DI” (PDF s. 3). Confidence: HIGH.
+4. **DI for offline24 / unavailability invoices and the correction duty.** LAW. [R1800] załącznik
+   cz. II pkt 15: „W przypadku gdy faktura jest wystawiana w sposób określony w art. 106nda ust. 1
+   oraz art. 106nh ust. 1 ustawy, i udostępniana nabywcy w sposób inny niż przy użyciu Krajowego
+   Systemu e-Faktur oraz na dzień przesłania ewidencji podatnik nie posiada numeru identyfikującego
+   tę fakturę w Krajowym Systemie e-Faktur, jest ona wykazywana w ewidencji po stronie danych
+   pozwalających na prawidłowe rozliczenie podatku należnego i oznaczana jako „DI”. Po uzyskaniu
+   numeru identyfikującego tę fakturę w Krajowym Systemie e-Faktur podatnik koryguje ewidencję i
+   oznacza tę fakturę numerem identyfikującym ją w Krajowym Systemie e-Faktur.” (PDF s. 3).
+   Confidence: HIGH (text); see Ambiguity A1 for the condition „udostępniana nabywcy w sposób inny”.
+5. **FP until 31.12.2026 covers cash-register invoices.** LAW. [R1800] § 11c: „W okresie od dnia 1
+   lutego 2026 r. do dnia 31 grudnia 2026 r. zawarte w ewidencji oznaczenie „FP” obejmuje fakturę, o
+   której mowa w art. 106h ust. 1 ustawy, oraz fakturę elektroniczną i fakturę w postaci papierowej
+   wystawione przy użyciu kas rejestrujących.” (PDF s. 3). Confidence: HIGH. Note: FP is a separate
+   field („TypDokumentu”, [BJPK] s. 17), not one of NrKSeF/OFF/BFK/DI.
+
+### B. Which invoices get which marker: sales (MF guidance, [ZN] v1.1)
+
+6. **NrKSeF (sales).** [ZN] s. 1: „Faktura została wystawiona za pośrednictwem KSeF i na dzień
+   złożenia JPK_VAT ma nadany nr KSeF.” „Podanie numeru KSeF ma zastosowanie do wszystkich trybów
+   wystawiania faktur (offline24, awaria, niedostępność systemu), jeśli z chwilą złożenia JPK_VAT z
+   deklaracją faktury te zostały przesłane do KSeF i posiadają numer identyfikujący je w KSeF.” Same
+   in [BJPK] s. 17. Confidence: HIGH.
+7. **OFF (sales).** [ZN] s. 1: „Oznaczenie dotyczy faktury wystawionej w trybie awarii, o której
+   mowa w art. 106nf ust. 1 ustawy, która na dzień złożenia ewidencji nie posiada numeru
+   identyfikującego tę fakturę w Krajowym Systemie e-Faktur.” „Uwaga: Podatnik nie ma obowiązku
+   dokonania korekty ewidencji JPK_VAT po uzyskaniu numeru KSeF.” Same in [BJPK] s. 18. Confidence:
+   HIGH.
+8. **BFK (sales).** [ZN] s. 1–2: „Oznaczenie dotyczy faktury elektronicznej oraz faktury w postaci
+   papierowej: wystawionych bez użycia Krajowego Systemu e-Faktur, tj. w przypadku wystawienia
+   faktury poza Krajowym Systemem e-Faktur.” Listed sales cases:
+   - „wystawionych w trakcie awarii całkowitej KSeF,”
+   - „które zostały wystawione przed wdrożeniem obowiązkowego KSeF, tj. przed 1 lutego 2026 i
+     zostały wykazane w JPK_VAT za okres od 1 lutego 2026 r.,”
+   - „które zostały wystawione w lutym lub marcu 2026 r. poza KSeF przez podatników, dla których
+     obowiązek KSeF przypada na 1 kwietnia 2026 r.,”
+   - „które zostały wystawione w 2026 r. poza KSeF przez podatników, którzy nie mają obowiązku
+     wystawiania faktur przy użyciu KSeF,”
+   - „które zostały wystawione poza KSeF i wykazywane w związku z korektą z tytułu tzw. ulgi za złe
+     długi,”
+   - „wystawionych przy wewnątrzwspólnotowym nabyciu towarów (WNT) oraz imporcie usług,”
+   - „wystawionych dla dostawy towarów, dla których podatnikiem jest nabywca zgodnie z art. 17 ust.
+     1 pkt 5 ustawy.” [BJPK] s. 18 gives „faktura na rzecz konsumenta” as a BFK example and „także”
+     total failure (art. 106ng). Confidence: HIGH (MF guidance, not law).
+9. **DI (sales).** [ZN] s. 2: „Oznaczenie dotyczy dowodu innego niż faktura w szczególności:”
+   - „dokumentów nieobjętych oznaczeniami OFF i BFK (np. dowód wewnętrzny, zbiorczy dowód sprzedaży
+     z kas rejestrujących itp.),”
+   - „faktur wystawionych w trybie offline24 (art. 106nda ustawy) oraz w trakcie niedostępności
+     systemu (art. 106nh ust. 1 ustawy), które na dzień przesłania ewidencji nie posiadają numeru
+     identyfikującego tę fakturę w KSeF,”
+   - WNT and import of services documented by a document other than an invoice („oznaczanych w JPK
+     znacznikiem WEW”), import of goods under art. 33a, supplies under art. 17 ust. 1 pkt 5.
+   - „Ważne: W przypadku ujęcia w ewidencji faktury wystawionej w trybie offline24 (art. 106nda
+     ustawy) oraz w trakcie niedostępności systemu (art. 106nh ust. 1 ustawy) i udostępnionej
+     nabywcy w sposób inny niż przy użyciu KSeF, dla której zastosowano w ewidencji oznaczenie DI -
+     po uzyskaniu numeru KSeF podatnik powinien skorygować zastosowane oznaczenie poprzez oznaczenie
+     tej faktury numerem KSeF.” Confidence: HIGH.
+
+### C. Which invoices get which marker: purchases ([ZN] v1.1)
+
+10. **NrKSeF (purchases).** [ZN] s. 3: „Faktura została wystawiona za pośrednictwem KSeF i na dzień
+    złożenia JPK_VAT faktura ma nadany nr KSeF”. Confidence: HIGH.
+11. **OFF (purchases).** [ZN] s. 3: invoice from emergency mode (art. 106nf ust. 1) without a KSeF
+    number on the filing day; „Podatnik nie ma obowiązku dokonania korekty ewidencji JPK_VAT po
+    nadaniu numeru KSeF.” Confidence: HIGH.
+12. **BFK (purchases).** [ZN] s. 3: invoices „wystawionych bez użycia Krajowego Systemu e-Faktur,
+    tj. w przypadku otrzymania faktury wystawionej poza Krajowym Systemem e-Faktur.” Listed cases:
+    - „elektronicznej lub faktury w postaci papierowej wystawionych przy użyciu kas rejestrujących
+      (takie faktury mogą być wystawiane do 31 grudnia 2026 r.),”
+    - „paragonów fiskalnych uznanych za faktury wystawione zgodnie z art. 106e ust. 5 pkt 3 (takie
+      faktury mogą być wystawiane do 31 grudnia 2026 r.),”
+    - „wystawionych poza KSeF, wykazywanych w związku z korektą z tytułu tzw. ulgi za złe długi,”
+    - WNT and import of services invoices; supplies under art. 17 ust. 1 pkt 5. [BJPK] s. 43: BFK „w
+      przypadku braku obowiązkowego wystawiania faktur przy użyciu Krajowego Systemu e-Faktur.”
+      Confidence: HIGH for the listed cases; see Ambiguity A2 for cases not listed.
+13. **DI (purchases).** [ZN] s. 4: „wszystkich innych przypadków dokumentów, które nie będą
+    posiadały numeru KSeF i nie zostały przesłane do KSeF, ani nie będzie można ich oznaczyć BFK i
+    OFF, ale pojawia się konieczność wykazania ich w ewidencji”; in particular offline24 / art.
+    106nh ust. 1 invoices without a KSeF number on the filing day, WNT / import of services
+    documented by a non-invoice document („znacznikiem WEW”), import of goods „( w tym importu
+    towarów rozliczanego zgodnie z art.33a ustawy o VAT)”, art. 17 ust. 1 pkt 5 supplies,
+    „dokumentów VAT-RR wystawionych poza KSeF.” Confidence: HIGH. The purchase table has no
+    correction note for DI (contrast fact 9).
+
+### D. Version history
+
+14. **v1.0 → v1.1 change.** [ZN] s. 4 „REJESTR ZMIAN”: „Wersja 1.1 W obu tabelach usunięto przypadek
+    zastosowania oznaczenia BFK do faktur wystawionych przy imporcie towarów (w tym imporcie towarów
+    rozliczanym zgodnie z art. 33a ustawy o VAT)”. Verified by text diff of v1.0 (31.03.2026) and
+    v1.1: that is the only substantive difference (plus „wystawione” → „wystawionej” typo fix).
+    Confidence: HIGH.
+
+## Contradictions & Ambiguities
+
+- **C1. FAQ pyt. 9 still lists BFK for import of goods under art. 33a.** [NP] pyt. 9 (modified
+  29.04.2026): BFK list includes „wystawionych przy imporcie towarów rozliczanym zgodnie z art. 33a
+  ustawy o VAT,”; [NP] pyt. 8 lists the same art. 33a import records under DI; [ZN] v1.1
+  (30.07.2026) removed the BFK case for import of goods in both tables. Newer Tier 3 document
+  supersedes: use v1.1 (DI for art. 33a import). Status: documented, not resolved by MF on the FAQ
+  page.
+- **A1. Condition for the DI correction duty.** [R1800] pkt 15 and [ZN] s. 2 (sales) tie DI and the
+  later correction to an offline24 / 106nh invoice „udostępniana nabywcy w sposób inny niż przy
+  użyciu Krajowego Systemu e-Faktur”. [BJPK] s. 18 (January 2026) states the correction duty without
+  that condition. Neither source says what marker applies to an offline24 invoice without a KSeF
+  number that was NOT made available outside KSeF (e.g. a buyer with Polish NIP, who receives it
+  only through KSeF, art. 106nda ust. 3), other than [ZN]'s general DI line, which has no such
+  condition. Do not state that every DI must be corrected; quote the condition.
+- **A2. Purchase invoices outside KSeF not listed in [ZN].** Art. 145m (≤ 10 000 zł) invoices,
+  foreign sellers, and sellers who issued outside KSeF despite the obligation are not named in the
+  purchase BFK list; [BJPK] s. 43 gives the general rule „braku obowiązkowego wystawiania faktur
+  przy użyciu Krajowego Systemu e-Faktur”. For a seller who ignored the obligation, no MF source in
+  the KB names the marker. UNSETTLED.
+- **A3. Sales: art. 145m invoices.** [ZN] sales BFK names invoices issued „w 2026 r. poza KSeF przez
+  podatników, którzy nie mają obowiązku wystawiania faktur przy użyciu KSeF”; whether a taxpayer
+  using the art. 145m limit counts as one „którzy nie mają obowiązku” is not stated. MEDIUM.
+
+## Unsettled Questions
+
+- Marker for an offline24 invoice issued to a NIP buyer (delivered only via KSeF) that still has no
+  KSeF number on the filing day (A1).
+- Marker for a purchase invoice received outside KSeF from a seller who was obliged to use KSeF
+  (A2).
+- Deadline / period for the DI → NrKSeF correction: not stated in [R1800] or [ZN].
+- Markers from 2027 after art. 145m/145n and § 11c expire: no MF document yet.
+
+## Warning: Common Misconceptions
+
+- „BFK = tylko awaria całkowita”: no; total failure is one of several sales BFK cases (fact 8).
+- „OFF = awaria całkowita”: no; OFF is art. 106nf ust. 1 (tryb awaryjny) (fact 1).
+- „OFF trzeba później poprawić na numer”: no; „nie ma obowiązku dokonania korekty” (facts 7, 11).
+- „Każde DI zawsze koryguje się do numeru”: the duty in [R1800] pkt 15 is tied to invoices made
+  available outside KSeF (A1).
+- „Import towarów = BFK”: v1.0 / FAQ pyt. 9 said so; v1.1 removed it (fact 14, C1).
+- „Napis OFFLINE pod kodem QR = znacznik OFF”: the QR label marks an unsent invoice; the JPK marker
+  OFF means emergency mode (art. 106nf).
+
+## Freshness Markers
+
+- [ZN] v1.1 (2026-07-30): check the MF downloads page for v1.2.
+- [NP] pyt. 9 still on v1.0 wording (C1): re-check after the next FAQ update.
+- BFK cases „w lutym lub marcu 2026”, „w 2026 r.”, cash-register invoices and § 11c FP: expire with
+  2026; review after 2027-01-01.
+- Draft or new JPK_VAT regulation amendments: check Dz.U. (title „szczegółowego zakresu danych
+  zawartych w deklaracjach podatkowych i w ewidencji”).

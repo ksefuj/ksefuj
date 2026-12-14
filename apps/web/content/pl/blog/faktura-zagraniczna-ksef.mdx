@@ -2,7 +2,7 @@
 title: "Faktura dla zagranicznej firmy też trafia do KSeF"
 description: "Trafia do KSeF jak krajowa. Firmie z UE wpisujesz KodUE i NrVatUE zamiast NIP-u, nabywcy spoza UE KodKraju i NrID. Stawki to np I, np II, 0 WDT i 0 EX."
 date: 2026-03-30
-updated: 2026-11-02
+updated: 2026-12-14
 section: blog
 locale: pl
 slug: "faktura-zagraniczna-ksef"
@@ -115,7 +115,7 @@ Klient z USA, Szwajcarii, Kanady czy Wielkiej Brytanii (po Brexicie nie jest w U
 - **`KodKraju`**: kod ISO kraju (`US`, `GB`, `CH`, `NO`)
 - **`NrID`**: zagraniczny numer identyfikacyjny (EIN w USA, UTR w UK, UID w Szwajcarii)
 
-`KodKraju` pojawia się dwa razy: w `DaneIdentyfikacyjne` (identyfikacja podatkowa) i w `Adres` (siedziba). Oba pola są wymagane.
+`KodKraju` pojawia się dwa razy: w `DaneIdentyfikacyjne` (identyfikacja podatkowa) i w `Adres` (siedziba). W `Adres` jest wymagany. W `DaneIdentyfikacyjne` schemat i Podręcznik KSeF 2.0 (cz. II, pkt 2.1.5) traktują go jako fakultatywny, ale przykład prawidłowego zapisu w Podręczniku go zawiera. MF nie zaleca doklejania kodu kraju do numeru w `NrID` (`CH9999999999` zamiast `CH` i `9999999999`).
 
 <XmlExample copyable>
   ```xml

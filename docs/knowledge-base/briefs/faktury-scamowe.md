@@ -17,6 +17,18 @@ validator
 >   kept if art. 86 met; buyer should secure evidence of the transaction. See
 >   `mf-faq-podreczniki-2026.md`.
 
+> **2026-12-14 update (Topic 3 superseded).** Podręcznik cz. III 06.11.2026 pkt 7–8
+> (https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf),
+> the AP manual 06.08.2026 pkt 5.3.3 and MF FAQ KSeF 2.0 pyt. 26 were read live. Reporting
+> („Zgłoszenie nadużycia") is live in Aplikacja Podatnika; hiding is announced only. Corrections:
+> fact 3.1 „from 1 April 2026" has no MF source (FAQ says only „jest dostępna"); fact 3.4 is wrong:
+> anyone with invoice access in the context may report (buyer, employee, Podmiot3), only the seller
+> and those it authorised may not (pkt 7.1, 7.3); fact 3.2: the report has a description field and a
+> declaration, a justification is required only to withdraw (pkt 7.3, 7.5). Facts 3.3, 3.5, 3.6
+> confirmed (pkt 7.3, 7.4, 7.5; max two reports and two withdrawals). Reporting is optional and not
+> regulated by law (pkt 7.2). Invoices issued by mistake, incl. to the wrong buyer, are not scam
+> invoices (pkt 7.2). See `falszywe-faktury-ksef.md` facts 13–14.
+
 ## Source Corpus Used
 
 | Source                                                               | Tier            | File / URL                                                         | Status                                                                                                                                                     |

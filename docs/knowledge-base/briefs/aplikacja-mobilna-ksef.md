@@ -113,9 +113,13 @@ invoices in PLN, plus corrections of invoices that were issued in the mobile app
     - Source: FAQ MF (Uprawnienia Q2-Q4, Q8) (KB: `zwolniony-z-vat-ksef.md` fact 14;
       `faktura-z-kasy-fiskalnej-ksef-2027.md` fact 14). Tier 3. HIGH. Applies to KSeF in general.
       The KB has no mobile-specific confirmation.
-11. **Mobile manual edition: 2026-08-31** (AP manual and Podręcznik cz. I-IV: 2026-08-06).
-    - Source: `CHANGELOG.md` l. 73; `WATCHLIST.md` l. 38. HIGH. Freshness: check for a newer edition
-      before publishing.
+11. **Mobile manual edition: v2.4.0, 2026-10-29** (file
+    `podrecznik-uzytkownika-aplikacji-mobilnej-ksef-29102026.pdf`, read 2026-11-11, see „Local
+    verification” above; the 2026-08-31 edition is superseded). AP manual and Podręcznik cz. I, II,
+    IV: 2026-08-06; Podręcznik cz. III: 2026-11-06 (download page re-checked 2026-12-14,
+    `mf-faq-podreczniki-2026.md` fact 3).
+    - Source: MF downloads page https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/ ;
+      `CHANGELOG.md` 2026-12-14 entry. HIGH. Freshness: check for a newer edition before publishing.
 
 ---
 
