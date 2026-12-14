@@ -323,6 +323,25 @@
       "retired": {}
     },
     {
+      "id": "ksef-ap-test-version",
+      "kind": "listing",
+      "url": "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/",
+      "checkedAt": "2026-12-14T08:13:58.317Z",
+      "documents": {
+        "https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf": {
+          "url": "https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf",
+          "text": "Instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF 2.0 wersja testowa",
+          "edition": null,
+          "firstSeen": "2026-12-14T08:13:58.317Z",
+          "checkedAt": "2026-12-14T08:13:58.317Z",
+          "sha256": "3c20120d852fb04b219f6673daa59069cc88e4b48c02149ed647986f357bc2e8",
+          "contentLength": 622988,
+          "lastModified": "Mon, 03 Nov 2025 14:08:46 GMT"
+        }
+      },
+      "retired": {}
+    },
+    {
       "id": "ksef-faq-20",
       "kind": "page",
       "url": "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/",
