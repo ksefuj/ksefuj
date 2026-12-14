@@ -137,11 +137,42 @@ what is not yet settled.
       unsettled. Extends the pattern that earns the most search clicks (one situation, one answer:
       `faktura-zagraniczna-ksef`, `najem-lokalu-ksef`, `ryczalt-ksef`). Link
       `faktura-dla-osoby-prywatnej-ksef`, `koniec-limitu-10000-zl`, `zwolniony-z-vat-ksef`
+- [ ] **NEW** `podatki-2027-jdg-weto` — Podatki JDG w 2027: skala, ryczałt i limity po wecie
+      (working title; the title must state the verified answer) · „zmiany podatkowe 2027 JDG” /
+      „limit ryczałtu 2027” / „skala podatkowa 2027” · A, K · before 1 January 2027 · Sejm druk 3149
+      and its process page (api.sejm.gov.pl/sejm/term10/processes), prezydent.pl decision of
+      2026-11-27, legislacja.gov.pl UD116, Dz.U. (family-foundation tax, signed), podatki.gov.pl „co
+      się zmienia” · UNVERIFIED (press only): the President vetoed the PIT/CIT/ryczałt amendment on
+      2026-11-27, so the 12%/32% scale with the 120 000 zł threshold, the 2 mln euro ryczałt limit
+      and the 19% CIT stay; a Sejm vote on overriding the veto is reported as planned. Press
+      disagrees (podatki.biz reports changes to ulgi „zatwierdzone”), so check which act was signed
+      and which was vetoed, and what the Sejm did since. One situation, one answer; say what is not
+      settled if the override vote is pending. Signal: prawo.pl, pit.pl, infakt.pl, 2026-11-27 to
+      2026-12-06. Link `ryczalt-ksef`, `ikze-na-ryczalcie`, `zmiana-formy-opodatkowania-2027`
 - [ ] **NEW** `skladki-zus-2027` — Składki ZUS 2027: ile zapłaci JDG co miesiąc · „składki ZUS 2027”
       · A · not before 2026-12-21, and only once the 2027 amounts are official · zus.pl, the
       minimum-wage regulation, the forecast average wage for 2027 · every amount from a Tier 1–3
       source with the basis shown; say which amounts are not yet published instead of estimating ·
       link `wakacje-skladkowe-zus`
+- [ ] **NEW** `skladka-zdrowotna-2027-jdg` — Składka zdrowotna JDG od lutego 2027: ile zapłacisz na
+      skali, liniówce i ryczałcie · „składka zdrowotna 2027” · A · new contribution year starts 1
+      February 2027; GUS announcement for ryczałt thresholds expected around 20 January 2027
+      (UNVERIFIED) · ustawa o świadczeniach opieki zdrowotnej art. 81, zus.pl information on the
+      2027 base, GUS obwieszczenie, the minimum-wage regulation · UNVERIFIED (press): minimum wage 4
+      950 zł from 2027-01-01 (Dz.U. 2026 poz. 1213?), so the minimum on skala/liniowy would be 9% ×
+      4 950 = 445,50 zł from February (432,54 zł for January); ryczałt amounts depend on the GUS
+      figure and are not published. Do not estimate ryczałt amounts: say they are pending. Signal:
+      ifirma.pl, bezprawnik.pl, 2026-12. Not before 2026-12-21; write only the amounts that are
+      official. Distinct from `skladki-zus-2027` (social insurance): link both
+- [ ] **NEW** `maly-zus-plus-2027` — Mały ZUS Plus w 2027: kto może i do kiedy się zgłosić · „mały
+      ZUS plus 2027” · A · apply by 31 January 2027 (a Sunday, so 1 February: verify) with ZUS ZUA
+      or ZZA, code 05 90 or 05 92 · ustawa o systemie ubezpieczeń społecznych art. 18c, zus.pl „Mały
+      ZUS Plus: nowe zasady od 2026 r.” · UNVERIFIED: the new 36-of-60-months counting from 2026 and
+      whether those who used up 36 months can start a new period in January 2027 (one press source);
+      revenue limit test against 2026 income; the 2027 amounts (press: 469,85 zł without sickness
+      insurance) wait for the official ZUS table. Gap: no post; `wakacje-skladkowe-zus` covers only
+      the holiday. Signal: infor.pl, firmove.pl, 2026-12. Link `wakacje-skladkowe-zus`,
+      `skladki-zus-2027`
 - [ ] **NEW** `zmiana-formy-opodatkowania-2027` — Do kiedy zmienisz formę opodatkowania na 2027 r.?
       · „zmiana formy opodatkowania 2027” · A · not before 2026-12-28; deadline 20 February 2027
       (verify) · PIT act art. 9a, ryczałt act art. 9, podatki.gov.pl, biznes.gov.pl (CEIDG) · answer
@@ -269,6 +300,12 @@ every fact against Tier 1–3 sources (statute, ZUS, GUS, podatki.gov.pl, biznes
 
 - [ ] `limit-zwolnienia-vat-2027` — Limit zwolnienia z VAT w 2027 r. · „limit zwolnienia VAT 2027” ·
       A · before January · VAT act art. 113 · link `zwolniony-z-vat-ksef`
+- [ ] `kalendarz-jdg-2027` — Kalendarz JDG 2027: terminy podatków, ZUS i CEIDG miesiąc po miesiącu ·
+      „kalendarz podatkowy 2027 JDG” · A · before 1 January 2027 · ordynacja podatkowa art. 12, PIT
+      act, VAT act art. 99, zus.pl, podatki.gov.pl · one table of recurring and one-off deadlines
+      (JPK_V7, PIT-28/36/36L, ZUS on the 5th/10th/15th/20th by payer type, change of tax form by 20
+      February, PIT annual deadlines); weekend shifts for 2027 computed from the calendar and shown.
+      Evergreen with a seasonal peak. Link `zmiana-formy-opodatkowania-2027`, `skladki-zus-2027`
 - [ ] **UK/EN** for `wakacje-skladkowe-zus` once its 2027 update lands (large Ukrainian JDG
       audience; PKD 2025 already has UK)
 
