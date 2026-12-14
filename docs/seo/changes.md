@@ -5,6 +5,19 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-14
+
+- **Page:** `/guides/logowanie-ksef`
+  - **Change:** title „Logowanie do KSeF 2.0 przez Profil Zaufany” -> „Logowanie do KSeF Profilem
+    Zaufanym lub podpisem” and description back to the pre-2026-12-05 text (reverts 08f8cfe). Body:
+    a „Szybkie linki” list at the top (ap.ksef.mf.gov.pl, ap-test.ksef.mf.gov.pl/web/, the mobile
+    app post). By hand, at the owner's request.
+  - **Motivation:** the page ranked ~4.4 for „ksef logowanie” on 2026-12-04..07 (10-16k
+    impressions/day, ~2 clicks/day), then fell to ~8 from 2026-12-08 (0.5-1k/day), three days after
+    the title change. Cause unproven (Google ranking test is as likely). Searchers want the login
+    page itself, so the direct link goes first. Baseline (GSC 2026-11-13..12-10): 64,276 impr, 26
+    clicks, CTR 0.04%, pos 5.2; 2026-12-08..10: ~820 impr/day, pos ~8.1.
+
 ## 2026-12-13
 
 Digest: `gsc-data` 2026-12-12 (GSC 2026-11-12 to 2026-12-09: 537 clicks, 99,862 impressions, CTR
