@@ -155,6 +155,12 @@ Official MF documentation is extracted into `docs/knowledge-base/briefs/`. Key b
   Consult it for corrective invoices, invoice types (ZAL/ROZ/KOR/UPR/marża), Podmiot3 roles,
   identification rules, and the 10,000 PLN threshold details.
 
+Official sources (MF downloads listing, pages, ELI acts, CIRFMF/ksef-api files) are tracked in
+`docs/knowledge-base/sources.json`. Run `pnpm check:sources` to see new or replaced editions,
+changed pages, new legal acts and the repo files that cite outdated documents (`--update` accepts
+the current state, `--offline` runs only the stale-citations scan). A daily GitHub Action opens an
+issue when something changed.
+
 ## Validation Architecture
 
 Three layers:
