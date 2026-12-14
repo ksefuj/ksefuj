@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SectionContainer } from "@/components/section-container";
 import { buildWebApplicationSchema } from "@/lib/structured-data";
 import { LanguagePicker } from "../language-picker";
+import { ScopedMessages } from "@/components/scoped-messages";
 import { PreviewTool } from "./preview-tool";
 
 interface Props {
@@ -103,7 +104,12 @@ export default async function PreviewPage({ params }: Props) {
                 <p className="text-lg text-slate-600 max-w-2xl">{t("intro")}</p>
                 <p className="text-sm text-slate-500">{t("privacy")}</p>
               </div>
-              <PreviewTool locale={locale} />
+              <ScopedMessages
+                locale={locale}
+                namespaces={["previewPage.dropzone", "validator.dropzone", "invoicePreview"]}
+              >
+                <PreviewTool locale={locale} />
+              </ScopedMessages>
             </div>
 
             <section className="space-y-6 pt-8 border-t border-slate-100">

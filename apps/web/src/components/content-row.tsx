@@ -99,6 +99,7 @@ export async function ContentRow({
   const titleLink = (extra: string) => (
     <TrackedLink
       href={href}
+      prefetch={false}
       className={cn(
         "underline-offset-4 decoration-violet-500 group-hover:underline after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-violet-500",
         extra,

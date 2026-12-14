@@ -74,6 +74,7 @@ export function NextDeadline({ articles, renderedAt }: NextDeadlineProps) {
             <p className="mt-1 flex flex-wrap gap-x-5 gap-y-1 text-sm">
               {article && (
                 <TrackedLink
+                  prefetch={false}
                   href={article.href}
                   className={homeLinkClasses}
                   event="homepage_next_deadline_clicked"

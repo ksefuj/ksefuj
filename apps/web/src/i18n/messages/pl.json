@@ -271,6 +271,13 @@
       "filter": {
         "all": "Wszystkie",
         "translatedOnly": "Tylko przetłumaczone"
+      },
+      "pagination": {
+        "label": "Paginacja",
+        "newer": "Nowsze",
+        "older": "Starsze",
+        "status": "Strona {page} z {total}",
+        "page": "strona {page}"
       }
     },
     "docs": {
