@@ -47,6 +47,7 @@ export async function MoreInTopic({ locale, section, frontmatter }: MoreInTopicP
         {items.map(({ item, section: toSection }, index) => (
           <li key={`${toSection}/${item.plSlug}`}>
             <TrackedLink
+              prefetch={false}
               href={buildContentPath(item.contentLocale, toSection, item.frontmatter.slug)}
               className="text-violet-700 underline-offset-4 hover:text-violet-800 hover:underline"
               event="more_in_topic_clicked"

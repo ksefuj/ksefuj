@@ -271,6 +271,13 @@
       "filter": {
         "all": "Усі",
         "translatedOnly": "Лише перекладені"
+      },
+      "pagination": {
+        "label": "Сторінки",
+        "newer": "Новіші",
+        "older": "Старіші",
+        "status": "Сторінка {page} з {total}",
+        "page": "сторінка {page}"
       }
     },
     "docs": {

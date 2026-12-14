@@ -74,6 +74,7 @@ export async function CalendarSection({ locale }: CalendarSectionProps) {
               <div className="text-sm md:text-right">
                 {article && (
                   <TrackedLink
+                    prefetch={false}
                     href={buildContentPath(article.contentLocale, "blog", article.frontmatter.slug)}
                     className="text-violet-700 underline underline-offset-4 decoration-violet-300 hover:text-violet-800 hover:decoration-violet-700"
                     event="homepage_calendar_link_clicked"
