@@ -27,7 +27,11 @@ Arguments: a PR number, or nothing (= all open PRs from routines, oldest first).
 3. **Fact check (live).** Dispatch `constitutional-judge` on the changed content files and briefs,
    working only in that worktree. Give it the PR body's `To verify locally` / open-questions list
    and tell it to fetch every cited source live, fix errors with minimal edits, and report
-   corrections. Skip for SEO-only title/description PRs unless they make new factual claims.
+   corrections. Skip for SEO-only title/description PRs unless they make new factual claims. The
+   judge must also confirm that every cited MF document is the current edition (cross-check with the
+   stale-citations output of `pnpm check:sources --offline` or the downloads page at
+   https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/), and replace an outdated citation only
+   after checking the cited fact in the new edition.
 4. **Polish.** For new or rewritten PL prose, dispatch `redaktor` on the PL files (facts frozen).
 5. **Checks.** `pnpm check:style`, `pnpm validate:seo`, `pnpm format:check` in the worktree. Fix
    formatting with prettier. Commit fixes as `docs(content): verify "<short title>" post` (header
