@@ -13,6 +13,7 @@ import {
   listValidatorPages,
 } from "@/lib/validator-pages";
 import { LanguagePicker } from "../language-picker";
+import { ScopedMessages } from "@/components/scoped-messages";
 import { Validator } from "./validator";
 
 interface Props {
@@ -104,11 +105,13 @@ export default async function ValidatorPage({ params }: Props) {
                 </Link>
               </p>
             </div>
-            <Validator
-              locale={locale}
-              issueHelpLinks={issueHelpLinks}
-              issueHelpAnchors={issueHelpAnchors}
-            />
+            <ScopedMessages locale={locale} namespaces={["validator", "invoicePreview"]}>
+              <Validator
+                locale={locale}
+                issueHelpLinks={issueHelpLinks}
+                issueHelpAnchors={issueHelpAnchors}
+              />
+            </ScopedMessages>
             {referencePages.length > 0 && (
               <section id="messages" aria-labelledby="messages-heading" className="space-y-4 pt-8">
                 <div className="space-y-1">

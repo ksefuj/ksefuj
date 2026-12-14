@@ -12,6 +12,7 @@ import { RecentSection } from "./sections/recent-section";
 import { ToolsSection } from "./sections/tools-section";
 import { NewsletterSection } from "./sections/newsletter-section";
 import { AboutSection } from "./sections/about-section";
+import { ScopedMessages } from "@/components/scoped-messages";
 import { getTranslations } from "next-intl/server";
 
 // Statuses in the KSeF calendar are computed against the current date: re-render at least daily
@@ -66,10 +67,14 @@ export default async function Home({ params }: Props) {
           <HeroNewsletter locale={locale} />
         </HeroSection>
 
-        <NextDeadlineSection locale={locale} />
+        <ScopedMessages locale={locale} namespaces={["landing.calendar"]}>
+          <NextDeadlineSection locale={locale} />
+        </ScopedMessages>
         <RecentSection locale={locale} />
         <TopicsSection locale={locale} />
-        <CalendarSection locale={locale} />
+        <ScopedMessages locale={locale} namespaces={["landing.calendar", "landing.newsletter"]}>
+          <CalendarSection locale={locale} />
+        </ScopedMessages>
         <ToolsSection locale={locale} />
         <NewsletterSection locale={locale} />
         <AboutSection locale={locale} />
