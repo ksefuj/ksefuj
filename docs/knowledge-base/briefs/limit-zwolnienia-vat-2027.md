@@ -54,9 +54,12 @@ a live verification, that is noted.
    - **Full verbatim text of ust. 1 is NOT IN KB.** That includes the „bez kwoty podatku" wording.
      „Excl. VAT" / „netto" is the KB's paraphrase (and our ryczałt post's), not a quoted sentence.
      The previous/current-year wording is a paraphrase too.
-   - MF Tier 2 restatement (Podręcznik KSeF 2.0 cz. II, pkt 1.2.1, KB extract): „Osoby te nie mają
-     obowiązku rejestracji jako VAT czynny, jeśli wartość sprzedaży nie przekroczyła 240 000 zł
-     (zwolnienie podmiotowe, art. 113 ust. 1 i 9)."
+   - MF Tier 2 restatement (Podręcznik KSeF 2.0 cz. II, pkt 1.2.1, p. 8, verbatim, live 2026-12-14):
+     „Zgodnie bowiem z art. 113 ust. 1 i 9 ustawy, podatnicy, u których wartość sprzedaży, z
+     wyłączeniem podatku, nie przekroczyła w poprzednim ani bieżącym roku podatkowym kwoty 240 000
+     zł mogą korzystać z tzw. zwolnienia podmiotowego z VAT.” (The wording „nie mają obowiązku
+     rejestracji jako VAT czynny, jeśli…” in `podrecznik-ksef-20-czesc-ii.md` is a paraphrase, not a
+     quote.)
      https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
    - Tier 1 (amount), Tier 2 (MF restatement). Confidence: HIGH for the amount and start date;
      MEDIUM for the net/gross basis and the two-year test (paraphrase only). Live: no. Ania: yes.
@@ -190,6 +193,52 @@ a live verification, that is noted.
     - Tier 1 (Dz.U.). Confidence: HIGH up to 2026-12-10 for Dz.U.; MEDIUM for drafts. Live: no.
       Ania: yes (headline).
 
+## Live verification (2026-12-14, Constitutional Judge)
+
+Fetched live: Dz.U. 2026 poz. 1263 (text.pdf), poz. 1270, 1446, 1509, 1556 (text.pdf), the ELI list
+https://api.sejm.gov.pl/eli/acts/DU/2026, Podręcznik cz. II (06.08.2026, still the edition on
+https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/), FAQ KSeF 2.0, MF stages page.
+
+- **Art. 113 ust. 1 (verbatim):** „Zwalnia się od podatku sprzedaż dokonywaną przez podatnika
+  posiadającego siedzibę działalności gospodarczej na terytorium kraju, u którego wartość sprzedaży,
+  z wyłączeniem podatku, nie przekroczyła w poprzednim ani bieżącym roku podatkowym kwoty 240 000
+  zł.” Footnote 29 confirmed (Dz.U. 2025 poz. 896, from 1.01.2026). Facts 2 net basis and two-year
+  test: now HIGH.
+- **Ust. 5:** „zwolnienie traci moc począwszy od czynności, którą przekroczono tę kwotę.”
+- **Ust. 9:** exemption when „przewidywana … wartość sprzedaży nie przekroczy, w proporcji do okresu
+  prowadzonej działalności gospodarczej w roku podatkowym, kwoty określonej w ust. 1”. No formula
+  (days vs months) in the Act.
+- **Ust. 2:** pkt 1 (WSTO not taxed in PL), 1a (distance sales of imported goods not taxed in PL), 2
+  (art. 43 ust. 1 / art. 82 ust. 3 exempt supplies, except real-estate transactions, art. 43 ust. 1
+  pkt 7, 12, 38–41 services and insurance, unless ancillary), 3 (supplies of depreciable fixed and
+  intangible assets).
+- **Ust. 4** resignation (written notice before the month); **ust. 11** return to the exemption „nie
+  wcześniej niż po upływie roku, licząc od końca roku, w którym utracił prawo do zwolnienia lub
+  zrezygnował”.
+- **Ust. 13:** pkt 1 lit. a–g (goods: zał. 12 incl. CN 7113 „Artykuły biżuteryjne i ich części, z
+  metalu szlachetnego lub platerowanego”; excise goods with exceptions; buildings under art. 43 ust.
+  1 pkt 10 lit. a–b; building land; new means of transport; listed goods sold at a distance; motor
+  parts) and pkt 2 lit. a–d (prawnicze; doradztwo except agricultural; jubilerskie; ściąganie
+  długów, w tym factoring).
+- **Poz. 1270, art. 1 pkt 29 (new ust. 1a, verbatim):** „Do wartości sprzedaży, o której mowa w ust.
+  1, wlicza się również czynności, o których mowa w art. 13 ust. 3, dokonywane przez podatnika, u
+  którego sprzedaż jest zwolniona od podatku na podstawie ust. 1 lub 9.” Pkt 30 adds ust. 1a to the
+  art. 113a ust. 1 pkt 2 cross-reference. No other change to art. 113. **Art. 5:** for art. 113 and
+  113a „do określenia wartości sprzedaży za rok 2026 stosuje się przepisy art. 113 oraz art. 113a …
+  w brzmieniu dotychczasowym”. **Art. 9:** in force 1.01.2027 (pkt 29 and 30 not among the
+  exceptions).
+- **Art. 13 ust. 3:** a taxpayer's transfer of goods belonging to its business from Poland to
+  another member state, for its business activity, is treated as an intra-EU supply (WDT); ust. 4
+  lists transfers that are not. Fact 3 scope: now HIGH.
+- **Art. 22a ust. 1 pkt 3, ust. 3:** 42 000 zł threshold (WSTO plus art. 28k services, current or
+  previous year); below it the seller may elect destination taxation (ust. 3).
+- **Dz.U. scan:** ELI list up to poz. 1664 (promulgated 2026-12-11; poz. 1662 not yet listed).
+  Statutes after poz. 1263 that amend the VAT Act (references „Akty zmienione” DU/2004/535): poz.
+  1270, 1446, 1509, **1556** (asystencja osobista, adds art. 43 ust. 1 pkt 23a). Only poz. 1270
+  touches art. 113. Fact 12 now checked up to 2026-12-11.
+- **FAQ Q10** quote confirmed verbatim (preceded by „Co do zasady”). Stages page: „1 stycznia 2027
+  r. KSeF obowiązkowy dla wszystkich”. Art. 145m and art. 106ga ust. 2 pkt 4, 6 confirmed.
+
 ## Unsettled Questions (do not answer definitively)
 
 - Full wording of art. 113 ust. 1: net basis („bez kwoty podatku"?) and the previous/current-year
@@ -221,7 +270,7 @@ a live verification, that is noted.
   ust. 13.
 - Dz.U. 2026 poz. 1446 and 1509: confirm they do not touch art. 113 (KB says so; no URL for them in
   the KB, use the ELI list below).
-- Dziennik Ustaw after 2026-12-10: https://api.sejm.gov.pl/eli/acts/DU/2026 — any act amending art.
+- Dziennik Ustaw after 2026-12-10: https://api.sejm.gov.pl/eli/acts/DU/2026: any act amending art.
   113 (and the UD477 publication).
 - RCL (https://legislacja.gov.pl): any draft changing the art. 113 amount (not scanned by the KB).
 - Ustawa z 24 czerwca 2025 r., Dz.U. 2025 poz. 896 (amount 240 000 zł from 1.01.2026): no URL in the

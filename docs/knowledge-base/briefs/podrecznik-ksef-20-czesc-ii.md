@@ -68,7 +68,9 @@ VAT jest szersza niż w Prawie przedsiębiorców (art. 3). Podatnikiem VAT jest 
 - **Osoba fizyczna prowadząca najem prywatny** (art. 659 § 1 KC)
 
 Osoby te nie mają obowiązku rejestracji jako VAT czynny, jeśli wartość sprzedaży nie przekroczyła
-240 000 zł (zwolnienie podmiotowe, art. 113 ust. 1 i 9).
+240 000 zł (zwolnienie podmiotowe, art. 113 ust. 1 i 9). _Paraphrase, not MF wording. Verbatim (p.
+8): „podatnicy, u których wartość sprzedaży, z wyłączeniem podatku, nie przekroczyła w poprzednim
+ani bieżącym roku podatkowym kwoty 240 000 zł mogą korzystać z tzw. zwolnienia podmiotowego z VAT”._
 
 Zwolnienie przedmiotowe (art. 43 ust. 1 pkt 36) — najem nieruchomości mieszkalnych na cele
 mieszkaniowe.
