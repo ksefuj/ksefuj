@@ -1,8 +1,8 @@
 # Research Brief: Zmiany w API KSeF 2.x (CIRFMF) istotne dla integratorów, kwiecień–wrzesień 2026
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-07 (CIRFMF
-GitHub git history only; issues not readable) **For content:** developer-facing posts; validator
-context. INTERNAL reference.
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-14 (CIRFMF
+GitHub git history only; issues not readable; fact 13 added) **For content:** developer-facing
+posts; validator context. INTERNAL reference.
 
 **Target query:** "KSeF API zmiany 2026", "limity API KSeF", "KSeF walidacja XML 19 października"
 
@@ -111,6 +111,23 @@ dates below are PROD unless stated.
     management endpoints, direct seal authentication to own `InternalId`, GET `/tokens/limits`.
     https://github.com/CIRFMF/ksef-api/issues/885 Tier 3 Confidence: HIGH that it was published
     (proposal). Details: brief `tokeny-ksef-po-2026.md` fact 15.
+
+13. **ksef-api commits of 2026-12-07 (after the 2.11.0 release, no new version number):** (a) commit
+    c525636 adds a `pattern` to the `token` property of `GenerateTokenResponseRev2` (response of
+    POST `/tokens/rev2`; `maxLength` stays 160) and a line to the 2.11.0 changelog („Dodano wzorzec
+    (pattern) określający format właściwości token w odpowiedzi POST `/tokens/rev2`”). The pattern
+    reads: reference number `YYYYMMDD-EC-{10 hex}-{10 hex}-{2 hex}`, then `|nip-{10 digits}` or
+    `|internalid-{10 digits}-{5 digits}`, an optional `|exp-{8 digits}` segment, optional further
+    `|{key}-{value}` segments, and a final `|{64 lowercase hex}`. The old `GenerateTokenResponse`
+    has no pattern, so the file does not say whether old tokens differ. (b) commit 5e35900 edits the
+    POST `/certificates/enrollments` description: „atrybut `OU` jest zarezerwowany wyłącznie dla
+    identyfikatora kontekstu – CSR zawierający `OU` o innej treści (np. nazwę działu) zostanie
+    odrzucony”; the 400 table drops the detail notes on codes 25004 and 25016 (codes unchanged).
+    https://github.com/CIRFMF/ksef-api/blob/main/open-api.json,
+    https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md (git history read 2026-12-14).
+    Tier 2/3 Confidence: HIGH that the spec says this; technical documentation, not law. Impact on
+    integrators: a CSR built by tools that fill `OU` with a department name is rejected once context
+    restriction is live (DEMO 30.12.2026, PROD 01.01.2027 per the 2.11.0 table). No FA(3) change.
 
 ## Unsettled Questions
 

@@ -6,6 +6,34 @@ validator, none).
 
 ---
 
+## 2026-12-07 → 2026-12-14 (partial run, GitHub git history only; `Last checked` not updated)
+
+Official hosts were unreachable: the proxy refused CONNECT with HTTP 403 for ksef.podatki.gov.pl,
+api.sejm.gov.pl, legislacja.rcl.gov.pl, dziennikustaw.gov.pl, isap.sejm.gov.pl, www.sejm.gov.pl and
+www.gov.pl; WebFetch could not resolve api.sejm.gov.pl or ksef.podatki.gov.pl; `pnpm update-schemas`
+failed every crd.gov.pl download (`fetch failed`, bundled schemas kept). The GitHub API refused all
+CIRFMF repos (not attached to this session), so issues (#718, #885) were not read; git history was
+read via clone. Law, MF guidance and schemas were not checked; this is not a "no changes" entry.
+UD477 (President's signature, Dz.U.; art. 3 enters into force 2026-12-31) and the token regulation
+draft RCL 12416152 remain unverified since the local check of 2026-12-12.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-api commit c525636 (2026-12-07): `pattern` for the `token` returned by POST `/tokens/rev2`
+  (reference number, `nip-`/`internalid-` context, optional `exp-` segment, 64-hex final segment);
+  2.11.0 changelog line added. https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md.
+  Impact: briefs `api-ksef-zmiany-cirfmf.md` (fact 13), `tokeny-ksef-po-2026.md` (fact 19); posts:
+  none; validator: none.
+- ksef-api commit 5e35900 (2026-12-07): POST `/certificates/enrollments` now says the CSR `OU`
+  attribute is reserved for the context identifier and a CSR with any other `OU` (e.g. a department
+  name) is rejected. https://github.com/CIRFMF/ksef-api/blob/main/open-api.json. Impact: brief
+  `api-ksef-zmiany-cirfmf.md` (fact 13); posts: none; validator: none.
+- ksef-client-java (3.0.30, 2026-11-10), ksef-client-csharp (2.11.0, 2026-12-03, recorded),
+  ksef-pdf-generator (1.1.48, 2026-11-06), ksef-schematy (2026-05-11), ksef-latarnia (2026-01-23):
+  no new commits. Impact: none.
+
+---
+
 ## 2026-12-03 → 2026-12-07 (partial run, GitHub only; `Last checked` not updated)
 
 Official hosts were unreachable (proxy refused CONNECT with HTTP 403 from the shell; WebFetch could

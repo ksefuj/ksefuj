@@ -268,6 +268,16 @@ only, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16). On 2
     commit c67c589 of 2026-11-26). Confidence: HIGH that the changelog says this; it is a schedule
     in technical documentation, not law, and it says nothing about Aplikacja Podatnika.
 
+19. **`rev2` token string pattern (Tier 2/3, official MF repo, commit c525636 of 2026-12-07).** The
+    OpenAPI response of POST `/tokens/rev2` now carries a `pattern` for `token` (max 160 chars): a
+    reference number `YYYYMMDD-EC-…`, a context segment `nip-…` or `internalid-…`, an optional
+    `exp-{8 digits}` segment, optional extra `key-value` segments and a 64-hex-character final
+    segment, separated by `|`. The old `POST /tokens` response has no pattern, so the spec does not
+    confirm or deny the 2026-09-10 statement that the token format stays the same (fact 11). Source:
+    https://github.com/CIRFMF/ksef-api/blob/main/open-api.json (git history read 2026-12-14).
+    Confidence: HIGH that the spec says this; reading `exp-` as an expiry date is an inference from
+    the name, not stated.
+
 ## Unsettled Questions
 
 - Whether the 2.10.0 changes other than the token endpoints (e.g. `/auth/rev2`, `Deprecation`
@@ -354,14 +364,15 @@ Not re-fetched (2026-10-07 baseline):
 - ksef-client-csharp `RELEASE_NOTES.md`: 2.10.0 (commit 2026-11-18), 2.11.0 (commit 2026-12-03);
   fact 17(f)
 
-**Freshness:** 2026-12-12 (raw `api-changelog.md`, `open-api.json`, ELI, RCL and issue 885, all
-live; see the last section). Previous: 2026-12-07 (CIRFMF git history only: csharp 2.11.0 noted in
-fact 17(f); no ksef-api commit after 2026-12-02). Previous: 2026-11-30 (ksef-api git history only:
-fact 18 added; ELI, RCL and GitHub issues not reachable this run, so facts 13 and the issue 885
-status stay as of 2026-11-23). Previous: 2026-11-23 (fact 17), 2026-11-21 (fact 16), 2026-11-09
-(fact 15); facts 1-3 and 5-10 remain at the 2026-10-07 baseline. Re-check when the changelog moves
-the `rev2` DEMO/PROD dates (30.12.2026, 01.01.2027), when Dz.U. publishes an amendment to poz. 1815,
-when the RCL draft moves past consultation, or before 2026-12-31.
+**Freshness:** 2026-12-14 (ksef-api git history only: fact 19 added). Previous: 2026-12-12 (raw
+`api-changelog.md`, `open-api.json`, ELI, RCL and issue 885, all live; see the last section).
+Previous: 2026-12-07 (CIRFMF git history only: csharp 2.11.0 noted in fact 17(f); no ksef-api commit
+after 2026-12-02). Previous: 2026-11-30 (ksef-api git history only: fact 18 added; ELI, RCL and
+GitHub issues not reachable this run, so facts 13 and the issue 885 status stay as of 2026-11-23).
+Previous: 2026-11-23 (fact 17), 2026-11-21 (fact 16), 2026-11-09 (fact 15); facts 1-3 and 5-10
+remain at the 2026-10-07 baseline. Re-check when the changelog moves the `rev2` DEMO/PROD dates
+(30.12.2026, 01.01.2027), when Dz.U. publishes an amendment to poz. 1815, when the RCL draft moves
+past consultation, or before 2026-12-31.
 
 ## Verified live on 2026-12-12
 
