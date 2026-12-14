@@ -267,7 +267,7 @@ when a deadline makes one urgent. Items with a date are moved to „Next up” a
 the tax-form deadline went there on 2026-12-10). Ideas below are UNVERIFIED: the researcher confirms
 every fact against Tier 1–3 sources (statute, ZUS, GUS, podatki.gov.pl, biznes.gov.pl) first.
 
-- [ ] `limit-zwolnienia-vat-2027` — Limit zwolnienia z VAT w 2027 r. · „limit zwolnienia VAT 2027” ·
+- [x] `limit-zwolnienia-vat-2027` — Limit zwolnienia z VAT w 2027 r. · „limit zwolnienia VAT 2027” ·
       A · before January · VAT act art. 113 · link `zwolniony-z-vat-ksef`
 - [ ] **UK/EN** for `wakacje-skladkowe-zus` once its 2027 update lands (large Ukrainian JDG
       audience; PKD 2025 already has UK)
