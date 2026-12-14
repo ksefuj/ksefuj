@@ -21,6 +21,14 @@ export default defineWorkspace([
       // here if component tests are ever introduced; it is not currently installed.
     },
   },
+  // Repo maintenance scripts (pure logic in scripts/lib)
+  {
+    test: {
+      name: "scripts",
+      root: "./scripts",
+      include: ["lib/**/*.test.ts"],
+    },
+  },
   // Integration tests
   {
     test: {
