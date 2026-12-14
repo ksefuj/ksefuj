@@ -143,9 +143,11 @@ export function BlogListingView({
                 ))
               : visibleItems.map((item) => <li key={item.key}>{item.card ?? item.lead}</li>)}
           </ul>
-          {!filtered && pagination}
         </>
       )}
+      {/* Without the full row list (still loading or the fetch failed), the filter only
+          covers this page, so keep pagination to leave older matches reachable. */}
+      {(!filtered || !visibleRows) && pagination}
     </>
   );
 }
