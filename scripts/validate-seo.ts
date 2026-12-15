@@ -433,7 +433,16 @@ function validateInternalLinks() {
   console.log("🔍 Checking internal links in content...\n");
 
   const contentRoot = "apps/web/content";
-  const staticRoutes = new Set(["", "/validator", "/waluty", "/privacy", "/terms"]);
+  const staticRoutes = new Set([
+    "",
+    "/validator",
+    "/czy-musze-ksef",
+    "/podglad",
+    "/waluty",
+    "/asystent-ai",
+    "/privacy",
+    "/terms",
+  ]);
   const sections = ["blog", "guides", "docs", "faq", "validator"];
   const locales = ["pl", "en", "uk"];
   const slugsFor = (locale: string, section: string): Set<string> => {

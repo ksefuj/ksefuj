@@ -49,7 +49,11 @@ export default async function PrivacyPage({ params }: Props) {
     {
       title: t("thirdParty.title"),
       description: t("thirdParty.description"),
-      extra: [t("invoicePreview.description"), t("articleFeedback.description")],
+      extra: [
+        t("invoicePreview.description"),
+        t("ksefCheck.description"),
+        t("articleFeedback.description"),
+      ],
     },
     { title: t("noAccounts.title"), description: t("noAccounts.description") },
     { title: t("openSource.title"), description: t("openSource.description") },

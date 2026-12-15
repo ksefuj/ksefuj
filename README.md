@@ -22,6 +22,8 @@ an invoice is only checked when it is submitted.
 
 - **[Validator](https://ksefuj.to/validator)**: drop one or more FA(3) XML files and get a list of
   problems, each with its location in the file and a suggested fix.
+- **[KSeF check](https://ksefuj.to/czy-musze-ksef)**: three questions that tell you whether you have
+  to issue invoices in KSeF, with the legal basis and a shareable link.
 - **[PDF preview](https://ksefuj.to/podglad)**: render an invoice as a PDF visualisation, with the
   KOD I QR code when you have its KSeF number.
 - **[NBP rates](https://ksefuj.to/waluty)**: the exchange rate to use on a foreign-currency invoice,
@@ -99,8 +101,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for commit conventions and the PR process
 
 ## Roadmap
 
-Shipped: the validator (web, CLI, npm), PDF preview with KOD I, NBP rate calculator, guides and blog
-in three languages.
+Shipped: the validator (web, CLI, npm), the "do I have to use KSeF" check, PDF preview with KOD I,
+NBP rate calculator, guides and blog in three languages.
 
 Next:
 

@@ -245,6 +245,8 @@
     "waluty": "Exchange rates",
     "validator": "Validator",
     "preview": "Preview",
+    "ksefCheck": "KSeF obligation",
+    "ksefCheckCta": "Check whether KSeF applies to you",
     "asystentAi": "AI assistant",
     "toggleMenu": "Open or close menu",
     "mainNav": "Main menu"
@@ -429,6 +431,7 @@
     "copyright": "© 2026 ksefuj. All code is public on GitHub.",
     "validator": "Validator",
     "preview": "Invoice preview",
+    "ksefCheck": "Do I have to use KSeF?",
     "licenses": "Third-party licences"
   },
   "articleFeedback": {
@@ -513,6 +516,7 @@
       "intro": "The key KSeF dates and what follows from them. Each one links to an article that explains it.",
       "uncertainBadge": "may change",
       "nextLabel": "Next key date",
+      "checkLink": "Check whether KSeF applies to you",
       "status": {
         "inDays": "in {days, plural, one {# day} other {# days}}",
         "inDaysUncertain": "in {days, plural, one {# day} other {# days}}",
@@ -582,6 +586,10 @@
           "title": "FA(3) invoice validator",
           "description": "Checks your XML file before you send it to KSeF. The file stays in your browser."
         },
+        "check": {
+          "title": "Do I have to use KSeF?",
+          "description": "Answer a few short questions to find out whether you must issue invoices in KSeF from 1 January 2027. Each result comes with its legal basis."
+        },
         "preview": {
           "title": "Invoice preview",
           "description": "Shows an XML invoice as a readable document. You can save it as PDF."
@@ -632,11 +640,11 @@
     "metaTitle": "Privacy Policy — ksefuj",
     "metaDescription": "Privacy policy for ksefuj.to. Invoices you check on the website never leave your browser, and the AI assistant skills send nothing to us.",
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: November 2026",
+    "lastUpdated": "Last updated: December 2026",
     "intro": "We built the tools on ksefuj.to so that your invoice data never leaves your browser. How the AI assistant works is covered in a separate section.",
     "noCollection": {
       "title": "No Data Collection",
-      "description": "ksefuj's tools (the validator, invoice preview and exchange rates) do not collect, store, or process any personal data. The only exception is the email address of people who sign up for the newsletter. All XML invoice validation happens entirely in your browser using JavaScript. Your files are never uploaded to any server."
+      "description": "ksefuj's tools (the validator, the KSeF obligation check, invoice preview and exchange rates) do not collect, store, or process any personal data. The only exception is the email address of people who sign up for the newsletter. All XML invoice validation happens entirely in your browser using JavaScript. Your files are never uploaded to any server."
     },
     "noStorage": {
       "title": "No Server Storage",
@@ -673,6 +681,9 @@
     },
     "invoicePreview": {
       "description": "When you use the invoice preview, we count how many times a preview is opened and a PDF is downloaded. With each count we record only the page language and the invoice type (such as standard or corrective), never the invoice content or the file name."
+    },
+    "ksefCheck": {
+      "description": "When you check whether you have to issue invoices in KSeF, we count only the results shown and the clicks on the “Copy link” button and on links to articles. With each count we record the type of result and the page language, but not your answers. A link copied with this button contains the answers you chose, so anyone who has the link can read them. When someone opens such a link, we record the page view together with the page address, and so also the answers in it."
     },
     "articleFeedback": {
       "description": "When you rate an article (“Yes” or “Not really”), we add one to an anonymous rating counter for that article in our database. We don't store any personal data and don't use cookies. To stop anyone voting twice, your browser remembers your vote in its own storage (localStorage). That record stays on your device and is never sent to us. We also send an anonymous article_feedback analytics event: which article, which language and which rating."
@@ -827,6 +838,231 @@
       "title": "Issuing invoices too?",
       "text": "Check your XML file before you send it to KSeF. We'll show you what needs fixing.",
       "button": "Open the validator"
+    }
+  },
+  "ksefCheck": {
+    "metaTitle": "Do I have to use KSeF? Check your situation — ksefuj.to",
+    "metaDescription": "Who must issue invoices in KSeF, Poland’s e-invoicing system, from 1 January 2027? Answer a few short questions and see the legal basis. No login.",
+    "ogImageTitle": "Do I have to issue invoices in KSeF?",
+    "title": "Do I have to issue invoices in KSeF?",
+    "intro": "KSeF is Poland’s national e-invoicing system. Answer a few short questions to find out whether you must issue invoices in it from 1 January 2027. You don’t need to log in, and each result comes with its legal basis.",
+    "form": {
+      "questions": {
+        "seller": {
+          "title": "What is your situation?",
+          "options": {
+            "soleTrader": {
+              "label": "I’m a sole trader in Poland (JDG)"
+            },
+            "company": {
+              "label": "I run a Polish company or organisation",
+              "hint": "E.g. a limited company (sp. z o.o.), civil partnership (spółka cywilna), foundation or association"
+            },
+            "unregistered": {
+              "label": "I run an unregistered activity (działalność nierejestrowana)",
+              "hint": "You sell without an entry in CEIDG, the Polish register of sole traders"
+            },
+            "landlord": {
+              "label": "I rent out property privately",
+              "hint": "A flat or commercial premises in Poland, without setting up a business"
+            },
+            "foreign": {
+              "label": "I run a foreign business",
+              "hint": "The business has no registered office in Poland"
+            },
+            "farmer": {
+              "label": "I’m a flat-rate farmer (rolnik ryczałtowy)",
+              "hint": "This is a VAT status, not flat-rate income tax (ryczałt)"
+            },
+            "buyerOnly": {
+              "label": "I don’t sell anything, I only receive invoices"
+            }
+          }
+        },
+        "establishment": {
+          "title": "Does the business have a fixed establishment in Poland?",
+          "hint": "A fixed establishment (stałe miejsce prowadzenia działalności) is a place where the business has people and equipment permanently at its disposal, e.g. an office with staff. It counts only if it takes part in the sale you are invoicing. If the business uses the SME scheme exemption in Poland (EX number), choose the SME answer, even if another one fits too.",
+          "options": {
+            "smeScheme": {
+              "label": "It’s an EU business using the VAT exemption for small businesses in Poland (SME scheme, EX number)"
+            },
+            "involved": {
+              "label": "Yes, and it takes part in the sale"
+            },
+            "none": {
+              "label": "No, or it has one that takes no part in the sale"
+            },
+            "unsure": {
+              "label": "I don’t know"
+            }
+          }
+        },
+        "buyers": {
+          "title": "Who do you issue invoices to?",
+          "hint": "Select all that apply.",
+          "options": {
+            "polishBusiness": {
+              "label": "Businesses and organisations in Poland",
+              "hint": "Including housing communities, schools, public offices and people running an unregistered activity, even if they have no NIP (Polish tax ID)"
+            },
+            "foreignBusiness": {
+              "label": "Businesses outside Poland",
+              "hint": "In the European Union and beyond"
+            },
+            "consumer": {
+              "label": "Private individuals",
+              "hint": "In Poland or abroad, if they don’t run a business"
+            }
+          }
+        },
+        "exemption": {
+          "title": "Are your sales exempt from VAT?",
+          "hint": "Usually yes, if your business has its registered office in Poland, its sales don’t exceed PLN 240,000 a year and you are not an active VAT payer (czynny podatnik VAT) (art. 113). The same goes for exempt services, e.g. medical or educational ones. The 0% rate and reverse charge are not exemptions.",
+          "options": {
+            "no": {
+              "label": "No"
+            },
+            "yes": {
+              "label": "Yes, all of them"
+            },
+            "partly": {
+              "label": "Only some of them"
+            }
+          }
+        }
+      },
+      "result": {
+        "label": "Your result",
+        "rowsTitle": "Who you invoice in KSeF, and when",
+        "notesTitle": "Good to know",
+        "nextTitle": "What to do next",
+        "legalTitle": "Legal basis",
+        "legalSource": "VAT Act, Dz.U. 2026 item 1263, as amended",
+        "lawAsOf": "Legal status as of {date}",
+        "copyLink": "Copy link",
+        "linkCopied": "Link copied",
+        "reset": "Start again",
+        "inPolish": "in Polish",
+        "disclaimer": "This is general information, not tax advice. If in doubt, ask your accountant or Krajowa Informacja Skarbowa (the national tax information service).",
+        "verdicts": {
+          "yes": {
+            "title": "Yes, from 1 January 2027 you must issue invoices in KSeF",
+            "text": "The amounts on your invoices make no difference. Below are the rules for each group of your customers."
+          },
+          "onRequest": {
+            "title": "Yes, but you only have to issue an invoice when a business asks",
+            "text": "For VAT-exempt sales, you must issue an invoice only if the customer asks for one within 3 months from the end of the month in which the sale or payment took place. Every invoice you issue to a business or organisation goes through KSeF, including when nobody asked for it."
+          },
+          "consumersOnly": {
+            "title": "No, invoices for private individuals can stay outside KSeF",
+            "text": "You can also issue them in KSeF if you like. Once you sell something to a business the answer changes, so check again then."
+          },
+          "foreignSeller": {
+            "title": "No, but you can issue invoices in KSeF voluntarily",
+            "text": "The obligation doesn’t cover a business that has neither a registered office in Poland nor a fixed establishment here that takes part in the sale."
+          },
+          "smeScheme": {
+            "title": "No, under the SME scheme you don’t issue invoices in KSeF",
+            "text": "In this case the law doesn’t provide even for issuing invoices in KSeF voluntarily. Issue a paper or electronic invoice, e.g. a PDF."
+          },
+          "unsure": {
+            "title": "It depends on the fixed establishment",
+            "text": "If the business has one in Poland and it takes part in the sale, invoices in KSeF are mandatory. Otherwise they are voluntary. Each case is assessed individually, so settle this with a tax adviser. Invoices for private individuals are voluntary either way."
+          },
+          "farmer": {
+            "title": "No, as a flat-rate farmer you don’t issue invoices",
+            "text": "This applies to agricultural products from your own farm and to agricultural services. The VAT RR invoice is issued by the buyer, if they are an active VAT payer. They do so in KSeF only if you name them there as authorised. If you sell anything else (e.g. you rent out premises) or give up flat-rate farmer status, choose a different answer to the first question."
+          },
+          "buyerOnly": {
+            "title": "You have nothing to issue, but KSeF holds invoices for you",
+            "text": "That is where you’ll find the invoices that businesses issue in KSeF to your NIP (Polish tax ID). They don’t need your consent. KSeF doesn’t send notifications, so check it regularly. If you do sell something, choose a different answer to the first question, even if you don’t issue invoices yet."
+          }
+        },
+        "rules": {
+          "always": {
+            "badge": "Always in KSeF",
+            "text": "You must issue an invoice, and it has to be in KSeF."
+          },
+          "onRequest": {
+            "badge": "On request",
+            "text": "You must issue an invoice if the customer asks for one within 3 months from the end of the month of the sale or payment. You issue it in KSeF, including when the customer didn’t ask for it."
+          },
+          "partlyOnRequest": {
+            "badge": "Depends on the sale",
+            "text": "You always invoice taxed sales in KSeF. For exempt sales you must issue an invoice only if the customer asks, but every invoice for a business goes through KSeF."
+          },
+          "alwaysDespiteExemption": {
+            "badge": "Services always in KSeF",
+            "text": "VAT on services for foreign businesses is usually accounted for abroad, so the VAT exemption doesn’t cover them. In that case you issue the invoice in KSeF without waiting for the customer to ask. For exempt sales of goods, you issue it when the customer asks, also in KSeF."
+          },
+          "voluntary": {
+            "badge": "Voluntary",
+            "text": "If a private individual asks for an invoice, you can issue it in KSeF or outside it."
+          }
+        },
+        "notes": {
+          "nip": "To issue an invoice in KSeF you need a NIP (Polish tax ID). If you don’t have one, file a VAT-R form (VAT registration) with the tax office, then a NIP-7 (NIP application for individuals). If your sales are exempt, choose the status “VAT zwolniony” (VAT-exempt) in VAT-R.",
+          "limitEnds": "The PLN 10,000 monthly limit lets you issue invoices outside KSeF only until 31 December 2026. For invoices issued from 1 January 2027 the amount makes no difference. Anyone who went over the limit earlier has to issue invoices in KSeF from that point on.",
+          "cashRegister": "From 2027 a receipt with a NIP for up to PLN 450 no longer counts as an invoice, and a cash register can’t issue a full invoice either. A business that wants an invoice gets it in KSeF, provided its NIP is on the receipt (this condition doesn’t apply to taxis).",
+          "foreignDelivery": "A foreign business usually won’t collect the invoice in KSeF. Send it in the way you agreed, e.g. by email as a PDF, always with the QR code.",
+          "penalties": "You must issue invoices in KSeF whether or not penalties for breaching this obligation apply yet. We cover the penalty dates in a separate article."
+        }
+      }
+    },
+    "exceptions": {
+      "title": "Less common cases we don’t ask about",
+      "intro": "Specific documents stay outside KSeF, not whole industries. Check whether you issue any of these.",
+      "items": [
+        {
+          "title": "Single-journey tickets, including motorway tolls",
+          "text": "A single-journey ticket for passenger transport or travel on a toll motorway that is also a simplified invoice stays outside KSeF. You don’t issue a second invoice for it. Other tickets, e.g. monthly ones, follow the normal KSeF rules."
+        },
+        {
+          "title": "Simplified invoices for financial services and insurance",
+          "text": "A simplified invoice for a VAT-exempt financial or insurance service stays outside KSeF. A full invoice for the same service goes through KSeF."
+        },
+        {
+          "title": "Your customer issues invoices for you",
+          "text": "This is self-billing (samofakturowanie). If both businesses operate in Poland and use a Polish NIP, the customer issues the invoices in KSeF, but you have to grant them permission first. If either party doesn’t use a NIP in the transaction, the invoice stays outside KSeF. The exception: when you sell goods to another EU country and the customer has an EU VAT number from a country other than Poland, they can issue the invoice in KSeF voluntarily. There is also no obligation if either business has neither a registered office in Poland nor a fixed establishment here that takes part in the transaction."
+        },
+        {
+          "title": "Buying from a flat-rate farmer",
+          "text": "The buyer issues the VAT RR invoice, and does so in KSeF only if the farmer has named them there as authorised."
+        },
+        {
+          "title": "Sales under the non-Union OSS scheme and IOSS",
+          "text": "Invoices for sales accounted for under the non-Union OSS scheme, IOSS and the scheme for occasional passenger transport stay outside KSeF."
+        },
+        {
+          "title": "Total failure of KSeF (awaria całkowita)",
+          "text": "For as long as a total failure lasts, you issue paper or electronic invoices outside KSeF. Invoices issued during an ordinary outage (awaria) have to be sent to KSeF within 7 working days of its end."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Common questions",
+      "items": [
+        {
+          "question": "I invoice less than PLN 10,000 a month. Does KSeF apply to me?",
+          "answer": "Yes, if you issue invoices to businesses from 1 January 2027. The PLN 10,000 monthly limit lets you issue them outside KSeF only until 31 December 2026."
+        },
+        {
+          "question": "I’m exempt from VAT. Do I have to use KSeF?",
+          "answer": "Yes. You issue every invoice for a business in KSeF, although for exempt sales you only have to issue one when the customer asks. Services for foreign businesses you usually invoice without waiting for a request."
+        },
+        {
+          "question": "Does an invoice for a private individual have to be in KSeF?",
+          "answer": "No. You can issue it in KSeF or outside it, e.g. as a PDF."
+        },
+        {
+          "question": "I’m issuing an invoice in January for a sale made in December 2026. Does it have to be in KSeF?",
+          "answer": "Yes, if you issue it to a business. What counts is the date the invoice is issued, not the date of the sale."
+        },
+        {
+          "question": "I only receive invoices. Do I have to do anything in KSeF?",
+          "answer": "You don’t have to consent to anything or issue anything. Invoices issued in KSeF to your NIP wait in the system, but you won’t be notified about them, so log in from time to time and check."
+        }
+      ]
     }
   },
   "asystentAi": {

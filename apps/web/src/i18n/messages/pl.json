@@ -245,6 +245,8 @@
     "waluty": "Kursy walut",
     "validator": "Walidator",
     "preview": "Podgląd",
+    "ksefCheck": "Obowiązek KSeF",
+    "ksefCheckCta": "Sprawdź, czy KSeF Cię dotyczy",
     "asystentAi": "Asystent AI",
     "toggleMenu": "Otwórz lub zamknij menu",
     "mainNav": "Menu główne"
@@ -429,6 +431,7 @@
     "copyright": "© 2026 ksefuj. Cały kod jest publiczny na GitHubie.",
     "validator": "Walidator",
     "preview": "Podgląd faktury",
+    "ksefCheck": "Czy KSeF mnie dotyczy?",
     "licenses": "Licencje zewnętrzne"
   },
   "articleFeedback": {
@@ -513,6 +516,7 @@
       "intro": "Najważniejsze terminy KSeF i to, co z nich wynika. Przy każdym znajdziesz artykuł z wyjaśnieniem.",
       "uncertainBadge": "może się zmienić",
       "nextLabel": "Najbliższy termin",
+      "checkLink": "Sprawdź, czy KSeF Cię dotyczy",
       "status": {
         "inDays": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
         "inDaysUncertain": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
@@ -582,6 +586,10 @@
           "title": "Walidator faktur FA(3)",
           "description": "Sprawdza plik XML przed wysyłką do KSeF. Plik zostaje w przeglądarce."
         },
+        "check": {
+          "title": "Czy KSeF mnie dotyczy?",
+          "description": "Odpowiedz na kilka krótkich pytań i sprawdź, czy od 1 stycznia 2027 r. musisz wystawiać faktury w KSeF. Przy wyniku podajemy podstawę prawną."
+        },
         "preview": {
           "title": "Podgląd faktury",
           "description": "Pokazuje fakturę XML jako czytelny dokument. Możesz ją zapisać jako PDF."
@@ -632,11 +640,11 @@
     "metaTitle": "Polityka prywatności — ksefuj",
     "metaDescription": "Polityka prywatności ksefuj.to. Faktury, które sprawdzasz na stronie, nie opuszczają przeglądarki, a skille Asystenta AI niczego do nas nie wysyłają.",
     "title": "Polityka prywatności",
-    "lastUpdated": "Ostatnia aktualizacja: listopad 2026",
+    "lastUpdated": "Ostatnia aktualizacja: grudzień 2026",
     "intro": "Narzędzia na stronie ksefuj.to zaprojektowaliśmy tak, żeby dane z Twoich faktur nigdy nie opuszczały Twojej przeglądarki. Jak działa Asystent AI, opisujemy w osobnej części.",
     "noCollection": {
       "title": "Nie zbieramy danych",
-      "description": "Narzędzia ksefuj (walidator, podgląd faktury, kursy walut) nie zbierają, nie przechowują ani nie przetwarzają żadnych danych osobowych. Jedyny wyjątek to adres e-mail osób, które zapiszą się na newsletter. Faktury XML sprawdzamy wyłącznie w Twojej przeglądarce, za pomocą JavaScriptu. Nigdy nie wysyłamy Twoich plików na żaden serwer."
+      "description": "Narzędzia ksefuj (walidator, sprawdzanie obowiązku KSeF, podgląd faktury, kursy walut) nie zbierają, nie przechowują ani nie przetwarzają żadnych danych osobowych. Jedyny wyjątek to adres e-mail osób, które zapiszą się na newsletter. Faktury XML sprawdzamy wyłącznie w Twojej przeglądarce, za pomocą JavaScriptu. Nigdy nie wysyłamy Twoich plików na żaden serwer."
     },
     "noStorage": {
       "title": "Faktury nie trafiają na serwer",
@@ -673,6 +681,9 @@
     },
     "invoicePreview": {
       "description": "Gdy korzystasz z podglądu faktury, liczymy otwarcia podglądu i pobrania PDF. Zapisujemy przy tym tylko język strony i rodzaj faktury (np. podstawowa, korygująca), nigdy treść faktury ani nazwę pliku."
+    },
+    "ksefCheck": {
+      "description": "Gdy sprawdzasz, czy musisz wystawiać faktury w KSeF, liczymy tylko wyświetlone wyniki oraz kliknięcia przycisku „Kopiuj link” i linków do artykułów. Zapisujemy przy tym rodzaj wyniku i język strony, ale nie Twoje odpowiedzi. Link skopiowany tym przyciskiem zawiera wybrane odpowiedzi, więc może je odczytać każdy, kto go ma. Gdy ktoś otworzy taki link, zapisujemy wyświetlenie strony razem z jej adresem, czyli także z zawartymi w nim odpowiedziami."
     },
     "articleFeedback": {
       "description": "Gdy oceniasz artykuł („Tak” lub „Nie bardzo”), zwiększamy w naszej bazie danych anonimowy licznik ocen tego artykułu. Nie zapisujemy żadnych danych osobowych i nie używamy plików cookie. Żeby nie dało się zagłosować dwa razy, Twoja przeglądarka zapamiętuje oddany głos w swojej pamięci (localStorage). Ta informacja zostaje u Ciebie i nie jest do nas wysyłana. Wysyłamy też anonimowe zdarzenie analityczne article_feedback: który artykuł, w jakim języku i jaka ocena."
@@ -826,6 +837,231 @@
       "title": "Wystawiasz też faktury?",
       "text": "Sprawdź plik XML przed wysyłką do KSeF. Pokażemy, co trzeba poprawić.",
       "button": "Otwórz walidator"
+    }
+  },
+  "ksefCheck": {
+    "metaTitle": "Czy muszę wystawiać faktury w KSeF? Sprawdź — ksefuj.to",
+    "metaDescription": "Kto musi wystawiać faktury w KSeF od 1 stycznia 2027 r.? Odpowiedz na kilka krótkich pytań, a dostaniesz wynik z podstawą prawną. Bez logowania.",
+    "ogImageTitle": "Czy muszę wystawiać faktury w KSeF?",
+    "title": "Czy muszę wystawiać faktury w KSeF?",
+    "intro": "Odpowiedz na kilka krótkich pytań i sprawdź, czy od 1 stycznia 2027 r. musisz wystawiać faktury w KSeF. Nie musisz się logować, a przy wyniku podajemy podstawę prawną.",
+    "form": {
+      "questions": {
+        "seller": {
+          "title": "Jaka jest Twoja sytuacja?",
+          "options": {
+            "soleTrader": {
+              "label": "Prowadzę jednoosobową działalność (JDG)"
+            },
+            "company": {
+              "label": "Prowadzę spółkę lub organizację",
+              "hint": "Np. spółkę z o.o., spółkę cywilną, fundację, stowarzyszenie"
+            },
+            "unregistered": {
+              "label": "Prowadzę działalność nierejestrowaną",
+              "hint": "Sprzedajesz bez wpisu do CEIDG"
+            },
+            "landlord": {
+              "label": "Wynajmuję prywatnie",
+              "hint": "Mieszkanie lub lokal w Polsce, bez zakładania firmy"
+            },
+            "foreign": {
+              "label": "Prowadzę zagraniczną firmę",
+              "hint": "Firma nie ma siedziby w Polsce"
+            },
+            "farmer": {
+              "label": "Jestem rolnikiem ryczałtowym",
+              "hint": "Chodzi o status w VAT, a nie o ryczałt w podatku dochodowym"
+            },
+            "buyerOnly": {
+              "label": "Nic nie sprzedaję, tylko dostaję faktury"
+            }
+          }
+        },
+        "establishment": {
+          "title": "Czy firma ma w Polsce stałe miejsce prowadzenia działalności?",
+          "hint": "To miejsce, w którym firma ma na stałe do dyspozycji ludzi i sprzęt, np. biuro z pracownikami. Liczy się tylko wtedy, gdy uczestniczy w sprzedaży, którą fakturujesz. Jeśli firma korzysta w Polsce ze zwolnienia SME (numer EX), wybierz odpowiedź o SME, nawet gdy pasuje też inna.",
+          "options": {
+            "smeScheme": {
+              "label": "Firma z UE korzysta w Polsce ze zwolnienia z VAT dla małych firm (SME, numer EX)"
+            },
+            "involved": {
+              "label": "Tak, i uczestniczy ono w sprzedaży"
+            },
+            "none": {
+              "label": "Nie ma albo ma, ale nie uczestniczy ono w sprzedaży"
+            },
+            "unsure": {
+              "label": "Nie wiem"
+            }
+          }
+        },
+        "buyers": {
+          "title": "Komu wystawiasz faktury?",
+          "hint": "Zaznacz wszystkie pasujące odpowiedzi.",
+          "options": {
+            "polishBusiness": {
+              "label": "Firmom i organizacjom z Polski",
+              "hint": "Także wspólnotom mieszkaniowym, szkołom, urzędom i osobom prowadzącym działalność nierejestrowaną, nawet jeśli nie mają NIP"
+            },
+            "foreignBusiness": {
+              "label": "Firmom z zagranicy",
+              "hint": "Z Unii Europejskiej i spoza niej"
+            },
+            "consumer": {
+              "label": "Osobom prywatnym",
+              "hint": "Z Polski i z zagranicy, jeśli nie prowadzą działalności"
+            }
+          }
+        },
+        "exemption": {
+          "title": "Czy Twoja sprzedaż jest zwolniona z VAT?",
+          "hint": "Najczęściej tak, jeśli Twoja firma ma siedzibę w Polsce, jej sprzedaż nie przekracza 240 000 zł rocznie i nie jesteś czynnym podatnikiem VAT (art. 113). Podobnie jest, gdy świadczysz usługi zwolnione, np. medyczne lub edukacyjne. Stawka 0% i odwrotne obciążenie to nie zwolnienie.",
+          "options": {
+            "no": {
+              "label": "Nie"
+            },
+            "yes": {
+              "label": "Tak, cała"
+            },
+            "partly": {
+              "label": "Tylko część"
+            }
+          }
+        }
+      },
+      "result": {
+        "label": "Twój wynik",
+        "rowsTitle": "Komu i kiedy wystawiasz faktury w KSeF",
+        "notesTitle": "Dobrze wiedzieć",
+        "nextTitle": "Co dalej",
+        "legalTitle": "Podstawa prawna",
+        "legalSource": "Ustawa o VAT, Dz.U. 2026 poz. 1263 ze zm.",
+        "lawAsOf": "Stan prawny na {date} r.",
+        "copyLink": "Kopiuj link",
+        "linkCopied": "Skopiowano link",
+        "reset": "Zacznij od nowa",
+        "inPolish": "po polsku",
+        "disclaimer": "To ogólna informacja, a nie porada podatkowa. W razie wątpliwości zapytaj księgową lub Krajową Informację Skarbową.",
+        "verdicts": {
+          "yes": {
+            "title": "Tak, od 1 stycznia 2027 r. musisz wystawiać faktury w KSeF",
+            "text": "Kwoty na fakturach nie mają znaczenia. Niżej sprawdzisz, jakie zasady obowiązują przy każdej grupie Twoich klientów."
+          },
+          "onRequest": {
+            "title": "Tak, ale fakturę musisz wystawić dopiero na prośbę firmy",
+            "text": "Przy sprzedaży zwolnionej z VAT musisz wystawić fakturę tylko wtedy, gdy klient poprosi o nią w ciągu 3 miesięcy od końca miesiąca, w którym była sprzedaż lub zapłata. W KSeF wystawiasz każdą fakturę dla firmy lub organizacji, także wtedy, gdy nikt o nią nie prosił."
+          },
+          "consumersOnly": {
+            "title": "Nie, faktury dla osób prywatnych mogą zostać poza KSeF",
+            "text": "Jeśli chcesz, możesz je też wystawiać w KSeF. Gdy sprzedasz coś firmie, odpowiedź będzie inna, więc sprawdź wtedy jeszcze raz."
+          },
+          "foreignSeller": {
+            "title": "Nie, ale możesz wystawiać faktury w KSeF dobrowolnie",
+            "text": "Obowiązek nie dotyczy firmy, która nie ma w Polsce siedziby ani stałego miejsca prowadzenia działalności, które uczestniczy w sprzedaży."
+          },
+          "smeScheme": {
+            "title": "Nie, przy zwolnieniu SME nie wystawiasz faktur w KSeF",
+            "text": "Przepisy nie przewidują w tym przypadku nawet dobrowolnego wystawiania faktur w KSeF. Wystaw fakturę papierową albo elektroniczną, np. jako PDF."
+          },
+          "unsure": {
+            "title": "To zależy od stałego miejsca prowadzenia działalności",
+            "text": "Jeśli uczestniczy ono w sprzedaży, faktury w KSeF są obowiązkowe, a w przeciwnym razie dobrowolne. Każdy przypadek ocenia się osobno, więc ustal to z doradcą podatkowym. Faktury dla osób prywatnych są dobrowolne w obu przypadkach."
+          },
+          "farmer": {
+            "title": "Nie, jako rolnik ryczałtowy nie wystawiasz faktur",
+            "text": "Dotyczy to produktów rolnych z własnego gospodarstwa i usług rolniczych. Fakturę VAT RR wystawia kupujący, który jest czynnym podatnikiem VAT. Robi to w KSeF tylko wtedy, gdy go tam wskażesz. Jeśli sprzedajesz coś jeszcze (np. wynajmujesz lokal) albo zrezygnujesz ze statusu rolnika ryczałtowego, wybierz w pierwszym pytaniu inną odpowiedź."
+          },
+          "buyerOnly": {
+            "title": "Nie masz czego wystawiać, ale w KSeF czekają faktury dla Ciebie",
+            "text": "Znajdziesz tam faktury, które firmy wystawiają w KSeF na Twój NIP. Twoja zgoda nie jest do tego potrzebna. KSeF nie wysyła powiadomień, więc zaglądaj do niego regularnie. Jeśli coś sprzedajesz, wybierz w pierwszym pytaniu inną odpowiedź, nawet gdy nie wystawiasz jeszcze faktur."
+          }
+        },
+        "rules": {
+          "always": {
+            "badge": "Zawsze w KSeF",
+            "text": "Musisz wystawić fakturę, i to w KSeF."
+          },
+          "onRequest": {
+            "badge": "Na prośbę",
+            "text": "Musisz wystawić fakturę, gdy klient poprosi o nią w ciągu 3 miesięcy od końca miesiąca sprzedaży lub zapłaty. Wystawiasz ją w KSeF, także wtedy, gdy klient o nią nie prosił."
+          },
+          "partlyOnRequest": {
+            "badge": "Zależy od sprzedaży",
+            "text": "Sprzedaż opodatkowaną zawsze fakturujesz w KSeF. Przy zwolnionej musisz wystawić fakturę tylko na prośbę klienta, ale każda faktura dla firmy trafia do KSeF."
+          },
+          "alwaysDespiteExemption": {
+            "badge": "Usługi zawsze w KSeF",
+            "text": "Usługi dla zagranicznych firm zwykle rozlicza się za granicą, więc zwolnienie z VAT ich nie obejmuje. Wystawiasz wtedy fakturę w KSeF, nie czekając na prośbę klienta. Przy zwolnionej sprzedaży towarów wystawiasz ją, gdy klient o nią poprosi, także w KSeF."
+          },
+          "voluntary": {
+            "badge": "Dobrowolnie",
+            "text": "Gdy osoba prywatna poprosi o fakturę, możesz ją wystawić w KSeF albo poza nim."
+          }
+        },
+        "notes": {
+          "nip": "Żeby wystawić fakturę w KSeF, musisz mieć NIP. Jeśli go nie masz, złóż w urzędzie skarbowym zgłoszenie VAT-R, a potem NIP-7. Gdy Twoja sprzedaż jest zwolniona, w VAT-R wybierz status „VAT zwolniony”.",
+          "limitEnds": "Limit 10 000 zł miesięcznie pozwala wystawiać faktury poza KSeF tylko do 31 grudnia 2026 r. Przy fakturach wystawianych od 1 stycznia 2027 r. kwota nie ma znaczenia. Kto przekroczył limit wcześniej, wystawia faktury w KSeF już od tego momentu.",
+          "cashRegister": "Od 2027 r. paragon z NIP do 450 zł nie jest już fakturą, a z kasy fiskalnej nie wystawisz też pełnej faktury. Firma, która chce fakturę, dostanie ją w KSeF, o ile na paragonie jest jej NIP (ten warunek nie dotyczy taksówek).",
+          "foreignDelivery": "Zagraniczna firma zwykle nie odbierze faktury w KSeF. Przekaż ją w uzgodniony sposób, np. mailem jako PDF, zawsze z kodem QR.",
+          "penalties": "Faktury w KSeF musisz wystawiać bez względu na to, czy za naruszenie tego obowiązku grożą już kary. O terminie kar piszemy w osobnym artykule."
+        }
+      }
+    },
+    "exceptions": {
+      "title": "Rzadsze przypadki, o które nie pytamy",
+      "intro": "Poza KSeF zostają konkretne dokumenty, a nie całe branże. Sprawdź, czy wystawiasz któryś z nich.",
+      "items": [
+        {
+          "title": "Bilety jednorazowe, także za przejazd autostradą",
+          "text": "Jednorazowy bilet za przewóz osób lub przejazd płatną autostradą, który jest zarazem fakturą uproszczoną, zostaje poza KSeF. Nie wystawiasz do niego drugiej faktury. Przy innych biletach, np. miesięcznych, obowiązują zwykłe zasady KSeF."
+        },
+        {
+          "title": "Uproszczone faktury za usługi finansowe i ubezpieczenia",
+          "text": "Uproszczona faktura za usługę finansową lub ubezpieczeniową zwolnioną z VAT zostaje poza KSeF. Pełna faktura za tę samą usługę trafia do KSeF."
+        },
+        {
+          "title": "Klient wystawia faktury za Ciebie",
+          "text": "To samofakturowanie. Jeśli obie firmy działają w Polsce i używają polskiego NIP, klient wystawia faktury w KSeF, ale najpierw musisz mu nadać uprawnienie. Gdy któraś ze stron nie używa NIP w tej transakcji, faktura zostaje poza KSeF. Wyjątek: gdy sprzedajesz towary do innego kraju UE, a klient ma numer VAT UE z innego kraju niż Polska, może dobrowolnie wystawić fakturę w KSeF. Obowiązku nie ma też, gdy któraś z firm nie ma w Polsce siedziby ani stałego miejsca prowadzenia działalności, które uczestniczy w transakcji."
+        },
+        {
+          "title": "Zakupy od rolnika ryczałtowego",
+          "text": "Fakturę VAT RR wystawia kupujący. Robi to w KSeF tylko wtedy, gdy rolnik go tam wskazał."
+        },
+        {
+          "title": "Sprzedaż w procedurze nieunijnej OSS i w IOSS",
+          "text": "Poza KSeF zostają faktury za sprzedaż rozliczaną w procedurze nieunijnej OSS, w IOSS i w procedurze dla okazjonalnego przewozu osób."
+        },
+        {
+          "title": "Awaria całkowita KSeF",
+          "text": "Dopóki trwa awaria całkowita, wystawiasz faktury papierowe albo elektroniczne poza KSeF. Faktury wystawione w czasie zwykłej awarii wysyłasz do KSeF w ciągu 7 dni roboczych od jej zakończenia."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Najczęstsze pytania",
+      "items": [
+        {
+          "question": "Wystawiam faktury na mniej niż 10 000 zł miesięcznie. Czy KSeF mnie dotyczy?",
+          "answer": "Tak, jeśli od 1 stycznia 2027 r. wystawiasz faktury firmom. Limit 10 000 zł miesięcznie pozwala wystawiać je poza KSeF tylko do 31 grudnia 2026 r."
+        },
+        {
+          "question": "Mam zwolnienie z VAT. Czy muszę korzystać z KSeF?",
+          "answer": "Tak. Każdą fakturę dla firmy wystawiasz w KSeF, choć przy sprzedaży zwolnionej musisz ją wystawić dopiero na prośbę klienta. Usługi dla firm z zagranicy zwykle fakturujesz bez czekania na prośbę."
+        },
+        {
+          "question": "Czy faktura dla osoby prywatnej musi być w KSeF?",
+          "answer": "Nie. Możesz ją wystawić w KSeF albo poza nim, np. jako PDF."
+        },
+        {
+          "question": "Fakturę za sprzedaż z grudnia 2026 r. wystawiam w styczniu. Czy musi być w KSeF?",
+          "answer": "Tak, jeśli wystawiasz ją firmie. Liczy się data wystawienia faktury, a nie data sprzedaży."
+        },
+        {
+          "question": "Tylko dostaję faktury. Czy muszę coś zrobić w KSeF?",
+          "answer": "Nie musisz się na nic zgadzać ani niczego wystawiać. Faktury wystawione w KSeF na Twój NIP czekają w systemie, ale nie dostaniesz o nich powiadomienia, więc co jakiś czas zaloguj się i je sprawdź."
+        }
+      ]
     }
   },
   "asystentAi": {
