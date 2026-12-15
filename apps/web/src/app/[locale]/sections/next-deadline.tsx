@@ -72,6 +72,17 @@ export function NextDeadline({ articles, renderedAt }: NextDeadlineProps) {
           <div className="md:border-l md:border-violet-200 md:pl-8">
             <p className="font-semibold text-slate-900">{t(`items.${milestone.id}.title`)}</p>
             <p className="mt-1 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+              {milestone.id === "reliefsEnd" && (
+                <TrackedLink
+                  prefetch={false}
+                  href={`${locale === "pl" ? "" : `/${locale}`}/czy-musze-ksef`}
+                  className={homeLinkClasses}
+                  event="homepage_next_deadline_check_clicked"
+                  eventProps={{ locale, milestone: milestone.id }}
+                >
+                  {t("checkLink")}
+                </TrackedLink>
+              )}
               {article && (
                 <TrackedLink
                   prefetch={false}

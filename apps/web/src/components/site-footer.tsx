@@ -77,6 +77,14 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link
+                  href={`${p}/czy-musze-ksef`}
+                  className="hover:text-slate-300 transition-colors"
+                >
+                  {t("ksefCheck")}
+                </Link>
+              </li>
+              <li>
                 <Link href={`${p}/validator`} className="hover:text-slate-300 transition-colors">
                   {t("validator")}
                 </Link>
