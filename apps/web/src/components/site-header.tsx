@@ -67,24 +67,13 @@ export function SiteHeader({ locale, languagePicker }: SiteHeaderProps) {
     { href: `${p}/guides`, label: t("guides") },
     { href: `${p}/faq`, label: t("faq") },
   ];
+  const checkLink = { href: checkHref, label: t("ksefCheck") };
   const toolLinks = [
     { href: `${p}/validator`, label: t("validator") },
     { href: `${p}/podglad`, label: t("preview") },
     { href: `${p}/waluty`, label: t("waluty") },
     { href: `${p}/asystent-ai`, label: t("asystentAi") },
   ];
-
-  const checkButton = (
-    <Link
-      href={checkHref}
-      aria-current={onCheckPage ? "page" : undefined}
-      onClick={() => amplitude.track("nav_clicked", { destination: checkHref, locale })}
-      className={`${CHECK_BUTTON} inline-flex rounded-xl px-4 py-2`}
-    >
-      <CheckIcon />
-      {t("ksefCheck")}
-    </Link>
-  );
 
   return (
     <>
@@ -110,7 +99,7 @@ export function SiteHeader({ locale, languagePicker }: SiteHeaderProps) {
               </Link>
             ))}
             <span aria-hidden className="h-4 w-px bg-slate-300" />
-            {toolLinks.map(({ href, label }) => (
+            {[checkLink, ...toolLinks].map(({ href, label }) => (
               <Link
                 key={href}
                 href={href}
@@ -120,13 +109,11 @@ export function SiteHeader({ locale, languagePicker }: SiteHeaderProps) {
                 {label}
               </Link>
             ))}
-            {checkButton}
             {languagePicker}
           </nav>
 
-          {/* Mobile: language picker + hamburger; phones get the check as a strip below */}
+          {/* Mobile: language picker + hamburger */}
           <div className="flex lg:hidden items-center gap-3">
-            <div className="hidden sm:block">{checkButton}</div>
             {languagePicker}
             <button
               aria-label={t("toggleMenu")}
@@ -172,7 +159,7 @@ export function SiteHeader({ locale, languagePicker }: SiteHeaderProps) {
                 setMenuOpen(false);
                 amplitude.track("nav_clicked", { destination: checkHref, locale, mobile: true });
               }}
-              className={`${CHECK_BUTTON} mb-2 flex rounded-xl px-4 py-3 sm:hidden`}
+              className={`${CHECK_BUTTON} mb-2 flex rounded-xl px-4 py-3`}
             >
               <CheckIcon />
               {t("ksefCheck")}
@@ -203,9 +190,9 @@ export function SiteHeader({ locale, languagePicker }: SiteHeaderProps) {
         <Link
           href={checkHref}
           onClick={() =>
-            amplitude.track("nav_clicked", { destination: checkHref, locale, mobile: true })
+            amplitude.track("nav_clicked", { destination: checkHref, locale, placement: "strip" })
           }
-          className={`${CHECK_BUTTON} flex px-4 py-3 sm:hidden`}
+          className={`${CHECK_BUTTON} flex px-4 py-3 md:text-base`}
         >
           <CheckIcon />
           {t("ksefCheckCta")}
