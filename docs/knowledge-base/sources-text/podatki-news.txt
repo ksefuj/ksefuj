@@ -1,4 +1,8 @@
-322
+323
+Do końca grudnia 2026 r. przedsiębiorcy mogą samodzielnie zmienić stare kody PKD 2007 na nową klasyfikację PKD 2025.
+Od 1 stycznia 2027 r. system CEIDG rozpocznie automatyczne przeklasyfikowanie według kluczy opracowanych przez GUS. Warto samodzielnie wybrać nowe kody już dziś, aby najlepiej odzwierciedlały faktycznie prowadzoną działalność.
+14.12.2026
+Ogłoszenia i wiadomości
 Okno serwisowe w usłudze Twój e-PIT
 Informujemy, że w usłudze Twój e-PIT będą prowadzone prace serwisowe.
 11.12.2026
@@ -13,9 +17,6 @@ Niedostępność infolinii KAS
 Informujemy o niedostępności infolinii KAS
 10.12.2026
 Komunikaty techniczne
-Sprawozdania finansowe podatników ryczałtu od dochodów spółek (tzw. estoński CIT”)
-10.12.2026
-Ogłoszenia i wiadomości
 1
 2
 3
