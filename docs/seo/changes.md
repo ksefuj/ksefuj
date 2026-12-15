@@ -5,6 +5,34 @@ effect. Record the date, the page, what changed (old -> new for titles and descr
 metric that motivated it. After 28 days, add a **Results** line comparing current CTR/position with
 the baseline.
 
+## 2026-12-15
+
+Digest: `gsc-data` 2026-12-14 (GSC 2026-11-14 to 2026-12-11: 542 clicks, 102,364 impressions, CTR
+0.53%, avg position 5.9; previous 28 days 175 clicks, CTR 1.20%). No crawl Problems: all 240 sitemap
+URLs 200, no broken internal links or hreflang issues; sitemap still 0 errors, 6 warnings. 8 URLs
+not indexed: `/uk/blog`, `/uk/faq` and six recent EN/UK posts. No title changes: titles changed on
+2026-12-11 and 2026-12-14, the week's ration of two. No description changes: the low-CTR pages are
+inside the 28-day gate (`updated` or a logged change since 2026-11-17: login guides, tokens, KSeF
+number, issue date, end of limit, error codes, corrective invoice, the posts published since
+2026-11-26) or have thin or generic query data (`/blog/najczestsze-bledy-walidacji-fa3`, see
+2026-12-05 Results; `/blog/wdt-dowody-stawka-0` 18 visible query impressions;
+`/blog/procedura-sme-zwolnienie-vat-ue` 14; `/en/blog/most-common-fa3-validation-errors` 13;
+`/en/blog/fa2-vs-fa3-ksef` bare „fa3"). No new Results lines: the next logged change to reach 28
+days is from 2026-11-24.
+
+- **Page:** `/uk/blog/kinets-limitu-10000-zl`
+  - **Change:** body only. One sentence linking `/uk/blog/pdf-ne-zbigayetsya-z-xml-ksef` after „тож
+    надсилати йому PDF чи номер KSeF не потрібно", the same link the PL and EN versions already
+    carry in that paragraph („nie może przeczyć plikowi XML", "must not contradict the XML"). The
+    claim is the linked post's opening (MF: the PDF must match the XML). Title, description and
+    `updated` unchanged.
+  - **Motivation:** `/uk/blog/pdf-ne-zbigayetsya-z-xml-ksef` is "Discovered - currently not indexed"
+    two months after publication, with 3 inbound internal links in the health crawl (its EN twin has
+    5, and five PL posts link to the PL original). The UK end-of-limit post was the only translated
+    PL linker missing the link.
+  - **Baseline to compare:** URL Inspection state (discovered, not indexed), 3 inbound internal
+    links.
+
 ## 2026-12-14
 
 - **Page:** `/guides/logowanie-ksef`
