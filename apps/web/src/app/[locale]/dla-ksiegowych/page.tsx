@@ -7,9 +7,9 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { AuthorAvatar } from "@/components/author-avatar";
-import { OfficeMark } from "@/components/office-mark";
 import { ProfileIcon } from "@/components/profile-icons";
 import { profileHeadingClasses } from "@/components/profile-layout";
+import { ProfilePagePreview } from "@/components/profile-page-preview";
 import { TrackedAnchor } from "@/components/tracked-anchor";
 import { LanguagePicker } from "../language-picker";
 
@@ -78,7 +78,6 @@ export default async function ForOfficesPage({ params }: Props) {
   const benefits = t.raw("benefits.items") as TitledItem[];
   const steps = t.raw("steps.items") as TitledItem[];
   const faqItems = t.raw("faq.items") as FaqItem[];
-  const services = t.raw("preview.services") as string[];
   const track = (placement: "hero" | "cta") => ({
     event: "for_offices_contact_click",
     eventProps: { locale, placement },
@@ -223,65 +222,8 @@ export default async function ForOfficesPage({ params }: Props) {
               </figcaption>
             </figure>
 
-            <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-              <figure className="flex flex-col gap-3">
-                <div className="flex-1 rounded-2xl border border-slate-200 bg-white p-6">
-                  <div className="flex items-start gap-4">
-                    <AuthorAvatar name={t("preview.personName")} size="md" />
-                    <div className="min-w-0">
-                      <p className="font-display text-lg font-bold leading-snug text-slate-900">
-                        {t("preview.personName")}
-                      </p>
-                      <p className="text-sm text-slate-500">
-                        {t("preview.role")}, {t("preview.officeName")}
-                      </p>
-                    </div>
-                  </div>
-                  <p className="mt-4 leading-relaxed text-slate-600">{t("preview.bio")}</p>
-                  <p className="mt-5 border-t border-slate-100 pt-4 text-sm font-medium text-slate-800">
-                    {t("preview.articleTitle")}
-                  </p>
-                </div>
-                <figcaption className="text-sm text-slate-500">
-                  {t("preview.authorCaption")}
-                </figcaption>
-              </figure>
-
-              <figure className="flex flex-col gap-3">
-                <div className="flex-1 rounded-2xl border border-slate-200 bg-white p-6">
-                  <div className="flex items-center gap-4">
-                    <OfficeMark name={t("preview.officeName")} size="md" />
-                    <div className="min-w-0">
-                      <p className="font-display text-lg font-bold leading-snug text-slate-900">
-                        {t("preview.officeName")}
-                      </p>
-                      <p className="flex items-center gap-1.5 text-sm text-slate-500">
-                        <ProfileIcon name="pin" className="h-4 w-4 text-slate-400" />
-                        {t("preview.city")}
-                      </p>
-                    </div>
-                  </div>
-                  <ul className="mt-4 space-y-2 text-slate-600">
-                    {services.map((service) => (
-                      <li key={service} className="flex items-start gap-2.5">
-                        <ProfileIcon name="check" className="mt-1 h-4 w-4 text-violet-500" />
-                        {service}
-                      </li>
-                    ))}
-                  </ul>
-                  <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 border-t border-slate-100 pt-4 text-sm text-slate-500">
-                    {(["globe", "mail", "phone"] as const).map((icon) => (
-                      <li key={icon} className="flex items-center gap-1.5">
-                        <ProfileIcon name={icon} className="h-4 w-4 text-slate-400" />
-                        {t(`preview.contact.${icon}`)}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <figcaption className="text-sm text-slate-500">
-                  {t("preview.officeCaption")}
-                </figcaption>
-              </figure>
+            <div className="mt-10">
+              <ProfilePagePreview locale={locale} />
             </div>
           </div>
         </section>

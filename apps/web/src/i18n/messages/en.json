@@ -1333,16 +1333,22 @@
       "officeName": "Biuro Przykład",
       "city": "Wrocław",
       "services": ["Revenue and expense ledger (KPiR)", "VAT and income tax", "HR and payroll"],
-      "articleTitle": "Which documents should you give your accountant at the end of the month?",
-      "authorCaption": "Author card below an article",
-      "officeCaption": "Office page on ksefuj.to",
+      "authorCaption": "An author page on ksefuj.to",
+      "officeCaption": "An office page on ksefuj.to after three articles, with its own column",
       "contact": {
-        "globe": "Website",
         "mail": "Email",
         "phone": "Phone"
       },
       "commentText": "What I'm missing most often is proof of payment. Send it along with your invoices, and I won't have to chase you for it at the end of the month.",
-      "commentCaption": "Comment in a guide"
+      "commentCaption": "Comment in a guide",
+      "columnName": "What clients ask",
+      "columnTagline": "We answer the questions we hear most often from small business owners.",
+      "articles": [
+        "Which documents should you give your accountant at the end of the month?",
+        "What can you do when a business partner doesn't pay an invoice?",
+        "When don't you need to register a business?"
+      ],
+      "specializations": ["Sole trader bookkeeping", "VAT returns", "Business formalities"]
     },
     "faq": {
       "title": "Before you email us",

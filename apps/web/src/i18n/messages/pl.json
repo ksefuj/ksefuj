@@ -1332,16 +1332,22 @@
       "officeName": "Biuro Przykład",
       "city": "Wrocław",
       "services": ["Księga przychodów i rozchodów", "VAT i podatek dochodowy", "Kadry i płace"],
-      "articleTitle": "Jakie dokumenty przekazać księgowej na koniec miesiąca?",
-      "authorCaption": "Karta autora pod artykułem",
-      "officeCaption": "Strona biura na ksefuj.to",
+      "authorCaption": "Strona autora na ksefuj.to",
+      "officeCaption": "Strona biura na ksefuj.to po trzech artykułach, z własną kolumną",
       "contact": {
-        "globe": "Strona www",
         "mail": "E-mail",
         "phone": "Telefon"
       },
       "commentText": "Najczęściej brakuje mi potwierdzeń zapłaty. Wysyłaj je razem z fakturami, a na koniec miesiąca nie będę musiała o nie dopytywać.",
-      "commentCaption": "Komentarz w poradniku"
+      "commentCaption": "Komentarz w poradniku",
+      "columnName": "Klienci pytają",
+      "columnTagline": "Odpowiadamy na pytania, które najczęściej słyszymy od właścicieli małych firm.",
+      "articles": [
+        "Jakie dokumenty przekazać księgowej na koniec miesiąca?",
+        "Co zrobić, gdy kontrahent nie płaci faktury?",
+        "Kiedy nie trzeba rejestrować firmy?"
+      ],
+      "specializations": ["Księgowość jednoosobowych firm", "Rozliczenia VAT", "Formalności firmy"]
     },
     "faq": {
       "title": "Zanim napiszecie",
