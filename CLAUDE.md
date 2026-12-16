@@ -94,6 +94,14 @@ layout must render both. Posts with a credited human author (`author` frontmatte
 note with "Redakcja z pomocą AI" (`profiles.aiNoteAuthored`) and their substance may not be changed
 without the author's approval, including by automated routines.
 
+### Public repo, private newsroom
+
+This repo is public, and so are its branches, PRs and issues from the first push. Planning lives in
+the private repo `ksefuj/newsroom` (local checkout: `~/Developer/ksefuj-newsroom`): the content
+backlog, the SEO change log and the Search Console export. Never put these here, including in commit
+messages, PR bodies and comments: Search Console or analytics numbers, upcoming topics, guest drafts
+their author has not approved, contacts and correspondence, partner or sponsor talks.
+
 ### Freelancer-first, developer-friendly
 
 The primary audience is Polish freelancers, JDG (sole traders), small businesses, and developers who
