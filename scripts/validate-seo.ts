@@ -365,6 +365,35 @@ function readProfiles(dir: string): Map<string, Record<string, unknown>> {
   return profiles;
 }
 
+const COLUMN_NAME_MAX = 60;
+
+// `column: { name, tagline }` on offices and on authors without an office (shown as a column once
+// there are enough articles, see src/lib/columns.ts).
+function checkColumn(relPath: string, column: unknown) {
+  if (column === undefined) {
+    return;
+  }
+  if (typeof column !== "object" || column === null || Array.isArray(column)) {
+    addError(relPath, "column must be an object { name, tagline }");
+    return;
+  }
+  const record = column as Record<string, unknown>;
+  for (const key of Object.keys(record)) {
+    if (key !== "name" && key !== "tagline") {
+      addError(relPath, `column has unknown field "${key}"`);
+    }
+  }
+  checkLocalized(relPath, "column.name", record.name, isText, "a non-empty string");
+  checkLocalized(relPath, "column.tagline", record.tagline, isText, "a non-empty string");
+  if (record.name && typeof record.name === "object") {
+    for (const [locale, value] of Object.entries(record.name as Record<string, unknown>)) {
+      if (typeof value === "string" && value.length > COLUMN_NAME_MAX) {
+        addError(relPath, `column.name.${locale} is longer than ${COLUMN_NAME_MAX} characters`);
+      }
+    }
+  }
+}
+
 // Authors and offices live in content/authors and content/offices. A published (non-draft) post
 // may only credit a published author, whose office must be published too.
 function validateAuthorsAndOffices() {
@@ -398,6 +427,7 @@ function validateAuthorsAndOffices() {
     }
     checkLocalized(relPath, "description", office.description, isText, "a non-empty string");
     checkLocalized(relPath, "services", office.services, isTextList, "a non-empty list of strings");
+    checkColumn(relPath, office.column);
     if (office.draft !== undefined && typeof office.draft !== "boolean") {
       addError(relPath, "draft must be true or false");
     }
@@ -443,6 +473,10 @@ function validateAuthorsAndOffices() {
           }
         }
       }
+    }
+    checkColumn(relPath, author.column);
+    if (author.office !== undefined && author.column !== undefined) {
+      addError(relPath, "an author with an office cannot define a column: the office's is used");
     }
     if (author.draft !== undefined && typeof author.draft !== "boolean") {
       addError(relPath, "draft must be true or false");

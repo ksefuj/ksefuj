@@ -35,6 +35,10 @@ interface ContentRowProps {
   hideAuthor?: boolean;
   /** Left rail width: `home` matches the homepage calendar rail (12rem). */
   rail?: "default" | "home";
+  /** Lead variant: replaces the topic name as the label at the top of the cover tile. */
+  leadLabel?: string;
+  /** Lead variant: show the "name, office" line of an authored post under the description. */
+  showLeadAuthor?: boolean;
   track?: ContentRowTrack;
 }
 
@@ -63,6 +67,8 @@ export async function ContentRow({
   showUpdated = false,
   hideAuthor = false,
   rail = "default",
+  leadLabel,
+  showLeadAuthor = false,
   track,
 }: ContentRowProps) {
   const t = await getTranslations({ locale, namespace: "content" });
@@ -122,7 +128,7 @@ export async function ContentRow({
       <div className="group relative py-6 md:py-8">
         <CoverTile
           topic={topic}
-          label={topic ? t(`topics.${topic}`) : undefined}
+          label={leadLabel ?? (topic ? t(`topics.${topic}`) : undefined)}
           meta={
             <>
               {showGuideMarker && <>{t("discovery.guide")} · </>}
@@ -137,6 +143,7 @@ export async function ContentRow({
           <p className="line-clamp-3 max-w-2xl text-base text-white/75">
             {frontmatter.description}
           </p>
+          {showLeadAuthor && authorLine && <p className="text-sm text-white/70">{authorLine}</p>}
         </CoverTile>
       </div>
     );
