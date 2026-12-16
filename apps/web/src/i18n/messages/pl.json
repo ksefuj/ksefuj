@@ -413,16 +413,11 @@
   },
   "footer": {
     "description": "Ty prowadzisz firmę, a my czytamy przepisy. Dla JDG, freelancerów i małych firm.",
-    "resources": "Zasoby",
     "blog": "Blog",
     "faq": "FAQ",
-    "docs": "Dokumentacja",
     "guides": "Poradniki",
     "waluty": "Kursy walut",
     "assistant": "Asystent AI",
-    "content": "Treści",
-    "legal": "Informacje prawne",
-    "contact": "Kontakt",
     "emailLabel": "Pytania? Sugestie?",
     "npmPackage": "Pakiet npm",
     "ksefPortal": "Portal KSeF",
@@ -432,7 +427,13 @@
     "validator": "Walidator",
     "preview": "Podgląd faktury",
     "ksefCheck": "Czy KSeF mnie dotyczy?",
-    "licenses": "Licencje zewnętrzne"
+    "licenses": "Licencje zewnętrzne",
+    "tools": "Narzędzia",
+    "read": "Czytaj",
+    "forOffices": "Dla biur rachunkowych",
+    "info": "Informacje",
+    "officesHow": "Jak u nas publikować",
+    "officesWrite": "Zaproponuj temat"
   },
   "articleFeedback": {
     "question": "Czy ten artykuł był pomocny?",
@@ -689,7 +690,7 @@
       "description": "Gdy oceniasz artykuł („Tak” lub „Nie bardzo”), zwiększamy w naszej bazie danych anonimowy licznik ocen tego artykułu. Nie zapisujemy żadnych danych osobowych i nie używamy plików cookie. Żeby nie dało się zagłosować dwa razy, Twoja przeglądarka zapamiętuje oddany głos w swojej pamięci (localStorage). Ta informacja zostaje u Ciebie i nie jest do nas wysyłana. Wysyłamy też anonimowe zdarzenie analityczne article_feedback: który artykuł, w jakim języku i jaka ocena."
     },
     "profiles": {
-      "description": "Przy artykułach liczymy kliknięcia w profil autora, a na stronach biur rachunkowych kliknięcia w dane kontaktowe (strona, e-mail, telefon). Zapisujemy przy tym, którego profilu dotyczy kliknięcie, w co kliknięto i w jakim języku była strona. Nie identyfikujemy na tej podstawie konkretnych osób."
+      "description": "Przy artykułach liczymy kliknięcia w profil autora, a na stronach biur rachunkowych kliknięcia w dane kontaktowe (strona, e-mail, telefon). Liczymy też kliknięcia w zaproszenia dla biur rachunkowych i w przycisk, który otwiera wiadomość e-mail do nas; zapisujemy wtedy tylko język strony i miejsce kliknięcia. Przy profilach zapisujemy, którego profilu dotyczy kliknięcie, w co kliknięto i w jakim języku była strona. Nie identyfikujemy na tej podstawie konkretnych osób."
     }
   },
   "structuredData": {
@@ -1226,5 +1227,118 @@
     "disclosure": "Ten profil jest bezpłatny. Biuro dzieli się z nami wiedzą, a my pokazujemy, kto za nią stoi.",
     "authoredFooterHeading": "Ten tekst napisał człowiek: {name}.",
     "authoredFooterBody": "Redakcja ksefuj.to sprawdziła fakty i język z pomocą AI, a ostateczną wersję zatwierdziła osoba podpisana pod tytułem. Jeśli widzisz błąd, daj nam znać."
+  },
+  "forOffices": {
+    "meta": {
+      "title": "Zapraszamy biura rachunkowe do pisania — ksefuj.to",
+      "description": "Opublikujcie artykuł o KSeF, podatkach albo ZUS pod własnym nazwiskiem. Autor i biuro dostają u nas własne strony. Nie pobieramy za to opłat."
+    },
+    "breadcrumb": "Dla biur rachunkowych",
+    "hero": {
+      "title": "Opublikujcie artykuł na ksefuj.to pod własnym nazwiskiem",
+      "lead": "Freelancerzy i właściciele małych firm, także jednoosobowych, szukają u nas odpowiedzi na pytania o KSeF, podatki i ZUS. Chcemy, żeby odpowiadali im też księgowi i biura rachunkowe.",
+      "cta": "Napiszcie do nas",
+      "secondaryCta": "Przykładowy profil",
+      "emailHint": "Przycisk nie działa? Nasz adres:"
+    },
+    "benefits": {
+      "title": "Co dostają autor i biuro?",
+      "items": [
+        {
+          "title": "Podpis ze zdjęciem",
+          "body": "Zaraz pod tytułem widać zdjęcie oraz imię i nazwisko autora, a pod tekstem kartę z krótką notką o nim. Czytelnik wie, kto mu odpowiada."
+        },
+        {
+          "title": "Strona autora",
+          "body": "Każda osoba, która u nas pisze, ma własną stronę z opisem i listą swoich artykułów."
+        },
+        {
+          "title": "Strona biura",
+          "body": "Są na niej usługi, miasto, dane kontaktowe i link do waszej witryny. Kto zechce się odezwać, trafi prosto do was."
+        },
+        {
+          "title": "Ostatnie słowo ma autor",
+          "body": "Sensu tekstu nie zmieniamy bez zgody osoby, która go podpisuje. Profil usuniemy, jeśli o to poprosicie."
+        }
+      ]
+    },
+    "steps": {
+      "title": "Jak powstaje artykuł?",
+      "items": [
+        {
+          "title": "Wysyłacie krótki e-mail",
+          "body": "Na początek wystarczy kilka słów o was, adres strony biura i jeden lub dwa pomysły na temat."
+        },
+        {
+          "title": "Autor pisze tekst",
+          "body": "Tematem może być KSeF, podatki, ZUS, księgowość albo formalności w firmie. Najlepiej wybrać pytanie, które klienci i tak wam zadają."
+        },
+        {
+          "title": "Redakcja sprawdza",
+          "body": "Sprawdzamy fakty w oficjalnych źródłach i poprawiamy język. Pomaga nam w tym AI."
+        },
+        {
+          "title": "Autor zatwierdza",
+          "body": "Dostaje gotową wersję do przeczytania. Publikujemy dopiero po jego akceptacji."
+        }
+      ]
+    },
+    "preview": {
+      "title": "Tak czytelnicy zobaczą autora i biuro",
+      "lead": "Nazwisko prowadzi do strony autora, a nazwa biura do opisu usług i kontaktu.",
+      "label": "Przykład z fikcyjnymi danymi",
+      "personName": "Anna Przykładowa",
+      "role": "Główna księgowa",
+      "bio": "Prowadzi księgi jednoosobowych firm i tłumaczy klientom, co wynika z pism z urzędu.",
+      "officeName": "Biuro Przykład",
+      "city": "Wrocław",
+      "services": ["Księga przychodów i rozchodów", "VAT i podatek dochodowy", "Kadry i płace"],
+      "articleTitle": "Jakie dokumenty przekazać księgowej na koniec miesiąca?",
+      "authorCaption": "Karta autora pod artykułem",
+      "officeCaption": "Strona biura na ksefuj.to",
+      "contact": {
+        "globe": "Strona www",
+        "mail": "E-mail",
+        "phone": "Telefon"
+      }
+    },
+    "faq": {
+      "title": "Zanim napiszecie",
+      "items": [
+        {
+          "question": "Czy to coś kosztuje?",
+          "answer": "Nie. Nie pobieramy opłat za artykuł ani za profil, a autorom nie płacimy za teksty. Przy artykułach nie ma reklam."
+        },
+        {
+          "question": "Czy możemy wykorzystać artykuł, który już opublikowaliśmy?",
+          "answer": "Tak, jako punkt wyjścia. U nas ukaże się nie kopia, lecz nowa, rozszerzona wersja z linkiem do oryginału."
+        },
+        {
+          "question": "Jak sprawdzacie teksty i do czego używacie AI?",
+          "answer": "Fakty sprawdzamy w przepisach i na stronach urzędów, a AI pomaga nam wyłapać błędy merytoryczne i językowe. Informację o tym, że redakcja korzystała z AI, czytelnik znajdzie przy artykule. Nasze własne teksty pisze AI, co też przy nich zaznaczamy. Właśnie dlatego szukamy ludzi z praktyką. Wszystkie artykuły zawierają ogólne informacje i nie zastępują indywidualnej porady."
+        },
+        {
+          "question": "Czy link do strony biura pomoże nam w Google?",
+          "answer": "Raczej nie. Linki do stron biur mają atrybut nofollow, bo tak Google zaleca przy tego rodzaju współpracy. Nie obiecujemy też pozycji w wyszukiwarce ani nowych klientów. Artykuł ma sprawić, że czytelnicy poznają wasze nazwisko, a nie dostarczyć wam linków pod SEO."
+        },
+        {
+          "question": "Czy możemy opublikować ten tekst także u siebie?",
+          "answer": "Tak, w całości albo we fragmentach. Prosimy tylko o link do wersji na ksefuj.to."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Macie pomysł na artykuł?",
+      "body": "Wystarczy jedno zdanie o temacie albo link do tekstu, który już macie. Możecie też najpierw o coś zapytać. Odpowie wam zespół ksefuj.to.",
+      "button": "Zaproponujcie temat"
+    },
+    "mail": {
+      "subject": "Artykuł na ksefuj.to",
+      "body": "Dzień dobry,\n\nbiuro albo imię i nazwisko: \nstrona www: \npomysł na temat albo link do artykułu: \n\nPozdrawiam\n"
+    },
+    "invite": {
+      "text": "Prowadzisz biuro rachunkowe?",
+      "link": "Opublikuj u nas artykuł"
+    }
   }
 }

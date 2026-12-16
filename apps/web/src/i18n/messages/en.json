@@ -413,16 +413,11 @@
   },
   "footer": {
     "description": "You run the business, we read the rules. For sole traders, freelancers and small firms.",
-    "resources": "Resources",
     "blog": "Blog",
     "faq": "FAQ",
-    "docs": "Docs",
     "guides": "Guides",
     "waluty": "Exchange rates",
     "assistant": "AI assistant",
-    "content": "Content",
-    "legal": "Legal",
-    "contact": "Contact",
     "emailLabel": "Questions? Suggestions?",
     "npmPackage": "npm Package",
     "ksefPortal": "KSeF Portal",
@@ -432,7 +427,13 @@
     "validator": "Validator",
     "preview": "Invoice preview",
     "ksefCheck": "Do I have to use KSeF?",
-    "licenses": "Third-party licences"
+    "licenses": "Third-party licences",
+    "tools": "Tools",
+    "read": "Read",
+    "forOffices": "For accounting offices",
+    "info": "Information",
+    "officesHow": "How to publish with us",
+    "officesWrite": "Suggest a topic"
   },
   "articleFeedback": {
     "question": "Was this article helpful?",
@@ -689,7 +690,7 @@
       "description": "When you rate an article (“Yes” or “Not really”), we add one to an anonymous rating counter for that article in our database. We don't store any personal data and don't use cookies. To stop anyone voting twice, your browser remembers your vote in its own storage (localStorage). That record stays on your device and is never sent to us. We also send an anonymous article_feedback analytics event: which article, which language and which rating."
     },
     "profiles": {
-      "description": "Next to articles we count clicks on the author’s profile, and on accounting office pages we count clicks on the contact details (website, email, phone). We record which profile the click was on, what was clicked and the page language. We do not use this data to identify individuals."
+      "description": "Next to articles we count clicks on the author’s profile, and on accounting office pages we count clicks on the contact details (website, email, phone). We also count clicks on invitations for accounting offices and on the button that opens an email to us; for these we record only the page language and where on the site the click was made. For profiles we record which profile the click was on, what was clicked and the page language. We do not use this data to identify individuals."
     }
   },
   "structuredData": {
@@ -1227,5 +1228,118 @@
     "disclosure": "This profile is free. The office shares its knowledge with us, and we show who is behind it.",
     "authoredFooterHeading": "This text was written by a person: {name}.",
     "authoredFooterBody": "The ksefuj.to editors checked the facts and the language with the help of AI, and the person named under the title approved the final version. If you see a mistake, let us know."
+  },
+  "forOffices": {
+    "meta": {
+      "title": "Accounting offices, write for us — ksefuj.to",
+      "description": "Publish an article on KSeF, tax or ZUS under your own name. The author and the office each get their own page on our site. We charge nothing for it."
+    },
+    "breadcrumb": "For accounting offices",
+    "hero": {
+      "title": "Publish an article on ksefuj.to under your own name",
+      "lead": "Freelancers and small business owners, sole traders included, come to us with questions about KSeF, tax and ZUS. We want them to get answers from accountants and accounting offices too.",
+      "cta": "Email us",
+      "secondaryCta": "See a sample profile",
+      "emailHint": "Button not working? Our address:"
+    },
+    "benefits": {
+      "title": "What do the author and the office get?",
+      "items": [
+        {
+          "title": "A byline with a photo",
+          "body": "The author's photo and full name appear right below the title, and a card with a short bio follows the text. Readers know who is answering them."
+        },
+        {
+          "title": "An author page",
+          "body": "Everyone who writes for us gets their own page with a bio and a list of their articles."
+        },
+        {
+          "title": "An office page",
+          "body": "It shows your services, city, contact details and a link to your website. Anyone who wants to get in touch goes straight to you."
+        },
+        {
+          "title": "The author has the final say",
+          "body": "We don't change the meaning of a text without the consent of the person who signs it. We'll remove a profile if you ask us to."
+        }
+      ]
+    },
+    "steps": {
+      "title": "How does an article get published?",
+      "items": [
+        {
+          "title": "You send a short email",
+          "body": "To start with, we only need a few words about you, your office's website address and one or two topic ideas."
+        },
+        {
+          "title": "The author writes the text",
+          "body": "The topic can be KSeF, tax, ZUS, accounting or business formalities. A question your clients already ask you works best."
+        },
+        {
+          "title": "Our editors check it",
+          "body": "We check the facts against official sources and correct the language. AI helps us with this."
+        },
+        {
+          "title": "The author approves it",
+          "body": "They get the finished version to read. We publish only once they have approved it."
+        }
+      ]
+    },
+    "preview": {
+      "title": "How readers will see the author and the office",
+      "lead": "The author's name leads to their page, and the office name to its services and contact details.",
+      "label": "Example with fictional data",
+      "personName": "Anna Przykładowa",
+      "role": "Head of accounting",
+      "bio": "She keeps the books for sole traders and explains to clients what the letters they get from the authorities mean.",
+      "officeName": "Biuro Przykład",
+      "city": "Wrocław",
+      "services": ["Revenue and expense ledger (KPiR)", "VAT and income tax", "HR and payroll"],
+      "articleTitle": "Which documents should you give your accountant at the end of the month?",
+      "authorCaption": "Author card below an article",
+      "officeCaption": "Office page on ksefuj.to",
+      "contact": {
+        "globe": "Website",
+        "mail": "Email",
+        "phone": "Phone"
+      }
+    },
+    "faq": {
+      "title": "Before you email us",
+      "items": [
+        {
+          "question": "Does it cost anything?",
+          "answer": "No. We don't charge for articles or profiles, and we don't pay authors for their texts. There are no ads next to the articles."
+        },
+        {
+          "question": "Can we use an article we have already published?",
+          "answer": "Yes, as a starting point. What we publish will not be a copy but a new, expanded version with a link to the original."
+        },
+        {
+          "question": "How do you check the texts, and what do you use AI for?",
+          "answer": "We check facts against the legislation and the websites of public authorities, and AI helps us catch factual and language errors. A note next to the article tells readers that the editors used AI. Our own articles are written by AI, and we say so next to them too. That is exactly why we are looking for people with hands-on experience. All articles contain general information and do not replace individual advice."
+        },
+        {
+          "question": "Will a link to our website help us in Google?",
+          "answer": "Probably not. Links to office websites carry the nofollow attribute, because that is what Google recommends for this kind of cooperation. We don't promise search rankings or new clients either. An article is there to help readers get to know your name, not to supply you with SEO links."
+        },
+        {
+          "question": "Can we publish the text on our own site as well?",
+          "answer": "Yes, in full or in part. We only ask you to link to the version on ksefuj.to."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Have an idea for an article?",
+      "body": "One sentence about the topic is enough, or a link to a text you already have. You can also ask us something first. The ksefuj.to team will reply.",
+      "button": "Suggest a topic"
+    },
+    "mail": {
+      "subject": "Article for ksefuj.to",
+      "body": "Hello,\n\noffice or full name: \nwebsite: \ntopic idea or link to an article: \n\nBest regards\n"
+    },
+    "invite": {
+      "text": "Do you run an accounting office?",
+      "link": "Publish an article with us"
+    }
   }
 }

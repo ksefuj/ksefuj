@@ -37,6 +37,7 @@ export function pickMessages(messages: Messages, paths: readonly string[]): Mess
 export const ROOT_CLIENT_NAMESPACES = [
   "nav",
   "footer",
+  "forOffices.mail",
   "languagePicker",
   "translationBanner",
   "notFound",

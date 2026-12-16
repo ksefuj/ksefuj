@@ -5,6 +5,7 @@ import { ContributeFooter } from "@/components/contribute-footer";
 import { TrackedAnchor } from "@/components/tracked-anchor";
 import { ShareButton } from "@/components/share-button";
 import { ArticleFeedback } from "@/components/article-feedback";
+import { OfficeInvite } from "@/components/office-invite";
 import { ReadNext } from "@/components/read-next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { TopicLabel } from "@/components/topic-label";
@@ -167,7 +168,12 @@ export async function BlogPostLayout({
             </div>
           )}
 
-          {author && <AuthorCard author={author} office={office} locale={locale} />}
+          {author && (
+            <>
+              <AuthorCard author={author} office={office} locale={locale} />
+              <OfficeInvite locale={locale} placement="author_card" />
+            </>
+          )}
 
           <ArticleNewsletter locale={locale} topic={frontmatter.topic} />
 

@@ -1,13 +1,47 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { Logo } from "./logo";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
+import { buildOfficesMailto } from "@/lib/office-mail";
+import { TrackedAnchor } from "./tracked-anchor";
+
+const linkClasses =
+  "hover:text-slate-300 transition-colors focus-visible:outline-none focus-visible:underline focus-visible:text-slate-200";
+
+function FooterColumn({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <div className="space-y-4">
+      <h3 className="break-words text-sm font-semibold text-slate-300">{title}</h3>
+      <ul className="space-y-2 text-sm">{children}</ul>
+    </div>
+  );
+}
+
+function FooterLink({ href, children }: { href: string; children: ReactNode }) {
+  const external = /^https?:/.test(href) || href.endsWith(".txt");
+  return (
+    <li>
+      {external ? (
+        <a href={href} className={linkClasses}>
+          {children}
+        </a>
+      ) : (
+        <Link href={href} className={linkClasses}>
+          {children}
+        </Link>
+      )}
+    </li>
+  );
+}
 
 export function SiteFooter() {
   const t = useTranslations("footer");
+  const tMail = useTranslations("forOffices.mail");
   const locale = useLocale();
   const p = locale === "pl" ? "" : `/${locale}`;
+  const mailto = buildOfficesMailto(tMail("subject"), tMail("body"));
 
   return (
     <footer className="bg-slate-900 text-slate-400 border-t border-slate-800">
@@ -15,136 +49,64 @@ export function SiteFooter() {
         className="max-w-4xl mx-auto px-4 md:px-6 py-16"
         style={{ paddingBottom: "max(4rem, env(safe-area-inset-bottom))" }}
       >
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          {/* Logo & Description */}
-          <div className="space-y-4">
+        <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
+          <div className="max-w-sm space-y-4">
             <Logo size="sm" className="brightness-0 invert opacity-80" />
             <p className="text-sm">{t("description")}</p>
           </div>
-
-          {/* Resources */}
-          <div className="space-y-4">
-            <h3 className="text-slate-300 font-semibold text-sm uppercase tracking-wide">
-              {t("resources")}
-            </h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <a
-                  href="https://github.com/ksefuj/ksefuj"
-                  className="hover:text-slate-300 transition-colors"
-                >
-                  GitHub
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.npmjs.com/package/@ksefuj/validator"
-                  className="hover:text-slate-300 transition-colors"
-                >
-                  {t("npmPackage")}
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://ksef.podatki.gov.pl/"
-                  className="hover:text-slate-300 transition-colors"
-                >
-                  {t("ksefPortal")}
-                </a>
-              </li>
-            </ul>
+          <div className="space-y-1 text-sm md:text-right">
+            <p>{t("emailLabel")}</p>
+            <a
+              href="mailto:hej@ksefuj.to"
+              className="text-violet-400 hover:text-violet-300 transition-colors"
+            >
+              hej@ksefuj.to
+            </a>
           </div>
+        </div>
 
-          {/* Content */}
-          <div className="space-y-4">
-            <h3 className="text-slate-300 font-semibold text-sm uppercase tracking-wide">
-              {t("content")}
-            </h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <Link href={`${p}/blog`} className="hover:text-slate-300 transition-colors">
-                  {t("blog")}
-                </Link>
-              </li>
-              <li>
-                <Link href={`${p}/guides`} className="hover:text-slate-300 transition-colors">
-                  {t("guides")}
-                </Link>
-              </li>
-              <li>
-                <Link href={`${p}/faq`} className="hover:text-slate-300 transition-colors">
-                  {t("faq")}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href={`${p}/czy-musze-ksef`}
-                  className="hover:text-slate-300 transition-colors"
-                >
-                  {t("ksefCheck")}
-                </Link>
-              </li>
-              <li>
-                <Link href={`${p}/validator`} className="hover:text-slate-300 transition-colors">
-                  {t("validator")}
-                </Link>
-              </li>
-              <li>
-                <Link href={`${p}/podglad`} className="hover:text-slate-300 transition-colors">
-                  {t("preview")}
-                </Link>
-              </li>
-              <li>
-                <Link href={`${p}/waluty`} className="hover:text-slate-300 transition-colors">
-                  {t("waluty")}
-                </Link>
-              </li>
-              <li>
-                <Link href={`${p}/asystent-ai`} className="hover:text-slate-300 transition-colors">
-                  {t("assistant")}
-                </Link>
-              </li>
-            </ul>
-          </div>
+        <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4 md:gap-8">
+          <FooterColumn title={t("tools")}>
+            <FooterLink href={`${p}/czy-musze-ksef`}>{t("ksefCheck")}</FooterLink>
+            <FooterLink href={`${p}/validator`}>{t("validator")}</FooterLink>
+            <FooterLink href={`${p}/podglad`}>{t("preview")}</FooterLink>
+            <FooterLink href={`${p}/waluty`}>{t("waluty")}</FooterLink>
+            <FooterLink href={`${p}/asystent-ai`}>{t("assistant")}</FooterLink>
+          </FooterColumn>
 
-          {/* Legal & Contact */}
-          <div className="space-y-4">
-            <h3 className="text-slate-300 font-semibold text-sm uppercase tracking-wide">
-              {t("legal")}
-            </h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <Link href={`${p}/privacy`} className="hover:text-slate-300 transition-colors">
-                  {t("privacyPolicy")}
-                </Link>
-              </li>
-              <li>
-                <Link href={`${p}/terms`} className="hover:text-slate-300 transition-colors">
-                  {t("termsOfUse")}
-                </Link>
-              </li>
-              <li>
-                <span>Apache 2.0</span>
-              </li>
-              <li>
-                <a
-                  href="/third-party-notices.txt"
-                  className="hover:text-slate-300 transition-colors"
-                >
-                  {t("licenses")}
-                </a>
-              </li>
-            </ul>
-            <div className="pt-2 space-y-1 text-sm">
-              <p>{t("emailLabel")}</p>
-              <a
-                href="mailto:hej@ksefuj.to"
-                className="text-violet-400 hover:text-violet-300 transition-colors"
+          <FooterColumn title={t("read")}>
+            <FooterLink href={`${p}/blog`}>{t("blog")}</FooterLink>
+            <FooterLink href={`${p}/guides`}>{t("guides")}</FooterLink>
+            <FooterLink href={`${p}/faq`}>{t("faq")}</FooterLink>
+            <FooterLink href="https://ksef.podatki.gov.pl/">{t("ksefPortal")}</FooterLink>
+          </FooterColumn>
+
+          <FooterColumn title={t("forOffices")}>
+            <FooterLink href={`${p}/dla-biur-rachunkowych`}>{t("officesHow")}</FooterLink>
+            <li>
+              <TrackedAnchor
+                href={mailto}
+                className={linkClasses}
+                event="for_offices_contact_click"
+                eventProps={{ locale, placement: "footer" }}
               >
-                hej@ksefuj.to
-              </a>
-            </div>
-          </div>
+                {t("officesWrite")}
+              </TrackedAnchor>
+            </li>
+          </FooterColumn>
+
+          <FooterColumn title={t("info")}>
+            <FooterLink href={`${p}/privacy`}>{t("privacyPolicy")}</FooterLink>
+            <FooterLink href={`${p}/terms`}>{t("termsOfUse")}</FooterLink>
+            <FooterLink href="/third-party-notices.txt">{t("licenses")}</FooterLink>
+            <FooterLink href="https://github.com/ksefuj/ksefuj">GitHub</FooterLink>
+            <FooterLink href="https://www.npmjs.com/package/@ksefuj/validator">
+              {t("npmPackage")}
+            </FooterLink>
+            <li>
+              <span>Apache 2.0</span>
+            </li>
+          </FooterColumn>
         </div>
 
         <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">

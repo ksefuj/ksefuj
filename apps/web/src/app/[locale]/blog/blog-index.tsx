@@ -12,6 +12,7 @@ import {
   type BlogListingItem,
   type BlogListingProps,
 } from "@/components/blog-listing";
+import { OfficeInvite } from "@/components/office-invite";
 import { Pagination } from "@/components/pagination";
 import { LanguagePicker } from "../language-picker";
 import {
@@ -195,6 +196,8 @@ export async function BlogIndexPage({ locale, page }: { locale: string; page: nu
             <Suspense fallback={<BlogListingFallback {...listing} />}>
               <BlogListing {...listing} />
             </Suspense>
+
+            <OfficeInvite locale={locale} placement="blog" className="text-sm text-slate-500" />
           </div>
         </SectionContainer>
       </main>
