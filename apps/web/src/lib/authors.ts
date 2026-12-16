@@ -104,7 +104,8 @@ export async function listOfficeTeam(officeSlug: string): Promise<Author[]> {
 
 /**
  * Blog posts credited to the given authors, newest first, in the locale's version when it exists.
- * The author is read from the Polish source post, which every translation maps back to.
+ * The author is read from the Polish source post, which every translation maps back to. Drafts are
+ * included when visible, so an author can approve their profile together with the post.
  */
 async function listPostsByAuthors(
   locale: string,
@@ -113,13 +114,13 @@ async function listPostsByAuthors(
   if (authorSlugs.size === 0) {
     return [];
   }
-  const plPosts = await listContentItems("pl", "blog");
+  const plPosts = await listContentItems("pl", "blog", { includeDrafts: true });
   const plSlugs = new Set(
     plPosts
       .filter((post) => post.frontmatter.author && authorSlugs.has(post.frontmatter.author))
       .map((post) => post.frontmatter.slug),
   );
-  const unified = await listContentItemsUnified(locale, "blog");
+  const unified = await listContentItemsUnified(locale, "blog", { includeDrafts: true });
   return unified.filter((item) => plSlugs.has(item.plSlug));
 }
 
@@ -176,11 +177,7 @@ export function getInitials(name: string): string {
 /** Authors and offices that have published at least one post (the sitemap lists only these). */
 export async function listIndexableProfiles(): Promise<{ authors: Author[]; offices: Office[] }> {
   const posts = await listContentItems("pl", "blog");
-  const publishedAuthors = new Set(
-    posts
-      .filter((post) => !post.frontmatter.draft)
-      .flatMap((post) => post.frontmatter.author ?? []),
-  );
+  const publishedAuthors = new Set(posts.flatMap((post) => post.frontmatter.author ?? []));
   const authors = (await listAuthors()).filter(
     (author) => !author.draft && publishedAuthors.has(author.slug),
   );
