@@ -10,7 +10,12 @@ description:
 
 Cloud routines write content PRs but cannot fetch MF, Sejm or GUS sources (proxy 403). This machine
 can, so the live fact check happens here, right before merge. Process PRs **one at a time, oldest
-first**: they all touch `docs/content-backlog.md`, so each merge changes the base of the next.
+first**.
+
+The content backlog and the SEO log live in the private repo `ksefuj/newsroom`, checked out at
+`~/Developer/ksefuj-newsroom` (`backlog.md`, `seo/changes.md`). Run `git pull --rebase` there first,
+and merge any `routine/*` branch into its `main`. Never copy its content, or any Search Console
+number, into a commit, PR or comment in this repo.
 
 Arguments: a PR number, or nothing (= all open PRs from routines, oldest first).
 
@@ -21,8 +26,8 @@ Arguments: a PR number, or nothing (= all open PRs from routines, oldest first).
    - Superseded by a later PR or by main (same post updated since): close with a comment saying
      which PR or commit supersedes it.
 2. **Worktree.** `git worktree add .claude/worktrees/pr-N <headRefName>` (fetch first), then
-   `git merge origin/main` in it. Resolve `docs/content-backlog.md` and `docs/seo/changes.md`
-   conflicts by keeping both sides (newest SEO entry first). Run
+   `git merge origin/main` in it. If the branch still has `docs/content-backlog.md` or
+   `docs/seo/changes.md`, move its additions to the newsroom repo and delete the file. Run
    `pnpm install --frozen-lockfile --prefer-offline` there.
 3. **Fact check (live).** Dispatch `constitutional-judge` on the changed content files and briefs,
    working only in that worktree. Give it the PR body's `To verify locally` / open-questions list
@@ -43,7 +48,8 @@ Arguments: a PR number, or nothing (= all open PRs from routines, oldest first).
 8. **Merge.** `gh pr merge N --merge --delete-branch`, then
    `git worktree remove .claude/worktrees/pr-N`.
 9. **Record.** Add a one-line note to the PR (comment): what the live check changed, or "no
-   changes".
+   changes". In the newsroom `backlog.md`, the item should be ticked with the PR number; untick it
+   if the PR was closed without merging. Commit and push to `main` there.
 
 Never wait for the owner. Leave a PR open, with a comment saying why, only for a legal fact that
 sources contradict, a post whose premise turned out wrong, or a change outside content (code, CI,
