@@ -1,0 +1,22 @@
+{
+  "slug": "jan-wzorcowy",
+  "name": "Jan Wzorcowy",
+  "role": {
+    "pl": "Specjalista ds. kadr i płac",
+    "en": "Payroll and HR specialist",
+    "uk": "Спеціаліст із кадрів і зарплат"
+  },
+  "office": "biuro-przyklad",
+  "bio": {
+    "pl": "Zajmuje się kadrami, płacami i rozliczeniami składek w małych firmach. Pomaga właścicielom firm zatrudnić pierwszego pracownika i uporządkować dokumentację pracowniczą.",
+    "en": "He handles HR, payroll and contribution settlements in small firms. He helps business owners through their first hire and gets employee paperwork in order.",
+    "uk": "Займається кадрами, зарплатами та розрахунками внесків у невеликих фірмах. Допомагає власникам бізнесу пройти перший найм і впорядкувати кадрові документи."
+  },
+  "specializations": {
+    "pl": ["Kadry i płace", "Rozliczenia składek", "Umowy z pracownikami"],
+    "en": ["HR and payroll", "Contribution settlements", "Employment contracts"],
+    "uk": ["Кадри і зарплати", "Розрахунки внесків", "Трудові договори"]
+  },
+  "languages": ["pl", "en"],
+  "draft": true
+}

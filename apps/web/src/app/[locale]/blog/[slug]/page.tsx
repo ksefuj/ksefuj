@@ -6,6 +6,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { LanguagePicker } from "../../language-picker";
 import { BlogPostLayout } from "@/components/layouts/blog-post-layout";
+import { DraftNotice } from "@/components/draft-notice";
 import { TranslationBanner } from "@/components/translation-banner";
 import {
   buildContentLocalePaths,
@@ -17,6 +18,7 @@ import {
   listSlugs,
   resolveContentRedirect,
 } from "@/lib/content";
+import { buildAuthorPath, getAuthor, getOffice, localize } from "@/lib/authors";
 import { compileMDXContent } from "@/lib/compile-mdx";
 import { buildArticleSchema, buildBreadcrumbSchema } from "@/lib/structured-data";
 
@@ -47,6 +49,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: withSiteSuffix(item.frontmatter.title),
     description: item.frontmatter.description,
+    ...(item.frontmatter.draft ? { robots: { index: false, follow: false } } : {}),
     alternates: {
       canonical,
       ...(Object.keys(hreflang).length > 0 ? { languages: hreflang } : {}),
@@ -91,8 +94,23 @@ export default async function BlogPostPage({ params }: Props) {
 
   const headings = extractHeadings(item.content);
   const urlPath = buildContentPath(locale, "blog", slug);
-  const schema = buildArticleSchema(item.frontmatter, urlPath, locale);
+  const author = item.frontmatter.author ? await getAuthor(item.frontmatter.author) : null;
+  const office = author?.office ? await getOffice(author.office) : null;
+  const schema = buildArticleSchema(
+    item.frontmatter,
+    urlPath,
+    locale,
+    author
+      ? {
+          name: author.name,
+          path: buildAuthorPath(locale, author.slug),
+          jobTitle: localize(author.role, locale),
+          office: office ? { name: office.name, url: office.website } : undefined,
+        }
+      : null,
+  );
   const tListing = await getTranslations({ locale, namespace: "content.blog" });
+  const tProfiles = await getTranslations({ locale, namespace: "profiles" });
   const breadcrumbs = buildBreadcrumbSchema([
     { name: "ksefuj.to", path: locale === "pl" ? "/" : `/${locale}` },
     { name: tListing("title"), path: locale === "pl" ? "/blog" : `/${locale}/blog` },
@@ -117,6 +135,7 @@ export default async function BlogPostPage({ params }: Props) {
         languagePicker={<LanguagePicker currentLocale={locale} localePaths={localePaths} />}
       />
       <main className="min-h-screen">
+        {item.frontmatter.draft && <DraftNotice>{tProfiles("draftNotice")}</DraftNotice>}
         {contentLocale !== locale && (
           <div className="max-w-4xl mx-auto px-4 md:px-6 pt-8">
             <TranslationBanner

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
+import { buildAuthorPath, buildOfficePath, listIndexableProfiles } from "@/lib/authors";
 import { listContentItems } from "@/lib/content";
 
 const BASE_URL = "https://ksefuj.to";
@@ -97,6 +98,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ]) {
       const items = await listContentItems(locale, section);
       for (const item of items) {
+        // Drafts show on previews only; they never go in the sitemap.
+        if (item.frontmatter.draft) {
+          continue;
+        }
         entries.push({
           url: `${BASE_URL}${urlPrefix}/${item.frontmatter.slug}`,
           changeFrequency: "monthly",
@@ -104,6 +109,25 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           lastModified: item.frontmatter.updated ?? item.frontmatter.date,
         });
       }
+    }
+  }
+
+  // Author and office profiles that have at least one published post.
+  const { authors, offices } = await listIndexableProfiles();
+  for (const locale of routing.locales) {
+    for (const author of authors) {
+      entries.push({
+        url: `${BASE_URL}${buildAuthorPath(locale, author.slug)}`,
+        changeFrequency: "monthly",
+        priority: 0.5,
+      });
+    }
+    for (const office of offices) {
+      entries.push({
+        url: `${BASE_URL}${buildOfficePath(locale, office.slug)}`,
+        changeFrequency: "monthly",
+        priority: 0.5,
+      });
     }
   }
 

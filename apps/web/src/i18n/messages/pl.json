@@ -687,6 +687,9 @@
     },
     "articleFeedback": {
       "description": "Gdy oceniasz artykuł („Tak” lub „Nie bardzo”), zwiększamy w naszej bazie danych anonimowy licznik ocen tego artykułu. Nie zapisujemy żadnych danych osobowych i nie używamy plików cookie. Żeby nie dało się zagłosować dwa razy, Twoja przeglądarka zapamiętuje oddany głos w swojej pamięci (localStorage). Ta informacja zostaje u Ciebie i nie jest do nas wysyłana. Wysyłamy też anonimowe zdarzenie analityczne article_feedback: który artykuł, w jakim języku i jaka ocena."
+    },
+    "profiles": {
+      "description": "Przy artykułach liczymy kliknięcia w profil autora, a na stronach biur rachunkowych kliknięcia w dane kontaktowe (strona, e-mail, telefon). Zapisujemy przy tym, którego profilu dotyczy kliknięcie, w co kliknięto i w jakim języku była strona. Nie identyfikujemy na tej podstawie konkretnych osób."
     }
   },
   "structuredData": {
@@ -1197,5 +1200,31 @@
     },
     "footerLink": "Asystent AI",
     "ogImageTitle": "Asystent AI do faktur"
+  },
+  "profiles": {
+    "aiNoteAuthored": "Redakcja z pomocą AI",
+    "basedOn": "To nowa, rozszerzona wersja artykułu „<link>{title}</link>”.",
+    "specializations": "Specjalizacje",
+    "languages": "Języki",
+    "articles": "Artykuły na ksefuj.to",
+    "services": "Zakres usług",
+    "team": "Zespół",
+    "contact": "Kontakt",
+    "visitWebsite": "Strona biura",
+    "sendEmail": "Napisz e-mail",
+    "call": "Zadzwoń",
+    "viewProfile": "Zobacz profil",
+    "viewOffice": "Zobacz biuro",
+    "linkedin": "LinkedIn",
+    "website": "Strona www",
+    "languageNames": {
+      "pl": "polski",
+      "en": "angielski",
+      "uk": "ukraiński"
+    },
+    "draftNotice": "Wersja robocza. Ta strona nie jest jeszcze opublikowana.",
+    "disclosure": "Ten profil jest bezpłatny. Biuro dzieli się z nami wiedzą, a my pokazujemy, kto za nią stoi.",
+    "authoredFooterHeading": "Ten tekst napisał człowiek: {name}.",
+    "authoredFooterBody": "Redakcja ksefuj.to sprawdziła fakty i język z pomocą AI, a ostateczną wersję zatwierdziła osoba podpisana pod tytułem. Jeśli widzisz błąd, daj nam znać."
   }
 }

@@ -90,7 +90,9 @@ Any change here must be reflected in the privacy page (`privacy.*` in the locale
 
 **AI disclosure:** content pages are AI-written and say so (EU AI Act Art. 50(4)): a "Napisane przez
 AI" note in the meta row links to the ContributeFooter box (`#ai-open-source`). Any new content
-layout must render both.
+layout must render both. Posts with a credited human author (`author` frontmatter) replace the AI
+note with "Redakcja z pomocą AI" (`profiles.aiNoteAuthored`) and their substance may not be changed
+without the author's approval, including by automated routines.
 
 ### Freelancer-first, developer-friendly
 
