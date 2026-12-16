@@ -28,7 +28,7 @@ sources:
   - label: "VAT taxpayer register search (biała lista, the white list)"
     url: "https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka"
   - label: "VAT taxpayer register API (documentation)"
-    url: "https://wl-api.mf.gov.pl/"
+    url: "https://wykazpodatnikowvat.mf.gov.pl/api"
   - label: "FA(3) schema, elements RachunekBankowy and RachunekWlasnyBanku"
     url: "https://crd.gov.pl/wzor/2025/06/25/13775/schemat.xsd"
 translations:
@@ -101,7 +101,7 @@ You check **on the day you order the transfer**, because the law refers to an ac
 
 Enter the seller's NIP or the account number in the [VAT taxpayer register search](https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka). The register shows the status (active or exempt) and the account numbers the taxpayer has reported. You can also check the status on a chosen day in the current year and the previous 5 years (art. 96b ust. 2 and 3). The search is also available through CEIDG, the Polish business register (ust. 9). <Source href="https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf" label="VAT Act, art. 96b (Dz.U. 2026 item 1263)" />
 
-The law doesn't require you to keep proof of the check, but it makes it easier to show in a dispute with the tax office that the number was on the list. Save a screenshot or printout of the result with the date and attach it to the invoice. Accounting software and businesses with many transfers use the register API: a query with a NIP and account number returns "TAK" or "NIE" (yes or no), the query date and its identifier (`requestId`), which you can keep in your records. <Source href="https://wl-api.mf.gov.pl/" label="VAT taxpayer register API" />
+The law doesn't require you to keep proof of the check, but it makes it easier to show in a dispute with the tax office that the number was on the list. Save a screenshot or printout of the result with the date and attach it to the invoice. Accounting software and businesses with many transfers use the register API: a query with a NIP and account number returns "TAK" or "NIE" (yes or no), the query date and its identifier (`requestId`), which you can keep in your records. <Source href="https://wykazpodatnikowvat.mf.gov.pl/api" label="VAT taxpayer register API" />
 
 ## Check the account number on the KSeF invoice too
 

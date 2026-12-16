@@ -33,8 +33,18 @@ FA(3) facts from the bundled official XSD (`packages/validator/src/schemas/schem
 | S7  | Ustawa o VAT, t.j. Dz.U. 2026 poz. 1263 (art. 96b, s. 110–112)                                       | https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf                                                                                 |
 | S8  | podatki.gov.pl, „Zawiadomienie ZAW-NR” (publ. 15.12.2025, aktualizacja 30.09.2026)                   | https://www.podatki.gov.pl/eurzad-skarbowy-zalatw-sprawy-podatkowe-online/konto-organizacji-w-eurzedzie-skarbowym/zawiadomienie-zaw-nr |
 | S9  | Wyszukiwarka wykazu (podatki.gov.pl przekierowuje na wykazpodatnikowvat.mf.gov.pl)                   | https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka                                                                           |
-| S10 | API Rejestr WL (wl-api.mf.gov.pl), dokumentacja v1.6.1                                               | https://wl-api.mf.gov.pl/                                                                                                              |
+| S10 | API Rejestr WL (wykazpodatnikowvat.mf.gov.pl/api), dokumentacja v1.6.2                               | https://wykazpodatnikowvat.mf.gov.pl/api                                                                                               |
 | S11 | Schemat FA(3) (bundled), `Fa/Platnosc/RachunekBankowy`, `TRachunekBankowy`, `TRachunekWlasnyBanku`   | https://crd.gov.pl/wzor/2025/06/25/13775/schemat.xsd                                                                                   |
+
+S10 address change (2026-12-16): MF retires the old Wykaz Podatników VAT hosts (`wl-api.mf.gov.pl`,
+`wl-test.mf.gov.pl`, `plikplaski.mf.gov.pl`) and points to https://wykazpodatnikowvat.mf.gov.pl/
+(API `/api`, test API https://wykazpodatnikowvat-test.mf.gov.pl/api, flat file `/plik-plaski`);
+notice of 11.12.2026:
+https://www.podatki.gov.pl/aktualnosci/wygaszanie-starych-adresow-wykazu-podatnikow-vat-111226. On
+2026-12-16 `wl-api.mf.gov.pl` no longer resolved (DNS). New docs fetched live: version 1.6.2, same
+endpoints (check by NIP/REGON + account with required `date`; search by NIP, REGON, account). A live
+`check/nip` call returned `accountAssigned` „NIE”, `requestDateTime` and `requestId`, so fact 18
+holds.
 
 Amendment check (2026-10-26, ELI `references` → „Akty zmieniające”): OP amendments promulgated after
 t.j. 622 (poz. 825, 846, 875, 1098, 1154, 1206) grepped for `117ba`/`117bb`: only poz. 846 touches

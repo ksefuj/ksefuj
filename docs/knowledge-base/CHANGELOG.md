@@ -6,6 +6,30 @@ validator, none).
 
 ---
 
+## 2026-12-16 (targeted update: new Wykaz Podatników VAT addresses; `Last checked` not updated)
+
+Verified live from a local run on 2026-12-16 (curl): the podatki.gov.pl notice, the new hosts and
+the API documentation. Not a full weekly run.
+
+### MF guidance and documentation
+
+- **Old white-list hosts retired** (notice „Wygaszanie starych adresów Wykazu Podatników VAT”,
+  11.12.2026): `wl-api.mf.gov.pl`, `wl-test.mf.gov.pl`, `plikplaski.mf.gov.pl` are being switched
+  off; new service https://wykazpodatnikowvat.mf.gov.pl/ (API `/api`, test API
+  https://wykazpodatnikowvat-test.mf.gov.pl/api, flat file `/plik-plaski`).
+  https://www.podatki.gov.pl/aktualnosci/wygaszanie-starych-adresow-wykazu-podatnikow-vat-111226. On
+  2026-12-16 `wl-api` and `wl-test` no longer resolved (DNS), `plikplaski` refused connections; the
+  four new addresses return 200, and https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
+  still redirects to the new service. API docs now version 1.6.2 (brief had 1.6.1), same endpoints;
+  a live `check/nip` call returned `accountAssigned`, `requestDateTime`, `requestId`. Impact: brief
+  `biala-lista-vat-przelew-15000-zl.md` (S10 and a dated note); posts
+  `biala-lista-vat-przelew-15000-zl` (PL/EN/UK): API source URL in frontmatter and the body
+  `<Source>`, prose unchanged. Fake-invoice posts and `faktury-scamowe.md` /
+  `falszywe-faktury-ksef.md` cite only the podatki.gov.pl search URL, which still works: none.
+  Validator: none.
+
+---
+
 ## 2026-10-07 → 2026-12-14 (full run of the MF downloads page, FAQ, law and CIRFMF; `Last checked` updated)
 
 All official hosts reachable from a local machine (curl, pdftotext, `gh api`, api.sejm.gov.pl).
