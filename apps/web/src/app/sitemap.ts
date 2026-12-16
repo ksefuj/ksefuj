@@ -98,10 +98,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ]) {
       const items = await listContentItems(locale, section);
       for (const item of items) {
-        // Drafts show on previews only; they never go in the sitemap.
-        if (item.frontmatter.draft) {
-          continue;
-        }
         entries.push({
           url: `${BASE_URL}${urlPrefix}/${item.frontmatter.slug}`,
           changeFrequency: "monthly",

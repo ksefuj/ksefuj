@@ -41,7 +41,7 @@ export interface Frontmatter {
   author?: string;
   /** Blog posts: the office's original article this post is a new, expanded version of. */
   basedOn?: { title: string; url: string };
-  /** Hidden everywhere unless `draftsVisible()` (dev, Vercel preview). Never in the sitemap. */
+  /** Only reachable by direct URL, and only when `draftsVisible()` (dev, Vercel preview). */
   draft?: boolean;
   sources?: Array<{ label: string; url: string }>;
   seo?: {
@@ -109,11 +109,23 @@ export async function getContentItem(
   return parseItem(filePath);
 }
 
+interface ListOptions {
+  /**
+   * Include drafts when `draftsVisible()`. Off by default so that no listing (homepage, blog, read
+   * next) ever features one, not even on a preview; drafts are reached by their direct URL.
+   */
+  includeDrafts?: boolean;
+}
+
 /**
- * List all MDX files in a given locale/section directory.
+ * List all MDX files in a given locale/section directory, without drafts unless asked for.
  * Returns them sorted by date descending (newest first).
  */
-export async function listContentItems(locale: string, section: string): Promise<ContentItem[]> {
+export async function listContentItems(
+  locale: string,
+  section: string,
+  { includeDrafts = false }: ListOptions = {},
+): Promise<ContentItem[]> {
   const dirPath = path.join(CONTENT_DIR, locale, section);
   if (!fs.existsSync(dirPath)) {
     return [];
@@ -123,7 +135,7 @@ export async function listContentItems(locale: string, section: string): Promise
 
   const items = files.flatMap((file) => {
     const item = parseItem(path.join(dirPath, file));
-    return item ? [item] : [];
+    return item && (includeDrafts || !item.frontmatter.draft) ? [item] : [];
   });
 
   return items.sort(
@@ -144,8 +156,9 @@ export async function listContentItems(locale: string, section: string): Promise
 export async function listContentItemsUnified(
   locale: string,
   section: string,
+  { includeDrafts = false }: ListOptions = {},
 ): Promise<ContentItemWithLocale[]> {
-  const plItems = await listContentItems("pl", section);
+  const plItems = await listContentItems("pl", section, { includeDrafts });
 
   const results: ContentItemWithLocale[] = await Promise.all(
     plItems.map(async (plItem): Promise<ContentItemWithLocale> => {
@@ -157,7 +170,7 @@ export async function listContentItemsUnified(
 
       if (translatedSlug) {
         const translated = await getContentItem(locale, section, translatedSlug);
-        if (translated) {
+        if (translated && (includeDrafts || !translated.frontmatter.draft)) {
           return { ...translated, contentLocale: locale, plSlug: plItem.frontmatter.slug };
         }
       }

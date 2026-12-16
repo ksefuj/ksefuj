@@ -208,9 +208,11 @@ has a published post.
 **Drafts.** A file with `draft: true` (post, author or office) does not exist for the site unless
 `draftsVisible()` (`src/lib/drafts.ts`) is true: local development or a Vercel preview deployment,
 never `VERCEL_ENV=production`. That is how an author approves a post on a preview URL. Visible
-drafts are `noindex`, show an amber notice at the top and are never in the sitemap or the RSS feed.
-A non-draft post pointing at a missing or draft author is an error in `pnpm validate:seo`, which
-also checks `basedOn` and the author-to-office references.
+drafts are `noindex`, show an amber notice at the top and are reachable only by their direct URL:
+they never appear on the homepage, in the blog or any other listing, in the sitemap or the RSS feed.
+The one exception is the author's and office's own profile page, so both can be approved together. A
+non-draft post pointing at a missing or draft author is an error in `pnpm validate:seo`, which also
+checks `basedOn` and the author-to-office references.
 
 **Approval.** An authored post's substance (claims, numbers, recommendations) may not be changed
 without the author's approval. That includes automated routines and source-freshness updates: open
