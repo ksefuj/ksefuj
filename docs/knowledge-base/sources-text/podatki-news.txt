@@ -1,21 +1,20 @@
-323
-Do końca grudnia 2026 r. przedsiębiorcy mogą samodzielnie zmienić stare kody PKD 2007 na nową klasyfikację PKD 2025.
-Od 1 stycznia 2027 r. system CEIDG rozpocznie automatyczne przeklasyfikowanie według kluczy opracowanych przez GUS. Warto samodzielnie wybrać nowe kody już dziś, aby najlepiej odzwierciedlały faktycznie prowadzoną działalność.
-14.12.2026
+329
+Wykaz Podatników VAT
+16.12.2026
+Komunikaty techniczne
+Rząd przyjął projekt ustawy ułatwiający inwestowanie w niepubliczne fundusze inwestycyjne zamknięte
+16.12.2026
 Ogłoszenia i wiadomości
-Okno serwisowe w usłudze Twój e-PIT
-Informujemy, że w usłudze Twój e-PIT będą prowadzone prace serwisowe.
-11.12.2026
+Rząd przyjął projekt wzmacniającej nadzór nad obrotem wyrobami tytoniowymi
+16.12.2026
+Ogłoszenia i wiadomości
+Prace serwisowe w serwisie e-mikrofirma.mf.gov.pl, serwisie webowym CESOP oraz aplikacji WEB DPI
+Informujemy o planowanych pracach serwisowych w serwisie e-mikrofirma.mf.gov.pl, serwisie webowym CESOP oraz aplikacji WEB DPI.
+16.12.2026
 Komunikaty techniczne
-Wygaszanie starych adresów Wykazu Podatników VAT
-11.12.2026
-Komunikaty techniczne
-Przywrócenie dostępności infolinii KAS
-10.12.2026
-Komunikaty techniczne
-Niedostępność infolinii KAS
-Informujemy o niedostępności infolinii KAS
-10.12.2026
+Prace serwisowe w aplikacji e-mikrofirma oraz Klient JPK WEB
+Informujemy o planowanych pracach serwisowych w aplikacji e-mikrofirma oraz Klient JPK WEB
+15.12.2026
 Komunikaty techniczne
 1
 2
