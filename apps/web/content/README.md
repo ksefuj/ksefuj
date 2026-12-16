@@ -218,7 +218,8 @@ checks `basedOn` and the author-to-office references.
 without the author's approval. That includes automated routines and source-freshness updates: open
 the change as a suggestion for the author instead. Fixing typos and formatting is fine. External
 links to an office or author (website, LinkedIn, `basedOn`) always use
-`rel="nofollow noopener noreferrer"`; they are not marked as sponsored.
+`rel="nofollow noopener noreferrer"`; they are not marked as sponsored. Tell the office about this
+by e-mail before they start writing, not on the public page.
 
 The sample author, office and post (`anna-przykladowa`, `jan-wzorcowy`, `biuro-przyklad`,
 `przykladowy-artykul-partnera`) are drafts so the layout can be reviewed on previews. They never

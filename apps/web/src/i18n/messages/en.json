@@ -1319,10 +1319,6 @@
           "answer": "We check facts against the legislation and the websites of public authorities, and AI helps us catch factual and language errors. A note next to the article tells readers that the editors used AI. Our own articles are written by AI, and we say so next to them too. That is exactly why we are looking for people with hands-on experience. All articles contain general information and do not replace individual advice."
         },
         {
-          "question": "Will a link to our website help us in Google?",
-          "answer": "Probably not. Links to office websites carry the nofollow attribute, because that is what Google recommends for this kind of cooperation. We don't promise search rankings or new clients either. An article is there to help readers get to know your name, not to supply you with SEO links."
-        },
-        {
           "question": "Can we publish the text on our own site as well?",
           "answer": "Yes, in full or in part. We only ask you to link to the version on ksefuj.to."
         }

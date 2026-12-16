@@ -1318,10 +1318,6 @@
           "answer": "Fakty sprawdzamy w przepisach i na stronach urzędów, a AI pomaga nam wyłapać błędy merytoryczne i językowe. Informację o tym, że redakcja korzystała z AI, czytelnik znajdzie przy artykule. Nasze własne teksty pisze AI, co też przy nich zaznaczamy. Właśnie dlatego szukamy ludzi z praktyką. Wszystkie artykuły zawierają ogólne informacje i nie zastępują indywidualnej porady."
         },
         {
-          "question": "Czy link do strony biura pomoże nam w Google?",
-          "answer": "Raczej nie. Linki do stron biur mają atrybut nofollow, bo tak Google zaleca przy tego rodzaju współpracy. Nie obiecujemy też pozycji w wyszukiwarce ani nowych klientów. Artykuł ma sprawić, że czytelnicy poznają wasze nazwisko, a nie dostarczyć wam linków pod SEO."
-        },
-        {
           "question": "Czy możemy opublikować ten tekst także u siebie?",
           "answer": "Tak, w całości albo we fragmentach. Prosimy tylko o link do wersji na ksefuj.to."
         }
