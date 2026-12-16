@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "ksefuj.to — KSeF FA(3) validator",
-    "description": "Free KSeF FA(3) invoice validator. Drop XML, check errors. Your data never leaves your browser.",
-    "ogTitle": "ksefuj.to — KSeF FA(3) validator",
-    "ogDescription": "Free KSeF invoice validator. Your file never leaves the browser.",
-    "ogImageTitle": "Free KSeF FA(3) invoice validator"
+    "title": "ksefuj.to — KSeF, taxes and ZUS for sole traders in Poland",
+    "description": "Articles and guides on KSeF, Polish taxes, ZUS and business formalities for sole traders, freelancers and small firms. Plus free invoice tools, no sign-up.",
+    "ogTitle": "ksefuj.to — KSeF, taxes and ZUS for sole traders in Poland",
+    "ogDescription": "The rules and formalities of running a business in Poland, in plain language. Plus free invoice tools.",
+    "ogImageTitle": "KSeF, taxes and ZUS for sole traders"
   },
   "notFound": {
     "title": "Page not found",
@@ -245,6 +245,8 @@
     "waluty": "Exchange rates",
     "validator": "Validator",
     "preview": "Preview",
+    "ksefCheck": "KSeF obligation",
+    "ksefCheckCta": "Check whether KSeF applies to you",
     "asystentAi": "AI assistant",
     "toggleMenu": "Open or close menu",
     "mainNav": "Main menu"
@@ -261,16 +263,23 @@
   "content": {
     "blog": {
       "title": "Blog",
-      "description": "Articles about KSeF, e-invoices, and the FA(3) schema.",
+      "description": "KSeF, invoices, taxes, ZUS and business formalities for sole traders and small businesses.",
       "empty": "New articles coming soon.",
       "readingTime": "{minutes} min read",
       "metaTitle": "KSeF and e-invoicing blog",
-      "metaDescription": "Articles about KSeF, FA(3) and e-invoices for sole traders and small businesses.",
+      "metaDescription": "Articles on KSeF, invoices, taxes, ZUS and formalities for sole traders and small businesses: what applies today and what is changing.",
       "ogImageTitle": "Blog — articles about KSeF and e-invoicing",
       "languageBadge": "PL",
       "filter": {
         "all": "All",
         "translatedOnly": "Translated only"
+      },
+      "pagination": {
+        "label": "Pagination",
+        "newer": "Newer",
+        "older": "Older",
+        "status": "Page {page} of {total}",
+        "page": "page {page}"
       }
     },
     "docs": {
@@ -300,13 +309,19 @@
       "deadlines": "Obligations, deadlines and penalties",
       "access": "Login and permissions",
       "invoicing": "Issuing and receiving invoices",
-      "errors": "Errors and validation"
+      "errors": "Errors and validation",
+      "taxes": "Taxes",
+      "zus": "ZUS and contributions",
+      "formalities": "Business formalities"
     },
     "topicsShort": {
       "deadlines": "Deadlines",
       "access": "Access",
       "invoicing": "Invoices",
-      "errors": "Errors"
+      "errors": "Errors",
+      "taxes": "Taxes",
+      "zus": "ZUS",
+      "formalities": "Formalities"
     },
     "discovery": {
       "readNext": "Read next",
@@ -327,7 +342,8 @@
       "sources": "Sources",
       "breadcrumb": "Breadcrumb",
       "home": "Home",
-      "updated": "Updated {date}"
+      "updated": "Updated {date}",
+      "statusAsOf": "As of {date}"
     },
     "mdx": {
       "copy": "Copy",
@@ -385,6 +401,10 @@
         "text": "The penalty date may still move. We’ll send a short email when any KSeF deadline or the rules change.",
         "button": "Notify me"
       },
+      "changeAlert": {
+        "title": "We’ll let you know when this changes",
+        "text": "We’ll email only when rules or deadlines for sole traders change. Nothing else."
+      },
       "sidebar": {
         "title": "KSeF changes",
         "text": "A short email when something changes."
@@ -392,17 +412,12 @@
     }
   },
   "footer": {
-    "description": "Free KSeF invoice validator. Your file never leaves the browser.",
-    "resources": "Resources",
+    "description": "You run the business, we read the rules. For sole traders, freelancers and small firms.",
     "blog": "Blog",
     "faq": "FAQ",
-    "docs": "Docs",
     "guides": "Guides",
     "waluty": "Exchange rates",
     "assistant": "AI assistant",
-    "content": "Content",
-    "legal": "Legal",
-    "contact": "Contact",
     "emailLabel": "Questions? Suggestions?",
     "npmPackage": "npm Package",
     "ksefPortal": "KSeF Portal",
@@ -411,7 +426,14 @@
     "copyright": "© 2026 ksefuj. All code is public on GitHub.",
     "validator": "Validator",
     "preview": "Invoice preview",
-    "licenses": "Third-party licences"
+    "ksefCheck": "Do I have to use KSeF?",
+    "licenses": "Third-party licences",
+    "tools": "Tools",
+    "read": "Read",
+    "forOffices": "For accountants",
+    "info": "Information",
+    "officesHow": "How to publish with us",
+    "officesWrite": "Suggest a topic"
   },
   "articleFeedback": {
     "question": "Was this article helpful?",
@@ -471,14 +493,14 @@
   },
   "landing": {
     "meta": {
-      "title": "Free KSeF FA(3) invoice validator — ksefuj.to",
-      "description": "Validate KSeF FA(3) invoices online. XSD schema and business rules validation. Free, no registration. Your data never leaves the browser."
+      "title": "KSeF, taxes and ZUS for sole traders in Poland — ksefuj.to",
+      "description": "KSeF, Polish taxes, ZUS and business formalities in plain language, for sole traders, freelancers and small firms. Plus free invoice tools, no sign-up."
     },
     "hero": {
-      "title": "Free KSeF FA(3) invoice validator",
-      "lead": "Drop in your invoice XML file and see what needs fixing before you send it to KSeF.",
-      "eyebrow": "KSeF rules, deadlines and tools for businesses and accountants",
-      "trust": "Based on the law and Ministry of Finance documents · invoices never leave your browser · open source · free"
+      "title": "KSeF, taxes and ZUS in plain English",
+      "lead": "We explain what you need to sort out for your business and by when.",
+      "eyebrow": "For sole traders, freelancers, small firms and accountants",
+      "trust": "Written from the law and official documents · free, no sign-up"
     },
     "newsletter": {
       "title": "KSeF newsletter",
@@ -494,6 +516,8 @@
       "title": "KSeF calendar",
       "intro": "The key KSeF dates and what follows from them. Each one links to an article that explains it.",
       "uncertainBadge": "may change",
+      "nextLabel": "Next key date",
+      "checkLink": "Check whether KSeF applies to you",
       "status": {
         "inDays": "in {days, plural, one {# day} other {# days}}",
         "inDaysUncertain": "in {days, plural, one {# day} other {# days}}",
@@ -543,7 +567,10 @@
         "deadlines": "Who KSeF covers, from when, and the penalties",
         "access": "How to log in and grant permissions",
         "invoicing": "How to issue, receive and correct an invoice",
-        "errors": "Why KSeF rejects an invoice and how to fix it"
+        "errors": "Why KSeF rejects an invoice and how to fix it",
+        "taxes": "Income tax, VAT and saving for retirement: what to file and when",
+        "zus": "Contributions, reliefs and payment deadlines for sole traders",
+        "formalities": "CEIDG, PKD codes and the official duties of a business"
       },
       "validatorMessages": "Validator messages"
     },
@@ -559,6 +586,10 @@
         "validator": {
           "title": "FA(3) invoice validator",
           "description": "Checks your XML file before you send it to KSeF. The file stays in your browser."
+        },
+        "check": {
+          "title": "Do I have to use KSeF?",
+          "description": "Answer a few short questions to find out whether you must issue invoices in KSeF from 1 January 2027. Each result comes with its legal basis."
         },
         "preview": {
           "title": "Invoice preview",
@@ -610,11 +641,11 @@
     "metaTitle": "Privacy Policy — ksefuj",
     "metaDescription": "Privacy policy for ksefuj.to. Invoices you check on the website never leave your browser, and the AI assistant skills send nothing to us.",
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: November 2026",
+    "lastUpdated": "Last updated: December 2026",
     "intro": "We built the tools on ksefuj.to so that your invoice data never leaves your browser. How the AI assistant works is covered in a separate section.",
     "noCollection": {
-      "title": "No Data Collection",
-      "description": "ksefuj's tools (the validator, invoice preview and exchange rates) do not collect, store, or process any personal data. The only exception is the email address of people who sign up for the newsletter. All XML invoice validation happens entirely in your browser using JavaScript. Your files are never uploaded to any server."
+      "title": "The Tools Collect No Data",
+      "description": "ksefuj's tools (the validator, the KSeF obligation check, invoice preview and exchange rates) do not collect, store, or process any personal data. Outside the tools, we store three kinds of personal data: the email addresses of newsletter subscribers, the messages people send us, and the details in author and office profiles. All XML invoice validation happens entirely in your browser using JavaScript. Your files are never uploaded to any server."
     },
     "noStorage": {
       "title": "No Server Storage",
@@ -632,6 +663,10 @@
     "thirdParty": {
       "title": "Third-Party Services",
       "description": "The site is hosted on Vercel. We use Amplitude Analytics (EU zone — data stays in the European Union) and Vercel Speed Insights. Amplitude captures page views and the interactions we explicitly instrument (e.g. button clicks) to help us understand how the tool is used. Invoice content is never captured. Vercel Speed Insights collects aggregated performance data. This data is used solely for diagnostics and improvement; we do not use it to identify individuals. We send the newsletter through Buttondown, a company based in the US. When you sign up, we store your email address there. We use it only to send the newsletter, and you can unsubscribe at any time via the link in every email."
+    },
+    "correspondence": {
+      "title": "Emails to Us and Author Profiles",
+      "description": "Mail sent to hej@ksefuj.to is handled by Fastmail, a company based in Australia. Your message is also read by AI (Claude, from the US company Anthropic), which helps us prepare a reply. Every reply is sent by a human. We use messages only to write back to you and to prepare a publication together with you. Please don't send us invoices or your clients' data. If you want us to delete our correspondence with you, write to hej@ksefuj.to. We publish authors' names, photos, bios and contact details, as well as office details, with their consent, and we remove them on request."
     },
     "noAccounts": {
       "title": "No User Accounts",
@@ -652,8 +687,14 @@
     "invoicePreview": {
       "description": "When you use the invoice preview, we count how many times a preview is opened and a PDF is downloaded. With each count we record only the page language and the invoice type (such as standard or corrective), never the invoice content or the file name."
     },
+    "ksefCheck": {
+      "description": "When you check whether you have to issue invoices in KSeF, we count only the results shown and the clicks on the “Copy link” button and on links to articles. With each count we record the type of result and the page language, but not your answers. A link copied with this button contains the answers you chose, so anyone who has the link can read them. When someone opens such a link, we record the page view together with the page address, and so also the answers in it."
+    },
     "articleFeedback": {
       "description": "When you rate an article (“Yes” or “Not really”), we add one to an anonymous rating counter for that article in our database. We don't store any personal data and don't use cookies. To stop anyone voting twice, your browser remembers your vote in its own storage (localStorage). That record stays on your device and is never sent to us. We also send an anonymous article_feedback analytics event: which article, which language and which rating."
+    },
+    "profiles": {
+      "description": "Next to articles and comments in guides we count clicks on the author’s profile, and on accounting office pages we count clicks on the contact details (website, email, phone). For these we record which profile the click was on, what was clicked and the page language. We also count clicks on invitations for accountants and on the button that opens an email to us. For those we record only the page language and where on the site the click was made. We do not use this data to identify individuals."
     }
   },
   "structuredData": {
@@ -701,10 +742,10 @@
     ]
   },
   "validatorPage": {
-    "title": "Check your invoice before sending it to KSeF",
-    "intro": "Drop in your invoice XML file and we'll show you what to fix. We check that the invoice meets the official Ministry of Finance requirements and that the amounts and NBP exchange rate are right.",
+    "title": "Free KSeF FA(3) invoice validator",
+    "intro": "Drop in your invoice XML file and see what needs fixing before you send it to KSeF. We check that the invoice meets the official Ministry of Finance requirements and that the amounts and NBP exchange rate are right.",
     "privacy": "Your file never leaves your browser.",
-    "metaTitle": "KSeF FA(3) invoice XML validator online — ksefuj.to",
+    "metaTitle": "Free KSeF FA(3) invoice XML validator online — ksefuj.to",
     "metaDescription": "Check your KSeF FA(3) invoice XML before sending it: MF requirements, amounts and NBP rate. Free, no sign-up. Your file never leaves your browser.",
     "ogImageTitle": "Check your invoice before sending it to KSeF",
     "backToValidator": "Validator",
@@ -717,13 +758,6 @@
     },
     "previewLinkText": "Just want to view an invoice or save it as a PDF?",
     "previewLink": "Open the preview"
-  },
-  "heroDropZone": {
-    "title": "Drop your invoice XML file here",
-    "hint": "or choose from your computer",
-    "privacy": "Your file never leaves your browser.",
-    "openValidator": "Open the validator",
-    "opening": "Opening the validator…"
   },
   "invoicePreview": {
     "actions": {
@@ -812,6 +846,231 @@
       "title": "Issuing invoices too?",
       "text": "Check your XML file before you send it to KSeF. We'll show you what needs fixing.",
       "button": "Open the validator"
+    }
+  },
+  "ksefCheck": {
+    "metaTitle": "Do I have to use KSeF? Check your situation — ksefuj.to",
+    "metaDescription": "Who must issue invoices in KSeF, Poland’s e-invoicing system, from 1 January 2027? Answer a few short questions and see the legal basis. No login.",
+    "ogImageTitle": "Do I have to issue invoices in KSeF?",
+    "title": "Do I have to issue invoices in KSeF?",
+    "intro": "KSeF is Poland’s national e-invoicing system. Answer a few short questions to find out whether you must issue invoices in it from 1 January 2027. You don’t need to log in, and each result comes with its legal basis.",
+    "form": {
+      "questions": {
+        "seller": {
+          "title": "What is your situation?",
+          "options": {
+            "soleTrader": {
+              "label": "I’m a sole trader in Poland (JDG)"
+            },
+            "company": {
+              "label": "I run a Polish company or organisation",
+              "hint": "E.g. a limited company (sp. z o.o.), civil partnership (spółka cywilna), foundation or association"
+            },
+            "unregistered": {
+              "label": "I run an unregistered activity (działalność nierejestrowana)",
+              "hint": "You sell without an entry in CEIDG, the Polish register of sole traders"
+            },
+            "landlord": {
+              "label": "I rent out property privately",
+              "hint": "A flat or commercial premises in Poland, without setting up a business"
+            },
+            "foreign": {
+              "label": "I run a foreign business",
+              "hint": "The business has no registered office in Poland"
+            },
+            "farmer": {
+              "label": "I’m a flat-rate farmer (rolnik ryczałtowy)",
+              "hint": "This is a VAT status, not flat-rate income tax (ryczałt)"
+            },
+            "buyerOnly": {
+              "label": "I don’t sell anything, I only receive invoices"
+            }
+          }
+        },
+        "establishment": {
+          "title": "Does the business have a fixed establishment in Poland?",
+          "hint": "A fixed establishment (stałe miejsce prowadzenia działalności) is a place where the business has people and equipment permanently at its disposal, e.g. an office with staff. It counts only if it takes part in the sale you are invoicing. If the business uses the SME scheme exemption in Poland (EX number), choose the SME answer, even if another one fits too.",
+          "options": {
+            "smeScheme": {
+              "label": "It’s an EU business using the VAT exemption for small businesses in Poland (SME scheme, EX number)"
+            },
+            "involved": {
+              "label": "Yes, and it takes part in the sale"
+            },
+            "none": {
+              "label": "No, or it has one that takes no part in the sale"
+            },
+            "unsure": {
+              "label": "I don’t know"
+            }
+          }
+        },
+        "buyers": {
+          "title": "Who do you issue invoices to?",
+          "hint": "Select all that apply.",
+          "options": {
+            "polishBusiness": {
+              "label": "Businesses and organisations in Poland",
+              "hint": "Including housing communities, schools, public offices and people running an unregistered activity, even if they have no NIP (Polish tax ID)"
+            },
+            "foreignBusiness": {
+              "label": "Businesses outside Poland",
+              "hint": "In the European Union and beyond"
+            },
+            "consumer": {
+              "label": "Private individuals",
+              "hint": "In Poland or abroad, if they don’t run a business"
+            }
+          }
+        },
+        "exemption": {
+          "title": "Are your sales exempt from VAT?",
+          "hint": "Usually yes, if your business has its registered office in Poland, its sales don’t exceed PLN 240,000 a year and you are not an active VAT payer (czynny podatnik VAT) (art. 113). The same goes for exempt services, e.g. medical or educational ones. The 0% rate and reverse charge are not exemptions.",
+          "options": {
+            "no": {
+              "label": "No"
+            },
+            "yes": {
+              "label": "Yes, all of them"
+            },
+            "partly": {
+              "label": "Only some of them"
+            }
+          }
+        }
+      },
+      "result": {
+        "label": "Your result",
+        "rowsTitle": "Who you invoice in KSeF, and when",
+        "notesTitle": "Good to know",
+        "nextTitle": "What to do next",
+        "legalTitle": "Legal basis",
+        "legalSource": "VAT Act, Dz.U. 2026 item 1263, as amended",
+        "lawAsOf": "Legal status as of {date}",
+        "copyLink": "Copy link",
+        "linkCopied": "Link copied",
+        "reset": "Start again",
+        "inPolish": "in Polish",
+        "disclaimer": "This is general information, not tax advice. If in doubt, ask your accountant or Krajowa Informacja Skarbowa (the national tax information service).",
+        "verdicts": {
+          "yes": {
+            "title": "Yes, from 1 January 2027 you must issue invoices in KSeF",
+            "text": "The amounts on your invoices make no difference. Below are the rules for each group of your customers."
+          },
+          "onRequest": {
+            "title": "Yes, but you only have to issue an invoice when a business asks",
+            "text": "For VAT-exempt sales, you must issue an invoice only if the customer asks for one within 3 months from the end of the month in which the sale or payment took place. Every invoice you issue to a business or organisation goes through KSeF, including when nobody asked for it."
+          },
+          "consumersOnly": {
+            "title": "No, invoices for private individuals can stay outside KSeF",
+            "text": "You can also issue them in KSeF if you like. Once you sell something to a business the answer changes, so check again then."
+          },
+          "foreignSeller": {
+            "title": "No, but you can issue invoices in KSeF voluntarily",
+            "text": "The obligation doesn’t cover a business that has neither a registered office in Poland nor a fixed establishment here that takes part in the sale."
+          },
+          "smeScheme": {
+            "title": "No, under the SME scheme you don’t issue invoices in KSeF",
+            "text": "In this case the law doesn’t provide even for issuing invoices in KSeF voluntarily. Issue a paper or electronic invoice, e.g. a PDF."
+          },
+          "unsure": {
+            "title": "It depends on the fixed establishment",
+            "text": "If the business has one in Poland and it takes part in the sale, invoices in KSeF are mandatory. Otherwise they are voluntary. Each case is assessed individually, so settle this with a tax adviser. Invoices for private individuals are voluntary either way."
+          },
+          "farmer": {
+            "title": "No, as a flat-rate farmer you don’t issue invoices",
+            "text": "This applies to agricultural products from your own farm and to agricultural services. The VAT RR invoice is issued by the buyer, if they are an active VAT payer. They do so in KSeF only if you name them there as authorised. If you sell anything else (e.g. you rent out premises) or give up flat-rate farmer status, choose a different answer to the first question."
+          },
+          "buyerOnly": {
+            "title": "You have nothing to issue, but KSeF holds invoices for you",
+            "text": "That is where you’ll find the invoices that businesses issue in KSeF to your NIP (Polish tax ID). They don’t need your consent. KSeF doesn’t send notifications, so check it regularly. If you do sell something, choose a different answer to the first question, even if you don’t issue invoices yet."
+          }
+        },
+        "rules": {
+          "always": {
+            "badge": "Always in KSeF",
+            "text": "You must issue an invoice, and it has to be in KSeF."
+          },
+          "onRequest": {
+            "badge": "On request",
+            "text": "You must issue an invoice if the customer asks for one within 3 months from the end of the month of the sale or payment. You issue it in KSeF, including when the customer didn’t ask for it."
+          },
+          "partlyOnRequest": {
+            "badge": "Depends on the sale",
+            "text": "You always invoice taxed sales in KSeF. For exempt sales you must issue an invoice only if the customer asks, but every invoice for a business goes through KSeF."
+          },
+          "alwaysDespiteExemption": {
+            "badge": "Services always in KSeF",
+            "text": "VAT on services for foreign businesses is usually accounted for abroad, so the VAT exemption doesn’t cover them. In that case you issue the invoice in KSeF without waiting for the customer to ask. For exempt sales of goods, you issue it when the customer asks, also in KSeF."
+          },
+          "voluntary": {
+            "badge": "Voluntary",
+            "text": "If a private individual asks for an invoice, you can issue it in KSeF or outside it."
+          }
+        },
+        "notes": {
+          "nip": "To issue an invoice in KSeF you need a NIP (Polish tax ID). If you don’t have one, file a VAT-R form (VAT registration) with the tax office, then a NIP-7 (NIP application for individuals). If your sales are exempt, choose the status “VAT zwolniony” (VAT-exempt) in VAT-R.",
+          "limitEnds": "The PLN 10,000 monthly limit lets you issue invoices outside KSeF only until 31 December 2026. For invoices issued from 1 January 2027 the amount makes no difference. Anyone who went over the limit earlier has to issue invoices in KSeF from that point on.",
+          "cashRegister": "From 2027 a receipt with a NIP for up to PLN 450 no longer counts as an invoice, and a cash register can’t issue a full invoice either. A business that wants an invoice gets it in KSeF, provided its NIP is on the receipt (this condition doesn’t apply to taxis).",
+          "foreignDelivery": "A foreign business usually won’t collect the invoice in KSeF. Send it in the way you agreed, e.g. by email as a PDF, always with the QR code.",
+          "penalties": "You must issue invoices in KSeF whether or not penalties for breaching this obligation apply yet. We cover the penalty dates in a separate article."
+        }
+      }
+    },
+    "exceptions": {
+      "title": "Less common cases we don’t ask about",
+      "intro": "Specific documents stay outside KSeF, not whole industries. Check whether you issue any of these.",
+      "items": [
+        {
+          "title": "Single-journey tickets, including motorway tolls",
+          "text": "A single-journey ticket for passenger transport or travel on a toll motorway that is also a simplified invoice stays outside KSeF. You don’t issue a second invoice for it. Other tickets, e.g. monthly ones, follow the normal KSeF rules."
+        },
+        {
+          "title": "Simplified invoices for financial services and insurance",
+          "text": "A simplified invoice for a VAT-exempt financial or insurance service stays outside KSeF. A full invoice for the same service goes through KSeF."
+        },
+        {
+          "title": "Your customer issues invoices for you",
+          "text": "This is self-billing (samofakturowanie). If both businesses operate in Poland and use a Polish NIP, the customer issues the invoices in KSeF, but you have to grant them permission first. If either party doesn’t use a NIP in the transaction, the invoice stays outside KSeF. The exception: when you sell goods to another EU country and the customer has an EU VAT number from a country other than Poland, they can issue the invoice in KSeF voluntarily. There is also no obligation if either business has neither a registered office in Poland nor a fixed establishment here that takes part in the transaction."
+        },
+        {
+          "title": "Buying from a flat-rate farmer",
+          "text": "The buyer issues the VAT RR invoice, and does so in KSeF only if the farmer has named them there as authorised."
+        },
+        {
+          "title": "Sales under the non-Union OSS scheme and IOSS",
+          "text": "Invoices for sales accounted for under the non-Union OSS scheme, IOSS and the scheme for occasional passenger transport stay outside KSeF."
+        },
+        {
+          "title": "Total failure of KSeF (awaria całkowita)",
+          "text": "For as long as a total failure lasts, you issue paper or electronic invoices outside KSeF. Invoices issued during an ordinary outage (awaria) have to be sent to KSeF within 7 working days of its end."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Common questions",
+      "items": [
+        {
+          "question": "I invoice less than PLN 10,000 a month. Does KSeF apply to me?",
+          "answer": "Yes, if you issue invoices to businesses from 1 January 2027. The PLN 10,000 monthly limit lets you issue them outside KSeF only until 31 December 2026."
+        },
+        {
+          "question": "I’m exempt from VAT. Do I have to use KSeF?",
+          "answer": "Yes. You issue every invoice for a business in KSeF, although for exempt sales you only have to issue one when the customer asks. Services for foreign businesses you usually invoice without waiting for a request."
+        },
+        {
+          "question": "Does an invoice for a private individual have to be in KSeF?",
+          "answer": "No. You can issue it in KSeF or outside it, e.g. as a PDF."
+        },
+        {
+          "question": "I’m issuing an invoice in January for a sale made in December 2026. Does it have to be in KSeF?",
+          "answer": "Yes, if you issue it to a business. What counts is the date the invoice is issued, not the date of the sale."
+        },
+        {
+          "question": "I only receive invoices. Do I have to do anything in KSeF?",
+          "answer": "You don’t have to consent to anything or issue anything. Invoices issued in KSeF to your NIP wait in the system, but you won’t be notified about them, so log in from time to time and check."
+        }
+      ]
     }
   },
   "asystentAi": {
@@ -947,5 +1206,183 @@
     },
     "footerLink": "AI assistant",
     "ogImageTitle": "AI invoice assistant"
+  },
+  "profiles": {
+    "aiNoteAuthored": "Edited with AI help",
+    "basedOn": "This is a new, expanded version of the article “<link>{title}</link>”.",
+    "specializations": "Specializations",
+    "languages": "Languages",
+    "articles": "Articles on ksefuj.to",
+    "services": "Services",
+    "team": "Team",
+    "contact": "Contact",
+    "visitWebsite": "Office website",
+    "sendEmail": "Send an email",
+    "call": "Call",
+    "viewProfile": "View profile",
+    "viewOffice": "View office",
+    "commentLabel": "Practitioner's comment",
+    "commentedGuides": "Guides with comments",
+    "linkedin": "LinkedIn",
+    "website": "Website",
+    "languageNames": {
+      "pl": "Polish",
+      "en": "English",
+      "uk": "Ukrainian"
+    },
+    "draftNotice": "Draft. This page is not on the site yet.",
+    "disclosure": "This profile is free. The office shares its knowledge with us, and we show who is behind it.",
+    "authoredFooterHeading": "This text was written by a person: {name}.",
+    "authoredFooterBody": "The ksefuj.to editors checked the facts and the language with the help of AI, and the person named under the title approved the final version. If you see a mistake, let us know.",
+    "columnBy": "Column by {name}",
+    "latestPost": "Latest article",
+    "morePosts": "More articles",
+    "columnAuthors": "Authors",
+    "aboutOffice": "About the office",
+    "aboutAuthor": "Who writes this column?",
+    "followRss": "Follow new articles in your RSS reader",
+    "fromColumn": "From the column “{name}”",
+    "moreFromColumn": "More from the column “{name}”",
+    "allFromColumn": "View the whole column"
+  },
+  "forOffices": {
+    "meta": {
+      "title": "Accountants, write for us — ksefuj.to",
+      "description": "Comment on a guide or publish an article under your own name. The author and the office each get their own page with us. We charge nothing for it."
+    },
+    "breadcrumb": "For accountants",
+    "hero": {
+      "title": "Write for us under your own name",
+      "lead": "Freelancers and small business owners, sole traders included, come to us with questions about KSeF, tax and ZUS. We want them to get answers from accountants too, whether they work in an accounting office or on their own. A short comment on a guide is enough to start with.",
+      "cta": "Email us",
+      "secondaryCta": "See a sample profile",
+      "emailHint": "Button not working? Our address:"
+    },
+    "ways": {
+      "title": "What can you publish with us?",
+      "items": [
+        {
+          "title": "A comment in a guide",
+          "body": "Two or three sentences from your own practice, for example about a mistake clients often make. We'll show them in one of our popular guides, with the author's photo, full name and a link to their profile.",
+          "effort": "About 10 minutes"
+        },
+        {
+          "title": "An article",
+          "body": "A longer text on a topic you know well. The author signs it with their full name, and we prepare the author and office pages. An article you have already published can be the starting point. Once we've published three of your articles, you get your own column, like in a newspaper, with its own name and a list of your articles.",
+          "effort": "A few hours"
+        }
+      ]
+    },
+    "benefits": {
+      "title": "What do the author and the office get?",
+      "items": [
+        {
+          "title": "A byline with a photo",
+          "body": "The author's photo and full name appear next to a comment and right below an article's title. Readers know who is answering them."
+        },
+        {
+          "title": "An author page",
+          "body": "Everyone who writes for us gets their own page with a bio and a list of their articles and the guides they have commented on."
+        },
+        {
+          "title": "An office page",
+          "body": "It shows your services, city, contact details and a link to your website. Anyone who wants to get in touch goes straight to you."
+        },
+        {
+          "title": "Your text in three languages",
+          "body": "We publish comments and articles in Polish and translate them into English and Ukrainian with the help of AI, so that business owners in Poland who read in those languages can use them too. The office page with your contact details also comes in all three languages."
+        },
+        {
+          "title": "Statistics on request",
+          "body": "We'll tell you how many times the text was opened and how many times your contact details were clicked. Just email us."
+        },
+        {
+          "title": "The author has the final say",
+          "body": "We don't change the meaning of a text without the consent of the person who signs it. We'll remove a profile if you ask us to."
+        }
+      ]
+    },
+    "steps": {
+      "title": "How does it work?",
+      "items": [
+        {
+          "title": "You send a short email",
+          "body": "Tell us a little about yourself and give us an idea for an article or the title of the guide you want to comment on. If you have a website, include a link."
+        },
+        {
+          "title": "You write the text",
+          "body": "It can be a short comment or an article about KSeF, tax, ZUS, accounting or business formalities. A question your clients already ask you works best."
+        },
+        {
+          "title": "Our editors check it",
+          "body": "We check the facts against official sources and correct the language. AI helps us with this."
+        },
+        {
+          "title": "The author approves it",
+          "body": "They get the finished version to read. We publish it only once it has been approved."
+        }
+      ]
+    },
+    "preview": {
+      "title": "How readers will see the author and the office",
+      "lead": "The author's name leads to their page, and the office name to its services and contact details.",
+      "label": "Example with fictional data",
+      "personName": "Anna Przykładowa",
+      "role": "Head of accounting",
+      "bio": "She keeps the books for sole traders and explains to clients what the letters they get from the authorities mean.",
+      "officeName": "Biuro Przykład",
+      "city": "Wrocław",
+      "services": ["Revenue and expense ledger (KPiR)", "VAT and income tax", "HR and payroll"],
+      "authorCaption": "An author page on ksefuj.to",
+      "officeCaption": "An office page on ksefuj.to after three articles, with its own column",
+      "contact": {
+        "mail": "Email",
+        "phone": "Phone"
+      },
+      "commentText": "What I'm missing most often is proof of payment. Send it along with your invoices, and I won't have to chase you for it at the end of the month.",
+      "commentCaption": "Comment in a guide",
+      "columnName": "What clients ask",
+      "columnTagline": "We answer the questions we hear most often from small business owners.",
+      "articles": [
+        "Which documents should you give your accountant at the end of the month?",
+        "What can you do when a business partner doesn't pay an invoice?",
+        "When don't you need to register a business?"
+      ],
+      "specializations": ["Sole trader bookkeeping", "VAT returns", "Business formalities"]
+    },
+    "faq": {
+      "title": "Before you email us",
+      "items": [
+        {
+          "question": "Does it cost anything?",
+          "answer": "No. Articles, comments, author pages and office pages are all free."
+        },
+        {
+          "question": "Can we use an article we have already published?",
+          "answer": "Yes, as a starting point. We don't publish a copy but a new, expanded version with a link to the original."
+        },
+        {
+          "question": "How do you check the texts, and what do you use AI for?",
+          "answer": "We check facts against the legislation and the websites of public authorities, and AI helps us catch factual and language errors. We also translate the texts into English and Ukrainian with the help of AI. Readers will find a note about the use of AI next to the article. We are looking for people with hands-on experience because they know situations the legislation doesn't cover. The texts contain general information and do not replace individual advice."
+        },
+        {
+          "question": "Can we publish the text on our own site as well?",
+          "answer": "Yes, in full or in part. We only require a link to the version on ksefuj.to."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Have an idea for a comment or an article?",
+      "body": "One sentence about the topic is enough, or the title of a guide you want to add something to, or a link to a text you already have. You can also ask us something first. The ksefuj.to team will reply.",
+      "button": "Suggest a topic"
+    },
+    "mail": {
+      "subject": "Comment or article for ksefuj.to",
+      "body": "Hello,\n\nfull name or office name: \nwebsite (if you have one): \nguide to comment on, article idea or link to a finished text: \n\nBest regards\n"
+    },
+    "invite": {
+      "text": "Do you work in accounting?",
+      "link": "Comment on a guide or publish an article with us"
+    }
   }
 }

@@ -2,6 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { NewsletterForm } from "@/components/newsletter-form";
 import { TrackedLink } from "@/components/tracked-link";
 import { buildContentPath, listContentItemsUnified } from "@/lib/content";
+import { forHomepage } from "@/lib/homepage-content";
 import { KSEF_MILESTONES } from "@/lib/ksef-calendar";
 import { CalendarTimeline } from "./calendar-timeline";
 import { CalendarStatus } from "./calendar-status";
@@ -15,7 +16,7 @@ interface CalendarSectionProps {
 export async function CalendarSection({ locale }: CalendarSectionProps) {
   const [t, posts] = await Promise.all([
     getTranslations({ locale, namespace: "landing.calendar" }),
-    listContentItemsUnified(locale, "blog"),
+    listContentItemsUnified(locale, "blog").then(forHomepage),
   ]);
   const renderedAt = new Date().toISOString();
 
@@ -74,6 +75,7 @@ export async function CalendarSection({ locale }: CalendarSectionProps) {
               <div className="text-sm md:text-right">
                 {article && (
                   <TrackedLink
+                    prefetch={false}
                     href={buildContentPath(article.contentLocale, "blog", article.frontmatter.slug)}
                     className="text-violet-700 underline underline-offset-4 decoration-violet-300 hover:text-violet-800 hover:decoration-violet-700"
                     event="homepage_calendar_link_clicked"

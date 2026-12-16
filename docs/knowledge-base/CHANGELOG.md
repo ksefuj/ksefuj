@@ -6,6 +6,178 @@ validator, none).
 
 ---
 
+## 2026-12-16 (targeted update: new Wykaz Podatników VAT addresses; `Last checked` not updated)
+
+Verified live from a local run on 2026-12-16 (curl): the podatki.gov.pl notice, the new hosts and
+the API documentation. Not a full weekly run.
+
+### MF guidance and documentation
+
+- **Old white-list hosts retired** (notice „Wygaszanie starych adresów Wykazu Podatników VAT”,
+  11.12.2026): `wl-api.mf.gov.pl`, `wl-test.mf.gov.pl`, `plikplaski.mf.gov.pl` are being switched
+  off; new service https://wykazpodatnikowvat.mf.gov.pl/ (API `/api`, test API
+  https://wykazpodatnikowvat-test.mf.gov.pl/api, flat file `/plik-plaski`).
+  https://www.podatki.gov.pl/aktualnosci/wygaszanie-starych-adresow-wykazu-podatnikow-vat-111226. On
+  2026-12-16 `wl-api` and `wl-test` no longer resolved (DNS), `plikplaski` refused connections; the
+  four new addresses return 200, and https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
+  still redirects to the new service. API docs now version 1.6.2 (brief had 1.6.1), same endpoints;
+  a live `check/nip` call returned `accountAssigned`, `requestDateTime`, `requestId`. Impact: brief
+  `biala-lista-vat-przelew-15000-zl.md` (S10 and a dated note); posts
+  `biala-lista-vat-przelew-15000-zl` (PL/EN/UK): API source URL in frontmatter and the body
+  `<Source>`, prose unchanged. Fake-invoice posts and `faktury-scamowe.md` /
+  `falszywe-faktury-ksef.md` cite only the podatki.gov.pl search URL, which still works: none.
+  Validator: none.
+
+---
+
+## 2026-10-07 → 2026-12-14 (full run of the MF downloads page, FAQ, law and CIRFMF; `Last checked` updated)
+
+All official hosts reachable from a local machine (curl, pdftotext, `gh api`, api.sejm.gov.pl).
+Scope of this entry: MF downloads page (except Podręcznik cz. I, II, IV and the AP manual, handled
+in a parallel run), FAQ pages, portal news, law, CIRFMF.
+
+### Law
+
+- **UD477** (druk 3245): still „Ustawę przekazano Prezydentowi do podpisu” (2026-11-27); not on the
+  President's December list (page of 2026-12-11), not vetoed, not in Dz.U. (ELI to poz. 1661,
+  2026-12-10). Not law. The 21-day signature period ends about 2026-12-18. Impact: root `CLAUDE.md`
+  unchanged; brief `sankcje-ksef-ud477.md` (live check added).
+- **New VAT-Act amendments since 2026-10-07:** Dz.U. 2026 poz. 1446 (act of 8.10.2026: export,
+  import art. 33a/33b, art. 41, 138i) and poz. 1509 (act of 22.10.2026: art. 2, 7a, 19a, 22a, 28k,
+  109 ust. 11b–11e, 145o; mostly from 2027-01-01 / 2028-07-01). Neither touches art. 106a–106s, 108g
+  or 145m/145n. Impact: none for KSeF briefs.
+- **Token regulation draft RCL 12416152:** unchanged (stages 2–4 dated 27-10-2026); KSeF regulation
+  still amended only by Dz.U. 2026 poz. 169. Impact: `rozporzadzenie-ksef-i-tokeny.md` (re-check
+  line).
+- **JPK_VAT markers, Tier 1, first extracted:** Dz.U. 2025 poz. 1800 (regulation of 12.12.2025): OFF
+  (art. 106nf ust. 1, no KSeF number on the filing day), BFK (electronic or paper invoice), DI
+  (dowód inny niż faktura); załącznik cz. II pkt 15: DI and later correction for offline24 / 106nh
+  invoices „udostępniana nabywcy w sposób inny niż przy użyciu Krajowego Systemu e-Faktur”. Impact:
+  new brief `jpk-vat-znaczniki-ksef.md`.
+
+### MF guidance and documentation
+
+- **JPK_VAT marker guide v1.1** (2026-07-30, never processed): full sales/purchase case lists for
+  NrKSeF, OFF, BFK, DI; v1.1 removed BFK for import of goods (art. 33a). FAQ „Najczęstsze pytania”
+  pyt. 9 (2026-04-29) still lists that case (contradiction logged in the brief). Impact: new brief
+  `jpk-vat-znaczniki-ksef.md`; `awaria-ksef-offline.md` fact 7 verified (correct but incomplete: OFF
+  for tryb awaryjny and the correction condition were missing); pointers in
+  `faktura-poza-ksef-odliczenie-vat.md` (25), `numer-ksef-gdzie-znalezc.md` (21),
+  `korekta-faktury-spoza-ksef-2027.md` (22). Posts: guide `awaria-ksef-offline` (PL/EN/UK l. 88)
+  matches the sources except the DI-correction condition.
+- **Podręcznik KSeF 2.0 cz. III, file 06.11.2026** (cover „październik 2026”): change log lists only
+  chapter 6 (identyfikator zbiorczy). New: 2–500 invoices per identifier (more on request), 50 in
+  Aplikacja Podatnika, max 132 identifiers per invoice per context, optional
+  amount/currency/description (512 chars), permission „obsługa identyfikatorów zbiorczych” from
+  draft RCL 12416152. The 06.08.2026 file is gone (404). Impact: `numer-ksef-w-przelewie.md` (update
+  section); post `numer-ksef-w-przelewie` (PL/EN l. 67, „limit not stated”) is outdated.
+- **FAQ KSeF 2.0 modified 2026-11-10** (vs 2026-09-11): new section on payments with KSeF number /
+  identifier (25 Q&A, also published as page „Identyfikator zbiorczy”, 2026-12-10), incl. „nie jest
+  planowane odroczenie” of art. 108g; general pyt. 24–25; invoicing pyt. 46–50 (optional fields, no
+  „do zera” correction for missing optional data, no duty to send XML/visualisation in parallel to a
+  NIP buyer); offline pyt. 11. „Numer KSeF i zbiorczy identyfikator” modified 2026-11-10. Impact:
+  `numer-ksef-w-przelewie.md`.
+- **New page „Dobre praktyki w KSeF” (2026-12-10):** corrective invoices („do zera” also for wrong
+  currency; differences not 0,00; non-amount correction P_15 = 0,00 without P_13/P_14), no notes,
+  templates. Impact: `faktura-korygujaca-ksef.md` (update section).
+- **FA_RR(1) information sheet „listopad 2026”** (2026-11-16, never processed): consistent with the
+  VAT RR brief except Tabela 2 s. 8 „wersjaSchemy: 1-0E” vs XSD 14189 fixed „1-1E”. Impact:
+  `faktura-vat-rr-ksef.md` (update section).
+- **Mobile app manual 2026-10-29 (v2.4.0):** already read in `aplikacja-mobilna-ksef.md` (local
+  verification 2026-11-11); recorded in WATCHLIST now.
+- **Unchanged:** FA(3) information sheet PL (2026-08-26, 173 pp.) and EN (174 pp.); Tabela trybów
+  24.02.2026; UPO graphic v01/2026; collective identifier graphic (file 09.11.2026, content as in
+  `numer-ksef-w-przelewie.md` fact 6); „Najczęstsze pytania” 29.04.2026; legal-basis page
+  29.05.2026. Technical notices since 2026-10-07: 13.10 (download outage, already in
+  `awaria-ksef-offline.md`), 18.11 (TEST/DEMO certificate service maintenance 19.11). Never
+  referenced in the repo but older than the baseline: graphic „elementy numeru KSeF” (2025-11-05),
+  QR graphics (2025-10-02), NGO manual v1.0 (2026-02-19), „KSeF w pigułce” (2026-01-15), leaflets
+  (January 2026), Środy z KSeF modules, sample FA(3) files ZIP.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-api: no version after 2.11.0; 2026-12-07 commits add a `pattern` for the `rev2` token string
+  to the 2.11.0 entry and clarify CSR text. No other CIRFMF repo changed after 2026-12-03. Impact:
+  `api-ksef-zmiany-cirfmf.md`; validator: none.
+
+---
+
+## 2026-12-03 → 2026-12-07 (partial run, GitHub only; `Last checked` not updated)
+
+Official hosts were unreachable (proxy refused CONNECT with HTTP 403 from the shell; WebFetch could
+not resolve them): ksef.podatki.gov.pl, api.sejm.gov.pl, legislacja.rcl.gov.pl,
+dziennikustaw.gov.pl, isap.sejm.gov.pl, www.sejm.gov.pl, www.gov.pl, eureka.mf.gov.pl, crd.gov.pl
+(`pnpm update-schemas`: every download `fetch failed`, bundled schemas kept). Law, MF guidance and
+schemas were not checked; this is not a "no changes" entry. UD477 (President's signature, Dz.U.) and
+the token regulation draft RCL 12416152 remain unverified since 2026-12-03. CIRFMF issues were not
+readable (GitHub API refused for unattached repos); git history was read.
+
+Local verification 2026-12-07: csharp 2.11.0 release notes fetched live and confirmed. UD477:
+api.sejm.gov.pl process 3245 still ends at „Ustawę przekazano Prezydentowi do podpisu” (2026-11-27);
+the act is not in Dz.U. 2026 up to poz. 1618 (promulgated 2026-12-04). Still not law.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-client-csharp **2.11.0** (commit 2026-12-03, tracks API 2.11.0): context-restricted
+  certificates, `/internal-ids`, `GET /tokens/limits`, invoice download with `x-ms-meta-*` headers;
+  `[Obsolete]` removed from the old token methods until `/tokens/rev2` reaches production.
+  https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md. Impact: briefs
+  `api-ksef-zmiany-cirfmf.md` (fact 11), `tokeny-ksef-po-2026.md` (fact 17(f)); posts: none;
+  validator: none.
+- ksef-api: no commits after 2026-12-02 (2.11.0, already recorded). ksef-client-java (3.0.30,
+  2026-11-10), ksef-pdf-generator (1.1.48, 2026-11-06), ksef-schematy (2026-05-11), ksef-latarnia
+  (2026-01-23): no new commits. Impact: none.
+
+---
+
+## 2026-12-03 (local verification of the 2026-11-30 run; `Last checked` not updated)
+
+Verified live: api.sejm.gov.pl process 3245 and ELI, legislacja.gov.pl, CIRFMF/ksef-api changelog,
+git history and issues #718, #885.
+
+- **UD477**: Senate made no amendments (2026-11-26, „nie wniósł poprawek”); act sent to the
+  President 2026-11-27. No signature recorded and not in Dz.U. 2026 as of 2026-12-03 (ELI). Not law.
+  Impact: root `CLAUDE.md`, WATCHLIST, brief `sankcje-ksef-ud477.md`.
+- **Token regulation draft RCL 12416152**: still at uzgodnienia/konsultacje/opiniowanie (last
+  modified 27-10-2026); no amendment to poz. 1815 in Dz.U. Impact: none.
+- ksef-api 2.10.1 headers renamed on 2026-12-01 (commit 693ec56): `x-ms-meta-acquisition-date`,
+  `x-ms-meta-permanent-storage-date`, new `x-ms-meta-hash`. Corrected below and in both briefs.
+- ksef-api **2.11.0** (2026-12-02; TEST 02.12, DEMO 08.12, PROD 10.12.2026): KSeF certificates
+  restrictable to one context (DEMO 30.12.2026, PROD 01.01.2027, „ze względu na obowiązujące
+  rozporządzenie”), `/internal-ids` management, seal authentication to own `InternalId`, GET
+  `/tokens/limits`. Impact: brief `api-ksef-zmiany-cirfmf.md`; validator: none.
+- #718 (strict XML): no new MF comment since 2026-06-24. #885: open; MF (2026-12-03) says GET
+  `/tokens/rev2` lists tokens of both revisions.
+
+---
+
+## 2026-11-23 → 2026-11-30 (partial run, GitHub only; `Last checked` not updated)
+
+Official hosts were unreachable again (proxy refused CONNECT with HTTP 403): ksef.podatki.gov.pl,
+api.sejm.gov.pl, legislacja.rcl.gov.pl, dziennikustaw.gov.pl, www.gov.pl, isap.sejm.gov.pl,
+www.sejm.gov.pl; eureka.mf.gov.pl, www.podatki.gov.pl and crd.gov.pl did not connect
+(`pnpm update-schemas`: every download `fetch failed`, bundled schemas kept). Law, MF guidance and
+schemas were not checked; this is not a "no changes" entry. The UD477 Senate vote (69th sitting,
+25–26.11.2026) and the token regulation draft (RCL 12416152) remain unverified. CIRFMF issues were
+not readable (GitHub API refused for repos not attached); git history was read.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-api **2.10.1** (TEST 25.11, DEMO 26.11, PROD 01.12.2026): `rev2` token endpoints on DEMO
+  30.12.2026 and PROD 01.01.2027 „ze względu na obowiązujące rozporządzenie”; GET
+  `/invoices/ksef/{ksefNumber}` returns `x-ms-meta-acquisition-date`,
+  `x-ms-meta-permanent-storage-date` and `x-ms-meta-hash` headers (names as of 2026-12-01);
+  `collectiveIdentifierNumbers` 1–10 items in OpenAPI; token endpoint descriptions/examples edited
+  (2026-11-24, no value changes). https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md.
+  Impact: briefs `tokeny-ksef-po-2026.md` (fact 18), `api-ksef-zmiany-cirfmf.md` (fact 12),
+  WATCHLIST, root `CLAUDE.md` token bullet; posts: blog/tokeny-ksef-po-2026 flagged in the backlog;
+  validator: none.
+- ksef-client-java, ksef-client-csharp, ksef-pdf-generator, ksef-schematy, ksef-latarnia: no commits
+  since 2026-11-23 (newest: csharp 2.10.0 of 2026-11-18, java 3.0.30 of 2026-11-10, pdf 1.1.48 of
+  2026-11-06). Impact: none.
+
+---
+
 ## 2026-11-23 (targeted update: KSeF API 2.10.0 tokens, UD477 status; `Last checked` not updated)
 
 Verified live from a local run on 2026-11-23: ksef-api `api-changelog.md` and `open-api.json`, issue

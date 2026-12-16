@@ -17,6 +17,11 @@ interface ContributeFooterProps {
   contentLocale?: string;
   /** Override the computed edit URL (e.g. to link to a directory instead of a file). */
   editUrl?: string;
+  /**
+   * Posts with a credited human author: replaces the AI-written heading and body with the
+   * authored copy and hides "Edit on GitHub", because changes need the author's approval.
+   */
+  authored?: { heading: string; body: string };
 }
 
 const REPO = "https://github.com/ksefuj/ksefuj";
@@ -61,8 +66,10 @@ export function ContributeFooter({
   slug,
   contentLocale,
   editUrl: editUrlOverride,
+  authored,
 }: ContributeFooterProps) {
-  const strings = copy[locale] ?? copy.pl;
+  const base = copy[locale] ?? copy.pl;
+  const strings = authored ? { ...base, ...authored } : base;
   const fileLocale = contentLocale ?? locale;
 
   // Direct link to GitHub's editor for the specific MDX file
@@ -92,16 +99,18 @@ export function ContributeFooter({
           )}
 
           <div className="flex flex-wrap gap-3 pt-1">
-            <a
-              href={editUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => amplitude.track("content_edit_on_github", { locale, section, slug })}
-              className="inline-flex items-center gap-1.5 bg-violet-600 hover:bg-violet-700 text-white rounded-xl px-4 py-2 text-sm font-semibold transition-colors"
-            >
-              <PencilIcon className="w-3.5 h-3.5" />
-              {strings.editLabel}
-            </a>
+            {!authored && (
+              <a
+                href={editUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => amplitude.track("content_edit_on_github", { locale, section, slug })}
+                className="inline-flex items-center gap-1.5 bg-violet-600 hover:bg-violet-700 text-white rounded-xl px-4 py-2 text-sm font-semibold transition-colors"
+              >
+                <PencilIcon className="w-3.5 h-3.5" />
+                {strings.editLabel}
+              </a>
+            )}
             <a
               href={issueUrl}
               target="_blank"

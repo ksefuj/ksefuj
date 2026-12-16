@@ -846,7 +846,9 @@ the ordering rules in Error 2.
 **Common mistake patterns:**
 
 1. Using `NrVatUE` without `KodUE`: the EU country code prefix is required as a separate element
-2. Using `NrID` without `KodKraju` for a non-EU buyer
+2. Putting the country code inside `NrID` (`US12-3456789`). `KodKraju` is optional (XSD
+   `minOccurs="0"`; Podręcznik cz. II pkt 2.1.5, s. 37: „fakultatywnie KodKraju”, combining the code
+   with the number in `NrID` „nie zaleca się”), so `NrID` alone is valid
 3. Putting the country prefix inside the VAT number: `<NrVatUE>DE123456789</NrVatUE>` — the `DE`
    belongs in `<KodUE>DE</KodUE>`
 4. Using `NIP` for a foreign buyer — `NIP` is only for Polish tax identification numbers
@@ -868,13 +870,13 @@ the ordering rules in Error 2.
   <Nazwa>Deutsche Firma GmbH</Nazwa>
 </DaneIdentyfikacyjne>
 
-<!-- ❌ WRONG — non-EU buyer, NrID without KodKraju -->
+<!-- ❌ NOT RECOMMENDED — non-EU buyer, country code inside NrID -->
 <DaneIdentyfikacyjne>
   <NrID>US12-3456789</NrID>
   <Nazwa>American Corp</Nazwa>
 </DaneIdentyfikacyjne>
 
-<!-- ✅ CORRECT — non-EU buyer with KodKraju -->
+<!-- ✅ RECOMMENDED — non-EU buyer, separate (optional) KodKraju -->
 <DaneIdentyfikacyjne>
   <KodKraju>US</KodKraju>
   <NrID>12-3456789</NrID>

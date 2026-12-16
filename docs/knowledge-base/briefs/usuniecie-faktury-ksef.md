@@ -145,8 +145,9 @@ live text. The verbatim quotes above are taken from there.
 
 - [CZ2] Podręcznik KSeF 2.0 cz. II (06.08.2026):
   https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
-- [CZ3] Podręcznik KSeF 2.0 cz. III (06.08.2026), NOT extracted in KB:
-  https://ksef.podatki.gov.pl/media/3ikdk3qm/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06082026.pdf
+- [CZ3] Podręcznik KSeF 2.0 cz. III (06.11.2026; replaces 06.08.2026), NOT extracted in KB (pkt 7–8
+  read 2026-12-14):
+  https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf
 - [VAT] Ustawa o VAT, t.j. Dz.U. 2026 poz. 1263:
   https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf
 - [NP] MF „Najczęstsze pytania": https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/
@@ -381,18 +382,26 @@ live text. The verbatim quotes above are taken from there.
     ewentualnie z opcji ukrycia faktury", described in cz. III, „wdrożona produkcyjnie kilka
     miesięcy po uruchomieniu KSeF 2.0" (live 2026-10-16 per `nota-korygujaca-ksef.md`). Per our
     guide citing [CZ3] pkt 8: function not yet available; hidden invoice does not disappear from
-    KSeF; seller is not informed; MF does not describe tax effects. Status as of 2026-10-20: **not
-    re-checked** (cz. III not in KB, ksef.podatki.gov.pl blocked). Tier 2. Confidence: HIGH
-    (announced), MEDIUM (mechanics, via our guide). Ania: yes. Hiding ≠ deleting.
+    KSeF; seller is not informed; MF does not describe tax effects. **Re-checked live 2026-12-14:**
+    [CZ3] 06.11.2026 pkt 8 (s. 81–83): „W API KSeF 2.0 zostanie wprowadzony mechanizm pozwalający na
+    ukrycie faktur w wynikach wyszukiwania. Usługa ukrywania faktur zostanie udostępniona w
+    niedługim czasie po uruchomieniu nowej wersji produkcyjnej systemu"; pkt 8.3: „fakt ukrycia
+    faktur przez nabywcę nie będzie w żaden sposób komunikowany sprzedawcy w KSeF. Ukrycie faktur
+    nie oznacza ich usunięcia z KSeF." MF FAQ KSeF 2.0 pyt. 26: hiding „zostanie udostępniona w
+    kolejnych wersjach systemu". No hide endpoint in CIRFMF/ksef-api open-api.json (2026-12-07).
+    Tier 2. Confidence: HIGH (not live). Ania: yes. Hiding ≠ deleting.
 
 21. **Zgłoszenie nadużycia (fałszywa faktura): przycisk „Zgłoszenie nadużycia" w Aplikacji
     Podatnika; zgłoszenia trafiają do KAS; faktury wystawionej przez pomyłkę nie zgłasza się jako
     fałszywej.** Source: [CZ3] pkt 7 via published guide `/guides/jak-odebrac-fakture-ksef` („Błędna
-    lub podejrzana faktura"); `falszywe-faktury-ksef.md` fakt 13. cz. III NOT extracted in KB; not
-    live. Note: the 06.08.2026 [CZ2] 6.3 **no longer mentions** scam reporting (it did in 01.02.2026
-    ed.). Whether reporting removes the invoice: **not stated** (`faktury-scamowe.md` misconception
-    3, „STATUS UNKNOWN"). Tier 2. MEDIUM. Ania: yes, but link `/blog/falszywe-faktury-ksef` instead
-    of repeating.
+    lub podejrzana faktura"); `falszywe-faktury-ksef.md` fakt 13. **Re-checked live 2026-12-14:**
+    reporting is live, per [CZ3] 06.11.2026 pkt 7 (s. 78–80) and AP manual 06.08.2026 pkt 5.3.3 (s.
+    117–123), verified live 2026-12-14; MF FAQ KSeF 2.0 pyt. 26: „Usługa zgłaszania faktur scamowych
+    jest dostępna w Aplikacji Podatnika KSeF 2.0 i stale rozwijana. Usługa ukrywania faktur zostanie
+    udostępniona w kolejnych wersjach systemu." Note: the 06.08.2026 [CZ2] 6.3 **no longer
+    mentions** scam reporting (it did in 01.02.2026 ed.). Whether reporting removes the invoice:
+    **not stated** (`faktury-scamowe.md` misconception 3, „STATUS UNKNOWN"; cz. III pkt 7 does not
+    say so). Tier 2. HIGH. Ania: yes, but link `/blog/falszywe-faktury-ksef` instead of repeating.
 
 ### F. Faktury poza KSeF
 
@@ -417,7 +426,8 @@ live text. The verbatim quotes above are taken from there.
 - Same sale sent twice under different P_2 numbers: MF fix not stated (fact 18).
 - Cancelling paper/PDF/B2C invoices outside KSeF (fact 22).
 - Effect of rejecting an offline invoice after the art. 106nda ust. 2 deadline (fact 10).
-- Current status of hiding / reporting in AP (facts 20–21): cz. III not extracted, not re-checked.
+- Current status of hiding / reporting in AP (facts 20–21): settled 2026-12-14 (reporting live,
+  hiding not).
 - Statutory article for the 10-year KSeF storage period (fact 7): not in KB.
 - [FAQ] „Q6" (cannot edit/delete) in `aplikacja-podatnika-ksef-pierwsza-faktura.md` fact 12: that
   brief's table lists FAQ KSeF 2.0 with the date of „Najczęstsze pytania" (29.04.2026); which page
@@ -430,7 +440,7 @@ live text. The verbatim quotes above are taken from there.
 - Podręcznik KSeF 2.0, cz. II, pkt 1.6.1–1.6.4, 1.6.7, 3.2.3, 6.3, 7:
   https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
 - Podręcznik KSeF 2.0, cz. III, pkt 7–8 (only if facts 20–21 are used):
-  https://ksef.podatki.gov.pl/media/3ikdk3qm/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06082026.pdf
+  https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf
 - MF „Najczęstsze pytania", pyt. 21 (przechowywanie):
   https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/
 - KSeF API, weryfikacja faktury (duplikat 440):

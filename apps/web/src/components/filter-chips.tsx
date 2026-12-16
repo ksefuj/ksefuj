@@ -30,6 +30,7 @@ export function FilterChips({ chips, label }: FilterChipsProps) {
             <TrackedLink
               href={chip.href}
               scroll={false}
+              prefetch={false}
               aria-current={chip.active ? "true" : undefined}
               className={cn(base, chip.active ? active : inactive)}
               event={chip.event}

@@ -2,14 +2,22 @@ import React from "react";
 import { getTranslations } from "next-intl/server";
 import { TableOfContents } from "@/components/table-of-contents";
 import { ContributeFooter } from "@/components/contribute-footer";
+import { TrackedAnchor } from "@/components/tracked-anchor";
 import { ShareButton } from "@/components/share-button";
 import { ArticleFeedback } from "@/components/article-feedback";
+import { OfficeInvite } from "@/components/office-invite";
 import { ReadNext } from "@/components/read-next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { TopicLabel } from "@/components/topic-label";
+import { ArticleStatus } from "@/components/article-status";
+import { AuthorByline } from "@/components/author-byline";
+import { AuthorCard } from "@/components/author-card";
+import { MoreFromColumn } from "@/components/more-from-column";
 import { MoreInTopic } from "@/components/more-in-topic";
 import { SidebarNewsletter } from "@/components/sidebar-newsletter";
 import { ArticleNewsletter } from "@/components/article-newsletter";
+import { getAuthor, getOffice } from "@/lib/authors";
+import { getColumnForAuthor, pickMoreFromColumn } from "@/lib/columns";
 import type { Frontmatter } from "@/lib/content";
 import { getUpdatedDay, toIsoDay } from "@/lib/content-dates";
 import Link from "next/link";
@@ -33,10 +41,20 @@ export async function BlogPostLayout({
   locale,
   contentLocale,
 }: BlogPostLayoutProps) {
-  const [t, tNav] = await Promise.all([
+  const [t, tNav, tProfiles] = await Promise.all([
     getTranslations({ locale, namespace: "content" }),
     getTranslations({ locale, namespace: "nav" }),
+    getTranslations({ locale, namespace: "profiles" }),
   ]);
+  const author = frontmatter.author ? await getAuthor(frontmatter.author) : null;
+  const office = author?.office ? await getOffice(author.office) : null;
+  const column = author ? await getColumnForAuthor(locale, author) : null;
+  const moreFromColumn = column
+    ? pickMoreFromColumn(column.posts, {
+        plSlug: frontmatter.translations?.pl ?? frontmatter.slug,
+        draft: frontmatter.draft === true,
+      })
+    : [];
   const p = locale === "pl" ? "" : `/${locale}`;
   const listHref = `${p}/blog`;
   const dateFormatted = new Date(frontmatter.date).toLocaleDateString(locale, {
@@ -84,6 +102,19 @@ export async function BlogPostLayout({
               {frontmatter.title}
             </h1>
 
+            {author && <AuthorByline author={author} office={office} locale={locale} />}
+            {column && (
+              <p className="text-sm text-slate-500">
+                <Link
+                  href={column.path}
+                  prefetch={false}
+                  className="font-medium text-violet-600 underline-offset-2 hover:text-violet-700 hover:underline"
+                >
+                  {tProfiles("fromColumn", { name: column.name })}
+                </Link>
+              </p>
+            )}
+
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500">
               <time dateTime={toIsoDay(frontmatter.date)}>{dateFormatted}</time>
               {updatedDay && (
@@ -101,11 +132,29 @@ export async function BlogPostLayout({
                 href="#ai-open-source"
                 className="underline-offset-2 hover:text-violet-600 hover:underline transition-colors"
               >
-                {t("layout.aiNote")}
+                {author ? tProfiles("aiNoteAuthored") : t("layout.aiNote")}
               </a>
               <span aria-hidden>·</span>
               <ShareButton title={frontmatter.title} locale={locale} />
             </div>
+            <ArticleStatus status={frontmatter.status} locale={locale} />
+            {frontmatter.basedOn && (
+              <p className="text-sm text-slate-500">
+                {tProfiles.rich("basedOn", {
+                  title: frontmatter.basedOn.title,
+                  link: (chunks) => (
+                    <TrackedAnchor
+                      href={frontmatter.basedOn?.url}
+                      external
+                      follow
+                      className="underline underline-offset-2 hover:text-violet-600"
+                    >
+                      {chunks}
+                    </TrackedAnchor>
+                  ),
+                })}
+              </p>
+            )}
           </header>
 
           <div className="prose prose-slate max-w-none mdx-content">{children}</div>
@@ -140,6 +189,21 @@ export async function BlogPostLayout({
             </div>
           )}
 
+          {author && (
+            <>
+              <AuthorCard author={author} office={office} locale={locale} />
+              {column && (
+                <MoreFromColumn
+                  locale={locale}
+                  name={column.name}
+                  path={column.path}
+                  items={moreFromColumn}
+                />
+              )}
+              <OfficeInvite locale={locale} placement="author_card" />
+            </>
+          )}
+
           <ArticleNewsletter locale={locale} topic={frontmatter.topic} />
 
           <ReadNext locale={locale} section="blog" frontmatter={frontmatter} />
@@ -151,6 +215,14 @@ export async function BlogPostLayout({
             section={frontmatter.section}
             slug={frontmatter.slug}
             contentLocale={contentLocale}
+            authored={
+              author
+                ? {
+                    heading: tProfiles("authoredFooterHeading", { name: author.name }),
+                    body: tProfiles("authoredFooterBody"),
+                  }
+                : undefined
+            }
           />
         </article>
 

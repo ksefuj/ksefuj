@@ -19,7 +19,7 @@ export interface HubEntry {
 }
 
 export const TOPIC_HUB_LIMIT = 6;
-export const MORE_IN_TOPIC_LIMIT = 8;
+export const MORE_IN_TOPIC_LIMIT = 4;
 
 const time = (date: string | Date) => {
   const t = new Date(date).getTime();

@@ -128,7 +128,7 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 13. **Pracownik biura obsługuje klienta, logując się w kontekście NIP klienta; po odebraniu
     uprawnień przez jednego klienta może się uwierzytelnić tylko w kontekstach, w których nadal ma
     uprawnienia (albo we własnym).** Source: FAQ KSeF 2.0 (certificate question 10)
-    https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20; cz. I s. 49 (przykład 20). KB:
+    https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20; cz. I s. 50 (przykład 20). KB:
     `biuro-rachunkowe-ksef-kto-co-robi.md` C3; published `/guides/uprawnienia-ksef-ksiegowa` § „Co
     robi Pani Krystyna…” („loguje się do KSeF w kontekście jej NIP”). T2/3. C: HIGH (C3) / MEDIUM
     for the exact sentence in the guide (the brief `uprawnienia-ksef-ksiegowa.md` has no verbatim
@@ -171,20 +171,20 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 
 19. **IDWew = unikalny identyfikator zakładu/oddziału/jednostki wewnętrznej: NIP podatnika + ciąg
     cyfr; każdorazowe wskazanie IDWew (w `Podmiot3`) „jest warunkiem poprawnego działania modelu
-    uprawnień dedykowanego zakładom”.** Source: Podręcznik cz. II pkt 2.2.5 (KB extract of the
-    2026-02-01 edition; newer 06.08.2026 edition exists,
+    uprawnień dedykowanego zakładom”.** Source: Podręcznik cz. II pkt 2.2.5 (06.08.2026 edition, s.
+    41; KB extract verified section by section 2026-12-14, §2.2.5 unchanged since February 2026,
     https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf).
     KB: `podrecznik-ksef-20-czesc-ii.md` §2.2.5. T2. C: HIGH. K.
     - XSD pattern `TNIPIdWew`: `[1-9]((\d[1-9])|([1-9]\d))\d{7}-\d{5}` (NIP, hyphen, 5 digits). KB:
       `schemat-xsd-fa3.md` (XSD l. 1299-1306). T2. HIGH.
     - **AP „identyfikator wewnętrzny” = IDWew, how it is created and who logs in with it: HIGH**
-      (verified live 2026-11-23). Podręcznik cz. I (06.08.2026) pkt 3.3.2, s. 78–80: IDWew „składa
-      się z identyfikatora podatkowego (NIP) podatnika i ciągu znaków numerycznych, np.
-      1111111111-33334”; the taxpayer „generuje identyfikator wewnętrzny” per unit (Przykład 30);
-      the unit administrator „uwierzytelnia się w KSeF w kontekście identyfikatora wewnętrznego”
-      (Przykład 33). Podręcznik AP, Rys. 181: enter „5 cyfr identyfikatora wewnętrznego lub utworzyć
-      nowy identyfikator poprzez wprowadzenie 4 cyfr oraz naciśnięcie przycisku „Generuj
-      identyfikator”".
+      (verified live 2026-11-23). Podręcznik cz. I (06.08.2026) pkt 3.3.2, s. 78–90 (definition s.
+      78, Przykład 30 s. 80, Przykład 33 s. 90): IDWew „składa się z identyfikatora podatkowego
+      (NIP) podatnika i ciągu znaków numerycznych, np. 1111111111-33334”; the taxpayer „generuje
+      identyfikator wewnętrzny” per unit (Przykład 30); the unit administrator „uwierzytelnia się w
+      KSeF w kontekście identyfikatora wewnętrznego” (Przykład 33). Podręcznik AP, Rys. 181: enter
+      „5 cyfr identyfikatora wewnętrznego lub utworzyć nowy identyfikator poprzez wprowadzenie 4
+      cyfr oraz naciśnięcie przycisku „Generuj identyfikator”".
 20. **Podmiot3 widzi tylko faktury, w których występuje jako Podmiot3 (gdy wskazano jego NIP lub
     IDWew).** Source: cz. II pkt 5.2. KB: `jak-odebrac-fakture-ksef.md` fact 13. T2. C: HIGH. K.
 21. **JST: przy `JST` = 1 faktura trafia do jednostki podrzędnej, gdy w `Podmiot3` podano jej NIP
@@ -234,7 +234,10 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 26. **TEST: „Zaloguj uwierzytelnieniem testowym” – podajesz kontekst (np. NIP firmy) i NIP albo
     PESEL; serwer podpisuje żądanie certyfikatem testowym; niedostępne w DEMO/PROD; Profil Zaufany
     tylko w DEMO i PROD.** Source: „Instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF 2.0
-    wersja testowa” (v1.0, 03.11.2025),
+    wersja testowa” (v1.0, 03.11.2025) (not on „Pliki do pobrania”, but still linked from the MF
+    page
+    https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/
+    and resolving, verified 2026-12-14; no other current MF source states these login details),
     https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf.
     KB: `srodowisko-testowe-ksef.md` (verification section); published
     `/guides/srodowisko-testowe-ksef` § „Jak zalogować się do środowiska testowego?”. T2. C: HIGH.

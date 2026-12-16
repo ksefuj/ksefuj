@@ -1,7 +1,8 @@
 ---
-title: "Fakturę zaliczkową w KSeF wystawiasz jako ZAL"
-description: "Zaliczkę dokumentujesz w KSeF fakturą ZAL, a po wykonaniu usługi fakturą ROZ z numerami KSeF zaliczkowych. Zaliczka w miesiącu usługi nie wymaga ZAL."
+title: "Jak wystawić fakturę zaliczkową w KSeF?"
+description: "Fakturę zaliczkową wystawiasz w KSeF jak każdą inną, z typem ZAL. Po usłudze wystawiasz ROZ z numerami KSeF zaliczkowych, chyba że zapłacono całość z góry."
 date: 2026-11-11
+updated: 2026-12-14
 section: blog
 locale: pl
 slug: "faktura-zaliczkowa-ksef"
@@ -133,7 +134,7 @@ Kwoty na fakturze zostają w walucie, a w złotych podajesz tylko podatek. Gdy n
 ## Dla programistów: pola zaliczek w FA(3)
 
 - `RodzajFaktury`: `ZAL` (także ostatnia zaliczkowa z art. 106f ust. 4), `ROZ`, `KOR_ZAL`, `KOR_ROZ`.
-- Na `ZAL`: `FaWiersz` pominięty, `Zamowienie` z `WartoscZamowienia` i `ZamowienieWiersz` (do 10 000 wierszy, w walucie faktury zaliczkowej), `P_15` = kwota otrzymanej zapłaty, `P_6` = data otrzymania zapłaty, gdy różni się od `P_1`. GTU i procedury na `ZAL` wpisujesz w `ZamowienieWiersz` jako `GTUZ` i `ProceduraZ`.
+- Na `ZAL`: `FaWiersz` pominięty, `Zamowienie` z `WartoscZamowienia` i `ZamowienieWiersz` (do 10 000 wierszy, w walucie faktury zaliczkowej), `P_15` = kwota otrzymanej lub planowanej do otrzymania zapłaty (Podręcznik KSeF 2.0, cz. II, pkt 2.14), `P_6` = data otrzymania zapłaty, gdy różni się od `P_1`. GTU i procedury na `ZAL` wpisujesz w `ZamowienieWiersz` jako `GTUZ` i `ProceduraZ`.
 - Kilka wpłat na jednej fakturze: `ZaliczkaCzesciowa` (do 31 wystąpień) z `P_6Z` (data), `P_15Z` (kwota) i opcjonalnym `KursWalutyZW`. Ten sam element stosujesz na `ROZ` z art. 106b ust. 1a. Kurs dla całej faktury zaliczkowej: `KursWalutyZ`.
 - Na `ROZ`: `FakturaZaliczkowa` (do 100 wystąpień, jedno na fakturę zaliczkową) z `NrKSeFFaZaliczkowej` albo parą `NrKSeFZN` = `1` i `NrFaZaliczkowej` dla faktury spoza KSeF. `Zamowienie` pominięty.
 - Na `KOR_ZAL`: `P_15ZK` (kwota przed korektą), `KursWalutyZK` (kurs przed korektą, przy fakturze w walucie obcej), wiersze „przed” w `ZamowienieWiersz` oznaczone `StanPrzedZ`.

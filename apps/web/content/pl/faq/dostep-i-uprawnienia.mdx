@@ -2,7 +2,7 @@
 title: Dostęp i uprawnienia
 description: Jak zalogować się do KSeF, jak upoważnić księgowego i czym różni się certyfikat KSeF od tokenu.
 date: 2026-03-21
-updated: 2026-10-26
+updated: 2026-12-04
 section: faq
 locale: pl
 slug: dostep-i-uprawnienia
@@ -24,10 +24,14 @@ translations:
 
 <Question q="Co to jest ZAW-FA?">
   ZAW-FA to formularz zawiadomienia o nadaniu lub odebraniu uprawnień w KSeF, składany w urzędzie
-  skarbowym na papierze, przez e-Urząd Skarbowy albo e-Doręczenia. Jest potrzebny tylko wtedy, gdy
-  podatnik nie jest osobą fizyczną i nie ma pieczęci kwalifikowanej albo gdy jego podpis lub pieczęć
-  nie zawierają numeru NIP lub PESEL. W pozostałych przypadkach uprawnienia nadaje się
-  elektronicznie.
+  skarbowym na papierze, przez e-Urząd Skarbowy albo e-Doręczenia. Składa go zwykle podmiot, który
+  nie jest osobą fizyczną i nie może uwierzytelnić się pieczęcią kwalifikowaną: wskazuje w nim jedną
+  osobę fizyczną, która dalej nadaje uprawnienia elektronicznie. Przez ZAW-FA zgłasza się też odcisk
+  palca certyfikatu, gdy kwalifikowany podpis podatnika lub osoby wskazanej w zawiadomieniu nie
+  zawiera ani NIP, ani PESEL albo gdy pieczęć kwalifikowana nie zawiera NIP podatnika (np. została
+  wydana za granicą). Odcisk palca certyfikatu innej osoby, np. księgowej, wpisujesz bez ZAW-FA,
+  bezpośrednio w formularzu nadania uprawnień w Aplikacji Podatnika (rozporządzenie MF, Dz.U. 2025
+  poz. 1815, § 5 i § 6 ust. 4–5; Podręcznik Aplikacji Podatnika, s. 139).
 </Question>
 
 <Question q="Jak upoważnić księgowego do KSeF?">

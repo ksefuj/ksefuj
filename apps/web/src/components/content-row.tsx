@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { TrackedLink } from "@/components/tracked-link";
+import { getAuthorLine } from "@/lib/authors";
 import { buildContentPath, type ContentItemWithLocale } from "@/lib/content";
 import { isContentTopic } from "@/lib/topics";
 import { isUpdate } from "@/lib/recent-activity";
@@ -30,8 +31,14 @@ interface ContentRowProps {
   hideSectionMarker?: boolean;
   /** Show the update date ("Updated ...") instead of the publication date for updated items. */
   showUpdated?: boolean;
+  /** Hide the "name, office" line of authored posts. */
+  hideAuthor?: boolean;
   /** Left rail width: `home` matches the homepage calendar rail (12rem). */
   rail?: "default" | "home";
+  /** Lead variant: replaces the topic name as the label at the top of the cover tile. */
+  leadLabel?: string;
+  /** Lead variant: show the "name, office" line of an authored post under the description. */
+  showLeadAuthor?: boolean;
   track?: ContentRowTrack;
 }
 
@@ -58,7 +65,10 @@ export async function ContentRow({
   headingLevel = "h3",
   hideSectionMarker = false,
   showUpdated = false,
+  hideAuthor = false,
   rail = "default",
+  leadLabel,
+  showLeadAuthor = false,
   track,
 }: ContentRowProps) {
   const t = await getTranslations({ locale, namespace: "content" });
@@ -78,6 +88,7 @@ export async function ContentRow({
   );
   const dateText = updated ? t("layout.updated", { date: dateFormatted }) : dateFormatted;
   const showGuideMarker = section === "guides" && !hideSectionMarker;
+  const authorLine = hideAuthor ? null : await getAuthorLine(frontmatter.author);
 
   // The narrow rail uses the short topic name so it stays on one line.
   const railTopicNode = topic ? (
@@ -99,6 +110,7 @@ export async function ContentRow({
   const titleLink = (extra: string) => (
     <TrackedLink
       href={href}
+      prefetch={false}
       className={cn(
         "underline-offset-4 decoration-violet-500 group-hover:underline after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-violet-500",
         extra,
@@ -116,7 +128,7 @@ export async function ContentRow({
       <div className="group relative py-6 md:py-8">
         <CoverTile
           topic={topic}
-          label={topic ? t(`topics.${topic}`) : undefined}
+          label={leadLabel ?? (topic ? t(`topics.${topic}`) : undefined)}
           meta={
             <>
               {showGuideMarker && <>{t("discovery.guide")} · </>}
@@ -131,6 +143,7 @@ export async function ContentRow({
           <p className="line-clamp-3 max-w-2xl text-base text-white/75">
             {frontmatter.description}
           </p>
+          {showLeadAuthor && authorLine && <p className="text-sm text-white/70">{authorLine}</p>}
         </CoverTile>
       </div>
     );
@@ -174,6 +187,7 @@ export async function ContentRow({
             {frontmatter.description}
           </p>
         )}
+        {authorLine && <p className="mt-1 text-xs text-slate-500">{authorLine}</p>}
       </div>
     </div>
   );

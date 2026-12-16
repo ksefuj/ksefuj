@@ -92,6 +92,18 @@ KSeF nie wysyła.
   online." Tryb offline wymaga oprogramowania, które go obsługuje.
 - JPK: faktury offline24 i z niedostępności bez numeru KSeF oznacza się DI i koryguje do numeru;
   faktury z awarii całkowitej BFK.
+- **Verified 2026-12-14 against Tier 1 and MF guidance (`jpk-vat-znaczniki-ksef.md`): correct but
+  incomplete.** (a) DI for offline24 / art. 106nh ust. 1 invoices without a KSeF number: LAW, Dz.U.
+  2025 poz. 1800, załącznik cz. II pkt 15; the correction duty there („Po uzyskaniu numeru […]
+  podatnik koryguje ewidencję”) is tied to an invoice „udostępniana nabywcy w sposób inny niż przy
+  użyciu Krajowego Systemu e-Faktur”; MF zestawienie v1.1 s. 2 says „powinien skorygować” under the
+  same condition. (b) Total failure → BFK: MF zestawienie v1.1 s. 1 („wystawionych w trakcie awarii
+  całkowitej KSeF”), one of several BFK cases. (c) Missing here: tryb awaryjny (art. 106nf ust. 1)
+  without a KSeF number on the filing day → **OFF**, no correction duty („Podatnik nie ma obowiązku
+  dokonania korekty ewidencji JPK_VAT po uzyskaniu numeru KSeF”, zestawienie v1.1 s. 1, 3). (d) Any
+  invoice with a KSeF number on the filing day → NrKSeF in every mode. Published guide
+  `awaria-ksef-offline.mdx` l. 88 (PL/EN/UK) states (a)–(d) and matches the sources, except that its
+  „wcześniejsze DI poprawiasz na numer” omits the „udostępniana nabywcy w sposób inny” condition.
 
 **8. Sankcje (art. 106ni)**
 

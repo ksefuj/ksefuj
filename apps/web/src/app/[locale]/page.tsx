@@ -4,13 +4,15 @@ import { type FaqItem, StructuredData } from "./structured-data";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { HeroSection } from "./sections/hero-section";
-import { HeroDropZone } from "./sections/hero-drop-zone";
+import { HeroNewsletter } from "./sections/hero-newsletter";
+import { NextDeadlineSection } from "./sections/next-deadline-section";
 import { CalendarSection } from "./sections/calendar-section";
 import { TopicsSection } from "./sections/topics-section";
 import { RecentSection } from "./sections/recent-section";
 import { ToolsSection } from "./sections/tools-section";
 import { NewsletterSection } from "./sections/newsletter-section";
 import { AboutSection } from "./sections/about-section";
+import { ScopedMessages } from "@/components/scoped-messages";
 import { getTranslations } from "next-intl/server";
 
 // Statuses in the KSeF calendar are computed against the current date: re-render at least daily
@@ -51,7 +53,7 @@ export default async function Home({ params }: Props) {
 
   return (
     <>
-      <StructuredData description={t("meta.description")} faqItems={faqItems} />
+      <StructuredData description={t("meta.description")} locale={locale} faqItems={faqItems} />
 
       <SiteHeader locale={locale} languagePicker={<LanguagePicker currentLocale={locale} />} />
 
@@ -62,12 +64,17 @@ export default async function Home({ params }: Props) {
           lead={t("landing.hero.lead")}
           trust={t("landing.hero.trust")}
         >
-          <HeroDropZone />
+          <HeroNewsletter locale={locale} />
         </HeroSection>
 
-        <CalendarSection locale={locale} />
-        <TopicsSection locale={locale} />
+        <ScopedMessages locale={locale} namespaces={["landing.calendar"]}>
+          <NextDeadlineSection locale={locale} />
+        </ScopedMessages>
         <RecentSection locale={locale} />
+        <TopicsSection locale={locale} />
+        <ScopedMessages locale={locale} namespaces={["landing.calendar", "landing.newsletter"]}>
+          <CalendarSection locale={locale} />
+        </ScopedMessages>
         <ToolsSection locale={locale} />
         <NewsletterSection locale={locale} />
         <AboutSection locale={locale} />

@@ -93,8 +93,9 @@ a verbatim transcript; lines from it are cited as „KB extract text". The 2026-
 
 - [CZ2] Podręcznik KSeF 2.0 cz. II (KB extract of 01.02.2026 ed.; current ed. 06.08.2026):
   https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
-- [CZ3] Podręcznik KSeF 2.0 cz. III (06.08.2026), NOT extracted in KB:
-  https://ksef.podatki.gov.pl/media/3ikdk3qm/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06082026.pdf
+- [CZ3] Podręcznik KSeF 2.0 cz. III (06.11.2026; replaces 06.08.2026), NOT extracted in KB (pkt 7–8
+  read 2026-12-14):
+  https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf
 - [BRO] Broszura informacyjna FA(3) (repo conversion
   `packages/validator/docs/fa3-information-sheet.md`):
   https://ksef.podatki.gov.pl/media/nuclnu0w/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf
@@ -266,9 +267,16 @@ Legend: **Live** = fetched from an official host in this run (always „no" here
    cz. III. Per the published guide `/guides/jak-odebrac-fakture-ksef` (citing [CZ3] pkt 7–8):
    button „Zgłoszenie nadużycia" in Aplikacja Podatnika, reports go to KAS; an invoice issued by
    mistake is not reported as fake; hiding still only announced.
-   - Confidence: HIGH that MF announced them; MEDIUM for mechanics (cz. III not extracted in KB;
-     secondary record via our own guide). Live: no. Ania: yes, but **link
-     `/blog/falszywe-faktury-ksef` instead of repeating**.
+   - 2026-12-14 update: reporting is live and hiding is not, per [CZ3] 06.11.2026 pkt 7 (s. 78–80)
+     and AP manual 06.08.2026 pkt 5.3.3 (s. 117–123), verified live 2026-12-14; MF FAQ KSeF 2.0 pyt.
+     26: „Usługa zgłaszania faktur scamowych jest dostępna w Aplikacji Podatnika KSeF 2.0 i stale
+     rozwijana. Usługa ukrywania faktur zostanie udostępniona w kolejnych wersjach systemu." cz. III
+     pkt 7.2 lists „Fakturami wystawionymi przez pomyłkę, w tym na niewłaściwego nabywcę" as NOT
+     scam, which is consistent with cz. II 6.3 now naming only hiding for the wrong-NIP case.
+     Hiding: [CZ3] pkt 8 „zostanie udostępniona w niedługim czasie po uruchomieniu nowej wersji
+     produkcyjnej systemu".
+   - Confidence: HIGH (reporting live, hiding announced). Live: yes (2026-12-14). Ania: yes, but
+     **link `/blog/falszywe-faktury-ksef` instead of repeating**.
 
 ### C. Korekta danych nabywcy (zamiast noty)
 

@@ -4,6 +4,7 @@ import {
   getContentItem,
   listContentItemsUnified,
 } from "./content";
+import { forHomepage } from "./homepage-content";
 import { type RecentEntry, selectRecentActivity } from "./recent-activity";
 import { type HubEntry, hubEntryKey, selectMoreInTopic, selectTopicHub } from "./topic-hubs";
 import { CONTENT_TOPICS, type ContentTopic, isContentTopic } from "./topics";
@@ -72,12 +73,17 @@ interface TopicCandidate extends HubEntry, RecentEntry, DiscoveryItem {}
  * listing, so EN/UK get translations where they exist and PL fallbacks (shown with the PL badge)
  * otherwise. `featured` is authored on the PL source; translations inherit it. Runs at build time.
  */
-async function loadCandidates(locale: string): Promise<TopicCandidate[]> {
+async function loadCandidates(
+  locale: string,
+  { homepage = false }: { homepage?: boolean } = {},
+): Promise<TopicCandidate[]> {
   const sections: DiscoverySection[] = ["blog", "guides"];
   const lists = await Promise.all(
     sections.map(async (section) => ({
       section,
-      items: await listContentItemsUnified(locale, section),
+      items: homepage
+        ? await forHomepage(await listContentItemsUnified(locale, section))
+        : await listContentItemsUnified(locale, section),
       plItems: locale === "pl" ? null : await listContentItemsUnified("pl", section),
     })),
   );
@@ -109,7 +115,7 @@ export interface TopicHub {
 
 /** Homepage topic hubs: per topic, up to six blog posts and guides (see `selectTopicHub`). */
 export async function getTopicHubs(locale: string): Promise<TopicHub[]> {
-  const candidates = await loadCandidates(locale);
+  const candidates = await loadCandidates(locale, { homepage: true });
   return CONTENT_TOPICS.map((topic) => {
     const { items, total } = selectTopicHub(candidates, topic);
     return { topic, items: items.map(({ item, section }) => ({ item, section })), total };
@@ -118,7 +124,7 @@ export async function getTopicHubs(locale: string): Promise<TopicHub[]> {
 
 /** Homepage "recently published and updated" list (see `selectRecentActivity`). */
 export async function getRecentActivityItems(locale: string): Promise<DiscoveryItem[]> {
-  const candidates = await loadCandidates(locale);
+  const candidates = await loadCandidates(locale, { homepage: true });
   return selectRecentActivity(candidates).map(({ item, section }) => ({ item, section }));
 }
 

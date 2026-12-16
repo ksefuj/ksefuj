@@ -96,6 +96,9 @@ jobs:
       - name: Run tests
         run: pnpm test:coverage
 
+      - name: Run script tests
+        run: pnpm exec vitest --run --project scripts
+
       - name: Upload coverage
         if: matrix.node-version == '20'
         uses: codecov/codecov-action@v4

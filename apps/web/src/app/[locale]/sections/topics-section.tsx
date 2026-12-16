@@ -50,6 +50,7 @@ export async function TopicsSection({ locale }: { locale: string }) {
                   className={index >= MOBILE_LIMIT ? "hidden md:list-item" : undefined}
                 >
                   <TrackedLink
+                    prefetch={false}
                     href={buildContentPath(item.contentLocale, section, item.frontmatter.slug)}
                     className="text-slate-800 underline-offset-4 hover:text-violet-700 hover:underline"
                     event="homepage_topic_link_clicked"

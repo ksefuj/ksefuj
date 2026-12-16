@@ -374,7 +374,11 @@ formie korekty decyduje obowiązek z dnia jej wystawienia, ale struktura FA(3) i
     - DI / BFK: the KB holds only the paraphrase „faktury offline24 i z niedostępności bez numeru
       KSeF oznacza się DI i koryguje do numeru; faktury z awarii całkowitej BFK"
       (`awaria-ksef-offline.md` fakt 7) and „[NP] Q8/Q9 cover DI and BFK" without wording
-      (`mf-faq-podreczniki-2026.md` fakt 1).
+      (`mf-faq-podreczniki-2026.md` fakt 1). **Update 2026-12-14:** regulation text and MF marker
+      list now in `jpk-vat-znaczniki-ksef.md`. Sales BFK per MF zestawienie v1.1 s. 1 covers
+      invoices issued „w 2026 r. poza KSeF przez podatników, którzy nie mają obowiązku wystawiania
+      faktur przy użyciu KSeF”; whether an art. 145m original falls under that wording is not stated
+      (that brief, A3). Markers for 2027 corrections of such originals: still not in any MF source.
     - **NOT VERIFIED:** which marker the 2026 art. 145m/145n original carried; whether a 2027
       correction is reported with its own KSeF number (natural reading of 4.1.6, MEDIUM); whether
       anything links it to the original in JPK. The Rozporządzenie JPK_VAT text is not in the KB. Do

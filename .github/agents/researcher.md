@@ -52,6 +52,14 @@ Strict priority order; higher tiers override lower ones.
 - Ulotki MF (4 leaflets)
 - KSeF w organizacjach pozarządowych
 
+### Non-KSeF topics (general accounting, ZUS, business formalities)
+
+The same tier logic applies with the competent authority's materials: Tier 1 is the statute or
+regulation (ISAP / api.sejm.gov.pl, Dz.U. text in force); Tier 2–3 are official pages and
+explanations of ZUS (zus.pl), GUS (stat.gov.pl), the tax administration (podatki.gov.pl,
+interpretacje ogólne), MRiT and biznes.gov.pl (CEIDG), and the courts registry (KRS). Individual tax
+rulings (interpretacje indywidualne) are evidence of practice, never a general rule.
+
 ### NOT sources (never extract from)
 
 Tax advisory blogs, forums, competitor sites, unofficial interpretations, news articles, and our own

@@ -1,16 +1,12 @@
 # Podręcznik KSeF 2.0 — Cz. II: Wystawianie i otrzymywanie faktur w KSeF
 
-> **Źródło:** Ministerstwo Finansów, stan prawny na dzień 1 lutego 2026 r., Warszawa, luty 2026 r.
+> **Źródło:** Ministerstwo Finansów, Podręcznik KSeF 2.0 cz. II, stan prawny na dzień 1 lutego 2026
+> r., Warszawa, sierpień 2026 r. (106 stron),
+> https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
 
 ---
 
-> **Freshness: 2026-10-07 update.**
->
-> - Newer edition exists: Podrecznik KSeF 2.0 cz. II of 2026-08-06
->   (https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf);
->   changes judged minor (legal-basis citations, section 6.3) in a non-line-by-line check. This
->   extract is still the 2026-02-01 edition; it also predates the 240 000 zl art. 113 threshold. See
->   `mf-faq-podreczniki-2026.md`.
+> Edition: 2026-08-06, verified section by section on 2026-12-14.
 
 ## 1. Faktura ustrukturyzowana
 
@@ -45,8 +41,11 @@ e-mailem.
 ### 1.2. Kto jest obowiązany wystawiać faktury w KSeF?
 
 Obowiązek dotyczy zasadniczo **wszystkich podatników** zobowiązanych do wystawiania faktur na
-podstawie polskich przepisów, z uwzględnieniem wyłączeń z art. 106gb ust. 4 i przepisów wykonawczych
-(art. 106s ustawy; rozporządzenie Dz.U. z 2025 r. poz. 1740).
+podstawie polskich przepisów, z uwzględnieniem wyłączeń z art. 106ga ust. 2 ustawy i przepisów
+wykonawczych wydanych na podstawie art. 106s ustawy (rozporządzenie Dz.U. z 2025 r. poz. 1740).
+(Wydanie z lutego 2026 r. wskazywało tu omyłkowo art. 106gb ust. 4; poprawione w wydaniu z sierpnia
+2026 r. Art. 106gb ust. 4 to katalog nabywców, którym fakturę wydaje się w sposób uzgodniony — zob.
+1.6.5.)
 
 Podatnikami w rozumieniu ustawy (art. 15 ust. 1) są m.in.:
 
@@ -69,7 +68,9 @@ VAT jest szersza niż w Prawie przedsiębiorców (art. 3). Podatnikiem VAT jest 
 - **Osoba fizyczna prowadząca najem prywatny** (art. 659 § 1 KC)
 
 Osoby te nie mają obowiązku rejestracji jako VAT czynny, jeśli wartość sprzedaży nie przekroczyła
-240 000 zł (zwolnienie podmiotowe, art. 113 ust. 1 i 9).
+240 000 zł (zwolnienie podmiotowe, art. 113 ust. 1 i 9). _Paraphrase, not MF wording. Verbatim (p.
+8): „podatnicy, u których wartość sprzedaży, z wyłączeniem podatku, nie przekroczyła w poprzednim
+ani bieżącym roku podatkowym kwoty 240 000 zł mogą korzystać z tzw. zwolnienia podmiotowego z VAT”._
 
 Zwolnienie przedmiotowe (art. 43 ust. 1 pkt 36) — najem nieruchomości mieszkalnych na cele
 mieszkaniowe.
@@ -88,10 +89,18 @@ US.
 
 - Od 1 lutego 2026 r. — podatnicy o sprzedaży brutto > 200 mln zł (za 2024 r.)
 - Od 1 kwietnia 2026 r. — pozostali podatnicy
-- Do 31 grudnia 2026 r. — podatnicy mogą wystawiać faktury poza KSeF, jeżeli łączna wartość
-  sprzedaży udokumentowana fakturami w danym miesiącu ≤ 10 000 zł (brutto) — nie wlicza się faktur
-  na rzecz konsumentów, faktur z kas rejestrujących, paragonów fiskalnych uznawanych za faktury
-- Od 1 stycznia 2027 r. — podatnicy zwolnieni, u których limit 10 000 zł nie jest przekroczony
+- Od 1 kwietnia do 31 grudnia 2026 r. (art. 145m ust. 1) — podatnicy mogą wystawiać faktury
+  elektroniczne lub papierowe, jeżeli łączna wartość sprzedaży wraz z podatkiem udokumentowana tymi
+  fakturami w danym miesiącu ≤ 10 000 zł. Do limitu wlicza się wyłącznie faktury obowiązkowo
+  wystawiane w KSeF — nie wlicza się faktur na rzecz konsumentów, faktur z art. 145n ust. 1 (z kas
+  rejestrujących, paragony fiskalne uznawane za faktury) ani faktur w przypadkach z przepisów
+  wykonawczych do art. 106s
+- Dla podatników działalności nierejestrowanej / najmu prywatnego obowiązek wystąpienia o NIP
+  powstanie „zasadniczo dopiero 1 stycznia 2027 r." (z uwagi na limit 10 000 zł z art. 145m)
+
+Posiadanie NIP jest niezbędne do wystawiania faktur w KSeF. Podmiot prowadzący np. najem prywatny
+lub działalność nierejestrowaną **nie musi mieć NIP**, jeśli wystawia faktury wyłącznie na rzecz
+konsumentów (faktury B2C nie podlegają obowiązkowi KSeF).
 
 **Najem prywatny — szczegóły:**
 
@@ -103,7 +112,10 @@ US.
   2027 r. przy limicie ≤ 10 000 zł).
 
 Podatnicy zwolnieni mogą wystawiać **faktury uproszczone** (§ 3 pkt 1 rozporządzenia Dz.U. z 2025 r.
-poz. 1742). Jeśli faktura uproszczona podlega wystawieniu w KSeF, wymagany jest NIP sprzedawcy.
+poz. 1742). Jeśli faktura uproszczona podlega wystawieniu w KSeF, wymagany jest NIP sprzedawcy (§ 3
+pkt 1 lit. ca). Nabywca będący podmiotem gospodarczym powinien zawsze podać swój NIP, jeśli się nim
+posługuje na potrzeby danej czynności (§ 3 pkt 1 lit. cb, cc, cd). W KSeF można wystawić fakturę
+uproszczoną o ograniczonym zakresie danych.
 
 > **WAŻNE:** Wdrożenie obowiązkowego KSeF nie oznacza, że wszystkie transakcje muszą być
 > dokumentowane fakturami. Najpierw ustala się obowiązek wystawienia faktury, potem — obowiązek
@@ -130,9 +142,10 @@ Rachunek można wystawić jedynie dla:
 - Czynności wykonywanych przez podmioty niedziałające jako podatnicy
 - Przez rolników ryczałtowych zwolnionych z obowiązku fakturowania (art. 117 ustawy)
 
-Z obowiązku wystawienia faktury na żądanie nabywcy wyłączone są m.in.: czynności z art. 19a ust. 5
-pkt 4 (najem, energia elektryczna) i art. 106a pkt 3 i 4 (procedury szczególne), a także zaliczki na
-WDT.
+Z obowiązku wystawienia faktury na żądanie nabywcy wyłączone są m.in.: (I) czynności z art. 19a ust.
+5 pkt 4 (np. najem, energia elektryczna) i art. 106a pkt 3 i 4 (procedury szczególne, np. SOTI w
+procedurze IOSS); (II) otrzymanie zaliczki dotyczącej czynności z art. 19a ust. 1b, art. 19 ust. 5
+pkt 4 [tak w podręczniku] oraz art. 106a pkt 3 i 4, lub zaliczki na WDT.
 
 ### 1.4. Data wystawienia faktury ustrukturyzowanej (tryb ONLINE)
 
@@ -272,7 +285,25 @@ numeru KSeF.
 - Numer KSeF nie nadany + nabywca krajowy z NIP → potwierdzenie transakcji z dwoma kodami QR
   (nabywca otrzyma fakturę wyłącznie w KSeF)
 
-**Tryb awaryjny (art. 106nf):** Faktura wydawana nabywcy poza KSeF z dwoma kodami QR.
+**Tryb awaryjny (art. 106nf):** Faktura wydawana nabywcy w sposób uzgodniony (niezależnie od statusu
+nabywcy):
+
+- Nabywca uzgodnił otrzymanie poza KSeF → faktura (wydruk/PDF) z dwoma kodami QR („OFFLINE" +
+  „CERTYFIKAT")
+- Nabywca uzgodnił otrzymanie w KSeF → sprzedawca może dodatkowo wydać potwierdzenie transakcji
+
+**Elementy potwierdzenia transakcji** (nie jest fakturą; nazwa dokumentu: „potwierdzenie
+transakcji"). Musi zawierać tylko:
+
+- Dane sprzedawcy (Podmiot1): nazwa, NIP, adres
+- Dane nabywcy (Podmiot2): nazwa, NIP/inny identyfikator lub informacja o braku, adres
+- Numer faktury (P_2)
+- Kwota należności ogółem (P_15)
+- Dwa kody QR/linki: nad pierwszym napis „sprawdź fakturę w KSeF", nad drugim „zweryfikuj wystawcę
+  faktury"
+
+Pod kodami QR na potwierdzeniu transakcji nie zamieszcza się żadnych napisów (np. „OFFLINE",
+„CERTYFIKAT"), niezależnie od trybu wystawienia faktury.
 
 #### 1.6.7. Kolejny numer faktury a odrzucenie pliku XML przez KSeF
 
@@ -374,8 +405,8 @@ faktura udostępniana nabywcy w KSeF). Nie wpisywać w polu NrID.
 #### 2.1.5. Identyfikator kontrahenta z kraju trzeciego
 
 Nabywca z kraju trzeciego — nie jest obowiązkowe wskazywanie identyfikatora. Wystarczy `BrakID = 1`.
-Jeśli identyfikator jest podawany → pola `NrID` + `KodKraju`. Nie łączyć kodu kraju z
-identyfikatorem w polu NrID.
+Jeśli identyfikator jest podawany → pole `NrID` oraz fakultatywnie `KodKraju`. Nie zaleca się
+łączenia kodu kraju z identyfikatorem w polu NrID.
 
 | Pole     | Prawidłowo   | Nieprawidłowo  |
 | -------- | ------------ | -------------- |
@@ -429,7 +460,8 @@ Przykładowy plik: gov.pl/web/kas/krajowy-system-e-faktur, przykład nr 4.
 - Drugi (i kolejni) → Podmiot3 z Rola = „4"
 
 Pole `Udzial` — procentowy udział dodatkowego nabywcy. Różnica 100% − suma udziałów dodatkowych =
-udział nabywcy z Podmiot2. KSeF nie waliduje sumy udziałów.
+udział nabywcy z Podmiot2. Przy niewypełnionym polu przyjmuje się, że udziały nabywców są równe.
+KSeF nie waliduje sumy udziałów.
 
 Przykładowy plik: przykład nr 10.
 
@@ -721,7 +753,9 @@ Przykładowe pliki: przykład nr 6 i 7.
 #### 2.13.8. Podmiot1K i Podmiot2K w fakturze korygującej
 
 **Podmiot1K** — dane sprzedawcy ze stanu przed korektą (gdy uległy zmianie). Pełne dane z faktury
-pierwotnej. Poprawne dane → Podmiot1. Nie dotyczy korekty błędnego NIP (→ korekta do zera).
+pierwotnej. Poprawne dane → Podmiot1. Nie dotyczy korekty błędnego NIP (→ korekta do zera). Faktura
+z błędnym NIP sprzedawcy może powstać wyłącznie, gdy wystawca miał uprawnienia w kilku kontekstach i
+wystawił ją w kontekście podatnika, który faktycznie nie dokonał sprzedaży.
 
 **Podmiot2K** — dane nabywcy/dodatkowego nabywcy ze stanu przed korektą. Pełne dane z faktury
 pierwotnej. Korekcie nie podlegają błędne numery identyfikujące nabywcę.
@@ -738,13 +772,13 @@ Przykładowy plik: przykład nr 5.
 
 Pole P_15 — znaczenie zależy od typu faktury:
 
-| Typ faktury                            | Znaczenie P_15                               |
-| -------------------------------------- | -------------------------------------------- |
-| Podstawowa                             | Kwota należności ogółem                      |
-| Zaliczkowa                             | Kwota otrzymanej zapłaty (wartość zaliczki)  |
-| Rozliczająca (art. 106f ust. 3)        | Kwota pozostała do zapłaty                   |
-| Korygująca                             | Korekta (różnica) kwoty                      |
-| Korygująca zbiorcza (art. 106j ust. 3) | Korekta (różnica) kwot z faktur korygowanych |
+| Typ faktury                            | Znaczenie P_15                                                           |
+| -------------------------------------- | ------------------------------------------------------------------------ |
+| Podstawowa                             | Kwota należności ogółem                                                  |
+| Zaliczkowa                             | Kwota otrzymanej lub planowanej do otrzymania zapłaty (wartość zaliczki) |
+| Rozliczająca (art. 106f ust. 3)        | Kwota pozostała do zapłaty                                               |
+| Korygująca                             | Korekta (różnica) kwoty                                                  |
+| Korygująca zbiorcza (art. 106j ust. 3) | Korekta (różnica) kwot z faktur korygowanych                             |
 
 W P_15 **nie uwzględnia się** kwot niestanowiących wynagrodzenia (np. wydatki w imieniu i na rzecz
 usługobiorcy, odszkodowania).
@@ -904,15 +938,20 @@ dostawcy/usługodawcy.
 
 #### 4.1.5. Numer KSeF w płatnościach pomiędzy podatnikami VAT czynnymi
 
-Art. 108g — od **1 stycznia 2027 r.** nabywca (VAT czynny) płacąc za e-Fakturę na rzecz innego
-podatnika VAT czynnego (poleceniem przelewu lub innym instrumentem płatniczym umożliwiającym podanie
-tytułu) obowiązany jest podać numer KSeF lub identyfikator zbiorczy.
+Art. 108g (dodany z dniem 1 lutego 2026 r.) — od **1 stycznia 2027 r.** nabywca (VAT czynny) płacąc
+za faktury ustrukturyzowane oraz faktury z art. 106nda ust. 1 i art. 106nh ust. 1 (offline24,
+offline-niedostępność KSeF) na rzecz innego podatnika VAT czynnego (poleceniem przelewu lub innym
+instrumentem płatniczym umożliwiającym podanie tytułu — ustawa o usługach płatniczych, Dz.U. z 2026
+r. poz. 623 ze zm.) obowiązany jest podać numer KSeF lub identyfikator zbiorczy.
 
 Obowiązek dotyczy też wystawcy przy poleceniu zapłaty. Status podatnika ustalany na podstawie Wykazu
 podatników na dzień płatności.
 
 Wyłączenie: faktury offline24 / offline-niedostępność KSeF niewprowadzone do KSeF w związku z
-komunikatami o awarii.
+komunikatami o awarii (art. 106ne ust. 1 i 3).
+
+> **WAŻNE:** Obowiązek podawania numeru KSeF/identyfikatora zbiorczego nie dotyczy m.in. faktur
+> wystawianych podczas awarii KSeF (tryb z art. 106nf).
 
 #### 4.1.6. Numer KSeF w plikach JPK
 
@@ -1123,9 +1162,14 @@ pobranie).
 
 KSeF nie posiada opcji zatwierdzania/odrzucania faktur. Spory rozstrzygane poza systemem.
 
-Przy błędnym nabywcy → korekta „do zera" + nowa faktura. Nabywca może skorzystać z opcji **ukrycia
-faktury** lub **zgłoszenia faktury scamowej** (funkcjonalności wdrażane kilka miesięcy po
-uruchomieniu KSeF 2.0 w wersji produkcyjnej; opisane w cz. III Podręcznika KSeF 2.0).
+Przy błędnym nabywcy → korekta „do zera" + nowa faktura. Nabywca może ewentualnie skorzystać z opcji
+**ukrycia faktury** (opisana w cz. III Podręcznika KSeF 2.0; „zostanie ona wdrożona produkcyjnie
+kilka miesięcy po uruchomieniu KSeF 2.0 w wersji produkcyjnej"). Błędy w podstawie opodatkowania,
+kwocie podatku lub innej pozycji → faktura korygująca (art. 106j ust. 1).
+
+> Zmiana w wydaniu z sierpnia 2026 r.: usunięto wzmiankę o opcji „zgłoszenia faktury scamowej" w
+> uzasadnionych sytuacjach (wydanie z lutego 2026 r. wymieniało ukrycie faktury **lub** zgłoszenie
+> faktury scamowej jako dwie funkcjonalności z cz. III). Podręcznik cz. II nie wyjaśnia przyczyny.
 
 ### 6.4. Brak powiadomień systemowych o otrzymaniu faktury w KSeF
 
@@ -1195,3 +1239,13 @@ faktury poza KSeF do przedawnienia (art. 112, 112a). Należy pobrać faktury z w
 ### Luty 2026 r. cz. II
 
 - 1.5 — aktualizacja informacji o uwierzytelnieniu (Węzeł krajowy)
+
+### Sierpień 2026 r.
+
+- 1.2 (str. 6) — korekta omyłki pisarskiej w podstawie prawnej (art. 106gb ust. 4 → art. 106ga
+  ust. 2)
+- 1.2.1 (str. 7, 8), 2 (str. 33), 4.1.5 (str. 75) — aktualizacja dzienników ustaw w podstawach
+  prawnych (Kodeks cywilny: Dz. U. z 2026 r. poz. 795; ustawa o NIP: Dz. U. z 2026 r. poz. 151;
+  ustawa o informatyzacji: Dz.U. 2025 poz. 1703; ustawa o usługach płatniczych: Dz.U. z 2026 r.
+  poz. 623)
+- 6.3 (str. 98) — aktualizacja treści podrozdziału (usunięto opcję zgłoszenia faktury scamowej)

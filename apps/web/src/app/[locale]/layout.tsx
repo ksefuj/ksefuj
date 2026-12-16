@@ -4,6 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { pickMessages, ROOT_CLIENT_NAMESPACES } from "@/i18n/pick-messages";
 import { AmplitudeProvider } from "@/components/amplitude-provider";
 
 import { routing } from "../../i18n/routing";
@@ -48,7 +49,9 @@ export default async function LocaleLayout({ children, params }: Props) {
   }
 
   setRequestLocale(locale);
-  const messages = await getMessages({ locale });
+  // Server components read messages through `getTranslations`; the client only gets the
+  // namespaces its components use (see ROOT_CLIENT_NAMESPACES, `ScopedMessages` for routes).
+  const messages = pickMessages(await getMessages({ locale }), ROOT_CLIENT_NAMESPACES);
 
   return (
     <html lang={locale} className={fontVariables} style={{ backgroundColor: "#FAFAF8" }}>

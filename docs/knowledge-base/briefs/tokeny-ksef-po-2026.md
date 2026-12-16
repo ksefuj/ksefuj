@@ -14,8 +14,9 @@ no amending regulation had been published as of the last ELI check (2026-11-23; 
 since 2026-10-27, still at consultation). On 2026-11-06 the KSeF API team published a draft of the
 new token rules (fact 15: default 90 days, maximum 365, approval step, 100 tokens per context, from
 2027-01-01), and on 2026-11-16 API 2.10.0 put the `rev2` token endpoints on the TEST environment
-only, not DEMO or PROD, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16); these
-are technical documentation, not law.
+only, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16). On 2026-11-26 the API
+2.10.1 changelog scheduled the `rev2` token endpoints for DEMO on 30.12.2026 and PROD on 01.01.2027,
+„ze względu na obowiązujące rozporządzenie” (fact 18); these are technical documentation, not law.
 
 **What changes the answer:**
 
@@ -26,11 +27,12 @@ are technical documentation, not law.
   2027 limit for tokens issued until 31 Dec 2026 (fact 11). MF has not reconciled the two.
 - Whether the amendment is published before 2027-01-01. If not, § 13 as written no longer covers
   tokens from that date; MF has not said what KSeF does technically in that case.
-- Deployment of API 2.10.0 (the `rev2` token endpoints) on DEMO and PROD. As of 2026-11-23 the
-  changelog shows TEST 16.11.2026 and „-" for DEMO and PROD (fact 16). Watch the changelog for the
-  DEMO/PROD dates and for any change to the values (90/365 days, 24 h approval, 100 per context,
-  withdrawal 30.09.2027) after the issue 885 discussion window ended on 2026-11-20 (the issue itself
-  is still open, fact 16(d)) (facts 15-16).
+- Deployment of the `rev2` token endpoints on DEMO and PROD. The 2.10.0 entry still shows TEST
+  16.11.2026 and „-" for DEMO and PROD (fact 16); the 2.10.1 entry (2026-11-26) schedules the `rev2`
+  token endpoints for DEMO 30.12.2026 and PROD 01.01.2027 (fact 18). Watch the changelog for date
+  changes and for any change to the values (90/365 days, 24 h approval, 100 per context, withdrawal
+  30.09.2027) after the issue 885 discussion window ended on 2026-11-20 (the issue itself is still
+  open, fact 16(d)) (facts 15-16).
 - The validity of tokens generated via the old `POST /tokens`: the TEST OpenAPI says 90 days for
   tokens generated „od 07.11.2026", the issue 885 draft says from 2027-01-01 (fact 16). Which date
   applies on PROD is not stated.
@@ -241,17 +243,40 @@ are technical documentation, not law.
     (comments read via the GitHub API 2026-11-23). (f) ksef-client-csharp 2.10.0 (commit
     2026-11-18): `rev2` token methods, `ApproveKsefTokenAsync`, `ExpireTokenApprovalAsync`; old
     token methods marked `[Obsolete]` with withdrawal 30.09.2027, old auth status/sessions methods
-    with 15.06.2027. Source:
-    https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md. Confidence: HIGH that
-    the sources say this on 2026-11-23; TEST only, technical documentation, not law.
+    with 15.06.2027. In 2.11.0 (commit 2026-12-03) the `[Obsolete]` mark on the old token methods
+    was removed; it „zostanie przywrócone wraz z udostępnieniem endpointów `/tokens/rev2` na
+    produkcji”. Source: https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md.
+    Confidence: HIGH that the sources say this on 2026-11-23 (2.11.0: 2026-12-07); TEST only,
+    technical documentation, not law.
+
+18. **API 2.10.1: dates for the `rev2` token endpoints (Tier 2/3, official MF repo).** The changelog
+    entry for version 2.10.1 (commits 2026-11-25 and 2026-11-26) has a table „Data wdrożenia |
+    Dostępność endpointów tokenów `rev2`”: **TEST** 25.11.2026 / 25.11.2026, **DEMO** 26.11.2026 /
+    **30.12.2026**, **PROD** 01.12.2026 / **01.01.2027**, and the sentence „Ze względu na
+    obowiązujące rozporządzenie nowe endpointy tokenów `rev2` zostaną udostępnione na środowiskach
+    DEMO i PROD w późniejszych terminach niż pozostałe funkcjonalności wersji 2.10.1.” Other 2.10.1
+    items: GET `/invoices/ksef/{ksefNumber}` returns response headers for the date the KSeF number
+    was assigned and the permanent storage date (named `acquisitionDate` / `permanentStorageDate` on
+    2026-11-26; renamed on 2026-12-01 to `x-ms-meta-acquisition-date` /
+    `x-ms-meta-permanent-storage-date`, plus `x-ms-meta-hash`); OpenAPI adds `minItems` 1 /
+    `maxItems` 10 to `collectiveIdentifierNumbers` in POST `/collective-identifiers/invoices`. The
+    2.10.0 entry above it still shows DEMO „-” and PROD „-”. The OpenAPI text for the old
+    `POST /tokens` still says „Token wygenerowany od 07.11.2026 jest ważny przez 90 dni” (unchanged;
+    fact 16(c)); the 2026-11-24 commits changed only descriptions and examples of the token
+    endpoints (`rev2` `validTo` default 90 days, max 365 after `validFrom`, unchanged). Source:
+    https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md (git history read 2026-11-30, last
+    commit c67c589 of 2026-11-26). Confidence: HIGH that the changelog says this; it is a schedule
+    in technical documentation, not law, and it says nothing about Aplikacja Podatnika.
 
 ## Unsettled Questions
 
-- When API 2.10.0 (`rev2` token endpoints) reaches DEMO and PROD, and when Aplikacja Podatnika gets
-  the new token flow (fact 17(e)); not announced as of 2026-11-23 (fact 16). Whether the values in
-  fact 16 change now that the issue 885 discussion closed on 2026-11-20 (e.g. the community request
-  for a longer approval window than 24 h, no MF reply visible), and whether MF or the amending
-  regulation confirms the 90-day default, 365-day maximum and approval step. Whether the
+- Whether the 2.10.0 changes other than the token endpoints (e.g. `/auth/rev2`, `Deprecation`
+  headers) reach PROD together with 2.10.1 on 01.12.2026: the 2.10.1 entry implies it („pozostałe
+  funkcjonalności”) but the 2.10.0 table still shows „-” for DEMO and PROD (fact 18). When Aplikacja
+  Podatnika gets the new token flow (fact 17(e)); not announced as of 2026-11-30. Whether the values
+  in fact 16 change now that the issue 885 discussion closed on 2026-11-20 (e.g. the community
+  request for a longer approval window than 24 h, no MF reply visible), and whether MF or the
+  amending regulation confirms the 90-day default, 365-day maximum and approval step. Whether the
   auto-renewal permission (fact 5) was dropped; neither the draft nor the 2.10.0 spec mentions it.
 - From which date tokens generated via the old `POST /tokens` are valid 90 days: „od 07.11.2026"
   (TEST OpenAPI) or from 2027-01-01 (issue 885 draft). Unexplained discrepancy (fact 16 (c)).
@@ -326,9 +351,41 @@ Not re-fetched (2026-10-07 baseline):
   `POST /tokens` still says „od 07.11.2026 [...] 90 dni”; no mention of 30.11.2027; facts 16-17
 - Issue 885: still open, 11 comments, last `kw-cirf` 2026-11-16 („Wylądowało 2.10.0”); fact 16(d),
   17(e)
-- ksef-client-csharp `RELEASE_NOTES.md`: 2.10.0 (commit 2026-11-18); fact 17(f)
+- ksef-client-csharp `RELEASE_NOTES.md`: 2.10.0 (commit 2026-11-18), 2.11.0 (commit 2026-12-03);
+  fact 17(f)
 
-**Freshness:** 2026-11-23 (all sources in the list above re-read; fact 17 added; facts 1-3 and 5-10
-remain at the 2026-10-07 baseline). Previous: 2026-11-21 (fact 16), 2026-11-09 (fact 15). Re-check
-when 2.10.0 gets DEMO/PROD dates in the changelog, when Dz.U. publishes an amendment to poz. 1815,
+**Freshness:** 2026-12-12 (raw `api-changelog.md`, `open-api.json`, ELI, RCL and issue 885, all
+live; see the last section). Previous: 2026-12-07 (CIRFMF git history only: csharp 2.11.0 noted in
+fact 17(f); no ksef-api commit after 2026-12-02). Previous: 2026-11-30 (ksef-api git history only:
+fact 18 added; ELI, RCL and GitHub issues not reachable this run, so facts 13 and the issue 885
+status stay as of 2026-11-23). Previous: 2026-11-23 (fact 17), 2026-11-21 (fact 16), 2026-11-09
+(fact 15); facts 1-3 and 5-10 remain at the 2026-10-07 baseline. Re-check when the changelog moves
+the `rev2` DEMO/PROD dates (30.12.2026, 01.01.2027), when Dz.U. publishes an amendment to poz. 1815,
 when the RCL draft moves past consultation, or before 2026-12-31.
+
+## Verified live on 2026-12-12
+
+- ksef-api `api-changelog.md` (raw): newest entry 2.11.0 (TEST 02.12.2026, DEMO 08.12.2026, PROD
+  10.12.2026; adds `GET /tokens/limits`; single-context KSeF certificates on DEMO 30.12.2026 / PROD
+  01.01.2027 „ze względu na obowiązujące rozporządzenie”). 2.10.1 table unchanged (TEST
+  25.11.2026/`rev2` 25.11.2026; DEMO 26.11.2026/`rev2` 30.12.2026; PROD 01.12.2026/`rev2`
+  01.01.2027): „Ze względu na obowiązujące rozporządzenie nowe endpointy tokenów `rev2` zostaną
+  udostępnione na środowiskach DEMO i PROD w późniejszych terminach niż pozostałe funkcjonalności
+  wersji 2.10.1.” 2.10.0: old token endpoints withdrawn 30.09.2027; facts 16, 18
+- ksef-api `open-api.json` (raw): deprecated `POST /tokens` now reads „Token wygenerowany od
+  08.11.2026 jest ważny przez 90 dni od momentu wygenerowania, o ile nie zostanie wcześniej
+  unieważniony.” (07.11.2026 as read 2026-11-21/23; the MF post still says 7 listopada). `rev2`
+  unchanged: `validTo` max 365 days after `validFrom`, default 90; 24 h approval from
+  `AwaitingApproval`; max 100 tokens per context. Neither file mentions 30.11.2027; facts 16-18
+- Not reachable from the cloud routine (proxy 403), verified locally the same day (2026-12-12):
+  - ELI `DU/2025/1815`: status „obowiązujący”; „Akty zmieniające” lists only `DU/2026/169`. ELI
+    search of DU 2026 titles with „Krajowego Systemu e-Faktur” returns only poz. 169; fact 13
+  - RCL 12416152 (service updated 11.12.2026 16:53): „Status projektu: otwarty”; only Uzgodnienia,
+    Konsultacje publiczne and Opiniowanie carry dates (27-10-2026); stages 5-12 (committees, Komisja
+    Prawnicza, signature, publication) empty; fact 13
+  - Issue 885: open, 22 comments, last 2026-12-03 (none after 2026-12-08); no CIRF comment changes
+    30.11.2027, 365 days or the 24 h approval; the 24 h extension requests (Dzimmi, Dzyszla,
+    2026-11-06) have no visible answer
+  - Changelog nuance: the 2.11.0 table gives single-context certificates DEMO 30.12.2026 / PROD
+    01.01.2027, but the prose under it says „na środowiskach DEMO i PROD od 1 stycznia 2027 r.”; the
+    post follows the table („w tych samych terminach” as `rev2`)

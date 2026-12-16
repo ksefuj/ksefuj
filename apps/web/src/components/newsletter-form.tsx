@@ -6,7 +6,7 @@ import { useLocale, useTranslations } from "next-intl";
 
 interface NewsletterFormProps {
   /** Where the form sits; sent with the subscribe events. */
-  placement: "homepage" | "article" | "article-sidebar" | "calendar";
+  placement: "hero" | "homepage" | "article" | "article-sidebar" | "calendar";
   /** Overrides the default submit label, e.g. a "notify me" wording next to the calendar. */
   buttonText?: string;
   /** Narrow-column variant: stacked full-width controls, smaller type, no "powered by" line. */

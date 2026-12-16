@@ -2,6 +2,7 @@
 title: "Advance invoices in KSeF: ZAL, then ROZ"
 description: "In KSeF you document an advance with a ZAL invoice, then settle it with a ROZ invoice citing its KSeF number. A same-month advance needs no ZAL."
 date: 2026-11-11
+updated: 2026-12-14
 section: blog
 locale: en
 slug: "advance-invoice-ksef"
@@ -130,7 +131,7 @@ The amounts on the invoice stay in the foreign currency; only the tax is shown i
 ## For developers: advance fields in FA(3)
 
 - `RodzajFaktury`: `ZAL` (including the last advance invoice under Art. 106f ust. 4), `ROZ`, `KOR_ZAL`, `KOR_ROZ`.
-- On `ZAL`: `FaWiersz` omitted, `Zamowienie` with `WartoscZamowienia` and `ZamowienieWiersz` (up to 10,000 rows, in the advance invoice currency), `P_15` = amount of payment received, `P_6` = payment receipt date when it differs from `P_1`. GTU codes and procedures on a `ZAL` go in `ZamowienieWiersz` as `GTUZ` and `ProceduraZ`.
+- On `ZAL`: `FaWiersz` omitted, `Zamowienie` with `WartoscZamowienia` and `ZamowienieWiersz` (up to 10,000 rows, in the advance invoice currency), `P_15` = amount of the payment received or to be received (KSeF 2.0 Manual, Part II, section 2.14), `P_6` = payment receipt date when it differs from `P_1`. GTU codes and procedures on a `ZAL` go in `ZamowienieWiersz` as `GTUZ` and `ProceduraZ`.
 - Several payments on one invoice: `ZaliczkaCzesciowa` (up to 31 occurrences) with `P_6Z` (date), `P_15Z` (amount) and optional `KursWalutyZW`. The same element is used on a `ROZ` under Art. 106b ust. 1a. Rate for the whole advance invoice: `KursWalutyZ`.
 - On `ROZ`: `FakturaZaliczkowa` (up to 100 occurrences, one per advance invoice) with `NrKSeFFaZaliczkowej`, or the pair `NrKSeFZN` = `1` and `NrFaZaliczkowej` for an invoice issued outside KSeF. `Zamowienie` omitted.
 - On `KOR_ZAL`: `P_15ZK` (amount before correction), `KursWalutyZK` (rate before correction, for a foreign-currency invoice), "before" rows in `ZamowienieWiersz` flagged with `StanPrzedZ`.

@@ -8,6 +8,9 @@
 - **npm package**: @ksefuj/validator
 - **GitHub**: github.com/ksefuj/ksefuj
 - **License**: Apache 2.0 — permissive open source
+- **Content scope**: started as KSeF-only; since 2026-12-03 the blog and guides cover general
+  accounting, tax, ZUS and business-formality topics for JDG/freelancers/small firms too. KSeF stays
+  a core topic. Editorial rules: `apps/web/content/README.md`.
 
 ## What is KSeF
 
@@ -20,10 +23,11 @@ invoices if monthly sales documented by them are at most 10 000 zł (incl. tax);
 invoices (art. 145n) are also allowed until then. The financial penalty of art. 106ni (up to 100% of
 tax, 18.7% of the total when no tax is shown) applies from January 1, 2027 in the law in force, but
 MF announced on 2026-09-16 a deferral to the end of 2027; government bill UD477 (Sejm druk 3245),
-passed by the Sejm without amendments on 2026-11-06 (437/1/1), moves it to January 1, 2028. Not yet
-law: it awaits the Senate, the President and publication (entry into force 2026-12-31). Details:
-`docs/knowledge-base/briefs/sankcje-ksef-ud477.md`. The XML schema is published by the Ministry of
-Finance.
+passed by the Sejm without amendments on 2026-11-06 (437/1/1), moves it to January 1, 2028. The
+Senate made no amendments (2026-11-26); sent to the President 2026-11-27. Not yet law as of
+2026-12-10: not among the acts the President has signed and not published in Dz.U. (entry into force
+2026-12-31 once published). Details: `docs/knowledge-base/briefs/sankcje-ksef-ud477.md`. The XML
+schema is published by the Ministry of Finance.
 
 ## Architecture
 
@@ -86,7 +90,17 @@ Any change here must be reflected in the privacy page (`privacy.*` in the locale
 
 **AI disclosure:** content pages are AI-written and say so (EU AI Act Art. 50(4)): a "Napisane przez
 AI" note in the meta row links to the ContributeFooter box (`#ai-open-source`). Any new content
-layout must render both.
+layout must render both. Posts with a credited human author (`author` frontmatter) replace the AI
+note with "Redakcja z pomocą AI" (`profiles.aiNoteAuthored`) and their substance may not be changed
+without the author's approval, including by automated routines.
+
+### Public repo, private newsroom
+
+This repo is public, and so are its branches, PRs and issues from the first push. Planning lives in
+the private repo `ksefuj/newsroom` (local checkout: `~/Developer/ksefuj-newsroom`): the content
+backlog, the SEO change log and the Search Console export. Never put these here, including in commit
+messages, PR bodies and comments: Search Console or analytics numbers, upcoming topics, guest drafts
+their author has not approved, contacts and correspondence, partner or sponsor talks.
 
 ### Freelancer-first, developer-friendly
 
@@ -150,6 +164,12 @@ Official MF documentation is extracted into `docs/knowledge-base/briefs/`. Key b
   correcting, QR codes, storage. The most comprehensive single source for operational KSeF rules.
   Consult it for corrective invoices, invoice types (ZAL/ROZ/KOR/UPR/marża), Podmiot3 roles,
   identification rules, and the 10,000 PLN threshold details.
+
+Official sources (MF downloads listing, pages, ELI acts, CIRFMF/ksef-api files) are tracked in
+`docs/knowledge-base/sources.json`. Run `pnpm check:sources` to see new or replaced editions,
+changed pages, new legal acts and the repo files that cite outdated documents (`--update` accepts
+the current state, `--offline` runs only the stale-citations scan). A daily GitHub Action opens an
+issue when something changed.
 
 ## Validation Architecture
 
@@ -259,7 +279,8 @@ Follow official FA(3) specification (§2.6) decimal precision limits:
 - KSeF tokens: the regulation (Dz.U. 2025 poz. 1815 §13) ends them 2026-12-31, but MF decided to
   keep them; a draft amendment (RCL 12416152, 27 Oct 2026, not law) would keep pre-2027 tokens until
   2027-11-30. API 2.10.0 put `rev2` tokens on TEST from 2026-11-16 (old token endpoints withdrawn
-  2027-09-30); see `docs/knowledge-base/briefs/rozporzadzenie-ksef-i-tokeny.md`
+  2027-09-30); API 2.10.1 (PROD 2026-12-01) schedules `rev2` token endpoints on DEMO 2026-12-30 and
+  PROD 2027-01-01; see `docs/knowledge-base/briefs/rozporzadzenie-ksef-i-tokeny.md`
 - Documentation portal: https://ksef.podatki.gov.pl/
 - Schema namespace: `http://crd.gov.pl/wzor/2025/06/25/13775/`
 - XSD URL: `https://crd.gov.pl/wzor/2025/06/25/13775/schemat.xsd`

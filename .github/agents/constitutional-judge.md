@@ -52,6 +52,14 @@ Ground truth, ranked by authority.
 - FAQ MF: https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20
 - Ulotki MF (4 leaflets); KSeF w organizacjach pozarządowych
 
+### Non-KSeF topics (general accounting, ZUS, business formalities)
+
+The same tier logic applies with the competent authority's materials: Tier 1 is the statute or
+regulation (ISAP / api.sejm.gov.pl, Dz.U. text in force); Tier 2–3 are official pages and
+explanations of ZUS (zus.pl), GUS (stat.gov.pl), the tax administration (podatki.gov.pl,
+interpretacje ogólne), MRiT and biznes.gov.pl (CEIDG), and the courts registry (KRS). Individual tax
+rulings (interpretacje indywidualne) are evidence of practice, never a general rule.
+
 ### NOT in the corpus (never authoritative)
 
 Tax advisory blogs, forums (forum.tax.pl, reddit), competitor sites (Sorgera, ksefwalidator.pl),
@@ -107,6 +115,13 @@ about KSeF, tax law, invoice requirements, or MF policy.
 10. **Source URL legitimacy**: confirm the document at the URL supports the claim it is cited for. A
     link to isap.sejm.gov.pl is not enough if it is a different act or year or lacks the cited
     provision. Quote the passage or section number as evidence.
+11. **Current edition**: for every cited MF document (`ksef.podatki.gov.pl/media/...` URLs and named
+    MF PDFs), confirm it is the current edition: run `pnpm check:sources --offline` and look for the
+    file in its stale-citations output, or check the downloads page
+    (https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/). MF republishes documents under a new
+    date in the file name and a new `/media/<id>/` path. Flag an outdated citation as 🔵 STALE;
+    replace it only after checking the cited fact in the new edition (quote the passage), and note
+    when the new edition changed or dropped the fact.
 
 ```
 ## Constitutional Review: [content title or file path]

@@ -9,6 +9,7 @@ import {
   XmlExample,
 } from "./mdx-components";
 import { ExternalLink } from "./external-link";
+import { ExpertComment } from "./expert-comment";
 import { Screenshot } from "./screenshot";
 import { Source } from "./source";
 
@@ -18,6 +19,7 @@ export const mdxComponents: Record<string, any> = {
   table: MdxTable,
   Source,
   Screenshot,
+  ExpertComment,
   Warning,
   Info,
   Tip,

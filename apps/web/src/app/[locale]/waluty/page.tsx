@@ -8,6 +8,7 @@ import { SectionContainer } from "@/components/section-container";
 import { buildWebApplicationSchema } from "@/lib/structured-data";
 import { buildContentPath, getContentItem } from "@/lib/content";
 import { LanguagePicker } from "../language-picker";
+import { ScopedMessages } from "@/components/scoped-messages";
 import { RateCalculator } from "./rate-calculator";
 import { WalutyExplainer } from "./explainer";
 
@@ -112,7 +113,9 @@ export default async function WalutyPage({ params }: Props) {
                 <p className="text-lg text-slate-600 max-w-2xl">{t("description")}</p>
               </div>
               <div className="space-y-2">
-                <RateCalculator />
+                <ScopedMessages locale={locale} namespaces={["content.waluty"]}>
+                  <RateCalculator />
+                </ScopedMessages>
                 <a
                   href="https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/"
                   target="_blank"

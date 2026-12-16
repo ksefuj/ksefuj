@@ -10,25 +10,31 @@ FAQ. Content is written in **MDX** (Markdown with optional React components).
 
 ## Editorial philosophy
 
-**ksefuj.to is a KSeF knowledge portal first. The validator is a useful tool, not the editorial
-lens.**
+**ksefuj.to is a knowledge portal for Polish sole traders (JDG), freelancers and small firms: KSeF,
+invoicing, VAT and income tax, ZUS, and business formalities (CEIDG, PKD, deadlines). The validator
+is a useful tool, not the editorial lens.**
 
-Most readers arrive with a KSeF question — not a validator question. They use Fakturownia, wFirma,
-iFirma, Comarch, or another platform that handles KSeF integration for them. They are not building
-XML by hand.
+KSeF remains a core topic, but it is not the boundary. Since 2026-12-03 the site also covers general
+accounting and tax topics for the same audience (e.g. PKD 2025, wakacje składkowe, IKE/IKZE): wider
+search demand, same readers. Pick a topic because Ania or Pani Krystyna has the question, not
+because it touches KSeF, and never bend a non-KSeF topic toward KSeF or the validator.
+
+Most readers arrive with a practical question, not a validator question. For KSeF they use
+Fakturownia, wFirma, iFirma, Comarch, or another platform that handles the integration for them.
+They are not building XML by hand.
 
 Write every piece of content with this in mind:
 
 - **Platform-agnostic.** Guides and blog posts should be useful regardless of which software the
   reader uses. Describe processes and concepts, not tool-specific UI flows.
-- **Knowledge-first.** Explain what KSeF does, why fields exist, what happens in the system. Give
-  readers a mental model, not just instructions.
+- **Knowledge-first.** Explain how the system works (KSeF, CEIDG, ZUS, the tax office), why a rule
+  exists, what happens next. Give readers a mental model, not just instructions.
 - **Mention the validator only when genuinely useful.** The right moment: "your software returned a
   validation error and you want to diagnose it." Not: as a mandatory step in every guide, or as a
   CTA at the end of unrelated content. It's a niche developer/power-user tool.
-- **Don't oversell.** ksefuj.to earns trust by being the most helpful KSeF resource on the internet
-  — not by pushing its own product on every page. If the guide is excellent, readers will discover
-  the validator naturally.
+- **Don't oversell.** ksefuj.to earns trust by being the most helpful resource for its readers — not
+  by pushing its own product on every page. If the guide is excellent, readers will discover the
+  validator naturally.
 - **XML details are advanced content.** Sections explaining FA(3) XML structure (field names,
   element order, Adnotacje values) are useful for developers and accountants debugging errors — not
   for the average JDG user. Keep them in dedicated technical guides or clearly marked "dla
@@ -110,22 +116,23 @@ seo:
 
 ### Field reference
 
-| Field           | Required           | Description                                                                                                                                                                                                                                                                                        |
-| --------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `title`         | Yes                | Page title. Shown as the `<h1>` and in browser tab. Aim for 48 characters (58 max): the template appends " — ksefuj.to" when it fits (see `STYLE.md`).                                                                                                                                             |
-| `description`   | Yes                | One-sentence summary. Used in search results and social previews. Under 160 characters; state the answer, not a table of contents (see `STYLE.md`).                                                                                                                                                |
-| `date`          | Yes                | Publication date in `YYYY-MM-DD` format. Used for sorting and display.                                                                                                                                                                                                                             |
-| `updated`       | No                 | Last significant update date. Shown in docs as "Last verified". Falls back to `date` if omitted.                                                                                                                                                                                                   |
-| `section`       | Yes                | Must be exactly one of: `blog`, `guides`, `docs`, `faq`. Must match the directory.                                                                                                                                                                                                                 |
-| `locale`        | Yes                | Must be exactly one of: `pl`, `en`, `uk`. Must match the directory.                                                                                                                                                                                                                                |
-| `slug`          | Yes                | URL-safe identifier. Must match the filename (without `.mdx`). Use hyphens, no spaces, no Polish characters.                                                                                                                                                                                       |
-| `topic`         | Yes (blog, guides) | Exactly one subject key from the closed list below. Drives the topic badge, the blog filter chips and the "Read next" picks. `pnpm validate:seo` fails when it is missing or unknown.                                                                                                              |
-| `tags`          | No                 | List of keyword tags. Kept in the files but no longer rendered (the topic replaces them).                                                                                                                                                                                                          |
-| `related`       | No                 | Up to 3 section-qualified PL refs (`blog/<pl-slug>` or `guides/<pl-slug>`) that override the automatic "Read next" picks, in the listed order. Authored on the PL source; translations inherit it. `pnpm validate:seo` checks format, uniqueness, existence and that an item does not list itself. |
-| `featured`      | No                 | `true` pins the item on the homepage "Latest from the blog" section (blog posts and guides; at most 3 cards, newest pins first). Authored on the PL source; translations inherit it. Unset by default: the section then shows the newest blog posts.                                               |
-| `translations`  | No                 | Maps locale codes to the slug of the same content in that language. Enables the language switcher to link between translations. Required on EN/UK blog posts and guides, where `translations.pl` must name the PL source.                                                                          |
-| `seo.canonical` | No                 | Canonical URL path (without domain). Defaults to the natural URL if omitted.                                                                                                                                                                                                                       |
-| `seo.ogImage`   | No                 | Path to the Open Graph image for social sharing previews. Images are **not generated automatically** — you would need to place the file manually under `apps/web/public/og/`. Safe to omit for now.                                                                                                |
+| Field           | Required           | Description                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| --------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `title`         | Yes                | Page title. Shown as the `<h1>` and in browser tab. Aim for 48 characters (58 max): the template appends " — ksefuj.to" when it fits (see `STYLE.md`).                                                                                                                                                                                                                                                                                                  |
+| `description`   | Yes                | One-sentence summary. Used in search results and social previews. Under 160 characters; state the answer, not a table of contents (see `STYLE.md`).                                                                                                                                                                                                                                                                                                     |
+| `date`          | Yes                | Publication date in `YYYY-MM-DD` format. Used for sorting and display.                                                                                                                                                                                                                                                                                                                                                                                  |
+| `updated`       | No                 | Last significant update date. Shown in docs as "Last verified". Falls back to `date` if omitted.                                                                                                                                                                                                                                                                                                                                                        |
+| `section`       | Yes                | Must be exactly one of: `blog`, `guides`, `docs`, `faq`. Must match the directory.                                                                                                                                                                                                                                                                                                                                                                      |
+| `locale`        | Yes                | Must be exactly one of: `pl`, `en`, `uk`. Must match the directory.                                                                                                                                                                                                                                                                                                                                                                                     |
+| `slug`          | Yes                | URL-safe identifier. Must match the filename (without `.mdx`). Use hyphens, no spaces, no Polish characters.                                                                                                                                                                                                                                                                                                                                            |
+| `topic`         | Yes (blog, guides) | Exactly one subject key from the closed list below. Drives the topic badge, the blog filter chips and the "Read next" picks. `pnpm validate:seo` fails when it is missing or unknown.                                                                                                                                                                                                                                                                   |
+| `status`        | No (blog, guides)  | `{ date: YYYY-MM-DD, change: "<one short sentence>" }`. The legal state the text reflects and what changed last; rendered as a quiet "Stan na {date}" line under the meta row. Update it whenever you re-verify the article. `change` is a single sentence of at most 200 characters, with no new legal claim that the body does not make. Omit the field when there is nothing to say; nothing is rendered then. `pnpm validate:seo` checks the shape. |
+| `tags`          | No                 | List of keyword tags. Kept in the files but no longer rendered (the topic replaces them).                                                                                                                                                                                                                                                                                                                                                               |
+| `related`       | No                 | Up to 3 section-qualified PL refs (`blog/<pl-slug>` or `guides/<pl-slug>`) that override the automatic "Read next" picks, in the listed order. Authored on the PL source; translations inherit it. `pnpm validate:seo` checks format, uniqueness, existence and that an item does not list itself.                                                                                                                                                      |
+| `featured`      | No                 | `true` pins the item on the homepage "Latest from the blog" section (blog posts and guides; at most 3 cards, newest pins first). Authored on the PL source; translations inherit it. Unset by default: the section then shows the newest blog posts.                                                                                                                                                                                                    |
+| `translations`  | No                 | Maps locale codes to the slug of the same content in that language. Enables the language switcher to link between translations. Required on EN/UK blog posts and guides, where `translations.pl` must name the PL source.                                                                                                                                                                                                                               |
+| `seo.canonical` | No                 | Canonical URL path (without domain). Defaults to the natural URL if omitted.                                                                                                                                                                                                                                                                                                                                                                            |
+| `seo.ogImage`   | No                 | Path to the Open Graph image for social sharing previews. Images are **not generated automatically** — you would need to place the file manually under `apps/web/public/og/`. Safe to omit for now.                                                                                                                                                                                                                                                     |
 
 ### Topics
 
@@ -133,14 +140,19 @@ Every blog post and guide has exactly one `topic`. Translations use the same top
 source. The list is closed: keys are English and stable, labels are i18n strings
 (`content.topics.*`), and the single source of truth in code is `apps/web/src/lib/topics.ts`.
 
-| Key         | PL label                        | When to use it                                                         |
-| ----------- | ------------------------------- | ---------------------------------------------------------------------- |
-| `deadlines` | Obowiązek, terminy i kary       | Who must use KSeF and when: dates, limits, penalties, exemptions, JDG  |
-| `access`    | Logowanie i uprawnienia         | Login, tokens, certificates, permissions                               |
-| `invoicing` | Wystawianie i odbieranie faktur | Issuing, receiving and correcting invoices, outages and offline, fraud |
-| `errors`    | Błędy i walidacja               | Validation errors, FA(3) schema and strict-XML rules                   |
+| Key           | PL label                        | When to use it                                                                     |
+| ------------- | ------------------------------- | ---------------------------------------------------------------------------------- |
+| `deadlines`   | Obowiązek, terminy i kary       | Who must use KSeF and when: dates, limits, penalties, exemptions, JDG              |
+| `access`      | Logowanie i uprawnienia         | Login, tokens, certificates, permissions                                           |
+| `invoicing`   | Wystawianie i odbieranie faktur | Issuing, receiving and correcting invoices, outages and offline, fraud             |
+| `errors`      | Błędy i walidacja               | Validation errors, FA(3) schema and strict-XML rules                               |
+| `taxes`       | Podatki                         | PIT, VAT, ryczałt, IKE/IKZE and other tax questions that are not about KSeF itself |
+| `zus`         | ZUS i składki                   | ZUS contributions, reliefs and payment deadlines                                   |
+| `formalities` | Formalności firmy               | CEIDG, PKD codes, e-Doręczenia and other official duties of running a business     |
 
-Aligned with MF FAQ categories; add `korekty` or `offline` once either has 3+ posts.
+Aligned with MF FAQ categories; add `korekty` or `offline` once either has 3+ posts. The last three
+topics cover the non-KSeF scope (see Editorial philosophy); a topic with no posts in a locale is
+simply not shown on the homepage.
 
 Pick the subject the reader's question is about, not the first tag. A new topic needs a code change
 (the list, labels in all three locales), so do not invent one in a post.
@@ -164,6 +176,103 @@ translations:
 a significant factual change to a doc.
 
 **Reading time** is calculated automatically from word count. You don't set it.
+
+---
+
+## Authors, offices and drafts
+
+Accounting offices contribute posts. A post credits a real person, who has a profile page, and their
+office, which has its own page. Both pages exist in PL, EN and UK (`/autorzy/<slug>`,
+`/biura/<slug>`, with the usual locale prefix) and are listed in the sitemap only once the author
+has a published post.
+
+**Data** lives in JSON next to the MDX content, one file per profile, the file name being the slug:
+
+- `content/authors/<slug>.json`: `slug`, `name`, `role`, `office` (office slug, optional), `photo`
+  (public path, optional; initials are shown without it), `bio`, `specializations` (list),
+  `languages` (`pl`, `en`, `uk`), `links` (`{ website, linkedin }`, optional), `draft` (optional).
+- `content/offices/<slug>.json`: `slug`, `name`, `city`, `logo` (optional), `description`,
+  `services` (list), `website`, `email` and `phone` (optional), `draft` (optional).
+
+Offices (and authors without an office) may add `column: { name, tagline }`, both localized: see
+"Columns" below.
+
+`role`, `bio`, `description`, `specializations` and `services` are localized:
+`{ "pl": ..., "en": ..., "uk": ... }`. Polish is required; a missing locale falls back to Polish.
+
+**Frontmatter** fields for blog posts:
+
+| Field     | Description                                                                                                                     |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `author`  | Slug of the author profile. Adds the byline, the author card and the authored footer. Repeat it on translations.                |
+| `basedOn` | `{ title, url }` of the office's original article. Renders one quiet line under the meta row. The link is followed (see links). |
+| `draft`   | `true` hides the post (see below).                                                                                              |
+
+**Drafts.** A file with `draft: true` (post, author or office) does not exist for the site unless
+`draftsVisible()` (`src/lib/drafts.ts`) is true: local development or a Vercel preview deployment,
+never `VERCEL_ENV=production`. That is how an author approves a post on a preview URL. Visible
+drafts are `noindex`, show an amber notice at the top and are reachable only by their direct URL:
+they never appear on the homepage, in the blog or any other listing, in the sitemap or the RSS feed.
+The one exception is the author's and office's own profile page, so both can be approved together. A
+non-draft post pointing at a missing or draft author is an error in `pnpm validate:seo`, which also
+checks `basedOn` and the author-to-office references.
+
+**Columns.** An office whose profile has `column` set and at least three visible credited articles
+(`COLUMN_MIN_POSTS` in `src/lib/columns.ts`; expert comments do not count) is shown as a column, a
+small read-only publication inside the site, at the same URL (`/biura/<slug>`). An author without an
+office can do the same with `column` in their own JSON; an author with an office cannot (the
+office's column is used, `pnpm validate:seo` errors otherwise). Below the threshold the page is the
+plain profile. `column.name` (at most 60 characters) and `column.tagline` need Polish; draft posts
+count only where drafts are visible, like everywhere else. Posts of an active column link to it
+("From the column ...") and list up to three other texts under the author card.
+
+**Feeds.** Every office and author with at least one visible article has a static Polish RSS feed at
+`/biura/<slug>/feed.xml` or `/autorzy/<slug>/feed.xml` (404 otherwise); active columns advertise it
+in the page head and in the sidebar. Unlike the site feed, these also list draft posts where drafts
+are visible (preview), never in production.
+
+**Homepage rule.** No post with an `author` appears anywhere on the homepage, published or not
+(recent activity, featured, topic hubs and their counts, next deadline, calendar). It is
+`isPartnerContent` / `excludePartnerContent` in `src/lib/homepage-content.ts`, with a test. Authored
+posts stay on `/blog`, in the main RSS feed, in "read next", on topic pages and on profile pages.
+Removing the rule is the owner's decision; do not change it without being asked.
+
+**Approval.** An authored post's substance (claims, numbers, recommendations) may not be changed
+without the author's approval. That includes automated routines and source-freshness updates: open
+the change as a suggestion for the author instead. Fixing typos and formatting is fine.
+
+**Links to offices and authors.** The only followed external links are two (`follow` on
+`TrackedAnchor`, which renders `rel="noopener"`, so the office sees visits from ksefuj.to in its own
+statistics): one plain link to the office's website on its profile page, labelled neutrally (the
+office name or "Strona biura"), and one link to the original article from `basedOn`. Never use
+keyword anchors, never make a profile or its link conditional on a link back (the one link we
+require: whoever republishes the text on their own site links to the ksefuj.to version), and follow
+links only for offices we vetted ourselves. Everything else (author website and LinkedIn, links in
+article text) stays `rel="nofollow noopener noreferrer"`. Links are not marked as sponsored: nothing
+is paid for.
+
+**Expert comments.** A guide or post can carry a short comment from a named expert:
+
+```mdx
+<ExpertComment author="jan-wzorcowy" date="2026-12-16">
+  Dwa lub trzy zdania z praktyki, na przykład o błędzie, który klienci popełniają najczęściej.
+</ExpertComment>
+```
+
+`author` is a profile slug, `date` the day the author approved the wording (`YYYY-MM-DD`). The card
+shows the text with the author's photo, name (linked to their page), role and office. Keep it to 2
+or 3 sentences, written by the human author, not by us or an AI. The author approves the final
+wording, and the same approval rule as for posts applies: nobody changes it without them. Translate
+the comment in every translation of the page, with the same author and date, and send the author the
+translations before publishing, since their name is under them. The same goes for partner posts. If
+the author is missing or a hidden draft, nothing is rendered. `pnpm validate:seo` fails on an
+unknown author, a draft author in a published file and a missing or invalid `date`. A published
+comment puts its author (and office) in the sitemap and lists the guide or post on their profile
+pages. Comments never appear on the homepage or in any listing.
+
+The sample author, office and post (`anna-przykladowa`, `jan-wzorcowy`, `biuro-przyklad`,
+`przykladowy-artykul-partnera`) are drafts so the layout can be reviewed on previews. They never
+appear in production.
 
 ---
 
@@ -258,6 +367,7 @@ section: blog
 locale: pl
 slug: "your-slug-here"
 topic: "invoicing" # blog and guides only: one key from the Topics table
+# status:          # optional, blog and guides only: { date: YYYY-MM-DD, change: "..." }
 ---
 ```
 

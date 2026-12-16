@@ -7,6 +7,7 @@ import { ArticleFeedback } from "@/components/article-feedback";
 import { ReadNext } from "@/components/read-next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { TopicLabel } from "@/components/topic-label";
+import { ArticleStatus } from "@/components/article-status";
 import { MoreInTopic } from "@/components/more-in-topic";
 import { SidebarNewsletter } from "@/components/sidebar-newsletter";
 import { ArticleNewsletter } from "@/components/article-newsletter";
@@ -103,6 +104,7 @@ export async function GuideLayout({
               <span aria-hidden>·</span>
               <ShareButton title={frontmatter.title} locale={locale} />
             </div>
+            <ArticleStatus status={frontmatter.status} locale={locale} />
           </header>
 
           <div className="prose prose-slate max-w-none mdx-content">{children}</div>

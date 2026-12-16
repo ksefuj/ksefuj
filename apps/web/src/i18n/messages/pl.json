@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "ksefuj.to — walidator KSeF FA(3)",
-    "description": "Darmowy walidator faktur KSeF FA(3). Wrzuć XML, sprawdź błędy. Twoje dane nie opuszczają przeglądarki.",
-    "ogTitle": "ksefuj.to — walidator KSeF FA(3)",
-    "ogDescription": "Darmowy walidator faktur KSeF. Twój plik nie opuszcza przeglądarki.",
-    "ogImageTitle": "Darmowy walidator faktur KSeF FA(3)"
+    "title": "ksefuj.to — KSeF, podatki i ZUS dla JDG i małych firm",
+    "description": "Artykuły i poradniki o KSeF, podatkach, ZUS i formalnościach dla JDG, freelancerów i małych firm. A także darmowe narzędzia do faktur, bez rejestracji.",
+    "ogTitle": "ksefuj.to — KSeF, podatki i ZUS dla JDG i małych firm",
+    "ogDescription": "Piszemy prostym językiem o przepisach i formalnościach w firmie. Do faktur dajemy darmowe narzędzia.",
+    "ogImageTitle": "KSeF, podatki, ZUS dla JDG i małych firm"
   },
   "notFound": {
     "title": "Nie znaleziono strony",
@@ -245,6 +245,8 @@
     "waluty": "Kursy walut",
     "validator": "Walidator",
     "preview": "Podgląd",
+    "ksefCheck": "Obowiązek KSeF",
+    "ksefCheckCta": "Sprawdź, czy KSeF Cię dotyczy",
     "asystentAi": "Asystent AI",
     "toggleMenu": "Otwórz lub zamknij menu",
     "mainNav": "Menu główne"
@@ -261,16 +263,23 @@
   "content": {
     "blog": {
       "title": "Blog",
-      "description": "Artykuły o KSeF, e-fakturach i schemacie FA(3).",
+      "description": "KSeF, faktury, podatki, ZUS i formalności dla JDG i małych firm.",
       "empty": "Wkrótce pojawią się nowe artykuły.",
       "readingTime": "{minutes} min czytania",
       "metaTitle": "Blog o KSeF i e-fakturach",
-      "metaDescription": "Piszemy o KSeF, FA(3) i e-fakturach dla JDG i małych firm.",
+      "metaDescription": "Artykuły o KSeF, fakturach, podatkach, ZUS i formalnościach dla JDG i małych firm. Co obowiązuje dziś i co się zmienia.",
       "ogImageTitle": "Blog — artykuły o KSeF i e-fakturach",
       "languageBadge": "PL",
       "filter": {
         "all": "Wszystkie",
         "translatedOnly": "Tylko przetłumaczone"
+      },
+      "pagination": {
+        "label": "Paginacja",
+        "newer": "Nowsze",
+        "older": "Starsze",
+        "status": "Strona {page} z {total}",
+        "page": "strona {page}"
       }
     },
     "docs": {
@@ -300,13 +309,19 @@
       "deadlines": "Obowiązek, terminy i kary",
       "access": "Logowanie i uprawnienia",
       "invoicing": "Wystawianie i odbieranie faktur",
-      "errors": "Błędy i walidacja"
+      "errors": "Błędy i walidacja",
+      "taxes": "Podatki",
+      "zus": "ZUS i składki",
+      "formalities": "Formalności firmy"
     },
     "topicsShort": {
       "deadlines": "Terminy",
       "access": "Dostęp",
       "invoicing": "Faktury",
-      "errors": "Błędy"
+      "errors": "Błędy",
+      "taxes": "Podatki",
+      "zus": "ZUS",
+      "formalities": "Formalności"
     },
     "discovery": {
       "readNext": "Czytaj dalej",
@@ -327,7 +342,8 @@
       "sources": "Źródła",
       "breadcrumb": "Ścieżka nawigacji",
       "home": "Strona główna",
-      "updated": "Zaktualizowano {date}"
+      "updated": "Zaktualizowano {date}",
+      "statusAsOf": "Stan na {date}"
     },
     "mdx": {
       "copy": "Kopiuj",
@@ -385,6 +401,10 @@
         "text": "Termin kar może się jeszcze przesunąć. Wyślemy krótki e-mail, gdy zmieni się któryś termin albo przepisy KSeF.",
         "button": "Powiadom mnie"
       },
+      "changeAlert": {
+        "title": "Damy znać, gdy to się zmieni",
+        "text": "Napiszemy tylko wtedy, gdy zmienią się przepisy albo terminy dla jednoosobowych firm. Poza tym nie wysyłamy nic."
+      },
       "sidebar": {
         "title": "Zmiany w KSeF",
         "text": "Krótki e-mail, gdy coś się zmieni."
@@ -392,17 +412,12 @@
     }
   },
   "footer": {
-    "description": "Darmowy walidator faktur KSeF. Twój plik nie opuszcza przeglądarki.",
-    "resources": "Zasoby",
+    "description": "Ty prowadzisz firmę, a my czytamy przepisy. Dla JDG, freelancerów i małych firm.",
     "blog": "Blog",
     "faq": "FAQ",
-    "docs": "Dokumentacja",
     "guides": "Poradniki",
     "waluty": "Kursy walut",
     "assistant": "Asystent AI",
-    "content": "Treści",
-    "legal": "Informacje prawne",
-    "contact": "Kontakt",
     "emailLabel": "Pytania? Sugestie?",
     "npmPackage": "Pakiet npm",
     "ksefPortal": "Portal KSeF",
@@ -411,7 +426,14 @@
     "copyright": "© 2026 ksefuj. Cały kod jest publiczny na GitHubie.",
     "validator": "Walidator",
     "preview": "Podgląd faktury",
-    "licenses": "Licencje zewnętrzne"
+    "ksefCheck": "Czy KSeF mnie dotyczy?",
+    "licenses": "Licencje zewnętrzne",
+    "tools": "Narzędzia",
+    "read": "Czytaj",
+    "forOffices": "Dla księgowych",
+    "info": "Informacje",
+    "officesHow": "Jak u nas publikować",
+    "officesWrite": "Zaproponuj temat"
   },
   "articleFeedback": {
     "question": "Czy ten artykuł był pomocny?",
@@ -471,14 +493,14 @@
   },
   "landing": {
     "meta": {
-      "title": "Darmowy walidator faktur KSeF FA(3) — ksefuj.to",
-      "description": "Sprawdź poprawność faktury KSeF FA(3) online: zgodność ze schematem XSD i wymaganiami MF. Za darmo i bez rejestracji. Twoje dane nie opuszczają przeglądarki."
+      "title": "KSeF, podatki i ZUS dla JDG i małych firm — ksefuj.to",
+      "description": "Piszemy prostym językiem o KSeF, podatkach, ZUS i formalnościach dla JDG, freelancerów i małych firm. Do faktur dajemy darmowe narzędzia, bez rejestracji."
     },
     "hero": {
-      "title": "Darmowy walidator faktur KSeF FA(3)",
-      "lead": "Wrzuć plik XML z fakturą i zobacz, co trzeba poprawić, zanim wyślesz go do KSeF.",
-      "eyebrow": "Przepisy, terminy i narzędzia KSeF dla firm i księgowych",
-      "trust": "Na podstawie przepisów i dokumentów MF · faktury nie opuszczają przeglądarki · cały kod jest publiczny · za darmo"
+      "title": "KSeF, podatki i ZUS. Z urzędowego na nasze",
+      "lead": "Wyjaśniamy, co musisz załatwić w firmie i do kiedy.",
+      "eyebrow": "Dla JDG, freelancerów, małych firm i księgowych",
+      "trust": "Piszemy na podstawie przepisów i oficjalnych dokumentów · za darmo i bez rejestracji"
     },
     "newsletter": {
       "title": "Newsletter o KSeF",
@@ -494,6 +516,8 @@
       "title": "Kalendarz KSeF",
       "intro": "Najważniejsze terminy KSeF i to, co z nich wynika. Przy każdym znajdziesz artykuł z wyjaśnieniem.",
       "uncertainBadge": "może się zmienić",
+      "nextLabel": "Najbliższy termin",
+      "checkLink": "Sprawdź, czy KSeF Cię dotyczy",
       "status": {
         "inDays": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
         "inDaysUncertain": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
@@ -543,7 +567,10 @@
         "deadlines": "Kogo obejmuje KSeF, od kiedy i jakie są kary",
         "access": "Jak się zalogować i nadać uprawnienia",
         "invoicing": "Jak wystawić, odebrać i skorygować fakturę",
-        "errors": "Dlaczego KSeF odrzuca fakturę i jak to naprawić"
+        "errors": "Dlaczego KSeF odrzuca fakturę i jak to naprawić",
+        "taxes": "PIT, VAT i oszczędzanie na emeryturę: co i kiedy rozliczyć",
+        "zus": "Składki, ulgi i terminy płatności dla przedsiębiorcy",
+        "formalities": "CEIDG, kody PKD i urzędowe obowiązki firmy"
       },
       "validatorMessages": "Komunikaty walidatora"
     },
@@ -559,6 +586,10 @@
         "validator": {
           "title": "Walidator faktur FA(3)",
           "description": "Sprawdza plik XML przed wysyłką do KSeF. Plik zostaje w przeglądarce."
+        },
+        "check": {
+          "title": "Czy KSeF mnie dotyczy?",
+          "description": "Odpowiedz na kilka krótkich pytań i sprawdź, czy od 1 stycznia 2027 r. musisz wystawiać faktury w KSeF. Przy wyniku podajemy podstawę prawną."
         },
         "preview": {
           "title": "Podgląd faktury",
@@ -610,11 +641,11 @@
     "metaTitle": "Polityka prywatności — ksefuj",
     "metaDescription": "Polityka prywatności ksefuj.to. Faktury, które sprawdzasz na stronie, nie opuszczają przeglądarki, a skille Asystenta AI niczego do nas nie wysyłają.",
     "title": "Polityka prywatności",
-    "lastUpdated": "Ostatnia aktualizacja: listopad 2026",
+    "lastUpdated": "Ostatnia aktualizacja: grudzień 2026",
     "intro": "Narzędzia na stronie ksefuj.to zaprojektowaliśmy tak, żeby dane z Twoich faktur nigdy nie opuszczały Twojej przeglądarki. Jak działa Asystent AI, opisujemy w osobnej części.",
     "noCollection": {
-      "title": "Nie zbieramy danych",
-      "description": "Narzędzia ksefuj (walidator, podgląd faktury, kursy walut) nie zbierają, nie przechowują ani nie przetwarzają żadnych danych osobowych. Jedyny wyjątek to adres e-mail osób, które zapiszą się na newsletter. Faktury XML sprawdzamy wyłącznie w Twojej przeglądarce, za pomocą JavaScriptu. Nigdy nie wysyłamy Twoich plików na żaden serwer."
+      "title": "Narzędzia nie zbierają danych",
+      "description": "Narzędzia ksefuj (walidator, sprawdzanie obowiązku KSeF, podgląd faktury, kursy walut) nie zbierają, nie przechowują ani nie przetwarzają żadnych danych osobowych. Poza narzędziami przechowujemy trzy rodzaje danych osobowych: adresy e-mail osób zapisanych na newsletter, wiadomości, które do nas przychodzą, oraz dane w profilach autorów i biur. Faktury XML sprawdzamy wyłącznie w Twojej przeglądarce, za pomocą JavaScriptu. Nigdy nie wysyłamy Twoich plików na żaden serwer."
     },
     "noStorage": {
       "title": "Faktury nie trafiają na serwer",
@@ -632,6 +663,10 @@
     "thirdParty": {
       "title": "Usługi zewnętrzne",
       "description": "Strona działa na platformie Vercel. Korzystamy z Amplitude Analytics (strefa UE, dane pozostają w Unii Europejskiej) oraz Vercel Speed Insights. Amplitude rejestruje wyświetlenia stron i te interakcje, które sami wybraliśmy do pomiaru (np. kliknięcia przycisków). Dzięki nim widzimy, jak ludzie korzystają z narzędzia. Treści faktur nigdy nie rejestrujemy. Vercel Speed Insights zbiera zagregowane dane o wydajności strony. Używamy tych danych wyłącznie do diagnostyki i ulepszania usługi. Nie identyfikujemy na ich podstawie konkretnych osób. Newsletter wysyłamy przez Buttondown, firmę z siedzibą w USA. Po zapisie przechowujemy tam Twój adres e-mail. Używamy go wyłącznie do wysyłania newslettera, a wypisać się możesz w każdej chwili przez link w każdym e-mailu."
+    },
+    "correspondence": {
+      "title": "E-maile do nas i profile autorów",
+      "description": "Pocztę wysłaną na adres hej@ksefuj.to obsługuje Fastmail, firma z siedzibą w Australii. Treść Twojej wiadomości czyta też AI (Claude amerykańskiej firmy Anthropic), która pomaga nam przygotować odpowiedź. Każdą odpowiedź wysyła człowiek. Z wiadomości korzystamy tylko po to, żeby Ci odpisać i wspólnie z Tobą przygotować publikację. Prosimy, nie przysyłaj nam faktur ani danych swoich klientów. Jeśli chcesz, żebyśmy usunęli korespondencję z Tobą, napisz na hej@ksefuj.to. Imię i nazwisko, zdjęcie, opis i dane kontaktowe autorów oraz dane biur publikujemy za ich zgodą, a na prośbę usuwamy."
     },
     "noAccounts": {
       "title": "Nie potrzebujesz konta",
@@ -652,8 +687,14 @@
     "invoicePreview": {
       "description": "Gdy korzystasz z podglądu faktury, liczymy otwarcia podglądu i pobrania PDF. Zapisujemy przy tym tylko język strony i rodzaj faktury (np. podstawowa, korygująca), nigdy treść faktury ani nazwę pliku."
     },
+    "ksefCheck": {
+      "description": "Gdy sprawdzasz, czy musisz wystawiać faktury w KSeF, liczymy tylko wyświetlone wyniki oraz kliknięcia przycisku „Kopiuj link” i linków do artykułów. Zapisujemy przy tym rodzaj wyniku i język strony, ale nie Twoje odpowiedzi. Link skopiowany tym przyciskiem zawiera wybrane odpowiedzi, więc może je odczytać każdy, kto go ma. Gdy ktoś otworzy taki link, zapisujemy wyświetlenie strony razem z jej adresem, czyli także z zawartymi w nim odpowiedziami."
+    },
     "articleFeedback": {
       "description": "Gdy oceniasz artykuł („Tak” lub „Nie bardzo”), zwiększamy w naszej bazie danych anonimowy licznik ocen tego artykułu. Nie zapisujemy żadnych danych osobowych i nie używamy plików cookie. Żeby nie dało się zagłosować dwa razy, Twoja przeglądarka zapamiętuje oddany głos w swojej pamięci (localStorage). Ta informacja zostaje u Ciebie i nie jest do nas wysyłana. Wysyłamy też anonimowe zdarzenie analityczne article_feedback: który artykuł, w jakim języku i jaka ocena."
+    },
+    "profiles": {
+      "description": "Przy artykułach i komentarzach w poradnikach liczymy kliknięcia w profil autora, a na stronach biur rachunkowych kliknięcia w dane kontaktowe (strona, e-mail, telefon). Zapisujemy przy tym, którego profilu dotyczy kliknięcie, w co kliknięto i w jakim języku była strona. Liczymy też kliknięcia w zaproszenia dla księgowych i w przycisk, który otwiera wiadomość e-mail do nas. Wtedy zapisujemy tylko język strony i miejsce kliknięcia. Nie identyfikujemy na tej podstawie konkretnych osób."
     }
   },
   "structuredData": {
@@ -701,10 +742,10 @@
     ]
   },
   "validatorPage": {
-    "title": "Sprawdź fakturę przed wysyłką do KSeF",
-    "intro": "Wrzuć plik XML z fakturą, a pokażemy, co trzeba poprawić. Sprawdzamy, czy faktura spełnia oficjalne wymagania MF i czy zgadzają się kwoty oraz kurs NBP.",
+    "title": "Darmowy walidator faktur KSeF FA(3)",
+    "intro": "Wrzuć plik XML z fakturą i zobacz, co trzeba poprawić, zanim wyślesz go do KSeF. Sprawdzamy, czy faktura spełnia oficjalne wymagania MF i czy zgadzają się kwoty oraz kurs NBP.",
     "privacy": "Twój plik nie opuszcza przeglądarki.",
-    "metaTitle": "Walidator XML faktur KSeF FA(3) online — ksefuj.to",
+    "metaTitle": "Darmowy walidator XML faktur KSeF FA(3) online — ksefuj.to",
     "metaDescription": "Sprawdź plik XML faktury KSeF FA(3) przed wysyłką: wymagania MF, kwoty i kurs NBP. Za darmo, bez rejestracji. Twój plik nie opuszcza przeglądarki.",
     "ogImageTitle": "Sprawdź fakturę przed wysyłką do KSeF",
     "backToValidator": "Walidator",
@@ -717,13 +758,6 @@
     },
     "previewLinkText": "Chcesz tylko obejrzeć fakturę albo zapisać ją jako PDF?",
     "previewLink": "Otwórz podgląd"
-  },
-  "heroDropZone": {
-    "title": "Wrzuć plik XML z fakturą",
-    "hint": "albo wybierz z dysku",
-    "privacy": "Twój plik nie opuszcza przeglądarki.",
-    "openValidator": "Otwórz walidator",
-    "opening": "Otwieramy walidator…"
   },
   "invoicePreview": {
     "actions": {
@@ -811,6 +845,231 @@
       "title": "Wystawiasz też faktury?",
       "text": "Sprawdź plik XML przed wysyłką do KSeF. Pokażemy, co trzeba poprawić.",
       "button": "Otwórz walidator"
+    }
+  },
+  "ksefCheck": {
+    "metaTitle": "Czy muszę wystawiać faktury w KSeF? Sprawdź — ksefuj.to",
+    "metaDescription": "Kto musi wystawiać faktury w KSeF od 1 stycznia 2027 r.? Odpowiedz na kilka krótkich pytań, a dostaniesz wynik z podstawą prawną. Bez logowania.",
+    "ogImageTitle": "Czy muszę wystawiać faktury w KSeF?",
+    "title": "Czy muszę wystawiać faktury w KSeF?",
+    "intro": "Odpowiedz na kilka krótkich pytań i sprawdź, czy od 1 stycznia 2027 r. musisz wystawiać faktury w KSeF. Nie musisz się logować, a przy wyniku podajemy podstawę prawną.",
+    "form": {
+      "questions": {
+        "seller": {
+          "title": "Jaka jest Twoja sytuacja?",
+          "options": {
+            "soleTrader": {
+              "label": "Prowadzę jednoosobową działalność (JDG)"
+            },
+            "company": {
+              "label": "Prowadzę spółkę lub organizację",
+              "hint": "Np. spółkę z o.o., spółkę cywilną, fundację, stowarzyszenie"
+            },
+            "unregistered": {
+              "label": "Prowadzę działalność nierejestrowaną",
+              "hint": "Sprzedajesz bez wpisu do CEIDG"
+            },
+            "landlord": {
+              "label": "Wynajmuję prywatnie",
+              "hint": "Mieszkanie lub lokal w Polsce, bez zakładania firmy"
+            },
+            "foreign": {
+              "label": "Prowadzę zagraniczną firmę",
+              "hint": "Firma nie ma siedziby w Polsce"
+            },
+            "farmer": {
+              "label": "Jestem rolnikiem ryczałtowym",
+              "hint": "Chodzi o status w VAT, a nie o ryczałt w podatku dochodowym"
+            },
+            "buyerOnly": {
+              "label": "Nic nie sprzedaję, tylko dostaję faktury"
+            }
+          }
+        },
+        "establishment": {
+          "title": "Czy firma ma w Polsce stałe miejsce prowadzenia działalności?",
+          "hint": "To miejsce, w którym firma ma na stałe do dyspozycji ludzi i sprzęt, np. biuro z pracownikami. Liczy się tylko wtedy, gdy uczestniczy w sprzedaży, którą fakturujesz. Jeśli firma korzysta w Polsce ze zwolnienia SME (numer EX), wybierz odpowiedź o SME, nawet gdy pasuje też inna.",
+          "options": {
+            "smeScheme": {
+              "label": "Firma z UE korzysta w Polsce ze zwolnienia z VAT dla małych firm (SME, numer EX)"
+            },
+            "involved": {
+              "label": "Tak, i uczestniczy ono w sprzedaży"
+            },
+            "none": {
+              "label": "Nie ma albo ma, ale nie uczestniczy ono w sprzedaży"
+            },
+            "unsure": {
+              "label": "Nie wiem"
+            }
+          }
+        },
+        "buyers": {
+          "title": "Komu wystawiasz faktury?",
+          "hint": "Zaznacz wszystkie pasujące odpowiedzi.",
+          "options": {
+            "polishBusiness": {
+              "label": "Firmom i organizacjom z Polski",
+              "hint": "Także wspólnotom mieszkaniowym, szkołom, urzędom i osobom prowadzącym działalność nierejestrowaną, nawet jeśli nie mają NIP"
+            },
+            "foreignBusiness": {
+              "label": "Firmom z zagranicy",
+              "hint": "Z Unii Europejskiej i spoza niej"
+            },
+            "consumer": {
+              "label": "Osobom prywatnym",
+              "hint": "Z Polski i z zagranicy, jeśli nie prowadzą działalności"
+            }
+          }
+        },
+        "exemption": {
+          "title": "Czy Twoja sprzedaż jest zwolniona z VAT?",
+          "hint": "Najczęściej tak, jeśli Twoja firma ma siedzibę w Polsce, jej sprzedaż nie przekracza 240 000 zł rocznie i nie jesteś czynnym podatnikiem VAT (art. 113). Podobnie jest, gdy świadczysz usługi zwolnione, np. medyczne lub edukacyjne. Stawka 0% i odwrotne obciążenie to nie zwolnienie.",
+          "options": {
+            "no": {
+              "label": "Nie"
+            },
+            "yes": {
+              "label": "Tak, cała"
+            },
+            "partly": {
+              "label": "Tylko część"
+            }
+          }
+        }
+      },
+      "result": {
+        "label": "Twój wynik",
+        "rowsTitle": "Komu i kiedy wystawiasz faktury w KSeF",
+        "notesTitle": "Dobrze wiedzieć",
+        "nextTitle": "Co dalej",
+        "legalTitle": "Podstawa prawna",
+        "legalSource": "Ustawa o VAT, Dz.U. 2026 poz. 1263 ze zm.",
+        "lawAsOf": "Stan prawny na {date} r.",
+        "copyLink": "Kopiuj link",
+        "linkCopied": "Skopiowano link",
+        "reset": "Zacznij od nowa",
+        "inPolish": "po polsku",
+        "disclaimer": "To ogólna informacja, a nie porada podatkowa. W razie wątpliwości zapytaj księgową lub Krajową Informację Skarbową.",
+        "verdicts": {
+          "yes": {
+            "title": "Tak, od 1 stycznia 2027 r. musisz wystawiać faktury w KSeF",
+            "text": "Kwoty na fakturach nie mają znaczenia. Niżej sprawdzisz, jakie zasady obowiązują przy każdej grupie Twoich klientów."
+          },
+          "onRequest": {
+            "title": "Tak, ale fakturę musisz wystawić dopiero na prośbę firmy",
+            "text": "Przy sprzedaży zwolnionej z VAT musisz wystawić fakturę tylko wtedy, gdy klient poprosi o nią w ciągu 3 miesięcy od końca miesiąca, w którym była sprzedaż lub zapłata. W KSeF wystawiasz każdą fakturę dla firmy lub organizacji, także wtedy, gdy nikt o nią nie prosił."
+          },
+          "consumersOnly": {
+            "title": "Nie, faktury dla osób prywatnych mogą zostać poza KSeF",
+            "text": "Jeśli chcesz, możesz je też wystawiać w KSeF. Gdy sprzedasz coś firmie, odpowiedź będzie inna, więc sprawdź wtedy jeszcze raz."
+          },
+          "foreignSeller": {
+            "title": "Nie, ale możesz wystawiać faktury w KSeF dobrowolnie",
+            "text": "Obowiązek nie dotyczy firmy, która nie ma w Polsce siedziby ani stałego miejsca prowadzenia działalności, które uczestniczy w sprzedaży."
+          },
+          "smeScheme": {
+            "title": "Nie, przy zwolnieniu SME nie wystawiasz faktur w KSeF",
+            "text": "Przepisy nie przewidują w tym przypadku nawet dobrowolnego wystawiania faktur w KSeF. Wystaw fakturę papierową albo elektroniczną, np. jako PDF."
+          },
+          "unsure": {
+            "title": "To zależy od stałego miejsca prowadzenia działalności",
+            "text": "Jeśli uczestniczy ono w sprzedaży, faktury w KSeF są obowiązkowe, a w przeciwnym razie dobrowolne. Każdy przypadek ocenia się osobno, więc ustal to z doradcą podatkowym. Faktury dla osób prywatnych są dobrowolne w obu przypadkach."
+          },
+          "farmer": {
+            "title": "Nie, jako rolnik ryczałtowy nie wystawiasz faktur",
+            "text": "Dotyczy to produktów rolnych z własnego gospodarstwa i usług rolniczych. Fakturę VAT RR wystawia kupujący, który jest czynnym podatnikiem VAT. Robi to w KSeF tylko wtedy, gdy go tam wskażesz. Jeśli sprzedajesz coś jeszcze (np. wynajmujesz lokal) albo zrezygnujesz ze statusu rolnika ryczałtowego, wybierz w pierwszym pytaniu inną odpowiedź."
+          },
+          "buyerOnly": {
+            "title": "Nie masz czego wystawiać, ale w KSeF czekają faktury dla Ciebie",
+            "text": "Znajdziesz tam faktury, które firmy wystawiają w KSeF na Twój NIP. Twoja zgoda nie jest do tego potrzebna. KSeF nie wysyła powiadomień, więc zaglądaj do niego regularnie. Jeśli coś sprzedajesz, wybierz w pierwszym pytaniu inną odpowiedź, nawet gdy nie wystawiasz jeszcze faktur."
+          }
+        },
+        "rules": {
+          "always": {
+            "badge": "Zawsze w KSeF",
+            "text": "Musisz wystawić fakturę, i to w KSeF."
+          },
+          "onRequest": {
+            "badge": "Na prośbę",
+            "text": "Musisz wystawić fakturę, gdy klient poprosi o nią w ciągu 3 miesięcy od końca miesiąca sprzedaży lub zapłaty. Wystawiasz ją w KSeF, także wtedy, gdy klient o nią nie prosił."
+          },
+          "partlyOnRequest": {
+            "badge": "Zależy od sprzedaży",
+            "text": "Sprzedaż opodatkowaną zawsze fakturujesz w KSeF. Przy zwolnionej musisz wystawić fakturę tylko na prośbę klienta, ale każda faktura dla firmy trafia do KSeF."
+          },
+          "alwaysDespiteExemption": {
+            "badge": "Usługi zawsze w KSeF",
+            "text": "Usługi dla zagranicznych firm zwykle rozlicza się za granicą, więc zwolnienie z VAT ich nie obejmuje. Wystawiasz wtedy fakturę w KSeF, nie czekając na prośbę klienta. Przy zwolnionej sprzedaży towarów wystawiasz ją, gdy klient o nią poprosi, także w KSeF."
+          },
+          "voluntary": {
+            "badge": "Dobrowolnie",
+            "text": "Gdy osoba prywatna poprosi o fakturę, możesz ją wystawić w KSeF albo poza nim."
+          }
+        },
+        "notes": {
+          "nip": "Żeby wystawić fakturę w KSeF, musisz mieć NIP. Jeśli go nie masz, złóż w urzędzie skarbowym zgłoszenie VAT-R, a potem NIP-7. Gdy Twoja sprzedaż jest zwolniona, w VAT-R wybierz status „VAT zwolniony”.",
+          "limitEnds": "Limit 10 000 zł miesięcznie pozwala wystawiać faktury poza KSeF tylko do 31 grudnia 2026 r. Przy fakturach wystawianych od 1 stycznia 2027 r. kwota nie ma znaczenia. Kto przekroczył limit wcześniej, wystawia faktury w KSeF już od tego momentu.",
+          "cashRegister": "Od 2027 r. paragon z NIP do 450 zł nie jest już fakturą, a z kasy fiskalnej nie wystawisz też pełnej faktury. Firma, która chce fakturę, dostanie ją w KSeF, o ile na paragonie jest jej NIP (ten warunek nie dotyczy taksówek).",
+          "foreignDelivery": "Zagraniczna firma zwykle nie odbierze faktury w KSeF. Przekaż ją w uzgodniony sposób, np. mailem jako PDF, zawsze z kodem QR.",
+          "penalties": "Faktury w KSeF musisz wystawiać bez względu na to, czy za naruszenie tego obowiązku grożą już kary. O terminie kar piszemy w osobnym artykule."
+        }
+      }
+    },
+    "exceptions": {
+      "title": "Rzadsze przypadki, o które nie pytamy",
+      "intro": "Poza KSeF zostają konkretne dokumenty, a nie całe branże. Sprawdź, czy wystawiasz któryś z nich.",
+      "items": [
+        {
+          "title": "Bilety jednorazowe, także za przejazd autostradą",
+          "text": "Jednorazowy bilet za przewóz osób lub przejazd płatną autostradą, który jest zarazem fakturą uproszczoną, zostaje poza KSeF. Nie wystawiasz do niego drugiej faktury. Przy innych biletach, np. miesięcznych, obowiązują zwykłe zasady KSeF."
+        },
+        {
+          "title": "Uproszczone faktury za usługi finansowe i ubezpieczenia",
+          "text": "Uproszczona faktura za usługę finansową lub ubezpieczeniową zwolnioną z VAT zostaje poza KSeF. Pełna faktura za tę samą usługę trafia do KSeF."
+        },
+        {
+          "title": "Klient wystawia faktury za Ciebie",
+          "text": "To samofakturowanie. Jeśli obie firmy działają w Polsce i używają polskiego NIP, klient wystawia faktury w KSeF, ale najpierw musisz mu nadać uprawnienie. Gdy któraś ze stron nie używa NIP w tej transakcji, faktura zostaje poza KSeF. Wyjątek: gdy sprzedajesz towary do innego kraju UE, a klient ma numer VAT UE z innego kraju niż Polska, może dobrowolnie wystawić fakturę w KSeF. Obowiązku nie ma też, gdy któraś z firm nie ma w Polsce siedziby ani stałego miejsca prowadzenia działalności, które uczestniczy w transakcji."
+        },
+        {
+          "title": "Zakupy od rolnika ryczałtowego",
+          "text": "Fakturę VAT RR wystawia kupujący. Robi to w KSeF tylko wtedy, gdy rolnik go tam wskazał."
+        },
+        {
+          "title": "Sprzedaż w procedurze nieunijnej OSS i w IOSS",
+          "text": "Poza KSeF zostają faktury za sprzedaż rozliczaną w procedurze nieunijnej OSS, w IOSS i w procedurze dla okazjonalnego przewozu osób."
+        },
+        {
+          "title": "Awaria całkowita KSeF",
+          "text": "Dopóki trwa awaria całkowita, wystawiasz faktury papierowe albo elektroniczne poza KSeF. Faktury wystawione w czasie zwykłej awarii wysyłasz do KSeF w ciągu 7 dni roboczych od jej zakończenia."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Najczęstsze pytania",
+      "items": [
+        {
+          "question": "Wystawiam faktury na mniej niż 10 000 zł miesięcznie. Czy KSeF mnie dotyczy?",
+          "answer": "Tak, jeśli od 1 stycznia 2027 r. wystawiasz faktury firmom. Limit 10 000 zł miesięcznie pozwala wystawiać je poza KSeF tylko do 31 grudnia 2026 r."
+        },
+        {
+          "question": "Mam zwolnienie z VAT. Czy muszę korzystać z KSeF?",
+          "answer": "Tak. Każdą fakturę dla firmy wystawiasz w KSeF, choć przy sprzedaży zwolnionej musisz ją wystawić dopiero na prośbę klienta. Usługi dla firm z zagranicy zwykle fakturujesz bez czekania na prośbę."
+        },
+        {
+          "question": "Czy faktura dla osoby prywatnej musi być w KSeF?",
+          "answer": "Nie. Możesz ją wystawić w KSeF albo poza nim, np. jako PDF."
+        },
+        {
+          "question": "Fakturę za sprzedaż z grudnia 2026 r. wystawiam w styczniu. Czy musi być w KSeF?",
+          "answer": "Tak, jeśli wystawiasz ją firmie. Liczy się data wystawienia faktury, a nie data sprzedaży."
+        },
+        {
+          "question": "Tylko dostaję faktury. Czy muszę coś zrobić w KSeF?",
+          "answer": "Nie musisz się na nic zgadzać ani niczego wystawiać. Faktury wystawione w KSeF na Twój NIP czekają w systemie, ale nie dostaniesz o nich powiadomienia, więc co jakiś czas zaloguj się i je sprawdź."
+        }
+      ]
     }
   },
   "asystentAi": {
@@ -946,5 +1205,183 @@
     },
     "footerLink": "Asystent AI",
     "ogImageTitle": "Asystent AI do faktur"
+  },
+  "profiles": {
+    "aiNoteAuthored": "Redakcja z pomocą AI",
+    "basedOn": "To nowa, rozszerzona wersja artykułu „<link>{title}</link>”.",
+    "specializations": "Specjalizacje",
+    "languages": "Języki",
+    "articles": "Artykuły na ksefuj.to",
+    "services": "Zakres usług",
+    "team": "Zespół",
+    "contact": "Kontakt",
+    "visitWebsite": "Strona biura",
+    "sendEmail": "Napisz e-mail",
+    "call": "Zadzwoń",
+    "viewProfile": "Zobacz profil",
+    "viewOffice": "Zobacz biuro",
+    "commentLabel": "Komentarz z praktyki",
+    "commentedGuides": "Skomentowane poradniki",
+    "linkedin": "LinkedIn",
+    "website": "Strona www",
+    "languageNames": {
+      "pl": "polski",
+      "en": "angielski",
+      "uk": "ukraiński"
+    },
+    "draftNotice": "Wersja robocza. Ta strona nie jest jeszcze opublikowana.",
+    "disclosure": "Ten profil jest bezpłatny. Biuro dzieli się z nami wiedzą, a my pokazujemy, kto za nią stoi.",
+    "authoredFooterHeading": "Ten tekst napisał człowiek: {name}.",
+    "authoredFooterBody": "Redakcja ksefuj.to sprawdziła fakty i język z pomocą AI, a ostateczną wersję zatwierdziła osoba podpisana pod tytułem. Jeśli widzisz błąd, daj nam znać.",
+    "columnBy": "Kolumnę prowadzi {name}",
+    "latestPost": "Najnowszy artykuł",
+    "morePosts": "Pozostałe artykuły",
+    "columnAuthors": "Autorzy",
+    "aboutOffice": "O biurze",
+    "aboutAuthor": "Kto tu pisze?",
+    "followRss": "Śledź nowe artykuły w czytniku RSS",
+    "fromColumn": "Z kolumny „{name}”",
+    "moreFromColumn": "Więcej z kolumny „{name}”",
+    "allFromColumn": "Zobacz całą kolumnę"
+  },
+  "forOffices": {
+    "meta": {
+      "title": "Zapraszamy księgowych do pisania — ksefuj.to",
+      "description": "Skomentujcie poradnik albo opublikujcie artykuł pod własnym nazwiskiem. Autor i biuro dostają u nas swoje strony. Nie pobieramy za to opłat."
+    },
+    "breadcrumb": "Dla księgowych",
+    "hero": {
+      "title": "Piszcie u nas pod własnym nazwiskiem",
+      "lead": "Freelancerzy i właściciele małych firm, także jednoosobowych, szukają u nas odpowiedzi na pytania o KSeF, podatki i ZUS. Chcemy, żeby odpowiadali im też księgowi z biur rachunkowych i ci, którzy pracują samodzielnie. Na początek wystarczy krótki komentarz do poradnika.",
+      "cta": "Napiszcie do nas",
+      "secondaryCta": "Przykładowy profil",
+      "emailHint": "Przycisk nie działa? Nasz adres:"
+    },
+    "ways": {
+      "title": "Co możecie u nas opublikować?",
+      "items": [
+        {
+          "title": "Komentarz w poradniku",
+          "body": "To dwa lub trzy zdania z praktyki, na przykład o błędzie, który klienci często popełniają. Pokażemy je w jednym z naszych popularnych poradników, ze zdjęciem, imieniem i nazwiskiem oraz linkiem do profilu autora.",
+          "effort": "Około 10 minut"
+        },
+        {
+          "title": "Artykuł",
+          "body": "To dłuższy tekst na temat, który dobrze znacie. Autor podpisuje go imieniem i nazwiskiem, a my przygotowujemy strony autora i biura. Punktem wyjścia może być artykuł, który już opublikowaliście. Po trzech artykułach opublikowanych u nas dostaniecie własną kolumnę, taką jak w gazecie, z osobną nazwą i listą tekstów.",
+          "effort": "Kilka godzin"
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Co dostają autor i biuro?",
+      "items": [
+        {
+          "title": "Podpis ze zdjęciem",
+          "body": "Przy komentarzu i zaraz pod tytułem artykułu widać zdjęcie oraz imię i nazwisko autora. Czytelnik wie, kto mu odpowiada."
+        },
+        {
+          "title": "Strona autora",
+          "body": "Każda osoba, która u nas pisze, ma własną stronę z opisem oraz listą swoich artykułów i skomentowanych poradników."
+        },
+        {
+          "title": "Strona biura",
+          "body": "Są na niej usługi, miasto, dane kontaktowe i link do waszej witryny. Kto zechce się odezwać, trafi prosto do was."
+        },
+        {
+          "title": "Tekst w trzech językach",
+          "body": "Komentarze i artykuły tłumaczymy z pomocą AI na angielski i ukraiński, żeby mogli z nich korzystać także przedsiębiorcy w Polsce, którzy czytają w tych językach. Strona biura z danymi kontaktowymi też ma trzy wersje językowe."
+        },
+        {
+          "title": "Statystyki na życzenie",
+          "body": "Powiemy wam, ile razy otwarto tekst i ile razy kliknięto w wasze dane kontaktowe. Wystarczy do nas napisać."
+        },
+        {
+          "title": "Ostatnie słowo ma autor",
+          "body": "Sensu tekstu nie zmieniamy bez zgody osoby, która go podpisuje. Profil usuniemy, jeśli o to poprosicie."
+        }
+      ]
+    },
+    "steps": {
+      "title": "Jak wygląda współpraca?",
+      "items": [
+        {
+          "title": "Wysyłacie krótki e-mail",
+          "body": "Napiszcie kilka słów o sobie i podajcie pomysł na artykuł albo tytuł poradnika, który chcecie skomentować. Jeśli macie stronę www, dołączcie link."
+        },
+        {
+          "title": "Piszecie tekst",
+          "body": "Może to być krótki komentarz albo artykuł o KSeF, podatkach, ZUS, księgowości lub formalnościach w firmie. Najlepiej wybrać pytanie, które klienci i tak wam zadają."
+        },
+        {
+          "title": "Redakcja sprawdza",
+          "body": "Sprawdzamy fakty w oficjalnych źródłach i poprawiamy język. Pomaga nam w tym AI."
+        },
+        {
+          "title": "Autor zatwierdza",
+          "body": "Dostaje gotową wersję do przeczytania. Publikujemy ją dopiero po akceptacji."
+        }
+      ]
+    },
+    "preview": {
+      "title": "Tak czytelnicy zobaczą autora i biuro",
+      "lead": "Nazwisko prowadzi do strony autora, a nazwa biura do opisu usług i kontaktu.",
+      "label": "Przykład z fikcyjnymi danymi",
+      "personName": "Anna Przykładowa",
+      "role": "Główna księgowa",
+      "bio": "Prowadzi księgi jednoosobowych firm i tłumaczy klientom, co wynika z pism z urzędu.",
+      "officeName": "Biuro Przykład",
+      "city": "Wrocław",
+      "services": ["Księga przychodów i rozchodów", "VAT i podatek dochodowy", "Kadry i płace"],
+      "authorCaption": "Strona autora na ksefuj.to",
+      "officeCaption": "Strona biura na ksefuj.to po trzech artykułach, z własną kolumną",
+      "contact": {
+        "mail": "E-mail",
+        "phone": "Telefon"
+      },
+      "commentText": "Najczęściej brakuje mi potwierdzeń zapłaty. Wysyłaj je razem z fakturami, a na koniec miesiąca nie będę musiała o nie dopytywać.",
+      "commentCaption": "Komentarz w poradniku",
+      "columnName": "Klienci pytają",
+      "columnTagline": "Odpowiadamy na pytania, które najczęściej słyszymy od właścicieli małych firm.",
+      "articles": [
+        "Jakie dokumenty przekazać księgowej na koniec miesiąca?",
+        "Co zrobić, gdy kontrahent nie płaci faktury?",
+        "Kiedy nie trzeba rejestrować firmy?"
+      ],
+      "specializations": ["Księgowość jednoosobowych firm", "Rozliczenia VAT", "Formalności firmy"]
+    },
+    "faq": {
+      "title": "Zanim napiszecie",
+      "items": [
+        {
+          "question": "Czy to coś kosztuje?",
+          "answer": "Nie. Artykuł, komentarz, strona autora i strona biura są bezpłatne."
+        },
+        {
+          "question": "Czy możemy wykorzystać artykuł, który już opublikowaliśmy?",
+          "answer": "Tak, jako punkt wyjścia. Nie publikujemy kopii, tylko nową, rozszerzoną wersję z linkiem do oryginału."
+        },
+        {
+          "question": "Jak sprawdzacie teksty i do czego używacie AI?",
+          "answer": "Fakty sprawdzamy w przepisach i na stronach urzędów, a AI pomaga nam wyłapać błędy merytoryczne i językowe. Z pomocą AI tłumaczymy też teksty na angielski i ukraiński. Informację o użyciu AI czytelnik znajdzie przy artykule. Szukamy ludzi z praktyką, bo znają sytuacje, których nie ma w przepisach. Teksty zawierają ogólne informacje i nie zastępują indywidualnej porady."
+        },
+        {
+          "question": "Czy możemy opublikować tekst także u siebie?",
+          "answer": "Tak, w całości albo we fragmentach. Wymagamy tylko linku do wersji na ksefuj.to."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Macie pomysł na komentarz albo artykuł?",
+      "body": "Wystarczy jedno zdanie o temacie, tytuł poradnika, do którego chcecie coś dodać, albo link do tekstu, który już macie. Możecie też najpierw o coś zapytać. Odpowie wam zespół ksefuj.to.",
+      "button": "Zaproponujcie temat"
+    },
+    "mail": {
+      "subject": "Komentarz albo artykuł na ksefuj.to",
+      "body": "Dzień dobry,\n\nimię i nazwisko albo nazwa biura: \nstrona www (jeśli jest): \nporadnik do skomentowania, pomysł na artykuł albo link do gotowego tekstu: \n\nPozdrawiam\n"
+    },
+    "invite": {
+      "text": "Pracujesz w księgowości?",
+      "link": "Skomentuj poradnik albo opublikuj u nas artykuł"
+    }
   }
 }

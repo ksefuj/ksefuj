@@ -1,0 +1,49 @@
+{
+  "slug": "biuro-przyklad",
+  "name": "Biuro Rachunkowe Przykład",
+  "city": "Wrocław",
+  "description": {
+    "pl": "Niewielkie biuro rachunkowe, które obsługuje jednoosobowe firmy, spółki i freelancerów. Prowadzimy księgi, rozliczamy podatki i pomagamy w sprawach urzędowych, a klientom tłumaczymy wszystko prostym językiem.",
+    "en": "A small accounting office serving sole traders, companies and freelancers. We keep the books, settle taxes and help with official matters, and we explain everything in plain language.",
+    "uk": "Невелике бухгалтерське бюро, яке обслуговує ФОП, компанії та фрилансерів. Ми ведемо облік, розраховуємо податки, допомагаємо в офіційних справах і все пояснюємо простою мовою."
+  },
+  "services": {
+    "pl": [
+      "Prowadzenie księgi przychodów i rozchodów",
+      "Rozliczenia VAT i podatku dochodowego",
+      "Kadry i płace",
+      "Rejestracja w CEIDG i zmiany wpisu",
+      "Pomoc przy zakładaniu firmy"
+    ],
+    "en": [
+      "Keeping the revenue and expense ledger",
+      "VAT and income tax settlements",
+      "HR and payroll",
+      "CEIDG registration and changes",
+      "Help with starting a business"
+    ],
+    "uk": [
+      "Ведення книги доходів і витрат",
+      "Розрахунки з ПДВ і податку на доходи",
+      "Кадри і зарплати",
+      "Реєстрація та зміни в CEIDG",
+      "Допомога з відкриттям бізнесу"
+    ]
+  },
+  "website": "https://example.com",
+  "email": "kontakt@example.com",
+  "phone": "+48 000 000 000",
+  "column": {
+    "name": {
+      "pl": "Klienci pytają",
+      "en": "Clients ask",
+      "uk": "Клієнти запитують"
+    },
+    "tagline": {
+      "pl": "Odpowiadamy na pytania, które najczęściej słyszymy od właścicieli małych firm.",
+      "en": "We answer the questions we hear most often from small business owners.",
+      "uk": "Відповідаємо на запитання, які найчастіше чуємо від власників малого бізнесу."
+    }
+  },
+  "draft": true
+}
