@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { isHiddenDraft } from "./drafts";
 import { type ContentItemWithLocale, listContentItems, listContentItemsUnified } from "./content";
+import { listCommentAuthors } from "./expert-comments";
 
 export type ProfileLocale = "pl" | "en" | "uk";
 
@@ -139,6 +140,58 @@ export async function listPostsByOffice(
   return listPostsByAuthors(locale, new Set(team.map((author) => author.slug)));
 }
 
+/** A guide or post in which an author left an `<ExpertComment>`. */
+export type CommentedItem = ContentItemWithLocale & { section: "blog" | "guides" };
+
+/**
+ * Guides and posts with an expert comment by one of the given authors, newest first, in the
+ * locale's version when it exists. Comments are read from the Polish source, which translations
+ * need not repeat. Like `listPostsByAuthors`, drafts are included when visible: only profile pages
+ * use this.
+ */
+async function listItemsCommentedBy(
+  locale: string,
+  authorSlugs: ReadonlySet<string>,
+): Promise<CommentedItem[]> {
+  if (authorSlugs.size === 0) {
+    return [];
+  }
+  const found: CommentedItem[] = [];
+  for (const section of ["guides", "blog"] as const) {
+    const plItems = await listContentItems("pl", section, { includeDrafts: true });
+    const plSlugs = new Set(
+      plItems
+        .filter((item) => listCommentAuthors(item.content).some((slug) => authorSlugs.has(slug)))
+        .map((item) => item.frontmatter.slug),
+    );
+    if (plSlugs.size === 0) {
+      continue;
+    }
+    const unified = await listContentItemsUnified(locale, section, { includeDrafts: true });
+    found.push(
+      ...unified.filter((item) => plSlugs.has(item.plSlug)).map((item) => ({ ...item, section })),
+    );
+  }
+  return found.sort(
+    (a, b) => new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime(),
+  );
+}
+
+export async function listCommentedByAuthor(
+  locale: string,
+  authorSlug: string,
+): Promise<CommentedItem[]> {
+  return listItemsCommentedBy(locale, new Set([authorSlug]));
+}
+
+export async function listCommentedByOffice(
+  locale: string,
+  officeSlug: string,
+): Promise<CommentedItem[]> {
+  const team = await listOfficeTeam(officeSlug);
+  return listItemsCommentedBy(locale, new Set(team.map((author) => author.slug)));
+}
+
 /** "Anna Przykładowa, Biuro Rachunkowe Przykład" for list rows; null when there is no author. */
 export async function getAuthorLine(authorSlug: string | undefined): Promise<string | null> {
   if (!authorSlug) {
@@ -174,10 +227,19 @@ export function getInitials(name: string): string {
   return letters.join("").toLocaleUpperCase("pl");
 }
 
-/** Authors and offices that have published at least one post (the sitemap lists only these). */
+/**
+ * Authors and offices that have published at least one post or expert comment (the sitemap lists
+ * only these).
+ */
 export async function listIndexableProfiles(): Promise<{ authors: Author[]; offices: Office[] }> {
-  const posts = await listContentItems("pl", "blog");
-  const publishedAuthors = new Set(posts.flatMap((post) => post.frontmatter.author ?? []));
+  const [posts, guides] = await Promise.all([
+    listContentItems("pl", "blog"),
+    listContentItems("pl", "guides"),
+  ]);
+  const publishedAuthors = new Set([
+    ...posts.flatMap((post) => post.frontmatter.author ?? []),
+    ...[...posts, ...guides].flatMap((item) => listCommentAuthors(item.content)),
+  ]);
   const authors = (await listAuthors()).filter(
     (author) => !author.draft && publishedAuthors.has(author.slug),
   );

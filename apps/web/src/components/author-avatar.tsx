@@ -3,6 +3,7 @@ import { getInitials } from "@/lib/authors";
 import { cn } from "@/lib/utils";
 
 const SIZES = {
+  sm: { box: "h-9 w-9 text-xs", px: 36 },
   md: { box: "h-14 w-14 text-lg", px: 56 },
   lg: { box: "h-24 w-24 text-3xl md:h-28 md:w-28", px: 112 },
 } as const;

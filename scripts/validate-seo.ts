@@ -17,6 +17,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from "fs";
 import { join, relative } from "path";
 import matter from "gray-matter";
 import { extractHeadings } from "../apps/web/src/lib/content";
+import { isValidIsoDay, parseExpertComments } from "../apps/web/src/lib/expert-comments";
 import { checkIssueAnchors } from "../apps/web/src/lib/issue-anchor";
 import { CONTENT_TOPICS, isContentTopic } from "../apps/web/src/lib/topics";
 
@@ -531,6 +532,48 @@ function validateAuthorsAndOffices() {
   }
 }
 
+// `<ExpertComment author="slug" date="YYYY-MM-DD">` must name an existing author and carry a real
+// date. A published file may not use a draft author: the comment would render nothing in
+// production. Translations need not repeat comments, so nothing is compared across locales.
+function validateExpertComments() {
+  console.log("🔍 Checking expert comments...\n");
+
+  const authors = readProfiles("apps/web/content/authors");
+
+  for (const file of getFiles("apps/web/content", /\.mdx$/)) {
+    const relPath = relative(process.cwd(), file);
+    const raw = readFileSync(file, "utf-8");
+    if (!raw.includes("<ExpertComment")) {
+      continue;
+    }
+    let isDraftFile = false;
+    let body = raw;
+    try {
+      const parsed = matter(raw);
+      isDraftFile = parsed.data.draft === true;
+      body = parsed.content;
+    } catch {
+      // invalid frontmatter is reported elsewhere; check the whole file
+    }
+
+    for (const { author, date } of parseExpertComments(body)) {
+      if (!author) {
+        addError(relPath, 'ExpertComment needs author="<author slug>" (a plain string)');
+      } else if (!authors.has(author)) {
+        addError(relPath, `ExpertComment author "${author}" not found in apps/web/content/authors`);
+      } else if (authors.get(author)?.draft === true && !isDraftFile) {
+        addError(relPath, `ExpertComment author "${author}" is a draft but this file is not`);
+      }
+      if (!date || !isValidIsoDay(date)) {
+        addError(
+          relPath,
+          `ExpertComment needs date="YYYY-MM-DD" naming a real day (got ${JSON.stringify(date)})`,
+        );
+      }
+    }
+  }
+}
+
 // Validator reference pages (one per issue code) have no topic and no locale fallback: each file
 // must describe itself accurately, list the issue codes it explains and map to itself in
 // `translations` so hreflang alternates include the page's own locale.
@@ -667,7 +710,7 @@ function validateInternalLinks() {
     "",
     "/validator",
     "/czy-musze-ksef",
-    "/dla-biur-rachunkowych",
+    "/dla-ksiegowych",
     "/podglad",
     "/waluty",
     "/asystent-ai",
@@ -768,6 +811,7 @@ function main() {
   validateTranslationCrossReferences();
   validateDiscoveryFrontmatter();
   validateAuthorsAndOffices();
+  validateExpertComments();
   validateInternalLinks();
   validateValidatorPages();
   validatePageComponents();

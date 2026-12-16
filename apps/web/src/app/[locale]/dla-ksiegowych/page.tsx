@@ -22,12 +22,16 @@ interface TitledItem {
   body: string;
 }
 
+interface WayItem extends TitledItem {
+  effort: string;
+}
+
 interface FaqItem {
   question: string;
   answer: string;
 }
 
-const SLUG = "/dla-biur-rachunkowych";
+const SLUG = "/dla-ksiegowych";
 const BENEFIT_ICONS = ["pen", "user", "globe", "languages"] as const;
 
 const primaryButton =
@@ -62,13 +66,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ForOfficesPage({ params }: Props) {
   const { locale } = await params;
-  const [t, tNav] = await Promise.all([
+  const [t, tNav, tProfiles] = await Promise.all([
     getTranslations({ locale, namespace: "forOffices" }),
     getTranslations({ locale, namespace: "content.layout" }),
+    getTranslations({ locale, namespace: "profiles" }),
   ]);
 
   const home = locale === "pl" ? "/" : `/${locale}`;
   const mailto = buildOfficesMailto(t("mail.subject"), t("mail.body"));
+  const ways = t.raw("ways.items") as WayItem[];
   const benefits = t.raw("benefits.items") as TitledItem[];
   const steps = t.raw("steps.items") as TitledItem[];
   const faqItems = t.raw("faq.items") as FaqItem[];
@@ -92,6 +98,8 @@ export default async function ForOfficesPage({ params }: Props) {
     })),
   };
   const sectionPadding = "py-12 md:py-20";
+  // Sections alternate: violet hero, then white, tinted, white, tinted, white, tinted.
+  const tinted = `border-y border-slate-100 bg-slate-50 ${sectionPadding}`;
 
   return (
     <>
@@ -133,7 +141,31 @@ export default async function ForOfficesPage({ params }: Props) {
           </div>
         </div>
 
-        <section aria-labelledby="benefits-heading" className={sectionPadding}>
+        <section aria-labelledby="ways-heading" className={sectionPadding}>
+          <div className="mx-auto max-w-4xl px-4 md:px-6">
+            <h2 id="ways-heading" className={profileHeadingClasses}>
+              {t("ways.title")}
+            </h2>
+            <ul className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+              {ways.map((way) => (
+                <li
+                  key={way.title}
+                  className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 md:p-8"
+                >
+                  <h3 className="font-display text-xl font-bold text-slate-900">{way.title}</h3>
+                  <p className="mt-3 flex-1 leading-relaxed text-slate-600">{way.body}</p>
+                  <p className="mt-5">
+                    <span className="inline-block rounded-full border border-violet-200 bg-violet-50 px-3 py-1 text-xs font-semibold text-violet-700">
+                      {way.effort}
+                    </span>
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section aria-labelledby="benefits-heading" className={tinted}>
           <div className="mx-auto max-w-4xl px-4 md:px-6">
             <h2 id="benefits-heading" className={profileHeadingClasses}>
               {t("benefits.title")}
@@ -159,7 +191,7 @@ export default async function ForOfficesPage({ params }: Props) {
         <section
           id="profil"
           aria-labelledby="preview-heading"
-          className={`scroll-mt-24 border-y border-slate-100 bg-slate-50 ${sectionPadding}`}
+          className={`scroll-mt-24 ${sectionPadding}`}
         >
           <div className="mx-auto max-w-4xl px-4 md:px-6">
             <div className="flex flex-wrap items-center gap-3">
@@ -171,6 +203,25 @@ export default async function ForOfficesPage({ params }: Props) {
               </span>
             </div>
             <p className="mt-3 max-w-2xl text-slate-600">{t("preview.lead")}</p>
+
+            <figure className="mt-8 flex flex-col gap-3">
+              <div className="rounded-xl border border-l-4 border-slate-200 border-l-violet-300 bg-white px-5 py-4">
+                <p className="text-xs font-semibold uppercase tracking-wide text-violet-700">
+                  {tProfiles("commentLabel")}
+                </p>
+                <p className="mt-2 leading-relaxed text-slate-700">{t("preview.commentText")}</p>
+                <div className="mt-4 flex items-center gap-3 border-t border-slate-100 pt-3">
+                  <AuthorAvatar name={t("preview.personName")} size="sm" />
+                  <p className="min-w-0 text-sm text-slate-500">
+                    <span className="font-semibold text-slate-900">{t("preview.personName")}</span>,{" "}
+                    {t("preview.role")}, {t("preview.officeName")}
+                  </p>
+                </div>
+              </div>
+              <figcaption className="text-sm text-slate-500">
+                {t("preview.commentCaption")}
+              </figcaption>
+            </figure>
 
             <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
               <figure className="flex flex-col gap-3">
@@ -235,7 +286,7 @@ export default async function ForOfficesPage({ params }: Props) {
           </div>
         </section>
 
-        <section aria-labelledby="steps-heading" className={sectionPadding}>
+        <section aria-labelledby="steps-heading" className={tinted}>
           <div className="mx-auto max-w-4xl px-4 md:px-6">
             <h2 id="steps-heading" className={profileHeadingClasses}>
               {t("steps.title")}
@@ -261,10 +312,7 @@ export default async function ForOfficesPage({ params }: Props) {
           </div>
         </section>
 
-        <section
-          aria-labelledby="faq-heading"
-          className={`border-y border-slate-100 bg-slate-50 ${sectionPadding}`}
-        >
+        <section aria-labelledby="faq-heading" className={sectionPadding}>
           <div className="mx-auto max-w-4xl px-4 md:px-6">
             <h2 id="faq-heading" className={profileHeadingClasses}>
               {t("faq.title")}
@@ -280,7 +328,7 @@ export default async function ForOfficesPage({ params }: Props) {
           </div>
         </section>
 
-        <section aria-labelledby="cta-heading" className={sectionPadding}>
+        <section aria-labelledby="cta-heading" className={tinted}>
           <div className="mx-auto max-w-4xl px-4 md:px-6">
             <div className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
               <h2 id="cta-heading" className={profileHeadingClasses}>

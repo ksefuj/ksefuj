@@ -430,7 +430,7 @@
     "licenses": "Licencje zewnętrzne",
     "tools": "Narzędzia",
     "read": "Czytaj",
-    "forOffices": "Dla biur rachunkowych",
+    "forOffices": "Dla księgowych",
     "info": "Informacje",
     "officesHow": "Jak u nas publikować",
     "officesWrite": "Zaproponuj temat"
@@ -644,8 +644,8 @@
     "lastUpdated": "Ostatnia aktualizacja: grudzień 2026",
     "intro": "Narzędzia na stronie ksefuj.to zaprojektowaliśmy tak, żeby dane z Twoich faktur nigdy nie opuszczały Twojej przeglądarki. Jak działa Asystent AI, opisujemy w osobnej części.",
     "noCollection": {
-      "title": "Nie zbieramy danych",
-      "description": "Narzędzia ksefuj (walidator, sprawdzanie obowiązku KSeF, podgląd faktury, kursy walut) nie zbierają, nie przechowują ani nie przetwarzają żadnych danych osobowych. Jedyny wyjątek to adres e-mail osób, które zapiszą się na newsletter. Faktury XML sprawdzamy wyłącznie w Twojej przeglądarce, za pomocą JavaScriptu. Nigdy nie wysyłamy Twoich plików na żaden serwer."
+      "title": "Narzędzia nie zbierają danych",
+      "description": "Narzędzia ksefuj (walidator, sprawdzanie obowiązku KSeF, podgląd faktury, kursy walut) nie zbierają, nie przechowują ani nie przetwarzają żadnych danych osobowych. Poza narzędziami przechowujemy trzy rodzaje danych osobowych: adresy e-mail osób zapisanych na newsletter, wiadomości, które do nas przychodzą, oraz dane w profilach autorów i biur. Faktury XML sprawdzamy wyłącznie w Twojej przeglądarce, za pomocą JavaScriptu. Nigdy nie wysyłamy Twoich plików na żaden serwer."
     },
     "noStorage": {
       "title": "Faktury nie trafiają na serwer",
@@ -663,6 +663,10 @@
     "thirdParty": {
       "title": "Usługi zewnętrzne",
       "description": "Strona działa na platformie Vercel. Korzystamy z Amplitude Analytics (strefa UE, dane pozostają w Unii Europejskiej) oraz Vercel Speed Insights. Amplitude rejestruje wyświetlenia stron i te interakcje, które sami wybraliśmy do pomiaru (np. kliknięcia przycisków). Dzięki nim widzimy, jak ludzie korzystają z narzędzia. Treści faktur nigdy nie rejestrujemy. Vercel Speed Insights zbiera zagregowane dane o wydajności strony. Używamy tych danych wyłącznie do diagnostyki i ulepszania usługi. Nie identyfikujemy na ich podstawie konkretnych osób. Newsletter wysyłamy przez Buttondown, firmę z siedzibą w USA. Po zapisie przechowujemy tam Twój adres e-mail. Używamy go wyłącznie do wysyłania newslettera, a wypisać się możesz w każdej chwili przez link w każdym e-mailu."
+    },
+    "correspondence": {
+      "title": "E-maile do nas i profile autorów",
+      "description": "Pocztę wysłaną na adres hej@ksefuj.to obsługuje Fastmail, firma z siedzibą w Australii. Treść Twojej wiadomości czyta też AI (Claude amerykańskiej firmy Anthropic), która pomaga nam przygotować odpowiedź. Każdą odpowiedź wysyła człowiek. Z wiadomości korzystamy tylko po to, żeby Ci odpisać i wspólnie z Tobą przygotować publikację. Prosimy, nie przysyłaj nam faktur ani danych swoich klientów. Jeśli chcesz, żebyśmy usunęli korespondencję z Tobą, napisz na hej@ksefuj.to. Imię i nazwisko, zdjęcie, opis i dane kontaktowe autorów oraz dane biur publikujemy za ich zgodą, a na prośbę usuwamy."
     },
     "noAccounts": {
       "title": "Nie potrzebujesz konta",
@@ -690,7 +694,7 @@
       "description": "Gdy oceniasz artykuł („Tak” lub „Nie bardzo”), zwiększamy w naszej bazie danych anonimowy licznik ocen tego artykułu. Nie zapisujemy żadnych danych osobowych i nie używamy plików cookie. Żeby nie dało się zagłosować dwa razy, Twoja przeglądarka zapamiętuje oddany głos w swojej pamięci (localStorage). Ta informacja zostaje u Ciebie i nie jest do nas wysyłana. Wysyłamy też anonimowe zdarzenie analityczne article_feedback: który artykuł, w jakim języku i jaka ocena."
     },
     "profiles": {
-      "description": "Przy artykułach liczymy kliknięcia w profil autora, a na stronach biur rachunkowych kliknięcia w dane kontaktowe (strona, e-mail, telefon). Liczymy też kliknięcia w zaproszenia dla biur rachunkowych i w przycisk, który otwiera wiadomość e-mail do nas; zapisujemy wtedy tylko język strony i miejsce kliknięcia. Przy profilach zapisujemy, którego profilu dotyczy kliknięcie, w co kliknięto i w jakim języku była strona. Nie identyfikujemy na tej podstawie konkretnych osób."
+      "description": "Przy artykułach i komentarzach w poradnikach liczymy kliknięcia w profil autora, a na stronach biur rachunkowych kliknięcia w dane kontaktowe (strona, e-mail, telefon). Zapisujemy przy tym, którego profilu dotyczy kliknięcie, w co kliknięto i w jakim języku była strona. Liczymy też kliknięcia w zaproszenia dla księgowych i w przycisk, który otwiera wiadomość e-mail do nas. Wtedy zapisujemy tylko język strony i miejsce kliknięcia. Nie identyfikujemy na tej podstawie konkretnych osób."
     }
   },
   "structuredData": {
@@ -1216,6 +1220,8 @@
     "call": "Zadzwoń",
     "viewProfile": "Zobacz profil",
     "viewOffice": "Zobacz biuro",
+    "commentLabel": "Komentarz z praktyki",
+    "commentedGuides": "Skomentowane poradniki",
     "linkedin": "LinkedIn",
     "website": "Strona www",
     "languageNames": {
@@ -1230,31 +1236,46 @@
   },
   "forOffices": {
     "meta": {
-      "title": "Zapraszamy biura rachunkowe do pisania — ksefuj.to",
-      "description": "Opublikujcie artykuł o KSeF, podatkach albo ZUS pod własnym nazwiskiem. Autor i biuro dostają u nas własne strony. Nie pobieramy za to opłat."
+      "title": "Zapraszamy księgowych do pisania — ksefuj.to",
+      "description": "Skomentujcie poradnik albo opublikujcie artykuł pod własnym nazwiskiem. Autor i biuro dostają u nas swoje strony. Nie pobieramy za to opłat."
     },
-    "breadcrumb": "Dla biur rachunkowych",
+    "breadcrumb": "Dla księgowych",
     "hero": {
-      "title": "Opublikujcie artykuł na ksefuj.to pod własnym nazwiskiem",
-      "lead": "Freelancerzy i właściciele małych firm, także jednoosobowych, szukają u nas odpowiedzi na pytania o KSeF, podatki i ZUS. Chcemy, żeby odpowiadali im też księgowi i biura rachunkowe.",
+      "title": "Piszcie u nas pod własnym nazwiskiem",
+      "lead": "Freelancerzy i właściciele małych firm, także jednoosobowych, szukają u nas odpowiedzi na pytania o KSeF, podatki i ZUS. Chcemy, żeby odpowiadali im też księgowi z biur rachunkowych i ci, którzy pracują samodzielnie. Na początek wystarczy krótki komentarz do poradnika.",
       "cta": "Napiszcie do nas",
       "secondaryCta": "Przykładowy profil",
       "emailHint": "Przycisk nie działa? Nasz adres:"
+    },
+    "ways": {
+      "title": "Co możecie u nas opublikować?",
+      "items": [
+        {
+          "title": "Komentarz w poradniku",
+          "body": "To dwa lub trzy zdania z praktyki, na przykład o błędzie, który klienci często popełniają. Pokażemy je w jednym z naszych popularnych poradników, ze zdjęciem, imieniem i nazwiskiem oraz linkiem do profilu autora.",
+          "effort": "Około 10 minut"
+        },
+        {
+          "title": "Artykuł",
+          "body": "To dłuższy tekst na temat, który dobrze znacie. Autor podpisuje go imieniem i nazwiskiem, a my przygotowujemy strony autora i biura. Punktem wyjścia może być artykuł, który już opublikowaliście.",
+          "effort": "Kilka godzin"
+        }
+      ]
     },
     "benefits": {
       "title": "Co dostają autor i biuro?",
       "items": [
         {
           "title": "Podpis ze zdjęciem",
-          "body": "Zaraz pod tytułem widać zdjęcie oraz imię i nazwisko autora, a pod tekstem kartę z krótką notką o nim. Czytelnik wie, kto mu odpowiada."
+          "body": "Przy komentarzu i zaraz pod tytułem artykułu widać zdjęcie oraz imię i nazwisko autora. Czytelnik wie, kto mu odpowiada."
         },
         {
           "title": "Strona autora",
-          "body": "Każda osoba, która u nas pisze, ma własną stronę z opisem i listą swoich artykułów."
+          "body": "Każda osoba, która u nas pisze, ma własną stronę z opisem oraz listą swoich artykułów i skomentowanych poradników."
         },
         {
           "title": "Strona biura",
-          "body": "Są na niej usługi, miasto, dane kontaktowe i link do waszej witryny. Kto zechce się odezwać, trafi prosto do was."
+          "body": "Są na niej usługi, miasto, dane kontaktowe i link do waszej witryny. Kto zechce się odezwać, trafi prosto do was. Na prośbę powiemy wam, ile razy otwarto tekst i ile razy kliknięto w wasze dane kontaktowe."
         },
         {
           "title": "Ostatnie słowo ma autor",
@@ -1263,15 +1284,15 @@
       ]
     },
     "steps": {
-      "title": "Jak powstaje artykuł?",
+      "title": "Jak wygląda współpraca?",
       "items": [
         {
           "title": "Wysyłacie krótki e-mail",
-          "body": "Na początek wystarczy kilka słów o was, adres strony biura i jeden lub dwa pomysły na temat."
+          "body": "Napiszcie kilka słów o sobie i podajcie pomysł na artykuł albo tytuł poradnika, który chcecie skomentować. Jeśli macie stronę www, dołączcie link."
         },
         {
-          "title": "Autor pisze tekst",
-          "body": "Tematem może być KSeF, podatki, ZUS, księgowość albo formalności w firmie. Najlepiej wybrać pytanie, które klienci i tak wam zadają."
+          "title": "Piszecie tekst",
+          "body": "Może to być krótki komentarz albo artykuł o KSeF, podatkach, ZUS, księgowości lub formalnościach w firmie. Najlepiej wybrać pytanie, które klienci i tak wam zadają."
         },
         {
           "title": "Redakcja sprawdza",
@@ -1279,7 +1300,7 @@
         },
         {
           "title": "Autor zatwierdza",
-          "body": "Dostaje gotową wersję do przeczytania. Publikujemy dopiero po jego akceptacji."
+          "body": "Dostaje gotową wersję do przeczytania. Publikujemy ją dopiero po akceptacji."
         }
       ]
     },
@@ -1300,41 +1321,43 @@
         "globe": "Strona www",
         "mail": "E-mail",
         "phone": "Telefon"
-      }
+      },
+      "commentText": "Najczęściej brakuje mi potwierdzeń zapłaty. Wysyłaj je razem z fakturami, a na koniec miesiąca nie będę musiała o nie dopytywać.",
+      "commentCaption": "Komentarz w poradniku"
     },
     "faq": {
       "title": "Zanim napiszecie",
       "items": [
         {
           "question": "Czy to coś kosztuje?",
-          "answer": "Nie. Nie pobieramy opłat za artykuł ani za profil, a autorom nie płacimy za teksty. Przy artykułach nie ma reklam."
+          "answer": "Nie. Artykuł, komentarz, strona autora i strona biura są bezpłatne."
         },
         {
           "question": "Czy możemy wykorzystać artykuł, który już opublikowaliśmy?",
-          "answer": "Tak, jako punkt wyjścia. U nas ukaże się nie kopia, lecz nowa, rozszerzona wersja z linkiem do oryginału."
+          "answer": "Tak, jako punkt wyjścia. Nie publikujemy kopii, tylko nową, rozszerzoną wersję z linkiem do oryginału."
         },
         {
           "question": "Jak sprawdzacie teksty i do czego używacie AI?",
-          "answer": "Fakty sprawdzamy w przepisach i na stronach urzędów, a AI pomaga nam wyłapać błędy merytoryczne i językowe. Informację o tym, że redakcja korzystała z AI, czytelnik znajdzie przy artykule. Nasze własne teksty pisze AI, co też przy nich zaznaczamy. Właśnie dlatego szukamy ludzi z praktyką. Wszystkie artykuły zawierają ogólne informacje i nie zastępują indywidualnej porady."
+          "answer": "Fakty sprawdzamy w przepisach i na stronach urzędów, a AI pomaga nam wyłapać błędy merytoryczne i językowe. Informację o tym czytelnik znajdzie przy artykule. Szukamy ludzi z praktyką, bo znają sytuacje, których nie ma w przepisach. Teksty zawierają ogólne informacje i nie zastępują indywidualnej porady."
         },
         {
-          "question": "Czy możemy opublikować ten tekst także u siebie?",
-          "answer": "Tak, w całości albo we fragmentach. Prosimy tylko o link do wersji na ksefuj.to."
+          "question": "Czy możemy opublikować tekst także u siebie?",
+          "answer": "Tak, w całości albo we fragmentach. Nie wymagamy linku do nas. Prosimy tylko o wzmiankę, że tekst powstał dla ksefuj.to."
         }
       ]
     },
     "cta": {
-      "title": "Macie pomysł na artykuł?",
-      "body": "Wystarczy jedno zdanie o temacie albo link do tekstu, który już macie. Możecie też najpierw o coś zapytać. Odpowie wam zespół ksefuj.to.",
+      "title": "Macie pomysł na komentarz albo artykuł?",
+      "body": "Wystarczy jedno zdanie o temacie, tytuł poradnika, do którego chcecie coś dodać, albo link do tekstu, który już macie. Możecie też najpierw o coś zapytać. Odpowie wam zespół ksefuj.to.",
       "button": "Zaproponujcie temat"
     },
     "mail": {
-      "subject": "Artykuł na ksefuj.to",
-      "body": "Dzień dobry,\n\nbiuro albo imię i nazwisko: \nstrona www: \npomysł na temat albo link do artykułu: \n\nPozdrawiam\n"
+      "subject": "Komentarz albo artykuł na ksefuj.to",
+      "body": "Dzień dobry,\n\nimię i nazwisko albo nazwa biura: \nstrona www (jeśli jest): \nporadnik do skomentowania, pomysł na artykuł albo link do gotowego tekstu: \n\nPozdrawiam\n"
     },
     "invite": {
-      "text": "Prowadzisz biuro rachunkowe?",
-      "link": "Opublikuj u nas artykuł"
+      "text": "Pracujesz w księgowości?",
+      "link": "Skomentuj poradnik albo opublikuj u nas artykuł"
     }
   }
 }

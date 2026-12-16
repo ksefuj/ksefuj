@@ -15,7 +15,7 @@ export async function OfficeInvite({ locale, placement, className }: OfficeInvit
     <p className={className ?? "mt-4 text-sm text-slate-500"}>
       {t("text")}{" "}
       <TrackedLink
-        href={`${prefix}/dla-biur-rachunkowych`}
+        href={`${prefix}/dla-ksiegowych`}
         prefetch={false}
         className="font-medium text-slate-600 underline underline-offset-2 hover:text-violet-700"
         event="for_offices_link_click"

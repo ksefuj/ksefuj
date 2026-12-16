@@ -82,7 +82,7 @@ export function SiteFooter() {
           </FooterColumn>
 
           <FooterColumn title={t("forOffices")}>
-            <FooterLink href={`${p}/dla-biur-rachunkowych`}>{t("officesHow")}</FooterLink>
+            <FooterLink href={`${p}/dla-ksiegowych`}>{t("officesHow")}</FooterLink>
             <li>
               <TrackedAnchor
                 href={mailto}

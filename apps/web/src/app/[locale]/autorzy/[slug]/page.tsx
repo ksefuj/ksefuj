@@ -23,6 +23,7 @@ import {
   getAuthor,
   getOffice,
   listAuthors,
+  listCommentedByAuthor,
   listPostsByAuthor,
   localize,
 } from "@/lib/authors";
@@ -78,12 +79,17 @@ export default async function AuthorPage({ params }: Props) {
     notFound();
   }
 
-  const [t, tContent, office, posts] = await Promise.all([
+  const [t, tContent, office, posts, commented] = await Promise.all([
     getTranslations({ locale, namespace: "profiles" }),
     getTranslations({ locale, namespace: "content.layout" }),
     author.office ? getOffice(author.office) : null,
     listPostsByAuthor(locale, slug),
+    listCommentedByAuthor(locale, slug),
   ]);
+  // Posts the author wrote already sit in the list above.
+  const commentedElsewhere = commented.filter(
+    (item) => item.section !== "blog" || !posts.some((post) => post.plSlug === item.plSlug),
+  );
 
   const urlPath = buildAuthorPath(locale, slug);
   const role = localize(author.role, locale);
@@ -227,6 +233,7 @@ export default async function AuthorPage({ params }: Props) {
           </div>
 
           <ProfileArticles items={posts} locale={locale} hideAuthor />
+          <ProfileArticles items={commentedElsewhere} locale={locale} heading="commentedGuides" />
 
           <p className="mt-16 border-t border-slate-100 pt-6 text-xs text-slate-400">
             {t("disclosure")}

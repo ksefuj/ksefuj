@@ -274,3 +274,14 @@ body {
 .mdx-content .admonition-body > p:last-child {
   margin-bottom: 0;
 }
+
+/* Expert comment: keep prose margins and link styling out of the card */
+.mdx-content .expert-comment p {
+  @apply m-0 leading-relaxed;
+}
+.mdx-content .expert-comment p + p {
+  @apply mt-2;
+}
+.mdx-content .expert-comment a {
+  @apply text-inherit no-underline hover:text-violet-700 hover:underline;
+}

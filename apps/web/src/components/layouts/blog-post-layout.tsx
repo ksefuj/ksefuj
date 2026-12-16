@@ -126,6 +126,7 @@ export async function BlogPostLayout({
                     <TrackedAnchor
                       href={frontmatter.basedOn?.url}
                       external
+                      follow
                       className="underline underline-offset-2 hover:text-violet-600"
                     >
                       {chunks}
