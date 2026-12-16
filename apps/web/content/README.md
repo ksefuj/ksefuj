@@ -222,9 +222,11 @@ the change as a suggestion for the author instead. Fixing typos and formatting i
 `TrackedAnchor`, which renders `rel="noopener"`, so the office sees visits from ksefuj.to in its own
 statistics): one plain link to the office's website on its profile page, labelled neutrally (the
 office name or "Strona biura"), and one link to the original article from `basedOn`. Never use
-keyword anchors, never require a link back, and follow links only for offices we vetted ourselves.
-Everything else (author website and LinkedIn, links in article text) stays
-`rel="nofollow noopener noreferrer"`. Links are not marked as sponsored: nothing is paid for.
+keyword anchors, never make a profile or its link conditional on a link back (the one link we
+require: whoever republishes the text on their own site links to the ksefuj.to version), and follow
+links only for offices we vetted ourselves. Everything else (author website and LinkedIn, links in
+article text) stays `rel="nofollow noopener noreferrer"`. Links are not marked as sponsored: nothing
+is paid for.
 
 **Expert comments.** A guide or post can carry a short comment from a named expert:
 
