@@ -1232,7 +1232,17 @@
     "draftNotice": "Wersja robocza. Ta strona nie jest jeszcze opublikowana.",
     "disclosure": "Ten profil jest bezpłatny. Biuro dzieli się z nami wiedzą, a my pokazujemy, kto za nią stoi.",
     "authoredFooterHeading": "Ten tekst napisał człowiek: {name}.",
-    "authoredFooterBody": "Redakcja ksefuj.to sprawdziła fakty i język z pomocą AI, a ostateczną wersję zatwierdziła osoba podpisana pod tytułem. Jeśli widzisz błąd, daj nam znać."
+    "authoredFooterBody": "Redakcja ksefuj.to sprawdziła fakty i język z pomocą AI, a ostateczną wersję zatwierdziła osoba podpisana pod tytułem. Jeśli widzisz błąd, daj nam znać.",
+    "columnBy": "Kolumnę prowadzi {name}",
+    "latestPost": "Najnowszy artykuł",
+    "morePosts": "Pozostałe artykuły",
+    "columnAuthors": "Autorzy",
+    "aboutOffice": "O biurze",
+    "aboutAuthor": "Kto tu pisze?",
+    "followRss": "Śledź nowe artykuły w czytniku RSS",
+    "fromColumn": "Z kolumny „{name}”",
+    "moreFromColumn": "Więcej z kolumny „{name}”",
+    "allFromColumn": "Zobacz całą kolumnę"
   },
   "forOffices": {
     "meta": {
@@ -1257,7 +1267,7 @@
         },
         {
           "title": "Artykuł",
-          "body": "To dłuższy tekst na temat, który dobrze znacie. Autor podpisuje go imieniem i nazwiskiem, a my przygotowujemy strony autora i biura. Punktem wyjścia może być artykuł, który już opublikowaliście.",
+          "body": "To dłuższy tekst na temat, który dobrze znacie. Autor podpisuje go imieniem i nazwiskiem, a my przygotowujemy strony autora i biura. Punktem wyjścia może być artykuł, który już opublikowaliście. Po trzech artykułach opublikowanych u nas dostaniecie własną kolumnę, taką jak w gazecie, z osobną nazwą i listą tekstów.",
           "effort": "Kilka godzin"
         }
       ]

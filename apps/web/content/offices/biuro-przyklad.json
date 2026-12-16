@@ -33,5 +33,17 @@
   "website": "https://example.com",
   "email": "kontakt@example.com",
   "phone": "+48 000 000 000",
+  "column": {
+    "name": {
+      "pl": "Klienci pytają",
+      "en": "Clients ask",
+      "uk": "Клієнти запитують"
+    },
+    "tagline": {
+      "pl": "Odpowiadamy na pytania, które najczęściej słyszymy od właścicieli małych firm.",
+      "en": "We answer the questions we hear most often from small business owners.",
+      "uk": "Відповідаємо на запитання, які найчастіше чуємо від власників малого бізнесу."
+    }
+  },
   "draft": true
 }

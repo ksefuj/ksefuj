@@ -1233,7 +1233,17 @@
     "draftNotice": "Draft. This page is not on the site yet.",
     "disclosure": "This profile is free. The office shares its knowledge with us, and we show who is behind it.",
     "authoredFooterHeading": "This text was written by a person: {name}.",
-    "authoredFooterBody": "The ksefuj.to editors checked the facts and the language with the help of AI, and the person named under the title approved the final version. If you see a mistake, let us know."
+    "authoredFooterBody": "The ksefuj.to editors checked the facts and the language with the help of AI, and the person named under the title approved the final version. If you see a mistake, let us know.",
+    "columnBy": "Column by {name}",
+    "latestPost": "Latest article",
+    "morePosts": "More articles",
+    "columnAuthors": "Authors",
+    "aboutOffice": "About the office",
+    "aboutAuthor": "Who writes this column?",
+    "followRss": "Follow new articles in your RSS reader",
+    "fromColumn": "From the column “{name}”",
+    "moreFromColumn": "More from the column “{name}”",
+    "allFromColumn": "View the whole column"
   },
   "forOffices": {
     "meta": {
@@ -1258,7 +1268,7 @@
         },
         {
           "title": "An article",
-          "body": "A longer text on a topic you know well. The author signs it with their full name, and we prepare the author and office pages. An article you have already published can be the starting point.",
+          "body": "A longer text on a topic you know well. The author signs it with their full name, and we prepare the author and office pages. An article you have already published can be the starting point. Once we've published three of your articles, you get your own column, like in a newspaper, with its own name and a list of your articles.",
           "effort": "A few hours"
         }
       ]

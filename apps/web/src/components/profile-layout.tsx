@@ -45,10 +45,14 @@ export function ProfileHeader({
 
 export const profileHeadingClasses = "font-display text-xl font-bold text-slate-900 md:text-2xl";
 
-/** Two-column list with check marks: specializations, services. */
-export function ProfileCheckList({ items }: { items: string[] }) {
+/** List with check marks: specializations, services. Two columns, or one in a `narrow` sidebar. */
+export function ProfileCheckList({ items, narrow = false }: { items: string[]; narrow?: boolean }) {
   return (
-    <ul className="mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2">
+    <ul
+      className={
+        narrow ? "mt-4 grid gap-y-2.5 text-sm" : "mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2"
+      }
+    >
       {items.map((item) => (
         <li key={item} className="flex items-start gap-2.5 leading-snug text-slate-700">
           <ProfileIcon name="check" className="mt-px text-violet-500" />

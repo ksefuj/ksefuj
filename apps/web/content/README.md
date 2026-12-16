@@ -194,6 +194,9 @@ has a published post.
 - `content/offices/<slug>.json`: `slug`, `name`, `city`, `logo` (optional), `description`,
   `services` (list), `website`, `email` and `phone` (optional), `draft` (optional).
 
+Offices (and authors without an office) may add `column: { name, tagline }`, both localized: see
+"Columns" below.
+
 `role`, `bio`, `description`, `specializations` and `services` are localized:
 `{ "pl": ..., "en": ..., "uk": ... }`. Polish is required; a missing locale falls back to Polish.
 
@@ -213,6 +216,26 @@ they never appear on the homepage, in the blog or any other listing, in the site
 The one exception is the author's and office's own profile page, so both can be approved together. A
 non-draft post pointing at a missing or draft author is an error in `pnpm validate:seo`, which also
 checks `basedOn` and the author-to-office references.
+
+**Columns.** An office whose profile has `column` set and at least three visible credited articles
+(`COLUMN_MIN_POSTS` in `src/lib/columns.ts`; expert comments do not count) is shown as a column, a
+small read-only publication inside the site, at the same URL (`/biura/<slug>`). An author without an
+office can do the same with `column` in their own JSON; an author with an office cannot (the
+office's column is used, `pnpm validate:seo` errors otherwise). Below the threshold the page is the
+plain profile. `column.name` (at most 60 characters) and `column.tagline` need Polish; draft posts
+count only where drafts are visible, like everywhere else. Posts of an active column link to it
+("From the column ...") and list up to three other texts under the author card.
+
+**Feeds.** Every office and author with at least one visible article has a static Polish RSS feed at
+`/biura/<slug>/feed.xml` or `/autorzy/<slug>/feed.xml` (404 otherwise); active columns advertise it
+in the page head and in the sidebar. Unlike the site feed, these also list draft posts where drafts
+are visible (preview), never in production.
+
+**Homepage rule.** No post with an `author` appears anywhere on the homepage, published or not
+(recent activity, featured, topic hubs and their counts, next deadline, calendar). It is
+`isPartnerContent` / `excludePartnerContent` in `src/lib/homepage-content.ts`, with a test. Authored
+posts stay on `/blog`, in the main RSS feed, in "read next", on topic pages and on profile pages.
+Removing the rule is the owner's decision; do not change it without being asked.
 
 **Approval.** An authored post's substance (claims, numbers, recommendations) may not be changed
 without the author's approval. That includes automated routines and source-freshness updates: open

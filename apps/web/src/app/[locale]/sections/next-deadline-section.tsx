@@ -1,10 +1,11 @@
 import { buildContentPath, listContentItemsUnified } from "@/lib/content";
+import { forHomepage } from "@/lib/homepage-content";
 import { KSEF_MILESTONES, type MilestoneId } from "@/lib/ksef-calendar";
 import { NextDeadline } from "./next-deadline";
 
 /** Server wrapper for the "next deadline" banner: resolves each milestone's article per locale. */
 export async function NextDeadlineSection({ locale }: { locale: string }) {
-  const posts = await listContentItemsUnified(locale, "blog");
+  const posts = await forHomepage(await listContentItemsUnified(locale, "blog"));
   const articles: Partial<Record<MilestoneId, { href: string; title: string }>> = {};
 
   for (const milestone of KSEF_MILESTONES) {

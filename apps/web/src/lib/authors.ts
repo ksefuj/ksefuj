@@ -13,6 +13,12 @@ export interface Localized<T> {
   uk?: T;
 }
 
+/** A named, taglined presentation of a profile page, shown once enough articles exist. */
+export interface ColumnConfig {
+  name: Localized<string>;
+  tagline: Localized<string>;
+}
+
 export interface Author {
   slug: string;
   name: string;
@@ -25,6 +31,8 @@ export interface Author {
   specializations: Localized<string[]>;
   languages: ProfileLocale[];
   links?: { website?: string; linkedin?: string };
+  /** Only for authors without an office; offices carry their own. See `lib/columns.ts`. */
+  column?: ColumnConfig;
   draft?: boolean;
 }
 
@@ -39,6 +47,7 @@ export interface Office {
   website: string;
   email?: string;
   phone?: string;
+  column?: ColumnConfig;
   draft?: boolean;
 }
 
