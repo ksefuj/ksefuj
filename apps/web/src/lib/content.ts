@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
+import { isHiddenDraft } from "./drafts";
 import type { ContentTopic } from "./topics";
 
 export { CONTENT_TOPICS, isContentTopic } from "./topics";
@@ -36,6 +37,12 @@ export interface Frontmatter {
   status?: { date: string; change: string };
   /** Pins the item on the homepage. */
   featured?: boolean;
+  /** Blog posts: slug of the author profile (`content/authors/<slug>.json`) credited for the post. */
+  author?: string;
+  /** Blog posts: the office's original article this post is a new, expanded version of. */
+  basedOn?: { title: string; url: string };
+  /** Only reachable by direct URL, and only when `draftsVisible()` (dev, Vercel preview). */
+  draft?: boolean;
   sources?: Array<{ label: string; url: string }>;
   seo?: {
     canonical?: string;
@@ -65,9 +72,24 @@ export function estimateReadingTime(content: string): number {
   return Math.max(1, Math.ceil(wordCount / 180));
 }
 
-/** Whether an MDX file exists for this locale/section/slug (no parsing). */
+function parseItem(filePath: string): ContentItem | null {
+  const raw = fs.readFileSync(filePath, "utf8");
+  const { data, content } = matter(raw);
+  // Drafts do not exist for the site unless `draftsVisible()`; every reader goes through here.
+  if (isHiddenDraft(data.draft)) {
+    return null;
+  }
+  return {
+    frontmatter: data as Frontmatter,
+    content,
+    readingTime: estimateReadingTime(content),
+  };
+}
+
+/** Whether a (non-hidden) MDX file exists for this locale/section/slug. */
 export function contentExists(locale: string, section: string, slug: string): boolean {
-  return fs.existsSync(path.join(CONTENT_DIR, locale, section, `${slug}.mdx`));
+  const filePath = path.join(CONTENT_DIR, locale, section, `${slug}.mdx`);
+  return fs.existsSync(filePath) && parseItem(filePath) !== null;
 }
 
 /**
@@ -84,21 +106,26 @@ export async function getContentItem(
     return null;
   }
 
-  const raw = fs.readFileSync(filePath, "utf8");
-  const { data, content } = matter(raw);
+  return parseItem(filePath);
+}
 
-  return {
-    frontmatter: data as Frontmatter,
-    content,
-    readingTime: estimateReadingTime(content),
-  };
+interface ListOptions {
+  /**
+   * Include drafts when `draftsVisible()`. Off by default so that no listing (homepage, blog, read
+   * next) ever features one, not even on a preview; drafts are reached by their direct URL.
+   */
+  includeDrafts?: boolean;
 }
 
 /**
- * List all MDX files in a given locale/section directory.
+ * List all MDX files in a given locale/section directory, without drafts unless asked for.
  * Returns them sorted by date descending (newest first).
  */
-export async function listContentItems(locale: string, section: string): Promise<ContentItem[]> {
+export async function listContentItems(
+  locale: string,
+  section: string,
+  { includeDrafts = false }: ListOptions = {},
+): Promise<ContentItem[]> {
   const dirPath = path.join(CONTENT_DIR, locale, section);
   if (!fs.existsSync(dirPath)) {
     return [];
@@ -106,14 +133,9 @@ export async function listContentItems(locale: string, section: string): Promise
 
   const files = fs.readdirSync(dirPath).filter((f) => f.endsWith(".mdx"));
 
-  const items: ContentItem[] = files.map((file) => {
-    const raw = fs.readFileSync(path.join(dirPath, file), "utf8");
-    const { data, content } = matter(raw);
-    return {
-      frontmatter: data as Frontmatter,
-      content,
-      readingTime: estimateReadingTime(content),
-    };
+  const items = files.flatMap((file) => {
+    const item = parseItem(path.join(dirPath, file));
+    return item && (includeDrafts || !item.frontmatter.draft) ? [item] : [];
   });
 
   return items.sort(
@@ -134,8 +156,9 @@ export async function listContentItems(locale: string, section: string): Promise
 export async function listContentItemsUnified(
   locale: string,
   section: string,
+  { includeDrafts = false }: ListOptions = {},
 ): Promise<ContentItemWithLocale[]> {
-  const plItems = await listContentItems("pl", section);
+  const plItems = await listContentItems("pl", section, { includeDrafts });
 
   const results: ContentItemWithLocale[] = await Promise.all(
     plItems.map(async (plItem): Promise<ContentItemWithLocale> => {
@@ -147,7 +170,7 @@ export async function listContentItemsUnified(
 
       if (translatedSlug) {
         const translated = await getContentItem(locale, section, translatedSlug);
-        if (translated) {
+        if (translated && (includeDrafts || !translated.frontmatter.draft)) {
           return { ...translated, contentLocale: locale, plSlug: plItem.frontmatter.slug };
         }
       }
@@ -169,7 +192,7 @@ export async function listSlugs(locale: string, section: string): Promise<string
   }
   return fs
     .readdirSync(dirPath)
-    .filter((f) => f.endsWith(".mdx"))
+    .filter((f) => f.endsWith(".mdx") && parseItem(path.join(dirPath, f)) !== null)
     .map((f) => f.replace(/\.mdx$/, ""));
 }
 

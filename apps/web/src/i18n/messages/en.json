@@ -687,6 +687,9 @@
     },
     "articleFeedback": {
       "description": "When you rate an article (“Yes” or “Not really”), we add one to an anonymous rating counter for that article in our database. We don't store any personal data and don't use cookies. To stop anyone voting twice, your browser remembers your vote in its own storage (localStorage). That record stays on your device and is never sent to us. We also send an anonymous article_feedback analytics event: which article, which language and which rating."
+    },
+    "profiles": {
+      "description": "Next to articles we count clicks on the author’s profile, and on accounting office pages we count clicks on the contact details (website, email, phone). We record which profile the click was on, what was clicked and the page language. We do not use this data to identify individuals."
     }
   },
   "structuredData": {
@@ -1198,5 +1201,31 @@
     },
     "footerLink": "AI assistant",
     "ogImageTitle": "AI invoice assistant"
+  },
+  "profiles": {
+    "aiNoteAuthored": "Edited with AI help",
+    "basedOn": "This is a new, expanded version of the article “<link>{title}</link>”.",
+    "specializations": "Specializations",
+    "languages": "Languages",
+    "articles": "Articles on ksefuj.to",
+    "services": "Services",
+    "team": "Team",
+    "contact": "Contact",
+    "visitWebsite": "Office website",
+    "sendEmail": "Send an email",
+    "call": "Call",
+    "viewProfile": "View profile",
+    "viewOffice": "View office",
+    "linkedin": "LinkedIn",
+    "website": "Website",
+    "languageNames": {
+      "pl": "Polish",
+      "en": "English",
+      "uk": "Ukrainian"
+    },
+    "draftNotice": "Draft. This page is not on the site yet.",
+    "disclosure": "This profile is free. The office shares its knowledge with us, and we show who is behind it.",
+    "authoredFooterHeading": "This text was written by a person: {name}.",
+    "authoredFooterBody": "The ksefuj.to editors checked the facts and the language with the help of AI, and the person named under the title approved the final version. If you see a mistake, let us know."
   }
 }

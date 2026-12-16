@@ -26,13 +26,37 @@ export function buildWebSiteSchema(description: string, locale: string): Record<
   };
 }
 
+/** Credited human author of a post: what the BlogPosting `author` Person is built from. */
+export interface ArticleAuthor {
+  name: string;
+  /** Site-relative path of the ksefuj author page. */
+  path: string;
+  jobTitle: string;
+  /** The author's office, when they have one. */
+  office?: { name: string; url: string };
+}
+
+function buildPerson(author: ArticleAuthor): Record<string, unknown> {
+  return {
+    "@type": "Person",
+    name: author.name,
+    url: absoluteUrl(author.path),
+    jobTitle: author.jobTitle,
+    ...(author.office
+      ? { worksFor: { "@type": "Organization", name: author.office.name, url: author.office.url } }
+      : {}),
+  };
+}
+
 /**
- * Generate BlogPosting JSON-LD structured data for blog posts.
+ * Generate BlogPosting JSON-LD structured data for blog posts. Posts with a credited author get
+ * a Person as `author`; all others keep the site as author.
  */
 export function buildArticleSchema(
   frontmatter: Frontmatter,
   urlPath: string,
   locale: string,
+  author?: ArticleAuthor | null,
 ): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
@@ -47,7 +71,7 @@ export function buildArticleSchema(
       ? absoluteUrl(frontmatter.seo.ogImage)
       : `${BASE_URL}${urlPath}/opengraph-image`,
     inLanguage: locale,
-    author: PUBLISHER,
+    author: author ? buildPerson(author) : PUBLISHER,
     publisher: PUBLISHER,
     ...(frontmatter.tags ? { keywords: frontmatter.tags.join(", ") } : {}),
   };
@@ -123,5 +147,77 @@ export function buildBreadcrumbSchema(
       name: item.name,
       item: `${BASE_URL}${item.path}`,
     })),
+  };
+}
+
+/**
+ * ProfilePage JSON-LD for an author page, with the author as the main entity.
+ */
+export function buildProfilePageSchema(input: {
+  urlPath: string;
+  locale: string;
+  name: string;
+  jobTitle: string;
+  description: string;
+  image?: string;
+  sameAs: string[];
+  languages: string[];
+  knowsAbout: string[];
+  office?: { name: string; url: string };
+}): Record<string, unknown> {
+  const url = absoluteUrl(input.urlPath);
+  return {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    url,
+    inLanguage: input.locale,
+    mainEntity: {
+      "@type": "Person",
+      name: input.name,
+      url,
+      jobTitle: input.jobTitle,
+      description: input.description,
+      ...(input.image ? { image: absoluteUrl(input.image) } : {}),
+      ...(input.sameAs.length > 0 ? { sameAs: input.sameAs } : {}),
+      ...(input.languages.length > 0 ? { knowsLanguage: input.languages } : {}),
+      ...(input.knowsAbout.length > 0 ? { knowsAbout: input.knowsAbout } : {}),
+      ...(input.office
+        ? {
+            worksFor: { "@type": "Organization", name: input.office.name, url: input.office.url },
+          }
+        : {}),
+    },
+  };
+}
+
+/**
+ * AccountingService JSON-LD for an office page. `url` is the office's own site; the ksefuj page
+ * is the page the entity is described on.
+ */
+export function buildAccountingServiceSchema(input: {
+  urlPath: string;
+  locale: string;
+  name: string;
+  description: string;
+  city: string;
+  website: string;
+  email?: string;
+  phone?: string;
+  logo?: string;
+  services: string[];
+}): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    name: input.name,
+    description: input.description,
+    url: input.website,
+    mainEntityOfPage: absoluteUrl(input.urlPath),
+    inLanguage: input.locale,
+    address: { "@type": "PostalAddress", addressLocality: input.city, addressCountry: "PL" },
+    ...(input.email ? { email: input.email } : {}),
+    ...(input.phone ? { telephone: input.phone } : {}),
+    ...(input.logo ? { logo: absoluteUrl(input.logo) } : {}),
+    ...(input.services.length > 0 ? { knowsAbout: input.services } : {}),
   };
 }

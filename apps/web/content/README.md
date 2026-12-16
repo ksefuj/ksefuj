@@ -179,6 +179,53 @@ a significant factual change to a doc.
 
 ---
 
+## Authors, offices and drafts
+
+Accounting offices contribute posts. A post credits a real person, who has a profile page, and their
+office, which has its own page. Both pages exist in PL, EN and UK (`/autorzy/<slug>`,
+`/biura/<slug>`, with the usual locale prefix) and are listed in the sitemap only once the author
+has a published post.
+
+**Data** lives in JSON next to the MDX content, one file per profile, the file name being the slug:
+
+- `content/authors/<slug>.json`: `slug`, `name`, `role`, `office` (office slug, optional), `photo`
+  (public path, optional; initials are shown without it), `bio`, `specializations` (list),
+  `languages` (`pl`, `en`, `uk`), `links` (`{ website, linkedin }`, optional), `draft` (optional).
+- `content/offices/<slug>.json`: `slug`, `name`, `city`, `logo` (optional), `description`,
+  `services` (list), `website`, `email` and `phone` (optional), `draft` (optional).
+
+`role`, `bio`, `description`, `specializations` and `services` are localized:
+`{ "pl": ..., "en": ..., "uk": ... }`. Polish is required; a missing locale falls back to Polish.
+
+**Frontmatter** fields for blog posts:
+
+| Field     | Description                                                                                                               |
+| --------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `author`  | Slug of the author profile. Adds the byline, the author card and the authored footer. Repeat it on translations.          |
+| `basedOn` | `{ title, url }` of the office's original article. Renders one quiet line under the meta row. Links open with `nofollow`. |
+| `draft`   | `true` hides the post (see below).                                                                                        |
+
+**Drafts.** A file with `draft: true` (post, author or office) does not exist for the site unless
+`draftsVisible()` (`src/lib/drafts.ts`) is true: local development or a Vercel preview deployment,
+never `VERCEL_ENV=production`. That is how an author approves a post on a preview URL. Visible
+drafts are `noindex`, show an amber notice at the top and are reachable only by their direct URL:
+they never appear on the homepage, in the blog or any other listing, in the sitemap or the RSS feed.
+The one exception is the author's and office's own profile page, so both can be approved together. A
+non-draft post pointing at a missing or draft author is an error in `pnpm validate:seo`, which also
+checks `basedOn` and the author-to-office references.
+
+**Approval.** An authored post's substance (claims, numbers, recommendations) may not be changed
+without the author's approval. That includes automated routines and source-freshness updates: open
+the change as a suggestion for the author instead. Fixing typos and formatting is fine. External
+links to an office or author (website, LinkedIn, `basedOn`) always use
+`rel="nofollow noopener noreferrer"`; they are not marked as sponsored.
+
+The sample author, office and post (`anna-przykladowa`, `jan-wzorcowy`, `biuro-przyklad`,
+`przykladowy-artykul-partnera`) are drafts so the layout can be reviewed on previews. They never
+appear in production.
+
+---
+
 ## Writing in MDX
 
 MDX is standard Markdown with support for custom components. All standard Markdown syntax works:

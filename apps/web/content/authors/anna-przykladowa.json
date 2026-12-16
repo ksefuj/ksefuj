@@ -1,0 +1,41 @@
+{
+  "slug": "anna-przykladowa",
+  "name": "Anna Przykładowa",
+  "role": {
+    "pl": "Główna księgowa",
+    "en": "Head of accounting",
+    "uk": "Головний бухгалтер"
+  },
+  "office": "biuro-przyklad",
+  "bio": {
+    "pl": "Od kilkunastu lat prowadzi księgowość jednoosobowych firm i spółek. Na co dzień tłumaczy klientom, co wynika z pism, które dostają z urzędów, i jak na nie odpowiedzieć. W biurze odpowiada za rozliczenia podatkowe i kontakt z klientami z branży usługowej.",
+    "en": "She has kept the books of sole traders and small companies for over a decade. Day to day she explains to clients what the documents they get from the authorities mean and how to respond to them. At the office she is in charge of tax settlements and works with clients from the service industry.",
+    "uk": "Веде бухгалтерію фізичних осіб-підприємців і невеликих компаній уже понад десять років. Щодня пояснює клієнтам, що означають документи від установ і як на них відповісти. У бюро відповідає за податкові розрахунки та працює з клієнтами зі сфери послуг."
+  },
+  "specializations": {
+    "pl": [
+      "Księgowość jednoosobowych firm",
+      "Rozliczenia VAT",
+      "Formalności firmy",
+      "Współpraca z klientami zagranicznymi"
+    ],
+    "en": [
+      "Sole trader bookkeeping",
+      "VAT settlements",
+      "Business formalities",
+      "Working with foreign clients"
+    ],
+    "uk": [
+      "Бухгалтерія для ФОП",
+      "Розрахунки з ПДВ",
+      "Формальності фірми",
+      "Робота із закордонними клієнтами"
+    ]
+  },
+  "languages": ["pl", "en", "uk"],
+  "links": {
+    "website": "https://example.com/anna",
+    "linkedin": "https://www.linkedin.com/in/example"
+  },
+  "draft": true
+}

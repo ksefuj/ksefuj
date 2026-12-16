@@ -54,6 +54,7 @@ export function ListingRow({ row }: { row: ListingRowData }) {
         <p className="mt-1 line-clamp-2 text-sm text-slate-600 md:line-clamp-1">
           {row.description}
         </p>
+        {row.authorLine && <p className="mt-1 text-xs text-slate-500">{row.authorLine}</p>}
       </div>
     </div>
   );

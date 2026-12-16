@@ -305,6 +305,232 @@ function validateRelated(relPath: string, related: unknown, selfRef: string | un
   }
 }
 
+const LOCALES = ["pl", "en", "uk"];
+const PROFILE_SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+function isNonEmptyString(value: unknown): value is string {
+  return typeof value === "string" && value.trim() !== "";
+}
+
+function isHttpUrl(value: unknown): value is string {
+  return typeof value === "string" && /^https?:\/\/\S+$/.test(value);
+}
+
+// `{ pl: T, en?: T, uk?: T }`: Polish is required, the others are optional translations.
+function checkLocalized(
+  relPath: string,
+  field: string,
+  value: unknown,
+  isValid: (v: unknown) => boolean,
+  shape: string,
+) {
+  if (typeof value !== "object" || value === null || Array.isArray(value)) {
+    addError(relPath, `${field} must be { pl, en?, uk? } (${shape})`);
+    return;
+  }
+  const record = value as Record<string, unknown>;
+  if (!isValid(record.pl)) {
+    addError(relPath, `${field}.pl is required (${shape})`);
+  }
+  for (const [key, entry] of Object.entries(record)) {
+    if (key === "pl") {
+      continue;
+    }
+    if (!LOCALES.includes(key)) {
+      addError(relPath, `${field} has unknown locale "${key}"`);
+    } else if (!isValid(entry)) {
+      addError(relPath, `${field}.${key} must be ${shape}`);
+    }
+  }
+}
+
+const isText = isNonEmptyString;
+const isTextList = (v: unknown) => Array.isArray(v) && v.length > 0 && v.every(isNonEmptyString);
+
+function readProfiles(dir: string): Map<string, Record<string, unknown>> {
+  const profiles = new Map<string, Record<string, unknown>>();
+  if (!existsSync(dir)) {
+    return profiles;
+  }
+  for (const file of readdirSync(dir).filter((f) => f.endsWith(".json"))) {
+    const relPath = relative(process.cwd(), join(dir, file));
+    try {
+      const data = JSON.parse(readFileSync(join(dir, file), "utf-8")) as Record<string, unknown>;
+      profiles.set(file.replace(/\.json$/, ""), data);
+    } catch (error) {
+      addError(relPath, `Invalid JSON: ${(error as Error).message}`);
+    }
+  }
+  return profiles;
+}
+
+// Authors and offices live in content/authors and content/offices. A published (non-draft) post
+// may only credit a published author, whose office must be published too.
+function validateAuthorsAndOffices() {
+  console.log("🔍 Checking authors, offices and post credits...\n");
+
+  const authors = readProfiles("apps/web/content/authors");
+  const offices = readProfiles("apps/web/content/offices");
+
+  for (const [slug, office] of offices) {
+    const relPath = `apps/web/content/offices/${slug}.json`;
+    if (office.slug !== slug || !PROFILE_SLUG.test(slug)) {
+      addError(relPath, `slug must be "${slug}" (matches the file name, lowercase with hyphens)`);
+    }
+    if (!isNonEmptyString(office.name)) {
+      addError(relPath, "name is required");
+    }
+    if (!isNonEmptyString(office.city)) {
+      addError(relPath, "city is required");
+    }
+    if (!isHttpUrl(office.website)) {
+      addError(relPath, "website must be an http(s) URL");
+    }
+    if (office.email !== undefined && !isNonEmptyString(office.email)) {
+      addError(relPath, "email must be a non-empty string when present");
+    }
+    if (office.phone !== undefined && !isNonEmptyString(office.phone)) {
+      addError(relPath, "phone must be a non-empty string when present");
+    }
+    if (office.logo !== undefined && !/^\/\S+$/.test(String(office.logo))) {
+      addError(relPath, "logo must be a public path starting with /");
+    }
+    checkLocalized(relPath, "description", office.description, isText, "a non-empty string");
+    checkLocalized(relPath, "services", office.services, isTextList, "a non-empty list of strings");
+    if (office.draft !== undefined && typeof office.draft !== "boolean") {
+      addError(relPath, "draft must be true or false");
+    }
+  }
+
+  for (const [slug, author] of authors) {
+    const relPath = `apps/web/content/authors/${slug}.json`;
+    if (author.slug !== slug || !PROFILE_SLUG.test(slug)) {
+      addError(relPath, `slug must be "${slug}" (matches the file name, lowercase with hyphens)`);
+    }
+    if (!isNonEmptyString(author.name)) {
+      addError(relPath, "name is required");
+    }
+    checkLocalized(relPath, "role", author.role, isText, "a non-empty string");
+    checkLocalized(relPath, "bio", author.bio, isText, "a non-empty string");
+    checkLocalized(
+      relPath,
+      "specializations",
+      author.specializations,
+      isTextList,
+      "a non-empty list of strings",
+    );
+    if (
+      !Array.isArray(author.languages) ||
+      author.languages.length === 0 ||
+      !author.languages.every((l) => LOCALES.includes(String(l)))
+    ) {
+      addError(relPath, 'languages must be a non-empty list of "pl", "en" or "uk"');
+    }
+    if (author.photo !== undefined && !/^\/\S+$/.test(String(author.photo))) {
+      addError(relPath, "photo must be a public path starting with /");
+    }
+    if (author.links !== undefined) {
+      const links = author.links as Record<string, unknown> | null;
+      if (typeof links !== "object" || links === null || Array.isArray(links)) {
+        addError(relPath, "links must be { website?, linkedin? }");
+      } else {
+        for (const [key, url] of Object.entries(links)) {
+          if (key !== "website" && key !== "linkedin") {
+            addError(relPath, `links has unknown key "${key}"`);
+          } else if (!isHttpUrl(url)) {
+            addError(relPath, `links.${key} must be an http(s) URL`);
+          }
+        }
+      }
+    }
+    if (author.draft !== undefined && typeof author.draft !== "boolean") {
+      addError(relPath, "draft must be true or false");
+    }
+    if (author.office !== undefined) {
+      const office = typeof author.office === "string" ? offices.get(author.office) : undefined;
+      if (!office) {
+        addError(
+          relPath,
+          `office "${String(author.office)}" not found in apps/web/content/offices`,
+        );
+      } else if (office.draft === true && author.draft !== true) {
+        addError(relPath, `office "${String(author.office)}" is a draft but this author is not`);
+      }
+    }
+  }
+
+  // A draft is a 404 in production, so a published post must not name one as its translation:
+  // hreflang, the language picker and redirects all follow the `translations` map.
+  const drafts = new Set<string>();
+
+  // Post credits: PL posts carry the credit, translations must repeat it.
+  const plAuthors = new Map<string, unknown>();
+  const posts: Array<{ relPath: string; locale: string; fm: Record<string, unknown> }> = [];
+  for (const file of getFiles("apps/web/content", /\.mdx$/)) {
+    const match = file.match(/\/content\/(\w+)\/blog\/([^/]+)\.mdx$/);
+    if (!match) {
+      continue;
+    }
+    const relPath = relative(process.cwd(), file);
+    const fm = parseFrontmatter(readFileSync(file, "utf-8"), relPath);
+    posts.push({ relPath, locale: match[1], fm });
+    if (match[1] === "pl") {
+      plAuthors.set(match[2], fm.author);
+    }
+    if (fm.draft === true) {
+      drafts.add(`${match[1]}/${match[2]}`);
+    }
+  }
+
+  for (const { relPath, locale, fm } of posts) {
+    if (fm.draft !== undefined && typeof fm.draft !== "boolean") {
+      addError(relPath, "draft must be true or false");
+    }
+    if (fm.draft !== true) {
+      for (const [target, slug] of Object.entries(fm.translations ?? {})) {
+        if (drafts.has(`${target}/${String(slug)}`)) {
+          addError(
+            relPath,
+            `translations.${target} "${String(slug)}" is a draft but this post is not`,
+          );
+        }
+      }
+    }
+    if (fm.basedOn !== undefined) {
+      const basedOn = fm.basedOn as Record<string, unknown> | null;
+      if (
+        typeof basedOn !== "object" ||
+        basedOn === null ||
+        Array.isArray(basedOn) ||
+        !isNonEmptyString(basedOn.title) ||
+        !isHttpUrl(basedOn.url) ||
+        Object.keys(basedOn).length !== 2
+      ) {
+        addError(relPath, "basedOn must be { title: <text>, url: <http(s) URL> }");
+      }
+    }
+    if (fm.author !== undefined) {
+      const slug = fm.author;
+      const author = typeof slug === "string" ? authors.get(slug) : undefined;
+      if (!author) {
+        addError(relPath, `author "${String(slug)}" not found in apps/web/content/authors`);
+      } else if (author.draft === true && fm.draft !== true) {
+        addError(relPath, `author "${String(slug)}" is a draft but this post is not`);
+      }
+    }
+    if (locale !== "pl") {
+      const translations = fm.translations as Record<string, string> | undefined;
+      const plAuthor = translations?.pl ? plAuthors.get(translations.pl) : undefined;
+      if (plAuthor !== fm.author) {
+        addError(
+          relPath,
+          `author ${JSON.stringify(fm.author)} differs from the PL source (${JSON.stringify(plAuthor)})`,
+        );
+      }
+    }
+  }
+}
+
 // Validator reference pages (one per issue code) have no topic and no locale fallback: each file
 // must describe itself accurately, list the issue codes it explains and map to itself in
 // `translations` so hreflang alternates include the page's own locale.
@@ -433,6 +659,10 @@ function validateInternalLinks() {
   console.log("🔍 Checking internal links in content...\n");
 
   const contentRoot = "apps/web/content";
+  const profileLinks: Record<string, Map<string, Record<string, unknown>> | undefined> = {
+    autorzy: readProfiles("apps/web/content/authors"),
+    biura: readProfiles("apps/web/content/offices"),
+  };
   const staticRoutes = new Set([
     "",
     "/validator",
@@ -460,8 +690,10 @@ function validateInternalLinks() {
     const relPath = relative(process.cwd(), file);
     const fileLocale = relPath.split("/")[3];
     // Ignore fenced code blocks and inline code: they show example links, not real ones.
-    const body = matter(readFileSync(file, "utf-8"))
-      .content.replace(/^[ \t]*(```|~~~)[\s\S]*?^[ \t]*\1[^\n]*$/gm, "")
+    const parsed = matter(readFileSync(file, "utf-8"));
+    const isDraftFile = parsed.data.draft === true;
+    const body = parsed.content
+      .replace(/^[ \t]*(```|~~~)[\s\S]*?^[ \t]*\1[^\n]*$/gm, "")
       .replace(/`[^`\n]*`/g, "");
     const targets = [
       ...[...body.matchAll(/\]\((\/[^)\s]*)[^)]*\)/g)].map((m) => m[1]),
@@ -480,7 +712,21 @@ function validateInternalLinks() {
       const rest = locales.includes(first) ? path.slice(first.length + 1) : path;
       const [, section, slug, ...extra] = rest.split("/");
 
-      if (sections.includes(section) && slug) {
+      const profiles = profileLinks[section];
+      if (profiles) {
+        // Profile pages exist in every locale, so only the slug and the locale can be wrong.
+        const profile = slug ? profiles.get(slug) : undefined;
+        if (!profile || extra.length > 0) {
+          addError(relPath, `Internal link "${target}" points to a profile that does not exist`);
+        } else if (profile.draft === true && !isDraftFile) {
+          addError(relPath, `Internal link "${target}" points to a draft profile`);
+        } else if (linkLocale !== fileLocale) {
+          addError(
+            relPath,
+            `Internal link "${target}" points to the ${linkLocale} locale from a ${fileLocale} file`,
+          );
+        }
+      } else if (sections.includes(section) && slug) {
         // Content link. Cross-locale links are fine only when deliberate: the file's own locale
         // lacks the slug (e.g. a UK article linking to a Polish-only article).
         const inLinkLocale = slugsFor(linkLocale, section).has(slug);
@@ -520,6 +766,7 @@ function main() {
   validateContentFiles();
   validateTranslationCrossReferences();
   validateDiscoveryFrontmatter();
+  validateAuthorsAndOffices();
   validateInternalLinks();
   validateValidatorPages();
   validatePageComponents();

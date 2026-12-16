@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { TrackedLink } from "@/components/tracked-link";
+import { getAuthorLine } from "@/lib/authors";
 import { buildContentPath, type ContentItemWithLocale } from "@/lib/content";
 import { isContentTopic } from "@/lib/topics";
 import { isUpdate } from "@/lib/recent-activity";
@@ -30,6 +31,8 @@ interface ContentRowProps {
   hideSectionMarker?: boolean;
   /** Show the update date ("Updated ...") instead of the publication date for updated items. */
   showUpdated?: boolean;
+  /** Hide the "name, office" line of authored posts. */
+  hideAuthor?: boolean;
   /** Left rail width: `home` matches the homepage calendar rail (12rem). */
   rail?: "default" | "home";
   track?: ContentRowTrack;
@@ -58,6 +61,7 @@ export async function ContentRow({
   headingLevel = "h3",
   hideSectionMarker = false,
   showUpdated = false,
+  hideAuthor = false,
   rail = "default",
   track,
 }: ContentRowProps) {
@@ -78,6 +82,7 @@ export async function ContentRow({
   );
   const dateText = updated ? t("layout.updated", { date: dateFormatted }) : dateFormatted;
   const showGuideMarker = section === "guides" && !hideSectionMarker;
+  const authorLine = hideAuthor ? null : await getAuthorLine(frontmatter.author);
 
   // The narrow rail uses the short topic name so it stays on one line.
   const railTopicNode = topic ? (
@@ -175,6 +180,7 @@ export async function ContentRow({
             {frontmatter.description}
           </p>
         )}
+        {authorLine && <p className="mt-1 text-xs text-slate-500">{authorLine}</p>}
       </div>
     </div>
   );
