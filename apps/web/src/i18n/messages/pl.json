@@ -1275,7 +1275,15 @@
         },
         {
           "title": "Strona biura",
-          "body": "Są na niej usługi, miasto, dane kontaktowe i link do waszej witryny. Kto zechce się odezwać, trafi prosto do was. Na prośbę powiemy wam, ile razy otwarto tekst i ile razy kliknięto w wasze dane kontaktowe."
+          "body": "Są na niej usługi, miasto, dane kontaktowe i link do waszej witryny. Kto zechce się odezwać, trafi prosto do was."
+        },
+        {
+          "title": "Tekst w trzech językach",
+          "body": "Komentarze i artykuły tłumaczymy z pomocą AI na angielski i ukraiński, żeby mogli z nich korzystać także przedsiębiorcy w Polsce, którzy czytają w tych językach. Strona biura z danymi kontaktowymi też ma trzy wersje językowe."
+        },
+        {
+          "title": "Statystyki na życzenie",
+          "body": "Powiemy wam, ile razy otwarto tekst i ile razy kliknięto w wasze dane kontaktowe. Wystarczy do nas napisać."
         },
         {
           "title": "Ostatnie słowo ma autor",
@@ -1338,7 +1346,7 @@
         },
         {
           "question": "Jak sprawdzacie teksty i do czego używacie AI?",
-          "answer": "Fakty sprawdzamy w przepisach i na stronach urzędów, a AI pomaga nam wyłapać błędy merytoryczne i językowe. Informację o tym czytelnik znajdzie przy artykule. Szukamy ludzi z praktyką, bo znają sytuacje, których nie ma w przepisach. Teksty zawierają ogólne informacje i nie zastępują indywidualnej porady."
+          "answer": "Fakty sprawdzamy w przepisach i na stronach urzędów, a AI pomaga nam wyłapać błędy merytoryczne i językowe. Z pomocą AI tłumaczymy też teksty na angielski i ukraiński. Informację o użyciu AI czytelnik znajdzie przy artykule. Szukamy ludzi z praktyką, bo znają sytuacje, których nie ma w przepisach. Teksty zawierają ogólne informacje i nie zastępują indywidualnej porady."
         },
         {
           "question": "Czy możemy opublikować tekst także u siebie?",

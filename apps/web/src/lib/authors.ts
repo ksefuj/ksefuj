@@ -145,8 +145,8 @@ export type CommentedItem = ContentItemWithLocale & { section: "blog" | "guides"
 
 /**
  * Guides and posts with an expert comment by one of the given authors, newest first, in the
- * locale's version when it exists. Comments are read from the Polish source, which translations
- * need not repeat. Like `listPostsByAuthors`, drafts are included when visible: only profile pages
+ * locale's version when it exists. The comment is looked up in that version, so a listed page
+ * always shows it. Like `listPostsByAuthors`, drafts are included when visible: only profile pages
  * use this.
  */
 async function listItemsCommentedBy(
@@ -158,18 +158,11 @@ async function listItemsCommentedBy(
   }
   const found: CommentedItem[] = [];
   for (const section of ["guides", "blog"] as const) {
-    const plItems = await listContentItems("pl", section, { includeDrafts: true });
-    const plSlugs = new Set(
-      plItems
-        .filter((item) => listCommentAuthors(item.content).some((slug) => authorSlugs.has(slug)))
-        .map((item) => item.frontmatter.slug),
-    );
-    if (plSlugs.size === 0) {
-      continue;
-    }
-    const unified = await listContentItemsUnified(locale, section, { includeDrafts: true });
+    const items = await listContentItemsUnified(locale, section, { includeDrafts: true });
     found.push(
-      ...unified.filter((item) => plSlugs.has(item.plSlug)).map((item) => ({ ...item, section })),
+      ...items
+        .filter((item) => listCommentAuthors(item.content).some((slug) => authorSlugs.has(slug)))
+        .map((item) => ({ ...item, section })),
     );
   }
   return found.sort(

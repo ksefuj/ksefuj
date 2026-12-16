@@ -15,8 +15,8 @@ const OPENING_TAG = /<ExpertComment\b((?:[^>"']|"[^"]*"|'[^']*')*)>/g;
 
 function readAttribute(attributes: string, name: string): string | undefined {
   const match = attributes.match(new RegExp(`(?:^|\\s)${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`));
-  const value = match?.[1] ?? match?.[2];
-  return value === undefined ? undefined : value.trim();
+  // Returned as written: the component gets the raw value too, so padding must fail validation.
+  return match?.[1] ?? match?.[2];
 }
 
 /** Code samples show example tags, not real ones. */

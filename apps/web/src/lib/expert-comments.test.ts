@@ -31,6 +31,12 @@ describe("parseExpertComments", () => {
     ]);
   });
 
+  it("keeps values as written, so validation sees what the component gets", () => {
+    expect(parseExpertComments('<ExpertComment author=" a " date="2026-12-16 ">')).toEqual([
+      { author: " a ", date: "2026-12-16 " },
+    ]);
+  });
+
   it("ignores examples in code blocks and inline code", () => {
     const source = [
       "```mdx",

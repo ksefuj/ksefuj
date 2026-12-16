@@ -534,11 +534,30 @@ function validateAuthorsAndOffices() {
 
 // `<ExpertComment author="slug" date="YYYY-MM-DD">` must name an existing author and carry a real
 // date. A published file may not use a draft author: the comment would render nothing in
-// production. Translations need not repeat comments, so nothing is compared across locales.
+// production. Every translation carries the same comments as its PL source, in the same order.
 function validateExpertComments() {
   console.log("🔍 Checking expert comments...\n");
 
   const authors = readProfiles("apps/web/content/authors");
+
+  const commentKeys = (path: string) =>
+    parseExpertComments(matter(readFileSync(path, "utf-8")).content)
+      .map(({ author, date }) => `${author} ${date}`)
+      .join(", ");
+  for (const file of getFiles("apps/web/content/pl", /\.mdx$/)) {
+    const [, section] = file.match(/\/pl\/(blog|guides)\//) ?? [];
+    if (!section) {
+      continue;
+    }
+    const { translations } = parseFrontmatter(readFileSync(file, "utf-8"), file);
+    for (const [locale, slug] of Object.entries((translations ?? {}) as Record<string, string>)) {
+      const path = join("apps/web/content", locale, section, `${slug}.mdx`);
+      // A missing translation file is reported by the translations check.
+      if (locale !== "pl" && existsSync(path) && commentKeys(path) !== commentKeys(file)) {
+        addError(path, "ExpertComments (author and date) differ from the PL source");
+      }
+    }
+  }
 
   for (const file of getFiles("apps/web/content", /\.mdx$/)) {
     const relPath = relative(process.cwd(), file);

@@ -237,11 +237,13 @@ Everything else (author website and LinkedIn, links in article text) stays
 `author` is a profile slug, `date` the day the author approved the wording (`YYYY-MM-DD`). The card
 shows the text with the author's photo, name (linked to their page), role and office. Keep it to 2
 or 3 sentences, written by the human author, not by us or an AI. The author approves the final
-wording, and the same approval rule as for posts applies: nobody changes it without them. A comment
-does not need to be repeated in translations. If the author is missing or a hidden draft, nothing is
-rendered. `pnpm validate:seo` fails on an unknown author, a draft author in a published file and a
-missing or invalid `date`. A published comment puts its author (and office) in the sitemap and lists
-the guide or post on their profile pages. Comments never appear on the homepage or in any listing.
+wording, and the same approval rule as for posts applies: nobody changes it without them. Translate
+the comment in every translation of the page, with the same author and date, and send the author the
+translations before publishing, since their name is under them. The same goes for partner posts. If
+the author is missing or a hidden draft, nothing is rendered. `pnpm validate:seo` fails on an
+unknown author, a draft author in a published file and a missing or invalid `date`. A published
+comment puts its author (and office) in the sitemap and lists the guide or post on their profile
+pages. Comments never appear on the homepage or in any listing.
 
 The sample author, office and post (`anna-przykladowa`, `jan-wzorcowy`, `biuro-przyklad`,
 `przykladowy-artykul-partnera`) are drafts so the layout can be reviewed on previews. They never

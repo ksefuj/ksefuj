@@ -1276,7 +1276,15 @@
         },
         {
           "title": "An office page",
-          "body": "It shows your services, city, contact details and a link to your website. Anyone who wants to get in touch goes straight to you. If you ask, we'll tell you how many times the text was opened and how many times your contact details were clicked."
+          "body": "It shows your services, city, contact details and a link to your website. Anyone who wants to get in touch goes straight to you."
+        },
+        {
+          "title": "Your text in three languages",
+          "body": "We publish comments and articles in Polish and translate them into English and Ukrainian with the help of AI, so that business owners in Poland who read in those languages can use them too. The office page with your contact details also comes in all three languages."
+        },
+        {
+          "title": "Statistics on request",
+          "body": "We'll tell you how many times the text was opened and how many times your contact details were clicked. Just email us."
         },
         {
           "title": "The author has the final say",
@@ -1339,7 +1347,7 @@
         },
         {
           "question": "How do you check the texts, and what do you use AI for?",
-          "answer": "We check facts against the legislation and the websites of public authorities, and AI helps us catch factual and language errors. Readers will find a note about this next to the article. We are looking for people with hands-on experience because they know situations the legislation doesn't cover. The texts contain general information and do not replace individual advice."
+          "answer": "We check facts against the legislation and the websites of public authorities, and AI helps us catch factual and language errors. We also translate the texts into English and Ukrainian with the help of AI. Readers will find a note about the use of AI next to the article. We are looking for people with hands-on experience because they know situations the legislation doesn't cover. The texts contain general information and do not replace individual advice."
         },
         {
           "question": "Can we publish the text on our own site as well?",

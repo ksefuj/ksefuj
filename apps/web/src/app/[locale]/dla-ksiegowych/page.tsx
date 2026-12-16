@@ -32,7 +32,7 @@ interface FaqItem {
 }
 
 const SLUG = "/dla-ksiegowych";
-const BENEFIT_ICONS = ["pen", "user", "globe", "languages"] as const;
+const BENEFIT_ICONS = ["pen", "user", "globe", "languages", "chart", "check"] as const;
 
 const primaryButton =
   "inline-flex items-center justify-center gap-2 rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-violet-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500/40 focus-visible:ring-offset-2";
