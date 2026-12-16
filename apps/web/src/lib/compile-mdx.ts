@@ -4,6 +4,7 @@ import { compileMDX as compileMDXBase } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import { rehypeAddHeadingIds } from "./rehype-heading-ids";
 import { mdxComponents } from "@/components/mdx";
+import { ExpertComment } from "@/components/mdx/expert-comment";
 import { Screenshot } from "@/components/mdx/screenshot";
 
 type CompileMDXOptions = {
@@ -23,6 +24,8 @@ export async function compileMDXContent({ source, locale = "pl" }: CompileMDXOpt
       ...mdxComponents,
       Screenshot: (props: Omit<ComponentProps<typeof Screenshot>, "locale">) =>
         createElement(Screenshot, { ...props, locale }),
+      ExpertComment: (props: Omit<ComponentProps<typeof ExpertComment>, "locale">) =>
+        createElement(ExpertComment, { ...props, locale }),
     },
     options: {
       mdxOptions: {

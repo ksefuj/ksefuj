@@ -33,6 +33,14 @@ const PATHS = {
       <path d="M8 10.5V16M8 7.75v.01M12 16v-5.5M12 13a2.25 2.25 0 0 1 4.5 0v3" />
     </>
   ),
+  user: (
+    <>
+      <circle cx="12" cy="8.5" r="3.5" />
+      <path d="M5 19.5a7 7 0 0 1 14 0" />
+    </>
+  ),
+  chart: <path d="M5 19.5v-6M12 19.5v-14M19 19.5v-9" />,
+  pen: <path d="m4.5 19.5 1-4L16 5a2 2 0 0 1 3 3L8.5 18.5l-4 1ZM14 7l3 3" />,
 } satisfies Record<string, ReactNode>;
 
 /** Small stroke icons for author and office pages. Always decorative: the text sits beside them. */

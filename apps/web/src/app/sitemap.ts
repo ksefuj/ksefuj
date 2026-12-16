@@ -10,6 +10,7 @@ const pages = [
   "/",
   "/validator",
   "/czy-musze-ksef",
+  "/dla-ksiegowych",
   "/podglad",
   "/waluty",
   "/asystent-ai",

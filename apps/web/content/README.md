@@ -199,11 +199,11 @@ has a published post.
 
 **Frontmatter** fields for blog posts:
 
-| Field     | Description                                                                                                               |
-| --------- | ------------------------------------------------------------------------------------------------------------------------- |
-| `author`  | Slug of the author profile. Adds the byline, the author card and the authored footer. Repeat it on translations.          |
-| `basedOn` | `{ title, url }` of the office's original article. Renders one quiet line under the meta row. Links open with `nofollow`. |
-| `draft`   | `true` hides the post (see below).                                                                                        |
+| Field     | Description                                                                                                                     |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `author`  | Slug of the author profile. Adds the byline, the author card and the authored footer. Repeat it on translations.                |
+| `basedOn` | `{ title, url }` of the office's original article. Renders one quiet line under the meta row. The link is followed (see links). |
+| `draft`   | `true` hides the post (see below).                                                                                              |
 
 **Drafts.** A file with `draft: true` (post, author or office) does not exist for the site unless
 `draftsVisible()` (`src/lib/drafts.ts`) is true: local development or a Vercel preview deployment,
@@ -216,9 +216,36 @@ checks `basedOn` and the author-to-office references.
 
 **Approval.** An authored post's substance (claims, numbers, recommendations) may not be changed
 without the author's approval. That includes automated routines and source-freshness updates: open
-the change as a suggestion for the author instead. Fixing typos and formatting is fine. External
-links to an office or author (website, LinkedIn, `basedOn`) always use
-`rel="nofollow noopener noreferrer"`; they are not marked as sponsored.
+the change as a suggestion for the author instead. Fixing typos and formatting is fine.
+
+**Links to offices and authors.** The only followed external links are two (`follow` on
+`TrackedAnchor`, which renders `rel="noopener"`, so the office sees visits from ksefuj.to in its own
+statistics): one plain link to the office's website on its profile page, labelled neutrally (the
+office name or "Strona biura"), and one link to the original article from `basedOn`. Never use
+keyword anchors, never make a profile or its link conditional on a link back (the one link we
+require: whoever republishes the text on their own site links to the ksefuj.to version), and follow
+links only for offices we vetted ourselves. Everything else (author website and LinkedIn, links in
+article text) stays `rel="nofollow noopener noreferrer"`. Links are not marked as sponsored: nothing
+is paid for.
+
+**Expert comments.** A guide or post can carry a short comment from a named expert:
+
+```mdx
+<ExpertComment author="jan-wzorcowy" date="2026-12-16">
+  Dwa lub trzy zdania z praktyki, na przykład o błędzie, który klienci popełniają najczęściej.
+</ExpertComment>
+```
+
+`author` is a profile slug, `date` the day the author approved the wording (`YYYY-MM-DD`). The card
+shows the text with the author's photo, name (linked to their page), role and office. Keep it to 2
+or 3 sentences, written by the human author, not by us or an AI. The author approves the final
+wording, and the same approval rule as for posts applies: nobody changes it without them. Translate
+the comment in every translation of the page, with the same author and date, and send the author the
+translations before publishing, since their name is under them. The same goes for partner posts. If
+the author is missing or a hidden draft, nothing is rendered. `pnpm validate:seo` fails on an
+unknown author, a draft author in a published file and a missing or invalid `date`. A published
+comment puts its author (and office) in the sitemap and lists the guide or post on their profile
+pages. Comments never appear on the homepage or in any listing.
 
 The sample author, office and post (`anna-przykladowa`, `jan-wzorcowy`, `biuro-przyklad`,
 `przykladowy-artykul-partnera`) are drafts so the layout can be reviewed on previews. They never

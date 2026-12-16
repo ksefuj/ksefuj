@@ -21,6 +21,7 @@ import {
   buildOfficePath,
   clipDescription,
   getOffice,
+  listCommentedByOffice,
   listOffices,
   listOfficeTeam,
   listPostsByOffice,
@@ -81,12 +82,16 @@ export default async function OfficePage({ params }: Props) {
     notFound();
   }
 
-  const [t, tContent, team, posts] = await Promise.all([
+  const [t, tContent, team, posts, commented] = await Promise.all([
     getTranslations({ locale, namespace: "profiles" }),
     getTranslations({ locale, namespace: "content.layout" }),
     listOfficeTeam(slug),
     listPostsByOffice(locale, slug),
+    listCommentedByOffice(locale, slug),
   ]);
+  const commentedElsewhere = commented.filter(
+    (item) => item.section !== "blog" || !posts.some((post) => post.plSlug === item.plSlug),
+  );
 
   const urlPath = buildOfficePath(locale, slug);
   const description = localize(office.description, locale);
@@ -186,6 +191,7 @@ export default async function OfficePage({ params }: Props) {
               <TrackedAnchor
                 href={office.website}
                 external
+                follow
                 {...track("website")}
                 className="mt-5 flex items-center justify-center gap-2 rounded-xl bg-violet-600 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-violet-700"
               >
@@ -226,6 +232,7 @@ export default async function OfficePage({ params }: Props) {
           )}
 
           <ProfileArticles items={posts} locale={locale} />
+          <ProfileArticles items={commentedElsewhere} locale={locale} heading="commentedGuides" />
 
           <p className="mt-16 border-t border-slate-100 pt-6 text-xs text-slate-400">
             {t("disclosure")}
