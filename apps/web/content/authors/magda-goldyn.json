@@ -1,0 +1,37 @@
+{
+  "slug": "magda-goldyn",
+  "name": "Magda Gołdyn",
+  "role": {
+    "pl": "Księgowa",
+    "en": "Accountant",
+    "uk": "Бухгалтерка"
+  },
+  "office": "gp-biuro-rachunkowe",
+  "bio": {
+    "pl": "Pracuje w GP Biuro Rachunkowe w Grodkowie. Pisze o podatkach dla osób, które zaczynają sprzedawać, i dla małych firm.",
+    "en": "She works at GP Biuro Rachunkowe in Grodków. She writes about taxes for people starting to sell and for small businesses.",
+    "uk": "Працює в GP Biuro Rachunkowe в Гродкуві. Пише про податки для тих, хто починає продавати, і для малих фірм."
+  },
+  "specializations": {
+    "pl": [
+      "Działalność nierejestrowana",
+      "Sprzedaż przez internet",
+      "Podatek dochodowy osób fizycznych",
+      "Księgowość małych firm"
+    ],
+    "en": [
+      "Unregistered business activity",
+      "Online sales",
+      "Personal income tax",
+      "Small business bookkeeping"
+    ],
+    "uk": [
+      "Нереєстрована діяльність",
+      "Продаж в інтернеті",
+      "Податок на доходи фізичних осіб",
+      "Бухгалтерія малих фірм"
+    ]
+  },
+  "languages": ["pl"],
+  "draft": true
+}

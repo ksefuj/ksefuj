@@ -1,0 +1,39 @@
+{
+  "slug": "gp-biuro-rachunkowe",
+  "name": "GP Biuro Rachunkowe",
+  "city": "Grodków",
+  "description": {
+    "pl": "Zespół doświadczonych księgowych, członków Stowarzyszenia Księgowych w Polsce i IFAC. Obsługujemy klientów z Nysy, Brzegu, Strzelina, Grodkowa i Strzelec Opolskich, a dzięki księgowości online także z całej Polski.",
+    "en": "A team of experienced accountants, members of the Association of Accountants in Poland (SKwP) and IFAC. We serve clients in Nysa, Brzeg, Strzelin, Grodków and Strzelce Opolskie, and all over Poland through online accounting.",
+    "uk": "Команда досвідчених бухгалтерів, членів Асоціації бухгалтерів у Польщі (SKwP) та IFAC. Обслуговуємо клієнтів у Нисі, Бжегу, Стшеліні, Гродкуві та Стшельцях-Опольських, а завдяки онлайн-бухгалтерії також у всій Польщі."
+  },
+  "services": {
+    "pl": [
+      "Pełna księgowość oraz księga przychodów i rozchodów",
+      "VAT i podatki dochodowe",
+      "Kadry i płace (ZUS, PIT-11)",
+      "Roczne zeznania PIT oraz PCC-3 i DN-1",
+      "Pomoc przy zakładaniu firmy",
+      "Księgowość online"
+    ],
+    "en": [
+      "Full accounting and the tax revenue and expense ledger (KPiR)",
+      "VAT and income taxes",
+      "HR and payroll (ZUS, PIT-11)",
+      "Annual PIT returns, PCC-3 and DN-1",
+      "Help with starting a business",
+      "Online accounting"
+    ],
+    "uk": [
+      "Повна бухгалтерія та книга доходів і витрат (KPiR)",
+      "ПДВ і податки на доходи",
+      "Кадри і зарплати (ZUS, PIT-11)",
+      "Річні декларації PIT, а також PCC-3 і DN-1",
+      "Допомога з відкриттям бізнесу",
+      "Онлайн-бухгалтерія"
+    ]
+  },
+  "website": "https://gpbiurorachunkowe.pl/",
+  "email": "biuro@gpbiurorachunkowe.pl",
+  "draft": true
+}
