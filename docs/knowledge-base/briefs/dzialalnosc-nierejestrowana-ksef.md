@@ -393,7 +393,7 @@ Nothing was fetched on 2026-12-11. Check:
 - `/blog/ksef-limit-10000-zl` „Limit 10 000 zł w KSeF liczysz miesięcznie i brutto" — how to count.
 - `/blog/koniec-limitu-10000-zl` „Przygotuj się na koniec limitu 10 000 zł w KSeF" — what changes on
   1.01.2027.
-- `/blog/kary-ksef-2027-2028` „Kary za KSeF od 2028? Ustawa czeka na podpis" — art. 106ni, UD477.
+- `/blog/kary-ksef-2027-2028` „Kary za KSeF od 2028? Prezydent podpisał ustawę" — art. 106ni, UD477.
 - `/blog/faktura-z-kasy-fiskalnej-ksef-2027` „Od 2027 r. fakturę do paragonu z NIP wystawisz w KSeF"
   — art. 145n, kasa.
 - `/blog/ksef-dla-jdg` „Czy twoja JDG musi wystawiać faktury w KSeF?" — JDG counterpart.

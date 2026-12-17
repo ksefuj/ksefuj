@@ -1,0 +1,41 @@
+<p>Terminy udostępnienia testowych wersji <strong>Nowej Aplikacji Podatnika KSeF</strong>:</p> <ul> <li>Od <strong>16 grudnia 2026 r.</strong> udostępniamy Nową Aplikację Podatnika KSeF<strong> w wersji testowej</strong>.</li> <li>Od <strong>30 grudnia 2026 r.&nbsp;</strong>planujemy udostępnienie&nbsp;Nowej Aplikacji Podatnika KSeF <strong>w wersji przedprodukcyjnej (Demo)</strong>.</li> </ul>
+Nowa Aplikacja Podatnika KSeF
+Nowa Aplikacja Podatnika KSeF
+Nowa Aplikacja Podatnika KSeF to kolejna odsłona Aplikacji Podatnika KSeF. Nowa Aplikacja Podatnika KSeF jest udostępniana przez Ministerstwo Finansów jako bezpłatne narzędzie umożliwiające wystawianie, odbieranie oraz przeglądanie faktur zgodnych z wymogami Krajowego Systemu e-Faktur 2.0 (KSeF 2.0).
+Może stanowić pełnoprawną alternatywę dla dowolnego komercyjnego programu do fakturowania, który integruje się z API KSeF 2.0.
+Aplikacja jest przeznaczona dla podatników, jednostek sektora finansów publicznych, członków grup VAT oraz wszystkich podmiotów korzystających z KSeF 2.0.
+Najważniejsze funkcje Nowej Aplikacji Podatnika KSeF
+Obsługa faktur
+wystawianie, odbieranie i przeglądanie faktur oraz faktur korygujących zgodnych ze strukturą FA(3),
+wystawianie, odbieranie i przeglądanie faktur VAT_RR oraz faktur VAT_RR korekta zgodnych z strukturą FA_RR(1),
+wyszukiwanie i pobieranie wystawionych dokumentów w formatach XML lub PDF,
+wizualizacja i pobieranie faktur PEF,
+dostęp do faktur wystawionych w trybie offline, przesyłanych następnie do KSeF
+obsługa kodów QR, w tym dostęp do faktury za pomocą kodu QR.
+Uprawnienia i zarządzanie dostępem
+zarządzanie uprawnieniami użytkowników,
+obsługa jednostek zależnych (jednostki wewnętrzne, JST jednostki podrzędne, członkowie grup VAT),
+obsługa identyfikatorów złożonych (model samofakturowania UE),
+generowanie i obsługę tokenów z określoną datą obowiązywania tokena,
+obsługa anonimowego dostępu do faktury.
+Potwierdzenia i dokumenty systemowe
+pobieranie Urzędowego Poświadczenia Odbioru (UPO) dla pojedynczej lub wielu faktur,
+wyświetlanie historii sesji,
+wnioskowanie o certyfikaty w tym certyfikaty zawężone oraz pobieranie wydanych certyfikatów.
+Obsługa identyfikatora płatności
+generowanie i obsługę zbiorczego identyfikatora płatności
+Nowa Aplikacja Podatnika KSeF zapewnia funkcjonalności dostępne w dotychczasowej wersji Aplikacji Podatnika KSeF, a dodatkowo oferuje nowe rozwiązania funkcjonalne i wizualne. Aplikacja częściowo uwzględnia postulaty zgłaszane przez przedsiębiorców. W kolejnych etapach Nowa Aplikacja Podatnika KSeF będzie systematycznie rozwijana.
+Terminy udostępnienia testowych wersji Nowej Aplikacji Podatnika KSeF :
+Od 16 grudnia 2026 r. udostępniamy Nową Aplikację Podatnika KSeF w wersji testowej .
+Od 30 grudnia 2026 r. planujemy udostępnienie Nowej Aplikacji Podatnika KSeF w wersji przedprodukcyjnej (Demo) .
+Nowa Aplikacja Podatnika KSeF w wersji produkcyjnej będzie dostępna od 1 stycznia 2027 r.
+Jeśli chcesz przetestować Nową Aplikację Podatnika KSeF udostępniamy wersję testową, która pozwala sprawdzić poprawność integracji systemów i przesyłania faktur przed uruchomieniem jej w środowisku produkcyjnym.
+Przejdź do Nowej Aplikacji Podatnika KSeF wersja testowa
+Podziel się
+X
+Facebook
+Pobierz PDF
+podatki.gov.pl
+Serwis Ministerstwa Finansów
+Opublikowano: 16.12.2026
+Zmodyfikowano: 16.12.2026

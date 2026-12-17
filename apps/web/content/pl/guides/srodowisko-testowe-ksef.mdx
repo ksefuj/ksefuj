@@ -2,7 +2,10 @@
 title: "Jak korzystać ze środowiska testowego KSeF?"
 description: "Testowa Aplikacja Podatnika działa pod ap-test.ksef.mf.gov.pl/web/. Wysłane z niej dokumenty nie są fakturami. Wpisuj fikcyjne dane, bo inni mogą je zobaczyć."
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-17
+status:
+  date: 2026-12-17
+  change: "16 grudnia 2026 r. MF udostępniło wersję testową Nowej Aplikacji Podatnika KSeF. Dotychczasowa aplikacja działa dalej."
 section: guides
 locale: pl
 slug: "srodowisko-testowe-ksef"
@@ -13,14 +16,20 @@ sources:
     url: "https://github.com/CIRFMF/ksef-api/blob/main/srodowiska.md"
   - label: "Podręcznik KSeF 2.0, cz. II"
     url: "https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf"
-  - label: "MF: Aplikacja Podatnika KSeF 2.0"
-    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/"
-  - label: "MF: Aplikacja Podatnika KSeF 2.0, wersja testowa"
-    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/"
-  - label: "MF: Aplikacja Podatnika KSeF 2.0, wersja przedprodukcyjna (Demo)"
-    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/"
+  - label: "MF: Aplikacja Podatnika KSeF"
+    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/"
+  - label: "MF: Aplikacja Podatnika KSeF, wersja testowa"
+    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/"
+  - label: "MF: Aplikacja Podatnika KSeF, wersja przedprodukcyjna (Demo)"
+    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/"
   - label: "MF: instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF 2.0, wersja testowa"
     url: "https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf"
+  - label: "MF: Nowa Aplikacja Podatnika KSeF"
+    url: "https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/"
+  - label: "MF: Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna (16.12.2026)"
+    url: "https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna"
+  - label: "MF: instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF, wersja 1.1"
+    url: "https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
   - label: "MF: komunikaty techniczne KSeF"
     url: "https://ksef.podatki.gov.pl/komunikaty-techniczne/"
   - label: "CIRFMF ksef-api: uwierzytelnianie"
@@ -54,12 +63,32 @@ nie są fakturami i nie wywołują skutków prawnych, a wpisywać możesz wyłą
 Stan na 12 listopada 2026 r.
 
 <Source
-  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/"
-  label="MF: Aplikacja Podatnika KSeF 2.0"
+  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/"
+  label="MF: Aplikacja Podatnika KSeF"
 />
 <Source
   href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf"
   label="Podręcznik KSeF 2.0, cz. II, rozdz. 3.2.1"
+/>
+
+16 grudnia 2026 r. MF udostępniło też wersję testową Nowej Aplikacji Podatnika KSeF pod adresem
+[nowa-ap-test.ksef.mf.gov.pl](https://nowa-ap-test.ksef.mf.gov.pl/). Wersję przedprodukcyjną (Demo)
+MF planuje udostępnić od 30 grudnia 2026 r., a produkcyjną od 1 stycznia 2027 r. Dotychczasowa
+aplikacja działa dalej, a przejście na nową ma być stopniowe. W nowej wersji testowej logujesz się
+kafelkiem „Logowanie testowe” (instrukcja MF w wersji 1.1). Ten poradnik opisuje dotychczasową
+aplikację.
+
+<Source
+  href="https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/"
+  label="MF: Nowa Aplikacja Podatnika KSeF"
+/>
+<Source
+  href="https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna"
+  label="MF: Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna (16.12.2026)"
+/>
+<Source
+  href="https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
+  label="MF: instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF, wersja 1.1"
 />
 
 ## Czym różnią się TEST, DEMO i produkcja?
@@ -102,8 +131,8 @@ nie podaje terminów.
   label="CIRFMF: środowiska KSeF, Uwaga"
 />
 <Source
-  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/"
-  label="MF: Aplikacja Podatnika KSeF 2.0, wersja testowa"
+  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/"
+  label="MF: Aplikacja Podatnika KSeF, wersja testowa"
 />
 
 Co jeszcze odróżnia TEST od produkcji:
@@ -149,16 +178,15 @@ DEMO wymaga faktycznych danych logowania i faktycznych uprawnień, tak jak produ
 np. Profilem Zaufanym, w kontekście NIP-u zgodnego z rejestrem właścicieli firm. Dlatego podręcznik
 MF nazywa DEMO niedostępnym publicznie, choć dokumentacja API wymienia je wśród środowisk
 publicznych.
-Uprawnienia i certyfikaty nadane w produkcyjnym Module Certyfikatów i Uprawnień (MCU) nie są w DEMO
-dostępne, a to, co zrobisz w DEMO, nie zmienia niczego na produkcji.
+To, co zrobisz w DEMO, nie zmienia niczego na produkcji.
 
 <Source
   href="https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf"
   label="MF: instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF 2.0, wersja testowa"
 />
 <Source
-  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/"
-  label="MF: Aplikacja Podatnika KSeF 2.0, wersja przedprodukcyjna (Demo)"
+  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/"
+  label="MF: Aplikacja Podatnika KSeF, wersja przedprodukcyjna (Demo)"
 />
 <Source
   href="https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"

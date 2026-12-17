@@ -118,11 +118,14 @@ from 1 Jan 2027 there is no limit.
     https://ksef.podatki.gov.pl/czy-trzeba-miec-platny-program-zeby-wystawiac-faktury-w-ksef/ „Nie.
     Ministerstwo Finansów zapewnia bezpłatne narzędzia – Aplikację Podatnika KSeF … i Aplikację
     Mobilną KSeF." Aplikacja Podatnika KSeF 2.0 page
-    (https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/): free, „wystawianie, odbieranie i
-    przeglądanie faktur", UPO download, can be „pełnoprawną alternatywą" to commercial software;
-    production https://ap.ksef.mf.gov.pl/; test version (no legal effect)
-    https://ap-test.ksef.mf.gov.pl/web/; video tutorial list there includes „6 Wystawianie faktury
-    VAT". Confidence: HIGH Persona-relevant: yes
+    (https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/; moved on 16.12.2026 to
+    https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/, old URL 404 on 2026-12-17; wording kept,
+    „2.0” dropped from the name; a „Nowa Aplikacja Podatnika KSeF” goes to production on 1.01.2027,
+    see `srodowisko-testowe-ksef.md` facts N1–N3): free, „wystawianie, odbieranie i przeglądanie
+    faktur", UPO download, can be „pełnoprawną alternatywą" to commercial software; production
+    https://ap.ksef.mf.gov.pl/; test version (no legal effect) https://ap-test.ksef.mf.gov.pl/web/;
+    video tutorial list there includes „6 Wystawianie faktury VAT". Confidence: HIGH
+    Persona-relevant: yes
 
 ## Unsettled Questions
 

@@ -12,7 +12,7 @@ Pytania i odpowiedzi
 Środy z KSeF - szkolenia
 Dobre praktyki w KSeF
 Identyfikator zbiorczy w KSeF
-Aplikacja Podatnika KSeF 2.0
+Aplikacja Podatnika KSeF
 Aplikacja mobilna KSeF 2.0
 Informacje ogólne
 Integratorzy IT
@@ -71,4 +71,4 @@ Pobierz PDF
 podatki.gov.pl
 Serwis Ministerstwa Finansów
 Opublikowano: 10.07.2023
-Zmodyfikowano: 10.12.2026
+Zmodyfikowano: 16.12.2026

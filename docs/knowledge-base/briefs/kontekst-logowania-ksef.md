@@ -35,7 +35,8 @@ co najmniej jednego aktywnego uprawnienia w wybranym kontekście KSeF nie wpuśc
 - **Typ kontekstu:** NIP (zwykły przypadek), InternalId (jednostka wewnętrzna), NipVatUe
   (samofakturowanie przez podmiot z UE) (facts 2, 18-21).
 - **Środowisko:** w TEST logowanie „uwierzytelnieniem testowym” z ręcznie podanym kontekstem (fact
-  25).
+  26; in the new AP TEST since 16.12.2026 the tile is „Logowanie testowe”, fact 26, sub-item „Update
+  2026-12-17”).
 - **Tokeny po 31.12.2026:** projekt reguł (100 tokenów na kontekst) nie jest prawem (fact 17).
 
 ## Key Facts
@@ -235,9 +236,9 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
     PESEL; serwer podpisuje żądanie certyfikatem testowym; niedostępne w DEMO/PROD; Profil Zaufany
     tylko w DEMO i PROD.** Source: „Instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF 2.0
     wersja testowa” (v1.0, 03.11.2025) (not on „Pliki do pobrania”, but still linked from the MF
-    page
-    https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/
-    and resolving, verified 2026-12-14; no other current MF source states these login details),
+    page, which moved on 16.12.2026 from `/aplikacja-podatnika-ksef-20/...` (now 404) to
+    https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/;
+    file resolving, verified 2026-12-17; describes the old AP TEST at ap-test.ksef.mf.gov.pl),
     https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf.
     KB: `srodowisko-testowe-ksef.md` (verification section); published
     `/guides/srodowisko-testowe-ksef` § „Jak zalogować się do środowiska testowego?”. T2. C: HIGH.
@@ -247,6 +248,25 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
       `/testdata/context/block` → „Uwierzytelnianie zakończy się błędem 480.” Source:
       https://github.com/CIRFMF/ksef-api/blob/main/dane-testowe-scenariusze.md (05.08.2025);
       open-api.json. KB: `srodowisko-testowe-ksef.md` facts 26-27. T2. HIGH. Dev.
+    - **Update 2026-12-17: new AP TEST (https://nowa-ap-test.ksef.mf.gov.pl, since 16.12.2026).**
+      Instruction v1.1 („Instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF”,
+      cover „Instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF wersja 1.1, Grudzień 2026”,
+      history „1.1 16.12.2026 Aktualizacja dokumentu”),
+      https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf,
+      pp. 5–8: tiles „Logowanie testowe” and „Certyfikat kwalifikowany”; after a mandatory statement
+      about anonymised, fictitious data you pick the context in „Typ identyfikatora” and enter its
+      value, then choose whether the certificate contains PESEL or NIP and the signer type („Pieczęć
+      NIP”, „Podpis NIP”, „Podpis PESEL”, „Fingerprint”) and click „Zaloguj się”; the challenge is
+      signed server-side. „Na środowisku przedprodukcyjnym oraz produkcyjnym opcja uwierzytelnienia
+      testowego nie będzie dostępna.” (p. 5). The context rule is unchanged: „autoryzacja przy
+      wykorzystaniu podpisu z NIP-em innym niż NIP kontekstu, lub podpisu z PESEL-em oraz odciskiem
+      palca certyfikatu wymaga wcześniejszego nadania uprawnień dla tych identyfikatorów” (pp. 7,
+      12). The qualified-certificate path names the compound context „Identyfikator złożony
+      (samofakturowanie VAT-UE)” (p. 9). v1.1 drops the Profil Zaufany chapter of v1.0. The new AP
+      reaches PROD on 1.01.2027 per https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/; the
+      old AP stays available („nie oznacza jednoczesnego zakończenia funkcjonowania dotychczasowej
+      aplikacji”, podatki.gov.pl news 16.12.2026). Details: `srodowisko-testowe-ksef.md` facts
+      N1–N10. T2/T3. C: HIGH. A.
 27. **UPO zawiera typ i wartość identyfikatora kontekstu uwierzytelnienia.** Source: Podręcznik cz.
     II §5.4.1 (KB extract, „Elementy UPO” items 2-3); example file
     https://github.com/CIRFMF/ksef-api/blob/main/faktury/upo/przyklady/v4-3/kontekst-nip/upo-faktura-kontekst-id-nip.xml.
@@ -301,7 +321,9 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 - Podręcznik KSeF 2.0 cz. I (06.08.2026), s. 36-38, 42-46, 49, 53-60, 74-78
 - FAQ MF KSeF 2.0
 - CIRFMF: `uwierzytelnianie.md`, `uprawnienia.md`, `auth/context-identifier-nip-vat-ue.md`
-- Instrukcja uwierzytelnienia w AP KSeF 2.0 wersja testowa (v1.0)
+- Instrukcja uwierzytelnienia w AP KSeF 2.0 wersja testowa (v1.0) — old AP TEST
+- Instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF (v1.1, 16.12.2026) — new AP
+  TEST
 - Podręcznik Aplikacji Mobilnej KSeF (10.2026)
 
 ## Not fetched live (all URLs cited; taken from KB/published posts, none re-read on 2026-11-16)
@@ -311,6 +333,9 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 - https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
 - https://ksef.podatki.gov.pl/media/cf0pmve4/podrecznik-uzytkownika-aplikacji-mobilnej-ksef-29102026.pdf
 - https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf
+  (read 2026-12-14; still linked 2026-12-17)
+- https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf
+  (read live 2026-12-17)
 - https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20
 - https://api.sejm.gov.pl/eli/acts/DU/2025/1815
 - https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md

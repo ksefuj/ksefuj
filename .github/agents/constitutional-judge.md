@@ -216,7 +216,9 @@ word.
 ## Common Traps
 
 1. **KSeF 1.0 vs 2.0 URLs.** Production is `ap.ksef.mf.gov.pl`, test is `ap-test.ksef.mf.gov.pl`;
-   the 1.0 URL is dead since Feb 1, 2026.
+   the 1.0 URL is dead since Feb 1, 2026. The new taxpayer app (Nowa Aplikacja Podatnika KSeF) runs
+   on TEST at `nowa-ap-test.ksef.mf.gov.pl` since Dec 16, 2026, alongside the current app; MF pages
+   moved from `/aplikacja-podatnika-ksef-20/` (404) to `/aplikacja-podatnika-ksef/`.
 2. **"Mandatory from February 2026"**: only for large companies (>200M PLN revenue) on Feb 1; April
    1, 2026 for everyone else.
 3. **FA(2) field names in FA(3) context.** FA(3) changed several elements.

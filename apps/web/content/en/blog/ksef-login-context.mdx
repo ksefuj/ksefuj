@@ -2,6 +2,7 @@
 title: "KSeF login context: which NIP to enter"
 description: "The context is the business you act for after logging in. A sole trader enters their own NIP; an accountant enters the NIP of the client who granted access."
 date: 2026-11-16
+updated: 2026-12-17
 section: blog
 locale: en
 slug: "ksef-login-context"
@@ -24,6 +25,8 @@ sources:
     url: "https://github.com/CIRFMF/ksef-api/blob/main/open-api.json"
   - label: "Aplikacja Podatnika KSeF 2.0 authentication guide, test version"
     url: "https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf"
+  - label: "Nowa Aplikacja Podatnika KSeF test authentication guide, version 1.1"
+    url: "https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
 translations:
   pl: "kontekst-logowania-ksef"
   en: "ksef-login-context"
@@ -110,11 +113,15 @@ Which method to choose for your software is covered in our post on [KSeF tokens 
 
 ## How do you enter the context in the test environment?
 
-In the test environment you choose "Zaloguj uwierzytelnieniem testowym" (log in with test authentication), then enter the context (e.g. the company's NIP) and the NIP or PESEL of the person logging in. Profil Zaufany works only in DEMO and in production. Details are in the [test environment guide](/en/guides/ksef-test-environment).
+In the test version of the current Taxpayer Application (ap-test.ksef.mf.gov.pl) you choose "Zaloguj uwierzytelnieniem testowym" (log in with test authentication), then enter the context (e.g. the company's NIP) and the NIP or PESEL of the person logging in. Profil Zaufany works only in DEMO and in production. Details are in the [test environment guide](/en/guides/ksef-test-environment). In the test version of the New Taxpayer Application (nowa-ap-test.ksef.mf.gov.pl, since 16 December 2026) the tile is called "Logowanie testowe" (test login), and you enter the context the same way.
 
 <Source
   href="https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf"
   label="Aplikacja Podatnika KSeF 2.0 authentication guide, test version"
+/>
+<Source
+  href="https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
+  label="Nowa Aplikacja Podatnika KSeF test authentication guide, version 1.1"
 />
 
 If you work with an accounting office and it can't get into your context, [grant it permissions in KSeF](/en/guides/ksef-accountant-access).
