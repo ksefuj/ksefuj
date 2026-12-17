@@ -1,4 +1,12 @@
-329
+331
+Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna
+Informujemy, że testowa wersja Nowej Aplikacji Podatnika KSeF jest już dostępna
+16.12.2026
+Ogłoszenia i wiadomości
+Informacja o niedostępności serwisu eUrząd Skarbowy
+Informujemy o pracach technicznych w serwisie eUrząd Skarbowy
+16.12.2026
+Komunikaty techniczne
 Wykaz Podatników VAT
 16.12.2026
 Komunikaty techniczne
@@ -8,14 +16,6 @@ Ogłoszenia i wiadomości
 Rząd przyjął projekt wzmacniającej nadzór nad obrotem wyrobami tytoniowymi
 16.12.2026
 Ogłoszenia i wiadomości
-Prace serwisowe w serwisie e-mikrofirma.mf.gov.pl, serwisie webowym CESOP oraz aplikacji WEB DPI
-Informujemy o planowanych pracach serwisowych w serwisie e-mikrofirma.mf.gov.pl, serwisie webowym CESOP oraz aplikacji WEB DPI.
-16.12.2026
-Komunikaty techniczne
-Prace serwisowe w aplikacji e-mikrofirma oraz Klient JPK WEB
-Informujemy o planowanych pracach serwisowych w aplikacji e-mikrofirma oraz Klient JPK WEB
-15.12.2026
-Komunikaty techniczne
 1
 2
 3

@@ -2,6 +2,7 @@
 title: "Jaki NIP wpisać w kontekście logowania KSeF?"
 description: "Kontekst to identyfikator firmy, w imieniu której działasz. JDG wpisuje swój NIP, a księgowa NIP klienta, który nadał jej uprawnienia."
 date: 2026-11-16
+updated: 2026-12-17
 section: blog
 locale: pl
 slug: "kontekst-logowania-ksef"
@@ -24,6 +25,8 @@ sources:
     url: "https://github.com/CIRFMF/ksef-api/blob/main/open-api.json"
   - label: "Instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF 2.0, wersja testowa"
     url: "https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf"
+  - label: "Instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF, wersja 1.1"
+    url: "https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
 translations:
   pl: "kontekst-logowania-ksef"
   en: "ksef-login-context"
@@ -114,11 +117,15 @@ Którą metodę wybrać dla programu, piszemy w tekście o [tokenach i certyfika
 
 ## Jak wpisać kontekst w środowisku testowym?
 
-W środowisku testowym wybierasz „Zaloguj uwierzytelnieniem testowym”, wpisujesz kontekst (np. NIP firmy) oraz NIP albo PESEL osoby, która się loguje. Profil Zaufany działa tylko w DEMO i w środowisku produkcyjnym. Szczegóły są w [poradniku o środowisku testowym](/guides/srodowisko-testowe-ksef).
+W testowej wersji dotychczasowej Aplikacji Podatnika (ap-test.ksef.mf.gov.pl) wybierasz „Zaloguj uwierzytelnieniem testowym”, wpisujesz kontekst (np. NIP firmy) oraz NIP albo PESEL osoby, która się loguje. Profil Zaufany działa tylko w DEMO i w środowisku produkcyjnym. Szczegóły są w [poradniku o środowisku testowym](/guides/srodowisko-testowe-ksef). W testowej wersji Nowej Aplikacji Podatnika KSeF (nowa-ap-test.ksef.mf.gov.pl, od 16 grudnia 2026 r.) ten kafelek nazywa się „Logowanie testowe”, a kontekst wpisujesz tak samo.
 
 <Source
   href="https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf"
   label="Instrukcja uwierzytelnienia w AP KSeF 2.0, wersja testowa"
+/>
+<Source
+  href="https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
+  label="Instrukcja uwierzytelnienia testowego w Nowej AP KSeF, wersja 1.1"
 />
 
 Jeśli pracujesz z biurem rachunkowym, a ono nie może wejść w twój kontekst, [nadaj mu uprawnienia w KSeF](/guides/uprawnienia-ksef-ksiegowa).

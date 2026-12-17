@@ -1,8 +1,9 @@
 # Research Brief: Środowisko testowe KSeF (TEST, DEMO, PROD)
 
-**Requested by:** Orchestrator **Date:** 2026-11-12 **Freshness:** 2026-11-12 (CIRFMF GitHub only)
-**For content:** Guide "Środowisko testowe KSeF" (PL slug `srodowisko-testowe-ksef`) **Personas:**
-Ania (JDG freelancer who wants to practise safely), developer integrating the KSeF API
+**Requested by:** Orchestrator **Date:** 2026-11-12 **Freshness:** 2026-11-12 (CIRFMF GitHub only);
+MF portal facts re-checked 2026-12-17 (section „Update 2026-12-17”) **For content:** Guide
+"Środowisko testowe KSeF" (PL slug `srodowisko-testowe-ksef`) **Personas:** Ania (JDG freelancer who
+wants to practise safely), developer integrating the KSeF API
 
 **Target query:** „środowisko testowe KSeF", „KSeF test", „ap-test ksef", „KSeF demo"
 
@@ -86,11 +87,15 @@ re-read; their facts below come from existing KB briefs (dates given per fact).
    (`zwolniony-z-vat-ksef.md`). DEMO https://ap-demo.ksef.mf.gov.pl/: HTTP 200 on 2026-10-07 per
    `api-ksef-zmiany-cirfmf.md` fact 10; no MF page quoting the demo AP URL is in the KB. The CIRFMF
    docs do not mention AP URLs at all. Tier 3. Confidence: HIGH (TEST, PROD), MEDIUM (DEMO). **Not
-   re-checked 2026-11-12.** Ania-relevant: yes.
+   re-checked 2026-11-12.** Ania-relevant: yes. **Update 2026-12-17:** the MF page moved to
+   https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ (old URL 404); ap-test, ap-demo and ap
+   still linked and HTTP 200. A second, new AP has its own TEST host
+   https://nowa-ap-test.ksef.mf.gov.pl (facts N1–N3).
 7. **AP versions timeline:** „Wersje: testowa (od 3.11.2025), przedprodukcyjna (od 15.11.2025),
    produkcyjna (od 1.02.2026)." — Podręcznik KSeF 2.0 cz. II §3.1 (edition 1.02.2026, per KB extract
    `podrecznik-ksef-20-czesc-ii.md` l. 788-789; paraphrased extract, not verbatim PDF). Tier 2.
-   HIGH.
+   HIGH. **Update 2026-12-17:** a new AP follows the same sequence: TEST from 16.12.2026, DEMO
+   planned 30.12.2026, PROD from 1.01.2027 (fact N1).
 8. **TEST (API) available since 30.09.2025, still after 1.02.2026; DEMO still after 1.02.2026; PROD
    from 1.02.2026** — cz. II §3.2.1–3.2.3 (per KB extract l. 797-812). Tier 2. HIGH.
 9. **QR verification hosts per environment:** TE https://qr-test.ksef.mf.gov.pl, DEMO
@@ -183,10 +188,12 @@ re-read; their facts below come from existing KB briefs (dates given per fact).
     (wording); that validation is off by default on TEST is implied, not stated: MEDIUM.
 24. **DEMO needs real credentials and real permissions** — fact 13. Whether permissions granted on
     PROD are automatically visible on DEMO (shared registry vs separate copy): NOT FOUND.
-25. **Profil Zaufany / login.gov.pl on TEST or DEMO AP: NOT FOUND** in any document read. The
-    general AP login options (login.gov.pl, qualified certificate) are documented for the AP as such
-    (Podręcznik AP 06.08.2026 ch. 4.1, per `logowanie-ksef.md` fact 1), without an
-    environment-specific statement.
+25. **Profil Zaufany / login.gov.pl on TEST or DEMO AP: NOT FOUND** in any document read (superseded
+    by the local verification below: the v1.0 test instruction said Profil Zaufany only on DEMO and
+    PROD; the v1.1 instruction of 16.12.2026 shows only „Logowanie testowe” and „Certyfikat
+    kwalifikowany” on the new AP TEST, fact N7). The general AP login options (login.gov.pl,
+    qualified certificate) are documented for the AP as such (Podręcznik AP 06.08.2026 ch. 4.1, per
+    `logowanie-ksef.md` fact 1), without an environment-specific statement.
 
 ### D. Developer info
 
@@ -253,6 +260,15 @@ re-read; their facts below come from existing KB briefs (dates given per fact).
 - **`web2te-ksef.mf.gov.pl` in official code.** Java SDK test comment (2026-11-10 HEAD) still
   references `https://web2te-ksef.mf.gov.pl/web/certificates/certificate-list`; MF AP page (per
   sibling run) uses `ap-test.ksef.mf.gov.pl/web/`. Current resolution of web2te: not verified today.
+- **New-AP instruction title (2026-12-17).** Link text and PDF metadata: „Instrukcja
+  uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF”; cover: „Instrukcja uwierzytelnienia
+  w Aplikacji Podatnika KSeF wersja 1.1”; the body never says „Nowa”. Cite it by the link text plus
+  „wersja 1.1, 16.12.2026”.
+- **New AP test page date.** The page footer says „Opublikowano: 16.12.2025”, „Zmodyfikowano:
+  16.12.2026”, while its content announces availability „Od 16 grudnia 2026 r.”. The 2025 date looks
+  like a typo; not confirmed.
+- **„Generuj nowy certyfikat” vs „Generuj certyfikat”.** The v1.1 screenshot (p. 6) shows the button
+  „Generuj nowy certyfikat” with help text naming „Generuj certyfikat”. Quote the button as shown.
 
 ## Local verification (2026-11-12)
 
@@ -264,19 +280,22 @@ Checked from a normal network; supersedes facts 18, 24, 25 and the related unset
   ustawy" (may, not must); then „należy niezwłocznie wystawić fakturę korygującą »do zera«".
 - **Data purge:** „Dane w testowej wersji Aplikacji Podatnika będą okresowo usuwane" and the same
   for DEMO —
-  https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/
+  https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/
   and
-  https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/
-  (no schedule given).
+  https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/
+  (no schedule given; URLs as moved on 16.12.2026, wording unchanged on 2026-12-17; same sentence
+  for the new AP TEST, fact N5).
 - **AP addresses:** the MF test page links https://ap-test.ksef.mf.gov.pl, the DEMO page links
   https://ap-demo.ksef.mf.gov.pl. All three AP hosts, all three `/docs/v2` and the TEST
   `openapi.json` return HTTP 200. `web2te-ksef.mf.gov.pl`: NXDOMAIN.
 - **API base path:** live `openapi.json` `servers` are `https://api-demo.ksef.mf.gov.pl/v2` and
   `https://api.ksef.mf.gov.pl/v2`.
 - **AP TEST login:** „Instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF 2.0 wersja testowa"
-  (v1.0, 03.11.2025) (not on „Pliki do pobrania”, but still linked from the MF page
-  https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/
-  and resolving, verified 2026-12-14; no other current MF source states these login details),
+  (v1.0, 03.11.2025) (not on „Pliki do pobrania”, but still linked from the MF page, moved on
+  16.12.2026 to
+  https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/,
+  and resolving, verified 2026-12-17; v1.1 of 16.12.2026 for the new AP is on „Pliki do pobrania”,
+  facts N6–N9),
   https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf:
   TEST offers „Zaloguj uwierzytelnieniem testowym" (server-side signing with a test certificate;
   enter context and NIP/PESEL), not available on DEMO/PROD; „Logowanie Profilem Zaufanym możliwe
@@ -285,16 +304,147 @@ Checked from a normal network; supersedes facts 18, 24, 25 and the related unset
   środowisku testowym (TE)".
 - **DEMO and MCU:** „uprawnienia i certyfikaty nadane w MCU nie są dostępne w środowisku
   przedprodukcyjnym Aplikacji Podatnika KSeF 2.0"; DEMO actions do not affect MCU (DEMO page).
+  **Removed from the DEMO page on 16.12.2026** (fact N10); no current MF page states it.
 - **SDK defaults:** the C# library's `KSeFClientOptions.BaseUrl` defaults to empty; only the sample
   apps (C# `KSeF.DemoWebApp`, Java `demo-web-app`) default to TEST.
 - **Komunikaty 17 and 22 June 2026:** those are publication dates of the maintenance notices, not
   necessarily the work dates.
 
+## Update 2026-12-17: Nowa Aplikacja Podatnika KSeF (new AP, TEST since 16.12.2026)
+
+Fetched live on 2026-12-17 (curl, pdftotext, page screenshots rendered from the PDF). All Tier 3
+(portal pages, news) except the instruction PDF (Tier 2, MF technical documentation).
+
+**Portal restructure (16.12.2026).** The menu item „Aplikacja Podatnika KSeF 2.0” is now „Aplikacja
+Podatnika KSeF” (https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-1/, published 16.12.2026),
+which links two sections: „Aplikacja Podatnika KSeF to dotychczas obowiązująca wersja aplikacji.
+Nowa wersja Aplikacji Podatnika KSeF to udoskonalona wersja aplikacji w nowej odsłonie zawierająca
+zmiany funkcjonalne i wizualne oraz zgłaszane prze użytkowników postulaty.” (sic, „prze”). Old
+section URLs under `/aplikacja-podatnika-ksef-20/` return HTTP 404 (checked 2026-12-17); the same
+pages moved under `/aplikacja-podatnika-ksef/`:
+
+| Old URL (404)                                                                                                     | New URL (200)                                                                                                  |
+| ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/                                                          | https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ (production AP; modified 16.12.2026)                     |
+| https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/               | https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/               |
+| https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/ | https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/ |
+
+New pages: https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ and
+https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-testowa/.
+
+- **N1. A new AP („Nowa Aplikacja Podatnika KSeF”) on TEST since 16.12.2026; DEMO planned
+  30.12.2026; PROD from 1.01.2027.** „Od 16 grudnia 2026 r. udostępniamy Nową Aplikację Podatnika
+  KSeF w wersji testowej.” „Od 30 grudnia 2026 r. planujemy udostępnienie Nowej Aplikacji Podatnika
+  KSeF w wersji przedprodukcyjnej (Demo).” „Nowa Aplikacja Podatnika KSeF w wersji produkcyjnej
+  będzie dostępna od 1 stycznia 2027 r.” —
+  https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (published 16.12.2026). Tier 3.
+  Confidence: HIGH (TEST, stated as done), MEDIUM (DEMO „planujemy”), HIGH wording for PROD („będzie
+  dostępna”), but a future date. Ania-relevant: yes.
+- **N2. New AP TEST address: https://nowa-ap-test.ksef.mf.gov.pl** (link „Przejdź do Nowej Aplikacji
+  Podatnika KSeF - wersja testowa”) — new AP test page. HTTP 200 on 2026-12-17 (Angular app „Krajowy
+  System e-Faktur”). The production and DEMO addresses of the new AP are NOT stated anywhere (probe:
+  `nowa-ap-demo.ksef.mf.gov.pl` → HTTP 403, `nowa-ap.ksef.mf.gov.pl` → no connection; do not infer
+  an address from this). Tier 3. HIGH (TEST URL). Ania-relevant: yes.
+- **N3. The old AP is not switched off.** „Udostępnienie nowej Aplikacji Podatnika KSeF nie oznacza
+  jednoczesnego zakończenia funkcjonowania dotychczasowej aplikacji. Proces przechodzenia na nowe
+  rozwiązanie jest realizowany stopniowo.” — podatki.gov.pl news „Testowa wersja nowej Aplikacji
+  Podatnika KSeF już dostępna” (16.12.2026),
+  https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna.
+  The new AP login screen shows a banner „Poprzednia wersja Aplikacji Podatnika KSeF jest nadal
+  dostępna” with a button „Przejdź do poprzedniej wersji aplikacji” (instruction PDF, screenshots
+  pp. 5 and 8). The old test-AP page still exists (moved, modified 16.12.2026) and still links
+  https://ap-test.ksef.mf.gov.pl (HTTP 200 on 2026-12-17); the old DEMO page still links
+  https://ap-demo.ksef.mf.gov.pl; the production page still links https://ap.ksef.mf.gov.pl. No end
+  date for the old AP is announced in any source read. Tier 3. HIGH. Ania-relevant: yes.
+- **N4. Same feature list as the old AP, plus „nowe rozwiązania funkcjonalne i wizualne”.** „Nowa
+  Aplikacja Podatnika KSeF zapewnia funkcjonalności dostępne w dotychczasowej wersji Aplikacji
+  Podatnika KSeF, a dodatkowo oferuje nowe rozwiązania funkcjonalne i wizualne. Aplikacja częściowo
+  uwzględnia postulaty zgłaszane przez przedsiębiorców.” — new AP page. No list of what is new is
+  published (the feature bullets are identical to the old AP's). Tier 3. HIGH (wording); the
+  concrete differences: NOT FOUND. Ania-relevant: yes.
+- **N5. New AP TEST: no legal effect, fictitious data, periodic purge, connected to API TEST.** „W
+  środowisku testowym użytkownik może posługiwać się dowolnymi, fikcyjnymi danymi. Żadna z czynności
+  nie niesie za sobą skutków prawnych. Dane w testowej wersji Nowej Aplikacji Podatnika będą
+  okresowo usuwane.” „Aplikacja Podatnika KSeF udostępniona w wersji testowej jest zintegrowana ze
+  środowiskiem testowym (integracyjnym) interfejsu programistycznego API KSeF 2.0.” — new AP test
+  page. Tier 3. HIGH. Ania-relevant: yes.
+- **N6. Test-login instruction updated to v1.1 (16.12.2026) for the new AP.** File
+  https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf
+  (15 pp.; listed on „Pliki do pobrania KSeF 2.0” under the new heading „Nowa Aplikacja Podatnika
+  KSeF” as „Instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF (PDF, 819,63
+  KB)”; the new AP test page points there instead of linking a file). Cover: „Instrukcja
+  uwierzytelnienia w Aplikacji Podatnika KSeF wersja 1.1, Grudzień 2026”; change history: 0.1
+  29.10.2025, 1.0 03.11.2025 „Publikacja dokumentu”, „1.1 16.12.2026 Aktualizacja dokumentu” (Z, all
+  chapters). It is therefore the next version of the old test instruction (`jxgjepcn`, v1.0),
+  rewritten for the new AP screens. Tier 2. HIGH.
+- **N7. How test login works in the new AP (v1.1, §1–1.1, pp. 5–8).** Tiles on the TEST login
+  screen: „Logowanie testowe” and „Certyfikat kwalifikowany” (+ expandable „Twój certyfikat nie
+  zawiera NIP ani PESEL – co zrobić?”). Steps for „Logowanie testowe”: confirm the statement „Jestem
+  świadomy(a), że uwierzytelniam się do ogólnodostępnego środowiska testowego KSeF, w którym należy
+  posługiwać się zanonimizowanymi, fikcyjnymi danymi.” → „Przejdź dalej” → „Typ identyfikatora”
+  (context) and its value → whether the certificate contains PESEL or NIP → signer „Typ
+  identyfikatora”: „Pieczęć NIP”, „Podpis NIP”, „Podpis PESEL”, „Fingerprint” → „Zaloguj się”.
+  „Wybranie którejkolwiek z opcji spowoduje, że krok pobrania wyzwania autoryzacyjnego, podpisania
+  go i odesłania do API zostanie wykonany po stronie serwera, bez konieczności ingerencji
+  użytkownika.” (p. 8). Tier 2. HIGH. Ania-relevant: yes (simplified).
+- **N8. What changed vs v1.0 (03.11.2025)**, from a text diff and the screenshots. Tier 2. HIGH.
+  Ania-relevant: partly (button names).
+  - Tile renamed „Zaloguj uwierzytelnieniem testowym” → „Logowanie testowe”; button „Uwierzytelnij
+    do aplikacji testowej” → „Zaloguj się”; a statement checkbox about anonymised, fictitious data
+    is now required before each path (test login, qualified certificate, fingerprint).
+  - Fingerprint: v1.0 asked for a „sześcioznakowego identyfikatora wygenerowanego dla odcisku
+    palca”; v1.1 asks for the „skrótu odcisku palca”, and the test screen has a button „Generuj nowy
+    certyfikat” described as „Generowanie testowego certyfikatu na potrzeby autoryzacji. Po
+    kliknięciu przycisku "Generuj certyfikat" uzyskasz SHA256 certyfikatu (do nadania uprawnienia).”
+    (screenshot p. 6).
+  - The Profil Zaufany chapter (v1.0 §1.2: „Logowanie Profilem Zaufanym możliwe jest wyłącznie na
+    środowisku przedprodukcyjnym (demo) oraz produkcyjnym”) is removed; the glossary entry „Środek
+    uwierzytelniania” now lists „login.gov.pl” where v1.0 had „Profil Zaufany (PZ)”.
+  - Qualified-certificate path: the compound identifier is now labelled „Identyfikator złożony
+    (samofakturowanie VAT-UE)”; the signed file can be dragged and dropped („Dodaj plik lub upuść go
+    tutaj”, `.xml` or `.xades`); the warning is stricter: „nie zaleca się testowania procesów
+    wnioskowania o Certyfikat KSeF po uwierzytelnieniu się produkcyjnym (rzeczywistym) podpisem
+    kwalifikowanym lub pieczęcią” (p. 11; v1.0: „Nie zaleca się stosowania pieczęci i podpisów z
+    prawdziwymi danymi na środowisku testowym (TE)”).
+  - Unchanged: test authentication only on TEST: „Na środowisku przedprodukcyjnym oraz produkcyjnym
+    opcja uwierzytelnienia testowego nie będzie dostępna.” (p. 5); permissions must be granted first
+    for a signer NIP other than the context NIP, a PESEL or a fingerprint, and for internal
+    identifier / VAT-UE contexts (pp. 7, 12).
+- **N9. Is the old test instruction superseded?** Partly. The new file continues its version history
+  (v1.1 after v1.0), but the old test-AP page still lists the v1.0 file as „Instrukcja
+  uwierzytelnienia w Aplikacji Podatnika KSeF wersja testowa (PDF, 608,39 KB)” and the file still
+  resolves (HTTP 200, unchanged sha256 `3c20120d…`, Last-Modified 03.11.2025). Reading: v1.0
+  describes the old AP TEST screens (ap-test), v1.1 the new AP TEST screens (nowa-ap-test). MF does
+  not say so explicitly. Confidence: MEDIUM.
+- **N10. What disappeared from the moved old-AP pages (16.12.2026).** Compared with Wayback Machine
+  copies (test page 2026-06-09, DEMO page 2026-07-22, production page 2026-12-06; the test and DEMO
+  copies showed „Zmodyfikowano: 16.01.2026”, so some changes may predate 16.12.2026) and the live
+  pages on 2026-12-17. Tier 3. HIGH (diff of captured texts).
+  - „2.0” dropped from every title and link text („Aplikacja Podatnika KSeF 2.0” → „Aplikacja
+    Podatnika KSeF”; PDF link text „... KSeF 2.0 wersja testowa” → „... KSeF wersja testowa”).
+  - Tokens: „generowanie i obsługę tokenów (do 31 grudnia 2026 r.)” → „generowanie i obsługę tokenów
+    z określoną datą obowiązywania tokena” (production, test and DEMO pages).
+  - Download formats: „XML, HTML lub PDF” → „XML lub PDF” (test and DEMO pages).
+  - Added: „certyfikaty zawężone”, „generowanie i obsługę zbiorczego identyfikatora płatności”
+    (production „faktur VAT_RR ... FA_RR(1)” was already there on 2026-12-06).
+  - Removed: the MCU paragraphs („Testowa wersja Aplikacji Podatnika KSeF 2.0 w zakresie
+    certyfikatów i uprawnień działa niezależnie od udostępnionego produkcyjnie 1 listopada 2025 r.
+    Modułu MCU...” on the test page; section „Testy Aplikacji Podatnika KSeF 2.0 a Moduł
+    Certyfikatów i Uprawnień” on the DEMO page) and the launch dates (3.11.2025, 15.11.2025, „aż do
+    uruchomienia produkcyjnego 1 lutego 2026 r.”).
+  - Hotline: „w dni robocze w godzinach 8:00–18:00” → „Infolinia KAS dedykowana Krajowemu Systemowi
+    e-Faktur jest dostępna całodobowo”.
+
 ## Unsettled Questions
 
 - Whether TEST/DEMO data are periodically purged, and retention of test invoices (not found).
-- Whether login.gov.pl / Profil Zaufany works on AP TEST; what the AP TEST login screen offers (e.g.
-  login „by NIP" without a signature) — not in any source read.
+- ~~Whether login.gov.pl / Profil Zaufany works on AP TEST; what the AP TEST login screen offers~~
+  Answered: test login „by NIP/PESEL/fingerprint” with server-side signing; Profil Zaufany only
+  DEMO/PROD (v1.0); new AP TEST shows test login and qualified certificate only (v1.1, fact N7).
+- What exactly is new in the new AP vs the old one (MF lists no differences, fact N4); the new AP's
+  DEMO and PROD addresses; when (if ever) the old AP and ap-test are switched off (fact N3).
+- Whether data entered in the old AP TEST and the new AP TEST are the same (both say they are
+  integrated with the API TEST environment, which suggests one data set; not stated).
 - Whether DEMO is open to every taxpayer or requires an application; whether PROD permissions appear
   on DEMO.
 - Whether invoices on AP TEST reach a counterparty only if they log in to TEST with that NIP
@@ -320,8 +470,9 @@ Proxy blocked all of these on 2026-11-12; verify from a normal network before pu
   https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
 - Podręcznik Aplikacji Podatnika KSeF 2.0 (06.08.2026) statements about the test/demo versions (not
   in KB).
-- MF page https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/ still lists the ap-test URL and
-  whether it lists the demo AP.
+- ~~MF page https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/ still lists the ap-test URL~~
+  Page moved to https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ (2026-12-17); it links the
+  test and DEMO subpages, which link ap-test and ap-demo.
 
 ## Suggested Sources
 
@@ -341,13 +492,27 @@ Fetched 2026-11-12 (link the GitHub pages):
 Recorded by earlier runs (not re-fetched):
 
 - Podręcznik KSeF 2.0 cz. II (§3.1–3.2.3), URL above
-- https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/
+- https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ (was `/aplikacja-podatnika-ksef-20/`, 404
+  since 16.12.2026)
 - https://ksef.podatki.gov.pl/komunikaty-techniczne/
+
+Fetched 2026-12-17:
+
+- https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/
+- https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-testowa/
+- https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/
+- https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/
+- Instrukcja uwierzytelnienia w Aplikacji Podatnika KSeF, wersja 1.1 (16.12.2026):
+  https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf
+- https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna
 - AP: https://ap-test.ksef.mf.gov.pl/web/, https://ap-demo.ksef.mf.gov.pl/,
   https://ap.ksef.mf.gov.pl/
 
 ## Warning: Common Misconceptions
 
+- **„Od 1 stycznia 2027 stara Aplikacja Podatnika znika.”** Not stated: MF says the new AP's
+  production version will be available from 1.01.2027 and the switch is gradual; no end date for the
+  old AP (facts N1, N3).
 - **„Środowisko testowe: web2te-ksef.mf.gov.pl."** Old URL; still in briefs `fa2-vs-fa3.md` (l.
   383+) and `ksef-dla-jdg.md` (l. 203+) and in a Java SDK test comment. Current:
   ap-test.ksef.mf.gov.pl/web/ (fact 6).
@@ -365,6 +530,9 @@ Recorded by earlier runs (not re-fetched):
 ## Freshness Markers
 
 - All URLs (AP, API, QR, Latarnia) → re-check before publication and monthly.
+- New AP: DEMO planned 2026-12-30, PROD 2027-01-01 → re-check
+  https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (source `ksef-new-ap`) after both
+  dates; watch for the new AP's PROD/DEMO hosts, a new AP manual and any end date for the old AP.
 - TEST rate-limit multiplier → re-check `limity-api.md` and GET `/rate-limits` after each API
   release.
 - Maintenance window 16:00–18:00 → re-check `srodowiska.md`.

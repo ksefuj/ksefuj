@@ -68,6 +68,18 @@ api.sejm.gov.pl (briefs: `rozporzadzenie-ksef-i-tokeny.md`, `mf-faq-podreczniki-
 | 22  | Outage notices on the MF technical-notices page: Profil Zaufany outages 2026-05-05 and 2026-05-11; maintenance 27.08 (2026); AP production difficulties 2026-09-25.                                                                                                                                                                                          | https://ksef.podatki.gov.pl/komunikaty-techniczne/                                                 | 3     | HIGH (dates only; texts not extracted)                 |
 | 23  | Ukrainian JDG: no specific MF statement found. Applicable general rules: foreign eID unsupported (fact 2); qualified signature without NIP/PESEL → fingerprint registration (facts 10, 14). Whether a given person has access to Profil Zaufany/mObywatel is outside the corpus (**UNVERIFIED**).                                                            | —                                                                                                  | —     | NOT FOUND                                              |
 
+**Update 2026-12-17 (facts 19–20).** Fact 20 is no longer unverified: the MF test-AP page (moved on
+16.12.2026 to
+https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/)
+links https://ap-test.ksef.mf.gov.pl (HTTP 200). A second, new AP exists: TEST
+https://nowa-ap-test.ksef.mf.gov.pl since 16.12.2026, DEMO planned 30.12.2026, production „od 1
+stycznia 2027 r.” (https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/); the old AP
+(https://ap.ksef.mf.gov.pl) stays available, „Proces przechodzenia na nowe rozwiązanie jest
+realizowany stopniowo” (podatki.gov.pl, 16.12.2026). The new AP's TEST login screen shows „Logowanie
+testowe” and „Certyfikat kwalifikowany” (instruction v1.1, 16.12.2026, p. 5); its production login
+screen is not documented yet, so login.gov.pl in the new AP PROD is NOT FOUND. Details:
+`srodowisko-testowe-ksef.md` facts N1–N10.
+
 ## Contradictions & Ambiguities
 
 - **Podpis zaufany in the API docs vs the regulation.** CIRFMF `uwierzytelnianie.md` §2.1 (header

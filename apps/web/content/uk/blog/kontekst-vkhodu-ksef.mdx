@@ -2,6 +2,7 @@
 title: "Контекст входу в KSeF: який NIP вводити"
 description: "Контекст означає фірму, від імені якої ти дієш у KSeF. JDG вводить свій NIP, а бухгалтер вводить NIP клієнта, який надав йому повноваження."
 date: 2026-11-16
+updated: 2026-12-17
 section: blog
 locale: uk
 slug: "kontekst-vkhodu-ksef"
@@ -24,6 +25,8 @@ sources:
     url: "https://github.com/CIRFMF/ksef-api/blob/main/open-api.json"
   - label: "Інструкція автентифікації в Aplikacja Podatnika KSeF 2.0, тестова версія"
     url: "https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf"
+  - label: "Інструкція тестової автентифікації в Nowa Aplikacja Podatnika KSeF, версія 1.1"
+    url: "https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
 translations:
   pl: "kontekst-logowania-ksef"
   en: "ksef-login-context"
@@ -110,11 +113,15 @@ KSeF пустить тебе лише туди, де ти маєш хоча б �
 
 ## Як ввести контекст у тестовому середовищі?
 
-У тестовому середовищі обираєш «Zaloguj uwierzytelnieniem testowym» (увійти через тестову автентифікацію), вводиш контекст (наприклад, NIP фірми), а також NIP або PESEL людини, яка входить. Profil Zaufany працює лише в DEMO і в продуктивному середовищі. Подробиці є в [посібнику про тестове середовище](/uk/guides/testove-seredovyshche-ksef).
+У тестовій версії нинішнього застосунку Aplikacja Podatnika (ap-test.ksef.mf.gov.pl) обираєш «Zaloguj uwierzytelnieniem testowym» (увійти через тестову автентифікацію), вводиш контекст (наприклад, NIP фірми), а також NIP або PESEL людини, яка входить. Profil Zaufany працює лише в DEMO і в продуктивному середовищі. Подробиці є в [посібнику про тестове середовище](/uk/guides/testove-seredovyshche-ksef). У тестовій версії нового застосунку Nowa Aplikacja Podatnika KSeF (nowa-ap-test.ksef.mf.gov.pl, з 16 грудня 2026 р.) ця плитка називається «Logowanie testowe» (тестовий вхід), а контекст вводиш так само.
 
 <Source
   href="https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf"
   label="Інструкція автентифікації в Aplikacja Podatnika KSeF 2.0, тестова версія"
+/>
+<Source
+  href="https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
+  label="Інструкція тестової автентифікації в Nowa Aplikacja Podatnika KSeF, версія 1.1"
 />
 
 Якщо працюєш із бухгалтерським бюро, а воно не може увійти у твій контекст, [надай йому повноваження в KSeF](/uk/guides/dostup-do-ksef-dlya-bukhgaltera).

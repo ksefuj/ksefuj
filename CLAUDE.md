@@ -24,10 +24,11 @@ invoices (art. 145n) are also allowed until then. The financial penalty of art. 
 tax, 18.7% of the total when no tax is shown) applies from January 1, 2027 in the law in force, but
 MF announced on 2026-09-16 a deferral to the end of 2027; government bill UD477 (Sejm druk 3245),
 passed by the Sejm without amendments on 2026-11-06 (437/1/1), moves it to January 1, 2028. The
-Senate made no amendments (2026-11-26); sent to the President 2026-11-27. Not yet law as of
-2026-12-10: not among the acts the President has signed and not published in Dz.U. (entry into force
-2026-12-31 once published). Details: `docs/knowledge-base/briefs/sankcje-ksef-ud477.md`. The XML
-schema is published by the Ministry of Finance.
+Senate made no amendments (2026-11-26); sent to the President 2026-11-27; signed by the President
+2026-12-16. Not yet published in Dz.U. as of 2026-12-17 (entry into force 2026-12-31 once
+published); until then the act in force still says January 1, 2027. Details:
+`docs/knowledge-base/briefs/sankcje-ksef-ud477.md`. The XML schema is published by the Ministry of
+Finance.
 
 ## Architecture
 
@@ -274,7 +275,11 @@ Follow official FA(3) specification (§2.6) decimal precision limits:
 - Aplikacja Podatnika KSeF 2.0 (production): https://ap.ksef.mf.gov.pl/
 - Test environment (fake data, no legal effect): https://ap-test.ksef.mf.gov.pl/web/ (API docs:
   https://api-test.ksef.mf.gov.pl/docs/v2; demo: https://ap-demo.ksef.mf.gov.pl/). The old
-  `web2te-ksef.mf.gov.pl` does not resolve.
+  `web2te-ksef.mf.gov.pl` does not resolve. MF's second app, "Nowa Aplikacja Podatnika KSeF", has a
+  test version at https://nowa-ap-test.ksef.mf.gov.pl since 2026-12-16 (demo planned 2026-12-30,
+  production from 2027-01-01; hosts not published); the current app keeps running, no end date
+  announced. MF portal pages moved from `/aplikacja-podatnika-ksef-20/...` (404) to
+  `/aplikacja-podatnika-ksef/...`.
 - Official API spec and changelog: https://github.com/CIRFMF/ksef-api (docs merged from ksef-docs)
 - KSeF tokens: the regulation (Dz.U. 2025 poz. 1815 §13) ends them 2026-12-31, but MF decided to
   keep them; a draft amendment (RCL 12416152, 27 Oct 2026, not law) would keep pre-2027 tokens until

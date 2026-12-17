@@ -2,7 +2,10 @@
 title: "Як користуватися тестовим середовищем KSeF"
 description: "Тестова Aplikacja Podatnika працює на ap-test.ksef.mf.gov.pl/web/. Надіслані туди документи не є рахунками. Вводь вигадані дані: їх можуть побачити інші."
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-17
+status:
+  date: 2026-12-17
+  change: "16 грудня 2026 р. МФ відкрило тестову версію нового застосунку Nowa Aplikacja Podatnika KSeF. Нинішній застосунок працює далі."
 section: guides
 locale: uk
 slug: "testove-seredovyshche-ksef"
@@ -13,14 +16,20 @@ sources:
     url: "https://github.com/CIRFMF/ksef-api/blob/main/srodowiska.md"
   - label: "Посібник KSeF 2.0, ч. II"
     url: "https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf"
-  - label: "МФ: Aplikacja Podatnika KSeF 2.0"
-    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/"
-  - label: "МФ: Aplikacja Podatnika KSeF 2.0, тестова версія"
-    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/"
-  - label: "МФ: Aplikacja Podatnika KSeF 2.0, передпродуктивна версія (Demo)"
-    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/"
+  - label: "МФ: Aplikacja Podatnika KSeF"
+    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/"
+  - label: "МФ: Aplikacja Podatnika KSeF, тестова версія"
+    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/"
+  - label: "МФ: Aplikacja Podatnika KSeF, передпродуктивна версія (Demo)"
+    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/"
   - label: "МФ: інструкція з автентифікації в тестовій Aplikacja Podatnika KSeF 2.0"
     url: "https://ksef.podatki.gov.pl/media/jxgjepcn/instrukcja-uwierzytelnienia-w-aplikacji-podatnika-ksef-20-wersja-testowa.pdf"
+  - label: "МФ: Nowa Aplikacja Podatnika KSeF"
+    url: "https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/"
+  - label: "МФ: тестова версія нової Aplikacja Podatnika KSeF уже доступна (16.12.2026)"
+    url: "https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna"
+  - label: "МФ: інструкція з тестової автентифікації в Nowa Aplikacja Podatnika KSeF, версія 1.1"
+    url: "https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
   - label: "МФ: технічні повідомлення KSeF"
     url: "https://ksef.podatki.gov.pl/komunikaty-techniczne/"
   - label: "CIRFMF ksef-api: автентифікація"
@@ -54,12 +63,32 @@ translations:
 Стан на 12 листопада 2026 року.
 
 <Source
-  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/"
-  label="МФ: Aplikacja Podatnika KSeF 2.0"
+  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/"
+  label="МФ: Aplikacja Podatnika KSeF"
 />
 <Source
   href="https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf"
   label="Посібник KSeF 2.0, ч. II, розд. 3.2.1"
+/>
+
+16 грудня 2026 р. МФ відкрило також тестову версію нового застосунку Nowa Aplikacja Podatnika KSeF
+за адресою [nowa-ap-test.ksef.mf.gov.pl](https://nowa-ap-test.ksef.mf.gov.pl/). Передпродуктивну
+версію (Demo) МФ планує відкрити з 30 грудня 2026 р., а продуктивну з 1 січня 2027 р. Нинішній
+застосунок працює далі, а перехід на новий має бути поступовим. У новій тестовій версії входиш через
+плитку «Logowanie testowe» (тестовий вхід; інструкція МФ, версія 1.1). Цей посібник описує нинішній
+застосунок.
+
+<Source
+  href="https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/"
+  label="МФ: Nowa Aplikacja Podatnika KSeF"
+/>
+<Source
+  href="https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna"
+  label="МФ: тестова версія нової Aplikacja Podatnika KSeF уже доступна (16.12.2026)"
+/>
+<Source
+  href="https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
+  label="МФ: інструкція з тестової автентифікації в Nowa Aplikacja Podatnika KSeF, версія 1.1"
 />
 
 ## Чим відрізняються TEST, DEMO і продуктивне середовище?
@@ -103,8 +132,8 @@ TEST, не обов'язково пройде в продуктивному се
   label="CIRFMF: середовища KSeF, примітка"
 />
 <Source
-  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/"
-  label="МФ: Aplikacja Podatnika KSeF 2.0, тестова версія"
+  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/"
+  label="МФ: Aplikacja Podatnika KSeF, тестова версія"
 />
 
 Чим ще TEST відрізняється від продуктивного середовища:
@@ -156,8 +185,7 @@ API такий сертифікат створює, зокрема, програ
 DEMO вимагає справжніх даних для входу й справжніх повноважень, так само як продуктивне середовище.
 Туди входиш, наприклад, через Profil Zaufany, у контексті NIP, що відповідає
 реєстру власників фірм. Тому посібник Мінфіну називає DEMO публічно недоступним, хоча документація
-API зараховує його до публічних середовищ. Повноваження й сертифікати, надані в продуктивному Модулі
-сертифікатів і повноважень (MCU), у DEMO недоступні, а дії в DEMO нічого не змінюють у продуктивному
+API зараховує його до публічних середовищ. Дії в DEMO нічого не змінюють у продуктивному
 середовищі.
 
 <Source
@@ -165,8 +193,8 @@ API зараховує його до публічних середовищ. По
   label="МФ: інструкція з автентифікації в тестовій Aplikacja Podatnika KSeF 2.0"
 />
 <Source
-  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/"
-  label="МФ: Aplikacja Podatnika KSeF 2.0, передпродуктивна версія (Demo)"
+  href="https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-przedprodukcyjna-demo/"
+  label="МФ: Aplikacja Podatnika KSeF, передпродуктивна версія (Demo)"
 />
 <Source
   href="https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"

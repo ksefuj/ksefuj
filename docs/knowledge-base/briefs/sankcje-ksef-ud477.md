@@ -1,6 +1,6 @@
 # Research Brief: Kary za błędy w KSeF: art. 106ni i projekt UD477
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-14 (process
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-17 (process
 status only) **For content:** update of posts that say "kary od 1 stycznia 2027" (see CONTENT IMPACT
 in the PR)
 
@@ -11,12 +11,13 @@ financial penalty of art. 106ni applies from 1 January 2027. The Ministry of Fin
 2026-09-16 that it will defer it to the end of 2027; the government bill UD477 (Sejm print 3245),
 which moves art. 106ni ust. 1–3 and 5–7 to 1 January 2028, was passed by the Sejm on 2026-11-06
 without amendments (437 for, 1 against, 1 abstaining); the Senate made no amendments on 2026-11-26
-and the act went to the President on 2026-11-27. It is not yet law as of 2026-12-10 (not on the
-President's lists of signed acts, not published in Dz.U.; see the live check below).
+and the act went to the President on 2026-11-27. The President signed it on 2026-12-16 (President's
+list „Ustawy podpisane w grudniu 2026 r.", item 17); as of 2026-12-17 it is not yet published in
+Dz.U., so it is not yet in force (see the live check below).
 
-**What changes the answer:** whether the act passed by the Sejm gets through the Senate and the
-President and is published in Dziennik Ustaw before 31 December 2026 (entry into force: 31 December
-2026, art. 3). Until publication the binding text still says 1 January 2027.
+**What changes the answer:** whether the act, signed on 2026-12-16, is published in Dziennik Ustaw
+before 31 December 2026 (entry into force: 31 December 2026, art. 3). Until it is published and in
+force the binding text still says 1 January 2027.
 
 ## Key Facts (ready to use)
 
@@ -159,6 +160,24 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
      druk 3245; „Ustawy zawetowane": no entry for druk 3245. The 21-day period from presentation (27
      Nov) ends about 18 Dec 2026 (art. 122 ust. 2 Konstytucji; computed, not stated by a source).
      Confidence: HIGH.
+   - **Live check 2026-12-17 (about 11:00–11:20 CET). SIGNED, not yet published.** (1) President's
+     list „Ustawy podpisane w grudniu 2026 r." (page dated 11.12.2026, now 22+ items), item 17:
+     „Ustawę z dnia 6 listopada 2026 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy o
+     zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw (numer druku
+     sejmowego 3245) – podpisana 16 grudnia 2026 r.":
+     https://www.prezydent.pl/prawo/ustawy-podpisane/ustawy-podpisane-w-grudniu-2026-r,132344 . The
+     linked KPRP note confirms the content: art. 145e ust. 1 to 30 June 2030, art. 106ni penalties
+     „do dnia 1 stycznia 2028 r. terminu wejścia w życie", „Ustawa wchodzi w życie z dniem 31
+     grudnia 2026 r.":
+     https://www.prezydent.pl/storage/file/core_files/2026/12/15/98f2301efa01953a74fe3dc6e2b9bf99/druk%203245%20informacja%20prasowa%20ws%20nowelizacji%20VAT%20system%20KSeF.pdf
+     . (2) Dziennik Ustaw: https://api.sejm.gov.pl/eli/acts/DU/2026 ,
+     https://eli.gov.pl/api/acts/DU/2026 and https://dziennikustaw.gov.pl/DU/rok/2026 all end at
+     poz. 1713 (announced 2026-12-16); no act dated 6 November 2026 amending the VAT Act. **Not
+     published yet**, so no Dz.U. position. (3) Sejm process API
+     https://api.sejm.gov.pl/sejm/term10/processes/3245 still ends at „Ustawę przekazano
+     Prezydentowi do podpisu" 2026-11-27 (no signature stage, `ELI` empty); the API lags the
+     President's list. Confidence: HIGH (signature date from the official KPRP list), HIGH (not in
+     Dz.U. as of the check).
 6. **Content of UD477 (draft text):**
    - art. 2 pkt 1: in art. 106ni ust. 1 pkt 2 the words „lub 3" are struck;
    - art. 2 pkt 2: new art. 23 pkt 5 of the 2023 amending act: art. 1 pkt 24 „w zakresie art. 106ni
@@ -181,10 +200,10 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
 
 ## Unsettled Questions
 
-- Will the act be signed and published by 31 December 2026? Do NOT state 2028 as law until it is
-  published; say "Sejm uchwalił 6 listopada 2026 r., Senat przyjął bez poprawek 26 listopada, ustawa
-  trafiła do Prezydenta 27 listopada i na 10 grudnia nie była podpisana ani opublikowana" (as of
-  2026-12-10).
+- Will the act, signed on 2026-12-16, be published in Dz.U. by 31 December 2026? Do NOT state 2028
+  as the law in force until it is published; say "Prezydent podpisał ustawę 16 grudnia 2026 r.; do
+  publikacji w Dzienniku Ustaw i wejścia w życie (31 grudnia 2026 r.) obowiązuje termin 1 stycznia
+  2027 r." (as of 2026-12-17). Once published, record the Dz.U. poz. here.
 - The official text after third reading (3245_u3.pdf) was not retrievable (HTTP 404); re-check and
   quote from it once available. sejm.gov.pl pages return 403 to non-browser clients.
 - Does the deferral to 2028 also move art. 106ni ust. 4 (penalty for not issuing offline24 invoice
@@ -209,6 +228,8 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
 - Sejm, głosowania nr 64 i 65, 68. posiedzenie, 6.11.2026:
   https://api.sejm.gov.pl/sejm/term10/votings/68/64 ,
   https://api.sejm.gov.pl/sejm/term10/votings/68/65
+- Prezydent RP, „Ustawy podpisane w grudniu 2026 r." (item 17, druk 3245, signed 16.12.2026):
+  https://www.prezydent.pl/prawo/ustawy-podpisane/ustawy-podpisane-w-grudniu-2026-r,132344
 - MF, Najczęstsze pytania (Q2, Q3): https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/
 
 ## Warning: Common Misconceptions
@@ -218,8 +239,9 @@ President and is published in Dziennik Ustaw before 31 December 2026 (entry into
   invoice outside KSeF is a formal defect (MF FAQ Q4), and the deduction right is kept if art. 86 is
   met (Q1).
 - „Kary to art. 106gc": wrong, art. 106ni.
-- „Sejm uchwalił, więc kary są od 2028": not yet. As of 2026-12-10 the Senate has passed it without
-  amendments (2026-11-26), but it still needs the President's signature and publication.
+- „Sejm uchwalił, więc kary są od 2028": not yet. The Senate passed it without amendments
+  (2026-11-26) and the President signed it on 2026-12-16, but as of 2026-12-17 it still needs
+  publication in Dz.U. (entry into force 2026-12-31).
 - „PiS chciał zwolnić z KSeF firmy wystawiające faktury do 10 000 zł miesięcznie" (press summaries):
   the amendment text (druk 3286-A) covers mikroprzedsiębiorcy (Prawo przedsiębiorców, art. 7 ust. 1
   pkt 1) from 1.12.2026 to 31.12.2027, with no 10 000 zł threshold. It was rejected.

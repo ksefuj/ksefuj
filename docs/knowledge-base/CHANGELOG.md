@@ -6,6 +6,66 @@ validator, none).
 
 ---
 
+## 2026-12-17 (targeted update from `pnpm check:sources`: new AP, AP pages moved, JPK_ST exemption; `Last checked` updated)
+
+Verified live from a local run on 2026-12-17 (curl, pdftotext, api.sejm.gov.pl, Wayback Machine
+copies for the before-state of the moved pages). Scope: the three changes reported by the source
+check; not a full weekly run.
+
+### Law
+
+- **Dz.U. 2026 poz. 1695 and 1697** (Rozporządzenia MFiG z 10.12.2026, in force 16.12.2026): PIT
+  taxpayers (PKPIR / księgi rachunkowe) and ryczałt taxpayers are exempt from keeping with software
+  and sending the fixed-asset register (ewidencja / wykaz środków trwałych oraz WNiP; JPK_ST; for
+  PIT księgi rachunkowe also the fixed-asset part) „za lata 2026–2028”. JPK_PKPIR and JPK_EWP are
+  not affected. https://dziennikustaw.gov.pl/DU/2026/1695,
+  https://dziennikustaw.gov.pl/DU/2026/1697. Impact: new brief `jpk-st-zwolnienie-2026-2028.md`; no
+  post covers e-księgi (none to update). Validator: none.
+- **Dz.U. 2026 poz. 1705** (jednolity tekst, ustawa o ograniczeniu prowadzenia działalności
+  gospodarczej przez osoby pełniące funkcje publiczne): not relevant (title only; no text file in
+  the ELI API). Impact: none.
+- Dz.U. scanned to poz. 1713 (2026-12-16): UD477 (art. 106ni deferral) still not published.
+- UD477 (druk 3245) signed by the President on 2026-12-16 (prezydent.pl, "Ustawy podpisane w grudniu
+  2026 r.", item 17); not in Dz.U. as of 2026-12-17. `sankcje-ksef-ud477.md`, root CLAUDE.md and the
+  dependent PL/EN/UK posts now say signed, awaiting publication.
+- MF removed the "niezależne od MCU" wording from the test and Demo pages; the test-environment
+  guides (PL/EN/UK) no longer state that production MCU permissions are unavailable in DEMO.
+
+### MF guidance and documentation
+
+- **Nowa Aplikacja Podatnika KSeF** (new AP): TEST since 16.12.2026 at
+  https://nowa-ap-test.ksef.mf.gov.pl; DEMO planned 30.12.2026; „w wersji produkcyjnej będzie
+  dostępna od 1 stycznia 2027 r.” (https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/). The
+  old AP stays: „nie oznacza jednoczesnego zakończenia funkcjonowania dotychczasowej aplikacji”
+  (https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna,
+  16.12.2026). No DEMO/PROD host and no new manual published.
+- **Test-login instruction v1.1** (16.12.2026, 15 pp.)
+  https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf
+  (new section „Nowa Aplikacja Podatnika KSeF” on „Pliki do pobrania”): next version of the v1.0
+  instruction (03.11.2025, `media/jxgjepcn`), rewritten for the new AP: tile „Logowanie testowe”,
+  button „Zaloguj się”, mandatory statement on fictitious data, fingerprint as SHA-256 „skrót” with
+  a „Generuj nowy certyfikat” button (v1.0: six-character identifier), Profil Zaufany chapter
+  removed. v1.0 still linked from the old test-AP page and resolving (unchanged hash).
+- **AP pages moved** (menu „Aplikacja Podatnika KSeF 2.0” → „Aplikacja Podatnika KSeF”):
+  `/aplikacja-podatnika-ksef-20/` → `/aplikacja-podatnika-ksef/`, test and DEMO subpages likewise
+  (old URLs 404). Removed or changed on these pages: „2.0” in names; tokens „(do 31 grudnia 2026
+  r.)” → „z określoną datą obowiązywania tokena”; „XML, HTML lub PDF” → „XML lub PDF”; MCU
+  independence paragraphs (test and DEMO pages) and 2025/2026 launch dates gone; hotline now
+  „całodobowo”. ap-test, ap-demo, ap hosts unchanged (HTTP 200).
+- Impact: briefs `srodowisko-testowe-ksef.md` (new section „Update 2026-12-17”, facts N1–N10, plus
+  facts 6, 7, 25, verification, questions, sources, misconceptions, freshness),
+  `kontekst-logowania-ksef.md` (fact 26 URL, new fact 26a, sources), `logowanie-ksef.md` (update
+  note), `aplikacja-podatnika-ksef-pierwsza-faktura.md` (fact 19, freshness),
+  `zwolniony-z-vat-ksef.md` (fact 15 URL). `sources.json`: `ksef-ap-test-version` URL moved; new
+  page source `ksef-new-ap`; `ksef-downloads`, `ksef-ap-test-version`, `ksef-new-ap`, `sejm-eli-du`
+  accepted with `--update`. Posts citing `/aplikacja-podatnika-ksef-20/` URLs (dead links) and the
+  test-login wording: `srodowisko-testowe-ksef` guide (PL/EN/UK), `zwolniony-z-vat-ksef` (PL/EN/UK),
+  `kontekst-logowania-ksef` (PL/EN/UK); test-login wording („Zaloguj uwierzytelnieniem testowym”,
+  Profil Zaufany not on TEST) also in `pierwsza-faktura-fa3` (PL/EN/UK) — still accurate for the old
+  AP TEST, not for the new one; not edited here. Validator: none.
+
+---
+
 ## 2026-12-16 (targeted update: new Wykaz Podatników VAT addresses; `Last checked` not updated)
 
 Verified live from a local run on 2026-12-16 (curl): the podatki.gov.pl notice, the new hosts and

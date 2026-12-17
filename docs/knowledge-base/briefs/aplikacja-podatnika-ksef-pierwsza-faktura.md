@@ -81,6 +81,20 @@ invoicing software **Tool context:** ksefuj.to — free KSeF XML validator
     production Aplikacja Podatnika KSeF 2.0, work on restoring service.
 18. **Consumers / receipts.** B2C invoices outside mandatory KSeF (FAQ Q23); receipts not in KSeF
     (Q24).
+19. **Update 2026-12-17: a new AP is coming; production from 1.01.2027.** MF publishes a „Nowa
+    Aplikacja Podatnika KSeF”: TEST since 16.12.2026 (https://nowa-ap-test.ksef.mf.gov.pl), DEMO
+    planned 30.12.2026, „Nowa Aplikacja Podatnika KSeF w wersji produkcyjnej będzie dostępna od 1
+    stycznia 2027 r.” — https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (Tier 3). It
+    „zapewnia funkcjonalności dostępne w dotychczasowej wersji ... a dodatkowo oferuje nowe
+    rozwiązania funkcjonalne i wizualne”; no list of changes and no new manual published. The old AP
+    is not switched off: „Udostępnienie nowej Aplikacji Podatnika KSeF nie oznacza jednoczesnego
+    zakończenia funkcjonowania dotychczasowej aplikacji. Proces przechodzenia na nowe rozwiązanie
+    jest realizowany stopniowo.” (podatki.gov.pl news, 16.12.2026). The production address of the
+    new AP is not published. Menu names and screens in this brief (AP manual 06.08.2026) describe
+    the old AP and may not match the new one. The MF page about the AP moved from
+    `/aplikacja-podatnika-ksef-20/` (404) to https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/;
+    „2.0” is dropped from the app's name on MF pages. Details: `srodowisko-testowe-ksef.md` facts
+    N1–N10. Confidence: HIGH (dates as announced), MEDIUM (PROD is a future date).
 
 ---
 
@@ -125,6 +139,7 @@ invoicing software **Tool context:** ksefuj.to — free KSeF XML validator
 | 10 000 zł rule ends 31.12.2026       | 2026-10-07 | VAT Act change (WATCHLIST)    |
 | Outage notice 25.09.2026             | 2026-10-07 | Notices page update           |
 | Mobile app capabilities              | 2026-10-07 | Mobile manual / release notes |
+| New AP PROD from 1.01.2027 (fact 19) | 2026-12-17 | After 2027-01-01; new manual  |
 
 ---
 
