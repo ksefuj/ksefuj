@@ -1,4 +1,12 @@
-331
+333
+Uwaga na fałszywe strony podszywające się pod serwis podatki.gov.pl
+Ostrzegamy przed fałszywymi stronami internetowymi, które podszywają się pod oficjalny serwis podatki.gov.pl.
+17.12.2026
+Ogłoszenia i wiadomości
+Okno serwisowe w systemach COI
+Informujemy o pracach serwisowych prowadzonych przez Centralny Ośrodek Informatyki (COI)
+17.12.2026
+Komunikaty techniczne
 Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna
 Informujemy, że testowa wersja Nowej Aplikacji Podatnika KSeF jest już dostępna
 16.12.2026
@@ -10,12 +18,6 @@ Komunikaty techniczne
 Wykaz Podatników VAT
 16.12.2026
 Komunikaty techniczne
-Rząd przyjął projekt ustawy ułatwiający inwestowanie w niepubliczne fundusze inwestycyjne zamknięte
-16.12.2026
-Ogłoszenia i wiadomości
-Rząd przyjął projekt wzmacniającej nadzór nad obrotem wyrobami tytoniowymi
-16.12.2026
-Ogłoszenia i wiadomości
 1
 2
 3

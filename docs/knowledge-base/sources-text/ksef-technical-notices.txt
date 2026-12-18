@@ -15,6 +15,10 @@ Szukaj
 9
 10
 »
+Informujemy o zaplanowanych pracach serwisowych w usługach profilu zaufanego i węzła krajowego
+opublikowano:
+17.12.2026
+Komunikaty techniczne
 Prace serwisowe na środowiskach testowych KSeF
 opublikowano:
 18.11.2026
@@ -50,10 +54,6 @@ Komunikaty techniczne
 Utrudnienia w dostępie do usług Profilu Zaufanego
 opublikowano:
 11.05.2026
-Komunikaty techniczne
-Planowana przerwa techniczna w dostępie do Profilu Zaufanego
-opublikowano:
-05.05.2026
 Komunikaty techniczne
 1
 2
