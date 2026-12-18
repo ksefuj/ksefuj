@@ -53,6 +53,8 @@ Kontakt
 Nie znajdujesz odpowiedzi na swoje pytania? Pomożemy na nie odpowiedzieć.
 Wybierz
 Aktualności
+17.12.2026
+Informujemy o zaplanowanych pracach serwisowych w usługach profilu zaufanego i węzła krajowego
 18.11.2026
 Prace serwisowe na środowiskach testowych KSeF
 13.10.2026
@@ -61,8 +63,6 @@ Możliwe utrudnienia w dostępie do faktur w Krajowym Systemie e-Faktur
 Utrudnienia w funkcjonowaniu Aplikacji Podatnika KSeF 2.0 w wersji produkcyjnej
 27.08.2026
 Prace serwisowe w usługach profilu zaufanego i węzła krajowego
-03.07.2026
-Wymiana certyfikatów dla Węzła Krajowego
 Zobacz wszystkie
 Podziel się
 X
