@@ -396,7 +396,7 @@
     },
     "terminy": {
       "metaTitle": "Business calendar 2027: ZUS, VAT and tax deadlines",
-      "metaDescription": "Business calendar with your 2027 ZUS, tax advance, VAT and annual return deadlines as a Polish sole trader, moved off weekends and holidays.",
+      "metaDescription": "2027 ZUS, tax advance, VAT and annual return deadlines for Polish sole traders, moved off weekends and holidays. Add them to your phone calendar.",
       "ogImageTitle": "Business calendar 2027",
       "title": "Business calendar",
       "intro": "ZUS, income tax advance, VAT and annual return deadlines, already moved off weekends and public holidays. Tailor them to your business and add them to your phone calendar.",
@@ -729,13 +729,13 @@
         "remindersCount": "Reminders ({count})",
         "reset": "Reset",
         "vat": {
-          "monthly": "VAT monthly",
-          "quarterly": "VAT quarterly",
-          "exempt": "VAT exempt"
+          "monthly": "Monthly VAT",
+          "quarterly": "Quarterly VAT",
+          "exempt": "VAT-exempt"
         },
         "advances": {
-          "monthly": "Advances monthly",
-          "quarterly": "Advances quarterly"
+          "monthly": "Monthly tax advances",
+          "quarterly": "Quarterly tax advances"
         },
         "taxForm": {
           "scale": "Tax scale",
