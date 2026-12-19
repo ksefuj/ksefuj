@@ -472,7 +472,7 @@
         "uncertain": "Termin niepewny",
         "uncertainHint": "Urzędy nie potwierdziły jeszcze tej daty. Szczegóły są w opisie.",
         "appliesTo": "Dotyczy:",
-        "nextYearNote": "Za grudzień 2027 r. ZUS i zaliczkę rozliczasz do czwartku 20 stycznia 2028 r., a JPK_V7 i VAT do wtorku 25 stycznia 2028 r."
+        "nextYearNote": "Terminy za grudzień i IV kwartał 2027 r. wypadają na początku 2028 r."
       },
       "appliesTo": {
         "everyone": "każdej JDG",

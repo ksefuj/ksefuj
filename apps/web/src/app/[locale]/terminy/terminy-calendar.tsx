@@ -143,6 +143,42 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
     setOrigin(window.location.origin);
   }, []);
 
+  // Keep "today" fresh for tabs left open: on returning to the tab and at the next Warsaw midnight.
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const schedule = () => {
+      const current = new Date();
+      const day = warsawDay(current);
+      // Binary-search the first instant of the next Warsaw day (DST-safe, at most 25h away).
+      let low = current.getTime();
+      let high = low + 26 * 3_600_000;
+      while (high - low > 1_000) {
+        const mid = Math.floor((low + high) / 2);
+        if (warsawDay(new Date(mid)) === day) {
+          low = mid;
+        } else {
+          high = mid;
+        }
+      }
+      const delay = high - current.getTime() + 500;
+      timer = setTimeout(() => {
+        setNow(new Date());
+        schedule();
+      }, delay);
+    };
+    const onVisible = () => {
+      if (document.visibilityState === "visible") {
+        setNow(new Date());
+      }
+    };
+    schedule();
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      clearTimeout(timer);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+  }, []);
+
   useEffect(() => {
     if (!copied) {
       return;
@@ -228,6 +264,53 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
       ({ event }) => event.date.startsWith("2027-") && Number(event.date.slice(5, 7)) === month,
     ).length,
   }));
+
+  const renderItem = ({ event, view }: (typeof views)[number]) => {
+    const status = today ? getMilestoneStatus(event, now ?? new Date()) : null;
+    const isPast = status?.phase === "past";
+    const isToday = status?.phase === "today";
+    const isTomorrow = status?.phase === "upcoming" && status.days === 1;
+    return (
+      <li
+        key={event.id}
+        className={cn("grid gap-x-4 gap-y-1 sm:grid-cols-[7rem_1fr]", isPast && "opacity-60")}
+      >
+        <p className="text-sm font-semibold text-slate-700 sm:pt-0.5">
+          {formatDateShort(t, event.date)}
+        </p>
+        <div className="space-y-1">
+          <div className="flex flex-wrap items-center gap-2">
+            <p className="font-bold leading-snug text-slate-900">{view.title}</p>
+            {isToday && <Badge variant="info">{t("list.today")}</Badge>}
+            {isTomorrow && <Badge variant="info">{t("list.tomorrow")}</Badge>}
+            {isPast && <Badge>{t("list.passed")}</Badge>}
+            {event.badges.includes("uncertain") && (
+              <span title={t("list.uncertainHint")}>
+                <Badge variant="warning">{t("list.uncertain")}</Badge>
+              </span>
+            )}
+            {event.badges.includes("noShift") && (
+              <span title={t("list.noShiftHint")}>
+                <Badge>{t("list.noShift")}</Badge>
+              </span>
+            )}
+          </div>
+          <p className="text-sm text-slate-600">{view.description}</p>
+          <p className="text-xs text-slate-500">
+            {t("list.appliesTo")} {view.appliesTo}
+            {view.shiftedFrom && (
+              <>
+                {" · "}
+                <span title={view.shiftedFromHint}>{view.shiftedFrom}</span>
+              </>
+            )}
+          </p>
+        </div>
+      </li>
+    );
+  };
+
+  const nextYearItems = views.filter(({ event }) => event.date.startsWith("2028-"));
 
   const setVat = (vat: VatMode) => applyProfile({ ...profile, vat });
   const setAdvances = (advances: AdvanceMode) => applyProfile({ ...profile, advances });
@@ -460,55 +543,7 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
                   {t("list.emptyMonth", { monthLoc: t(`months.locative.${month}`) })}
                 </p>
               ) : (
-                <ul className="space-y-4">
-                  {items.map(({ event, view }) => {
-                    const status = today ? getMilestoneStatus(event, now ?? new Date()) : null;
-                    const isPast = status?.phase === "past";
-                    const isToday = status?.phase === "today";
-                    const isTomorrow = status?.phase === "upcoming" && status.days === 1;
-                    return (
-                      <li
-                        key={event.id}
-                        className={cn(
-                          "grid gap-x-4 gap-y-1 sm:grid-cols-[7rem_1fr]",
-                          isPast && "opacity-60",
-                        )}
-                      >
-                        <p className="text-sm font-semibold text-slate-700 sm:pt-0.5">
-                          {formatDateShort(t, event.date)}
-                        </p>
-                        <div className="space-y-1">
-                          <div className="flex flex-wrap items-center gap-2">
-                            <p className="font-bold leading-snug text-slate-900">{view.title}</p>
-                            {isToday && <Badge variant="info">{t("list.today")}</Badge>}
-                            {isTomorrow && <Badge variant="info">{t("list.tomorrow")}</Badge>}
-                            {isPast && <Badge>{t("list.passed")}</Badge>}
-                            {event.badges.includes("uncertain") && (
-                              <span title={t("list.uncertainHint")}>
-                                <Badge variant="warning">{t("list.uncertain")}</Badge>
-                              </span>
-                            )}
-                            {event.badges.includes("noShift") && (
-                              <span title={t("list.noShiftHint")}>
-                                <Badge>{t("list.noShift")}</Badge>
-                              </span>
-                            )}
-                          </div>
-                          <p className="text-sm text-slate-600">{view.description}</p>
-                          <p className="text-xs text-slate-500">
-                            {t("list.appliesTo")} {view.appliesTo}
-                            {view.shiftedFrom && (
-                              <>
-                                {" · "}
-                                <span title={view.shiftedFromHint}>{view.shiftedFrom}</span>
-                              </>
-                            )}
-                          </p>
-                        </div>
-                      </li>
-                    );
-                  })}
-                </ul>
+                <ul className="space-y-4">{items.map(renderItem)}</ul>
               )}
             </div>
           );
@@ -519,6 +554,9 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
             {monthHeading(t, 1, 2028)}
           </h3>
           <p className="text-sm text-slate-600">{t("list.nextYearNote")}</p>
+          {nextYearItems.length > 0 && (
+            <ul className="space-y-4">{nextYearItems.map(renderItem)}</ul>
+          )}
         </div>
 
         <p className="text-sm">
