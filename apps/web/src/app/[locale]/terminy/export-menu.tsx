@@ -73,7 +73,7 @@ export function ExportMenu({
     <Popover
       title={t("export.button")}
       closeLabel={t("calendar.close")}
-      triggerClassName="inline-flex h-10 items-center justify-center gap-2 rounded-xl bg-violet-600 px-4 text-sm font-semibold text-white transition-colors hover:bg-violet-700 focus:outline-none focus:ring-2 focus:ring-violet-300"
+      triggerClassName="inline-flex h-10 w-full items-center justify-center gap-2 rounded-xl md:w-auto bg-violet-600 px-4 text-sm font-semibold text-white transition-colors hover:bg-violet-700 focus:outline-none focus:ring-2 focus:ring-violet-300"
       trigger={
         <>
           <CalendarIcon />

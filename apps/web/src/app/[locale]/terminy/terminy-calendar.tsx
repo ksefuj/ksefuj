@@ -25,15 +25,13 @@ import { CalendarToolbar } from "./calendar-toolbar";
 import { CATEGORY_ORDER, CATEGORY_STYLES } from "./categories";
 import { DayDetails } from "./day-details";
 import { ExportMenu } from "./export-menu";
+import { FilterBar } from "./filter-bar";
 import { MonthAgenda } from "./month-agenda";
 import { MonthGrid } from "./month-grid";
-import { Popover } from "./popover";
-import { ProfileControls } from "./profile-controls";
 import type { DayContext, EventView, ViewMode } from "./types";
 import { YearView } from "./year-view";
 
 const STORAGE_KEY = "terminy:profile";
-const HINT_KEY = "terminy:hint-dismissed";
 const PROFILE_PARAMS = ["vat", "adv", "form", "x"] as const;
 const DEFAULT_ORIGIN = "https://ksefuj.to";
 
@@ -58,42 +56,8 @@ function writeStoredProfile(profile: Profile | null) {
   }
 }
 
-function hintAlreadyDismissed(): boolean {
-  try {
-    return localStorage.getItem(HINT_KEY) !== null;
-  } catch {
-    return false;
-  }
-}
-
-function rememberHintDismissed() {
-  try {
-    localStorage.setItem(HINT_KEY, "1");
-  } catch {
-    // localStorage unavailable
-  }
-}
-
 function sameMonth(a: MonthRef, b: MonthRef): boolean {
   return a.year === b.year && a.month === b.month;
-}
-
-function PersonIcon() {
-  return (
-    <svg
-      viewBox="0 0 20 20"
-      className="h-4 w-4 shrink-0 text-slate-500"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.75"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <circle cx="10" cy="7" r="3" />
-      <path d="M4 16.5c.8-3 3-4.5 6-4.5s5.2 1.5 6 4.5" />
-    </svg>
-  );
 }
 
 export function TerminyCalendar({ postHref }: { postHref: string }) {
@@ -107,7 +71,7 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
   const [view, setView] = useState<ViewMode>("month");
   const [month, setMonth] = useState<MonthRef>(FIRST_MONTH);
   const [selectedDay, setSelectedDay] = useState<string | null>(null);
-  const [hintVisible, setHintVisible] = useState(false);
+  const [flashing, setFlashing] = useState(false);
   const detailsRef = useRef<HTMLDivElement>(null);
 
   // The URL wins over localStorage. Read after mount so the static HTML matches the first render.
@@ -123,7 +87,6 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
     if (isMonthInRange(todayMonth)) {
       setMonth(todayMonth);
     }
-    setHintVisible(!fromUrl && stored === null && !hintAlreadyDismissed());
   }, []);
 
   // Keep "today" fresh for tabs left open: on returning to the tab and at the next Warsaw midnight.
@@ -162,10 +125,14 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
     };
   }, []);
 
-  const dismissHint = useCallback(() => {
-    setHintVisible(false);
-    rememberHintDismissed();
-  }, []);
+  // Briefly tint the grid after a filter change so the effect is visible.
+  useEffect(() => {
+    if (!flashing) {
+      return;
+    }
+    const timer = setTimeout(() => setFlashing(false), 600);
+    return () => clearTimeout(timer);
+  }, [flashing]);
 
   const applyProfile = useCallback(
     (next: Profile) => {
@@ -181,9 +148,9 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
         taxForm: next.taxForm,
         extrasCount: countExtras(next),
       });
-      dismissHint();
+      setFlashing(true);
     },
-    [locale, dismissHint],
+    [locale],
   );
 
   const reset = useCallback(() => {
@@ -281,19 +248,13 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
     goToMonth(next);
   };
 
-  const summary = [
-    t(`summary.vat.${profile.vat}`),
-    t(`summary.taxForm.${profile.taxForm}`),
-    ...(countExtras(profile) > 0 ? [t("summary.reminders", { count: countExtras(profile) })] : []),
-  ].join(" · ");
-
   const title =
     view === "month" ? monthHeading(t, month.month, month.year) : t("calendar.yearHeading");
   const showPanel = view === "month";
 
   return (
     <div className="space-y-6">
-      <div className="space-y-3">
+      <div className="space-y-4">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-3 md:flex-nowrap">
           <CalendarToolbar
             t={t}
@@ -307,75 +268,33 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
             onToday={() => todayMonth && goToMonth(todayMonth)}
             onViewChange={changeView}
           />
-          <div className="flex min-w-0 flex-1 items-center gap-2 md:ml-auto md:flex-none">
-            <div className="relative min-w-0 flex-1 md:flex-none">
-              <Popover
-                title={t("profile.title")}
-                closeLabel={t("calendar.close")}
-                onOpenChange={(open) => open && dismissHint()}
-                triggerClassName="flex h-10 w-full min-w-0 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 text-left text-sm font-medium text-slate-700 transition-colors hover:border-violet-300 focus:outline-none focus:ring-2 focus:ring-violet-300 md:max-w-[22rem]"
-                trigger={
-                  <>
-                    <PersonIcon />
-                    <span className="truncate">{summary}</span>
-                  </>
-                }
-                panelClassName="md:w-[28rem]"
-              >
-                {() => (
-                  <ProfileControls
-                    t={t}
-                    profile={profile}
-                    onChange={applyProfile}
-                    onReset={reset}
-                  />
-                )}
-              </Popover>
-            </div>
+          <div className="w-full md:ml-auto md:w-auto">
             <ExportMenu t={t} locale={locale} profile={profile} origin={origin} />
           </div>
         </div>
-        {hintVisible && (
-          <div
-            role="note"
-            className="flex items-center gap-3 rounded-xl bg-violet-50 px-3.5 py-2 text-sm text-violet-900"
-          >
-            <p className="flex-1">{t("profile.hint")}</p>
-            <button
-              type="button"
-              onClick={dismissHint}
-              aria-label={t("profile.hintDismiss")}
-              className="-m-1 rounded-md p-1 text-violet-500 transition-colors hover:bg-violet-100 focus:outline-none focus:ring-2 focus:ring-violet-300"
-            >
-              <svg
-                viewBox="0 0 20 20"
-                className="h-4 w-4"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.75"
-                strokeLinecap="round"
-                aria-hidden="true"
-              >
-                <path d="M5 5l10 10M15 5L5 15" />
-              </svg>
-            </button>
-          </div>
-        )}
+        <FilterBar t={t} profile={profile} onChange={applyProfile} onReset={reset} />
       </div>
 
       <div className={cn("grid gap-6", showPanel && "lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]")}>
         <div className="min-w-0 space-y-3">
-          {view === "month" ? (
-            <MonthGrid
-              month={month}
-              ctx={ctx}
-              selectedDay={selectedDay}
-              onSelect={selectDay}
-              onMonthChange={goToMonth}
-            />
-          ) : (
-            <YearView ctx={ctx} onPickDay={pickDayFromYear} onPickMonth={pickMonthFromYear} />
-          )}
+          <div
+            className={cn(
+              "rounded-2xl transition-[background-color,box-shadow] duration-500",
+              flashing && "bg-violet-50 ring-4 ring-violet-100",
+            )}
+          >
+            {view === "month" ? (
+              <MonthGrid
+                month={month}
+                ctx={ctx}
+                selectedDay={selectedDay}
+                onSelect={selectDay}
+                onMonthChange={goToMonth}
+              />
+            ) : (
+              <YearView ctx={ctx} onPickDay={pickDayFromYear} onPickMonth={pickMonthFromYear} />
+            )}
+          </div>
           <ul
             aria-label={t("calendar.legendLabel")}
             className="flex flex-wrap gap-x-4 gap-y-1 px-1 text-xs text-slate-500"

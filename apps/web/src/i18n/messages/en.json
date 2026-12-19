@@ -250,7 +250,7 @@
     "asystentAi": "AI assistant",
     "toggleMenu": "Open or close menu",
     "mainNav": "Main menu",
-    "terminy": "2027 deadlines"
+    "terminy": "Business calendar"
   },
   "translationBanner": {
     "body": "This article isn't available in your language yet. You're reading the {language} original.",
@@ -395,16 +395,15 @@
       "source": "Source: NBP — exchange rates"
     },
     "terminy": {
-      "metaTitle": "Tax and ZUS deadlines 2027 for sole traders — ksefuj.to",
-      "metaDescription": "Your 2027 ZUS, tax advance, VAT and annual return deadlines as a Polish sole trader, already moved off weekends and holidays. Add them to your calendar.",
-      "ogImageTitle": "Tax and ZUS deadlines for 2027",
-      "title": "Tax and ZUS deadlines for 2027",
+      "metaTitle": "Business calendar 2027: ZUS, VAT and tax deadlines",
+      "metaDescription": "Business calendar with your 2027 ZUS, tax advance, VAT and annual return deadlines as a Polish sole trader, moved off weekends and holidays.",
+      "ogImageTitle": "Business calendar 2027",
+      "title": "Business calendar",
       "intro": "ZUS, income tax advance, VAT and annual return deadlines, already moved off weekends and public holidays. Tailor them to your business and add them to your phone calendar.",
       "scope": "The calendar covers a sole trader (JDG, jednoosobowa działalność gospodarcza) with no employees who pays ZUS social security contributions only for themselves.",
       "privacy": "We save your answers only in this browser and in the page address.",
       "shiftRule": "When a deadline falls on a Saturday, Sunday or public holiday, it moves to the next working day (art. 12 § 5 of the Tax Ordinance, Ordynacja podatkowa). The dates on this page already include that shift. The application for a ZUS contribution holiday and IKZE payments don’t move, and for Mały ZUS Plus registration and a change of tax form the shift isn’t certain.",
       "profile": {
-        "title": "Your business",
         "vat": {
           "title": "How do you settle VAT?",
           "monthly": "I pay VAT monthly (JPK_V7M)",
@@ -444,10 +443,7 @@
           "ikzeHint": "The last day to pay in with tax relief for 2027.",
           "ksefTokens": "The end of KSeF tokens",
           "ksefTokensHint": "If your invoicing software connects to KSeF with a token."
-        },
-        "reset": "Clear answers",
-        "hint": "To start, we show deadlines for a business that pays VAT and income tax advances monthly and is taxed on the tax scale. If that’s not you, click “VAT monthly · tax scale” and change your answers.",
-        "hintDismiss": "Dismiss the tip"
+        }
       },
       "upcoming": {
         "title": "Coming up",
@@ -502,7 +498,7 @@
         "helpGoogle": "Google Calendar opens and asks you to add the subscription. Google refreshes it on its own schedule and doesn’t say how often, so changes may arrive late.",
         "helpPrivacy": "A subscribed calendar fetches the deadlines from our server. The link contains only the answers you ticked here, none of your personal data.",
         "profileChanged": "After changing your answers, add the calendar again: the subscription uses the answers saved in the link.",
-        "calendarName": "Sole trader deadlines 2027 (ksefuj.to)",
+        "calendarName": "Business calendar 2027 (ksefuj.to)",
         "calendarDescription": "Tax and ZUS deadlines for 2027 for Polish sole traders (JDG) without employees, moved off weekends and public holidays. Sources (in Polish): {url}",
         "button": "Add to calendar"
       },
@@ -703,19 +699,6 @@
         "annual": "Annual and one-off",
         "reminder": "Your reminders"
       },
-      "summary": {
-        "vat": {
-          "monthly": "VAT monthly",
-          "quarterly": "VAT quarterly",
-          "exempt": "VAT-exempt"
-        },
-        "taxForm": {
-          "scale": "tax scale",
-          "linear": "flat tax",
-          "lumpSum": "ryczałt"
-        },
-        "reminders": "{count, plural, one {# reminder} other {# reminders}}"
-      },
       "details": {
         "back": "Show upcoming",
         "empty": "You have no deadlines on this day.",
@@ -739,6 +722,26 @@
         "christmasEve": "Christmas Eve",
         "christmas": "Christmas Day",
         "boxingDay": "Second Day of Christmas"
+      },
+      "filters": {
+        "label": "Tailor the calendar to your business:",
+        "reminders": "Reminders",
+        "remindersCount": "Reminders ({count})",
+        "reset": "Reset",
+        "vat": {
+          "monthly": "VAT monthly",
+          "quarterly": "VAT quarterly",
+          "exempt": "VAT exempt"
+        },
+        "advances": {
+          "monthly": "Advances monthly",
+          "quarterly": "Advances quarterly"
+        },
+        "taxForm": {
+          "scale": "Tax scale",
+          "linear": "Flat tax",
+          "lumpSum": "Ryczałt"
+        }
       }
     },
     "newsletter": {
@@ -782,7 +785,7 @@
     "info": "Information",
     "officesHow": "How to publish with us",
     "officesWrite": "Suggest a topic",
-    "terminy": "2027 deadlines"
+    "terminy": "Business calendar"
   },
   "articleFeedback": {
     "question": "Was this article helpful?",
@@ -955,7 +958,7 @@
           "cta": "See how it works"
         },
         "terminy": {
-          "title": "2027 deadline calendar",
+          "title": "Business calendar",
           "description": "ZUS, advance, VAT and annual return deadlines for your sole proprietorship, already moved off weekends and holidays. Add them to your phone's calendar."
         }
       },

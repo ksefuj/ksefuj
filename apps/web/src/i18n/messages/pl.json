@@ -250,7 +250,7 @@
     "asystentAi": "Asystent AI",
     "toggleMenu": "Otwórz lub zamknij menu",
     "mainNav": "Menu główne",
-    "terminy": "Terminy 2027"
+    "terminy": "Kalendarz przedsiębiorcy"
   },
   "translationBanner": {
     "body": "Ten artykuł nie jest jeszcze dostępny w Twoim języku. Czytasz oryginalną wersję w języku {language}.",
@@ -395,16 +395,15 @@
       "source": "Źródło: NBP — kursy walut"
     },
     "terminy": {
-      "metaTitle": "Kalendarz podatkowy i ZUS 2027 dla JDG — ksefuj.to",
-      "metaDescription": "Terminy ZUS, zaliczek, VAT i zeznań rocznych na 2027 r. dla Twojej JDG, już przesunięte z weekendów i świąt. Dodaj je do kalendarza w telefonie.",
-      "ogImageTitle": "Terminy podatkowe i ZUS na 2027 r.",
-      "title": "Terminy podatkowe i ZUS na 2027 r.",
+      "metaTitle": "Kalendarz przedsiębiorcy 2027: terminy ZUS, VAT i PIT",
+      "metaDescription": "Kalendarz przedsiębiorcy z terminami ZUS, zaliczek, VAT i PIT na 2027 r., przesuniętymi z weekendów i świąt. Dodaj je do kalendarza w telefonie.",
+      "ogImageTitle": "Kalendarz przedsiębiorcy 2027",
+      "title": "Kalendarz przedsiębiorcy",
       "intro": "Terminy ZUS, zaliczek, VAT i zeznań rocznych, już przesunięte z weekendów i świąt. Dopasuj je do swojej firmy i dodaj do kalendarza w telefonie.",
       "scope": "Kalendarz dotyczy jednoosobowej firmy bez pracowników, która płaci ZUS tylko za siebie.",
       "privacy": "Twoje odpowiedzi zapisujemy tylko w tej przeglądarce i w adresie strony.",
       "shiftRule": "Gdy termin wypada w sobotę, niedzielę lub święto, przesuwa się na najbliższy dzień roboczy (art. 12 § 5 Ordynacji podatkowej). Daty na tej stronie są już przesunięte. Nie przesuwają się wniosek o wakacje składkowe i wpłaty na IKZE, a przy zgłoszeniu do Małego ZUS Plus i zmianie formy opodatkowania przesunięcie nie jest pewne.",
       "profile": {
-        "title": "Twoja firma",
         "vat": {
           "title": "Jak rozliczasz VAT?",
           "monthly": "Płacę VAT co miesiąc (JPK_V7M)",
@@ -444,10 +443,7 @@
           "ikzeHint": "Ostatni dzień wpłat z ulgą za 2027 r.",
           "ksefTokens": "Końcu tokenów KSeF",
           "ksefTokensHint": "Jeśli Twój program do faktur łączy się z KSeF tokenem."
-        },
-        "reset": "Wyczyść odpowiedzi",
-        "hint": "Na start pokazujemy terminy dla firmy, która płaci VAT i zaliczki co miesiąc, a podatek liczy według skali. Jeśli u Ciebie jest inaczej, kliknij „VAT miesięcznie · skala” i zmień odpowiedzi.",
-        "hintDismiss": "Zamknij podpowiedź"
+        }
       },
       "upcoming": {
         "title": "Najbliższe terminy",
@@ -502,7 +498,7 @@
         "helpGoogle": "Otworzy się Kalendarz Google z prośbą o dodanie subskrypcji. Google odświeża ją sam i nie podaje, jak często, więc zmiany mogą dotrzeć z opóźnieniem.",
         "helpPrivacy": "Subskrybowany kalendarz pobiera terminy z naszego serwera. Link zawiera tylko zaznaczone tu odpowiedzi, bez Twoich danych.",
         "profileChanged": "Po zmianie odpowiedzi dodaj kalendarz jeszcze raz, bo subskrypcja korzysta z odpowiedzi zapisanych w linku.",
-        "calendarName": "Terminy JDG 2027 (ksefuj.to)",
+        "calendarName": "Kalendarz przedsiębiorcy 2027 (ksefuj.to)",
         "calendarDescription": "Terminy podatkowe i ZUS na 2027 r. dla JDG bez pracowników, przesunięte z weekendów i świąt. Źródła: {url}",
         "button": "Dodaj do kalendarza"
       },
@@ -703,19 +699,6 @@
         "annual": "Roczne i jednorazowe",
         "reminder": "Twoje przypomnienia"
       },
-      "summary": {
-        "vat": {
-          "monthly": "VAT miesięcznie",
-          "quarterly": "VAT kwartalnie",
-          "exempt": "zwolnienie z VAT"
-        },
-        "taxForm": {
-          "scale": "skala",
-          "linear": "liniowy",
-          "lumpSum": "ryczałt"
-        },
-        "reminders": "{count, plural, one {# przypomnienie} few {# przypomnienia} many {# przypomnień} other {# przypomnienia}}"
-      },
       "details": {
         "back": "Pokaż najbliższe",
         "empty": "Tego dnia nie masz żadnych terminów.",
@@ -739,6 +722,26 @@
         "christmasEve": "Wigilia Bożego Narodzenia",
         "christmas": "Boże Narodzenie",
         "boxingDay": "Drugi dzień Bożego Narodzenia"
+      },
+      "filters": {
+        "label": "Dopasuj kalendarz do swojej firmy:",
+        "reminders": "Przypomnienia",
+        "remindersCount": "Przypomnienia ({count})",
+        "reset": "Resetuj",
+        "vat": {
+          "monthly": "VAT co miesiąc",
+          "quarterly": "VAT co kwartał",
+          "exempt": "Zwolnienie z VAT"
+        },
+        "advances": {
+          "monthly": "Zaliczki co miesiąc",
+          "quarterly": "Zaliczki co kwartał"
+        },
+        "taxForm": {
+          "scale": "Skala podatkowa",
+          "linear": "Podatek liniowy",
+          "lumpSum": "Ryczałt"
+        }
       }
     },
     "newsletter": {
@@ -782,7 +785,7 @@
     "info": "Informacje",
     "officesHow": "Jak u nas publikować",
     "officesWrite": "Zaproponuj temat",
-    "terminy": "Terminy 2027"
+    "terminy": "Kalendarz przedsiębiorcy"
   },
   "articleFeedback": {
     "question": "Czy ten artykuł był pomocny?",
@@ -955,7 +958,7 @@
           "cta": "Zobacz, jak to działa"
         },
         "terminy": {
-          "title": "Kalendarz terminów 2027",
+          "title": "Kalendarz przedsiębiorcy",
           "description": "Terminy ZUS, zaliczek, VAT i zeznań dla Twojej JDG, już przesunięte z weekendów i świąt. Dodasz je do kalendarza w telefonie."
         }
       },

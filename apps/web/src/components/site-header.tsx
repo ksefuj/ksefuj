@@ -82,13 +82,13 @@ export function SiteHeader({ locale, languagePicker }: SiteHeaderProps) {
         ref={menuRef}
         className="sticky top-0 z-40 border-b border-slate-200 bg-[#FAFAF8] pt-[env(safe-area-inset-top)]"
       >
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 md:px-6">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-4 py-4 md:px-6">
           <Link href={p || "/"} className="hover:opacity-80 transition-opacity">
             <Logo size="md" />
           </Link>
 
           {/* Desktop nav */}
-          <nav aria-label={t("mainNav")} className="hidden lg:flex items-center gap-3 xl:gap-6">
+          <nav aria-label={t("mainNav")} className="hidden lg:flex items-center gap-2.5 xl:gap-4">
             {contentLinks.map(({ href, label }) => (
               <Link
                 key={href}
