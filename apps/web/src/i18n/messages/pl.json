@@ -396,7 +396,7 @@
     },
     "terminy": {
       "metaTitle": "Kalendarz przedsiębiorcy 2027: terminy ZUS, VAT i PIT",
-      "metaDescription": "Kalendarz przedsiębiorcy z terminami ZUS, zaliczek, VAT i PIT na 2027 r., przesuniętymi z weekendów i świąt. Dodaj je do kalendarza w telefonie.",
+      "metaDescription": "Kalendarz przedsiębiorcy: terminy ZUS, zaliczek, VAT i PIT od grudnia 2026 r. i na cały 2027 r., przesunięte z weekendów i świąt. Dodaj je do telefonu.",
       "ogImageTitle": "Kalendarz przedsiębiorcy 2027",
       "title": "Kalendarz przedsiębiorcy",
       "intro": "Terminy ZUS, zaliczek, VAT i zeznań rocznych, już przesunięte z weekendów i świąt. Dopasuj je do swojej firmy i dodaj do kalendarza w telefonie.",
@@ -440,7 +440,7 @@
           "taxFormChange": "Zmianie formy opodatkowania",
           "taxFormChangeHint": "Jeśli od 2027 r. chcesz przejść na inną formę.",
           "ikze": "Wpłatach na IKZE",
-          "ikzeHint": "Ostatni dzień wpłat z ulgą za 2027 r.",
+          "ikzeHint": "Ostatni dzień wpłat z ulgą za 2026 i 2027 r.",
           "ksefTokens": "Końcu tokenów KSeF",
           "ksefTokensHint": "Jeśli Twój program do faktur łączy się z KSeF tokenem."
         }
@@ -499,7 +499,7 @@
         "helpPrivacy": "Subskrybowany kalendarz pobiera terminy z naszego serwera. Link zawiera tylko zaznaczone tu odpowiedzi, bez Twoich danych.",
         "profileChanged": "Po zmianie odpowiedzi dodaj kalendarz jeszcze raz, bo subskrypcja korzysta z odpowiedzi zapisanych w linku.",
         "calendarName": "Kalendarz przedsiębiorcy 2027 (ksefuj.to)",
-        "calendarDescription": "Terminy podatkowe i ZUS na 2027 r. dla JDG bez pracowników, przesunięte z weekendów i świąt. Źródła: {url}",
+        "calendarDescription": "Terminy podatkowe i ZUS od grudnia 2026 r. do stycznia 2028 r. dla JDG bez pracowników, przesunięte z weekendów i świąt. Źródła: {url}",
         "button": "Dodaj do kalendarza"
       },
       "footer": {
@@ -674,8 +674,20 @@
           "description": "Zespół techniczny KSeF zapowiedział, że tokeny wydane do końca 2026 r. zadziałają do tego dnia, choć rozporządzenie wciąż podaje 31 grudnia 2026 r. Jeśli Twój program do faktur łączy się z KSeF tokenem, ustal z jego dostawcą, jak będzie się łączył później."
         },
         "ikze": {
-          "title": "IKZE: ostatni dzień wpłat za 2027 r.",
-          "description": "Do ulgi za 2027 r. liczą się wpłaty z 2027 r., najwyżej 18 059,40 zł. Przelej pieniądze kilka dni wcześniej, bo przepisy nie mówią, czy liczy się dzień obciążenia Twojego konta, czy wpływu do instytucji."
+          "title": "IKZE: ostatni dzień wpłat za {year} r.",
+          "description": "Do ulgi za {year} r. liczą się wpłaty z {year} r., najwyżej {limit}. Przelej pieniądze kilka dni wcześniej, bo przepisy nie mówią, czy liczy się dzień obciążenia Twojego konta, czy wpływu do instytucji."
+        },
+        "ikzeLimit": {
+          "2026": "16 956 zł",
+          "2027": "18 059,40 zł"
+        },
+        "pkdSelfChange": {
+          "title": "PKD: ostatni dzień na zmianę kodów",
+          "description": "Do końca dnia sam zamienisz kody PKD 2007 na PKD 2025 wnioskiem CEIDG-1. Zmiana jest bezpłatna. Jeśli tego nie zrobisz, CEIDG zamieni kody automatycznie do 31 stycznia, a wpis bez żadnego kodu PKD zostanie po tym dniu wykreślony. Sprawdź swój wpis w CEIDG."
+        },
+        "ksefPenalties": {
+          "title": "KSeF: kary od 1 stycznia 2028 r.",
+          "description": "Od dziś urząd może nałożyć karę z art. 106ni ustawy o VAT za fakturę wystawioną poza KSeF, gdy powinna trafić do KSeF, albo za fakturę niezgodną ze wzorem. Termin przesunęła z 1 stycznia 2027 r. ustawa z 6 listopada 2026 r. (Dz.U. 2026 poz. 1745)."
         }
       },
       "periodWithYear": "{label} {year} r.",
@@ -687,7 +699,7 @@
         "viewLabel": "Widok kalendarza",
         "viewMonth": "Miesiąc",
         "viewYear": "Rok",
-        "yearHeading": "Rok 2027 i styczeń 2028",
+        "yearHeading": "Grudzień 2026, rok 2027 i styczeń 2028",
         "todayMark": "dziś",
         "noEvents": "brak terminów",
         "close": "Zamknij",
@@ -864,54 +876,6 @@
       "disclaimer": "Możesz wypisać się w każdej chwili.",
       "poweredBy": "Wysyłamy przez"
     },
-    "calendar": {
-      "title": "Kalendarz KSeF",
-      "intro": "Najważniejsze terminy KSeF i to, co z nich wynika. Przy każdym znajdziesz artykuł z wyjaśnieniem.",
-      "uncertainBadge": "może się zmienić",
-      "nextLabel": "Najbliższy termin",
-      "checkLink": "Sprawdź, czy KSeF Cię dotyczy",
-      "status": {
-        "inDays": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
-        "inDaysUncertain": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
-        "startsToday": "obowiązuje od dziś",
-        "inForce": "obowiązuje",
-        "lastDay": "dziś ostatni dzień",
-        "ended": "już nie obowiązuje",
-        "checkCurrent": "sprawdź aktualny stan prawny"
-      },
-      "items": {
-        "largeTaxpayers": {
-          "title": "KSeF obowiązkowy dla największych firm",
-          "description": "Dotyczy podatników, których sprzedaż z VAT w 2024 r. przekroczyła 200 mln zł."
-        },
-        "allTaxpayers": {
-          "title": "KSeF obowiązkowy dla pozostałych podatników VAT",
-          "description": "Obowiązek obejmuje czynnych i zwolnionych podatników VAT, także zwolnionych na podstawie art. 113. Do końca 2026 r. działają wyjątki opisane niżej."
-        },
-        "reliefsEnd": {
-          "title": "Koniec okresu przejściowego",
-          "description": "Do 31 grudnia 2026 r. można wystawiać faktury poza KSeF, dopóki łączna sprzedaż udokumentowana fakturami nie przekracza w miesiącu 10 000 zł brutto (art. 145m). Do tego dnia można też wystawiać faktury z kasy rejestrującej (art. 145n)."
-        },
-        "penalties": {
-          "title": "Kary z art. 106ni przesunięte na 2028 r.",
-          "description": "Kary miały obowiązywać od 1 stycznia 2027 r. Ustawa z 6 listopada 2026 r. (Dz.U. 2026 poz. 1745) przesunęła je na 1 stycznia 2028 r. Obowiązek wystawiania faktur w KSeF się nie zmienia."
-        }
-      },
-      "timeline": {
-        "ariaLabel": "Oś czasu KSeF: 1 lutego 2026 r. obowiązek dla największych firm, 1 kwietnia 2026 r. dla pozostałych podatników VAT, 31 grudnia 2026 r. koniec wyjątków, 1 stycznia 2028 r. początek kar z art. 106ni ustawy o VAT. Szczegóły na liście poniżej.",
-        "largeTaxpayers": "największe firmy",
-        "allTaxpayers": "pozostali podatnicy VAT",
-        "reliefsEndPenalties": "koniec wyjątków",
-        "penaltiesDraft": "początek kar",
-        "today": "dziś"
-      },
-      "notify": {
-        "title": "Dowiedz się, gdy termin się zmieni",
-        "text": "Wyślemy krótki e-mail, gdy zmieni się któraś z tych dat albo przepisy KSeF.",
-        "button": "Powiadom mnie",
-        "jumpLink": "powiadom mnie"
-      }
-    },
     "topics": {
       "title": "Tematy",
       "allWithCount": "Wszystkie ({count})",
@@ -994,9 +958,14 @@
     },
     "terminyTeaser": {
       "title": "Kalendarz przedsiębiorcy",
-      "subtitle": "Terminy ZUS, zaliczek i VAT na 2027 r., dopasowane do Twojej firmy.",
+      "subtitle": "Terminy ZUS, zaliczek i VAT, które dopasujesz do swojej firmy.",
       "cta": "Otwórz kalendarz przedsiębiorcy",
       "gridLabel": "Terminy w kalendarzu: {month}"
+    },
+    "nextDeadline": {
+      "label": "Najbliższy termin",
+      "inDays": "{days, plural, =0 {dziś} =1 {jutro} one {za # dzień} few {za # dni} many {za # dni} other {za # dnia}}",
+      "link": "Zobacz w kalendarzu"
     }
   },
   "privacy": {

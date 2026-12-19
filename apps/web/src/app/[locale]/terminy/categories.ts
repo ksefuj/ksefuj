@@ -12,6 +12,7 @@ const BY_TYPE: Record<DeadlineType, Category> = {
   vat9m: "vat",
   annualReturn: "annual",
   ksefStart: "annual",
+  ksefPenalties: "annual",
   pkd: "annual",
   contributionHoliday: "reminder",
   malyZusPlus: "reminder",

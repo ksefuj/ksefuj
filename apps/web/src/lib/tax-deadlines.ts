@@ -1,5 +1,6 @@
 /**
- * 2027 tax and ZUS deadline calendar for a sole proprietorship (JDG) without employees.
+ * Tax and ZUS deadline calendar (December 2026 - January 2028) for a sole proprietorship (JDG)
+ * without employees.
  *
  * Locale-independent data and logic. Dates are hand-written and already shifted from weekends and
  * holidays (art. 12 § 5 of the Tax Ordinance); `tax-deadlines.test.ts` recomputes the shift from the
@@ -46,7 +47,7 @@ export const DEFAULT_PROFILE: Profile = {
 };
 
 /** Bump when any date or rule below changes. Used as DTSTAMP so the calendar feed is deterministic. */
-export const DEADLINES_DATA_VERSION = "2026-12-19T12:00:00Z";
+export const DEADLINES_DATA_VERSION = "2026-12-19T18:00:00Z";
 /** Day the dates were last checked against the sources (`YYYY-MM-DD`). */
 export const DEADLINES_CHECKED_ON = "2026-12-19";
 /** Polish slug of the post with legal bases and sources. */
@@ -54,6 +55,7 @@ export const DEADLINES_POST_SLUG = "kalendarz-jdg-2027";
 
 export type DeadlineType =
   | "ksefStart"
+  | "ksefPenalties"
   | "zusAdvance"
   | "healthAnnual"
   | "jpkVat"
@@ -70,6 +72,7 @@ export type DeadlineType =
 /** Stable slug per type: the second half of the event id, and so of the feed UID. */
 const TYPE_SLUGS: Record<DeadlineType, string> = {
   ksefStart: "ksef-start",
+  ksefPenalties: "ksef-penalties",
   zusAdvance: "zus-advance",
   healthAnnual: "health-annual",
   jpkVat: "jpk-vat",
@@ -152,6 +155,7 @@ interface DateEntry {
 
 // Hand-written on purpose: guarded by tax-deadlines.test.ts.
 export const ZUS_DATES: readonly DateEntry[] = [
+  { statutory: "2026-12-20", date: "2026-12-21" },
   { statutory: "2027-01-20", date: "2027-01-20" },
   { statutory: "2027-02-20", date: "2027-02-22" },
   { statutory: "2027-03-20", date: "2027-03-22" },
@@ -168,6 +172,7 @@ export const ZUS_DATES: readonly DateEntry[] = [
 ];
 
 export const JPK_DATES: readonly DateEntry[] = [
+  { statutory: "2026-12-25", date: "2026-12-28" },
   { statutory: "2027-01-25", date: "2027-01-25" },
   { statutory: "2027-02-25", date: "2027-02-25" },
   { statutory: "2027-03-25", date: "2027-03-25" },
@@ -188,6 +193,7 @@ export const ANNUAL_RETURN: DateEntry = { statutory: "2027-04-30", date: "2027-0
 
 /** Last day of each month (never shifted). `noShift` marks the ones that fall on a weekend. */
 const CONTRIBUTION_HOLIDAY_DATES: readonly { date: string; noShift: boolean }[] = [
+  { date: "2026-12-31", noShift: false },
   { date: "2027-01-31", noShift: true },
   { date: "2027-02-28", noShift: true },
   { date: "2027-03-31", noShift: false },
@@ -203,11 +209,14 @@ const CONTRIBUTION_HOLIDAY_DATES: readonly { date: string; noShift: boolean }[] 
 ];
 
 const KSEF_START = "2027-01-01";
+const KSEF_PENALTIES_DATE = "2028-01-01";
+const PKD_SELF_CHANGE_DATE = "2026-12-31";
 const PKD_DATE = "2027-01-31";
 const MALY_ZUS_PLUS_DATE = "2027-01-29";
 const TAX_FORM_CHANGE_DATE = "2027-02-19";
 const KSEF_TOKENS_DATE = "2027-11-30";
-const IKZE_DATE = "2027-12-31";
+/** Last day of paying in for the IKZE relief of the same year. */
+const IKZE_DATES: readonly string[] = ["2026-12-31", "2027-12-31"];
 const MALY_ZUS_PLUS_ANNUAL_NOTE_DATE = "2027-02-22";
 
 function monthOf(date: string): number {
@@ -283,6 +292,16 @@ export function buildEvents(profile: Profile): DeadlineEvent[] {
       {
         appliesTo: ["b2bInvoices"],
       },
+    ),
+  );
+
+  events.push(
+    makeEvent(
+      KSEF_PENALTIES_DATE,
+      "ksefPenalties",
+      "ksefPenalties",
+      { month: 1, year: 2028 },
+      { appliesTo: ["everyone"] },
     ),
   );
 
@@ -400,6 +419,7 @@ export function buildEvents(profile: Profile): DeadlineEvent[] {
     }
   }
 
+  events.push(makeEvent(PKD_SELF_CHANGE_DATE, "pkd", "pkdSelfChange", { month: 12, year: 2026 }));
   events.push(makeEvent(PKD_DATE, "pkd", "pkd", { month: 1, year: 2027 }));
 
   if (extras.malyZusPlus) {
@@ -440,7 +460,7 @@ export function buildEvents(profile: Profile): DeadlineEvent[] {
           entry.date,
           "contributionHoliday",
           "contributionHoliday",
-          { month, year: 2027, monthNext: month === 12 ? 1 : month + 1 },
+          { month, year: yearOf(entry.date), monthNext: month === 12 ? 1 : month + 1 },
           {
             badges: entry.noShift ? ["noShift"] : [],
             appliesTo: ["contributionHoliday"],
@@ -491,18 +511,20 @@ export function buildEvents(profile: Profile): DeadlineEvent[] {
   }
 
   if (extras.ikze) {
-    events.push(
-      makeEvent(
-        IKZE_DATE,
-        "ikze",
-        "ikze",
-        { month: 12, year: 2027 },
-        {
-          badges: ["noShift"],
-          appliesTo: ["ikze"],
-        },
-      ),
-    );
+    for (const date of IKZE_DATES) {
+      events.push(
+        makeEvent(
+          date,
+          "ikze",
+          "ikze",
+          { month: 12, year: yearOf(date) },
+          {
+            badges: ["noShift"],
+            appliesTo: ["ikze"],
+          },
+        ),
+      );
+    }
   }
 
   // Array.prototype.sort is stable: events on one day keep their insertion order.

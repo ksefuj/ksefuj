@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { buildMonthWeeks, isMonthInRange, isWeekend, monthOf, shiftMonth } from "./calendar-grid";
+import {
+  buildMonthWeeks,
+  clampMonth,
+  isMonthInRange,
+  isWeekend,
+  monthOf,
+  shiftMonth,
+} from "./calendar-grid";
 
 describe("calendar grid", () => {
   it("lays January 2027 out in 5 Monday-first weeks", () => {
@@ -20,10 +27,17 @@ describe("calendar grid", () => {
   it("shifts months across the year boundary and bounds the range", () => {
     expect(shiftMonth({ year: 2027, month: 12 }, 1)).toEqual({ year: 2028, month: 1 });
     expect(shiftMonth({ year: 2027, month: 1 }, -1)).toEqual({ year: 2026, month: 12 });
-    expect(isMonthInRange({ year: 2026, month: 12 })).toBe(false);
+    expect(isMonthInRange({ year: 2026, month: 12 })).toBe(true);
+    expect(isMonthInRange({ year: 2026, month: 11 })).toBe(false);
     expect(isMonthInRange({ year: 2028, month: 1 })).toBe(true);
     expect(isMonthInRange({ year: 2028, month: 2 })).toBe(false);
     expect(monthOf("2027-03-05")).toEqual({ year: 2027, month: 3 });
+  });
+
+  it("clamps a month to the nearest end of the range", () => {
+    expect(clampMonth({ year: 2026, month: 5 })).toEqual({ year: 2026, month: 12 });
+    expect(clampMonth({ year: 2029, month: 1 })).toEqual({ year: 2028, month: 1 });
+    expect(clampMonth({ year: 2027, month: 6 })).toEqual({ year: 2027, month: 6 });
   });
 
   it("knows weekends", () => {

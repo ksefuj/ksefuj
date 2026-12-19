@@ -110,7 +110,7 @@ export function ExportMenu({
             </a>
             <a
               href={downloadUrl}
-              download="terminy-2027.ics"
+              download="terminy.ics"
               onClick={() => {
                 track("download");
                 close();

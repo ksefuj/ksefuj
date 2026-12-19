@@ -4,8 +4,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import * as amplitude from "@amplitude/analytics-browser";
 import { cn } from "@/lib/utils";
-import { warsawDay } from "@/lib/ksef-calendar";
+import { warsawDay } from "@/lib/warsaw-day";
 import {
+  clampMonth,
   FIRST_MONTH,
   isMonthInRange,
   monthOf,
@@ -91,8 +92,8 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
       : null;
     if (requestedMonth && requestedMonth.month >= 1 && isMonthInRange(requestedMonth)) {
       setMonth(requestedMonth);
-    } else if (isMonthInRange(todayMonth)) {
-      setMonth(todayMonth);
+    } else {
+      setMonth(clampMonth(todayMonth));
     }
   }, []);
 

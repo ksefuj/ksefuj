@@ -5,6 +5,7 @@ import {
   buildMonthWeeks,
   FIRST_MONTH,
   isWeekend,
+  LAST_MONTH,
   monthOf,
   type MonthRef,
   shiftMonth,
@@ -15,7 +16,11 @@ import { CATEGORY_ORDER, CATEGORY_STYLES, categoryOf } from "./categories";
 import { dayAriaLabel } from "./day-label";
 import type { DayContext } from "./types";
 
-const MONTHS: MonthRef[] = Array.from({ length: 13 }, (_, i) => shiftMonth(FIRST_MONTH, i));
+const MONTH_COUNT =
+  (LAST_MONTH.year - FIRST_MONTH.year) * 12 + (LAST_MONTH.month - FIRST_MONTH.month) + 1;
+const MONTHS: MonthRef[] = Array.from({ length: MONTH_COUNT }, (_, i) =>
+  shiftMonth(FIRST_MONTH, i),
+);
 
 /** Twelve months (plus January of the next year) at a glance; days with deadlines carry dots. */
 export function YearView({

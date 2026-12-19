@@ -78,6 +78,9 @@ export function renderEvent(
     nextYear: params.year + 1,
     url,
   };
+  if (event.type === "ikze") {
+    base.limit = t(`events.ikzeLimit.${params.year}`);
+  }
   if (params.taxForm) {
     base.advance = t(`events.advance.${params.taxForm}`);
   }

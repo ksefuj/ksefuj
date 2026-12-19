@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils";
 import { formatDateShort, type Translate } from "@/lib/terminy-render";
-import { getMilestoneStatus } from "@/lib/ksef-calendar";
+import { getDeadlineStatus } from "@/lib/warsaw-day";
 import type { MonthRef } from "@/lib/calendar-grid";
 import { CATEGORY_STYLES, categoryOf } from "./categories";
 import type { EventView } from "./types";
@@ -43,7 +43,7 @@ export function MonthAgenda({
       ) : (
         <ul className="divide-y divide-slate-100">
           {items.map(({ event, view }) => {
-            const isPast = now !== null && getMilestoneStatus(event, now).phase === "past";
+            const isPast = now !== null && getDeadlineStatus(event, now).phase === "past";
             return (
               <li key={event.id}>
                 <button

@@ -7,13 +7,13 @@ import { Link } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 import {
   buildMonthWeeks,
+  clampMonth,
   FIRST_MONTH,
-  isMonthInRange,
   isWeekend,
   monthOf,
   type MonthRef,
 } from "@/lib/calendar-grid";
-import { getMilestoneStatus, warsawDay } from "@/lib/ksef-calendar";
+import { getDeadlineStatus, warsawDay } from "@/lib/warsaw-day";
 import { holidayOn } from "@/lib/polish-holidays";
 import { buildEvents, DEFAULT_PROFILE } from "@/lib/tax-deadlines";
 import { formatDate, monthHeading, renderEvent, type Translate } from "@/lib/terminy-render";
@@ -31,7 +31,7 @@ export function TerminyTeaser() {
   const locale = useLocale();
   const t = useTranslations("landing.terminyTeaser");
   const tc = useTranslations("content.terminy") as unknown as Translate;
-  // Server HTML and first client render show January 2027; today is read after mount.
+  // Server HTML and first client render show December 2026; today is read after mount.
   const [now, setNow] = useState<Date | null>(null);
 
   useEffect(() => {
@@ -40,8 +40,7 @@ export function TerminyTeaser() {
 
   const today = now ? warsawDay(now) : null;
   const month: MonthRef = useMemo(() => {
-    const current = today ? monthOf(today) : null;
-    return current && isMonthInRange(current) ? current : FIRST_MONTH;
+    return today ? clampMonth(monthOf(today)) : FIRST_MONTH;
   }, [today]);
 
   const views = useMemo<EventView[]>(
@@ -158,7 +157,7 @@ export function TerminyTeaser() {
         {upcoming.length > 0 && (
           <ul className="divide-y divide-slate-100">
             {upcoming.map(({ event, view }) => {
-              const status = now ? getMilestoneStatus(event, now) : null;
+              const status = now ? getDeadlineStatus(event, now) : null;
               const days = status?.phase === "upcoming" ? status.days : 0;
               return (
                 <li key={event.id}>

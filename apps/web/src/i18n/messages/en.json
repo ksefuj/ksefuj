@@ -396,7 +396,7 @@
     },
     "terminy": {
       "metaTitle": "Business calendar 2027: ZUS, VAT and tax deadlines",
-      "metaDescription": "2027 ZUS, tax advance, VAT and annual return deadlines for Polish sole traders, moved off weekends and holidays. Add them to your phone calendar.",
+      "metaDescription": "Business calendar with ZUS, tax advance, VAT and annual return deadlines from December 2026 and for all of 2027, moved off weekends and holidays.",
       "ogImageTitle": "Business calendar 2027",
       "title": "Business calendar",
       "intro": "ZUS, income tax advance, VAT and annual return deadlines, already moved off weekends and public holidays. Tailor them to your business and add them to your phone calendar.",
@@ -440,7 +440,7 @@
           "taxFormChange": "Changing my tax form",
           "taxFormChangeHint": "If you want to switch to a different tax form from 2027.",
           "ikze": "IKZE payments (tax-deductible retirement account)",
-          "ikzeHint": "The last day to pay in with tax relief for 2027.",
+          "ikzeHint": "The last day to pay in with tax relief for 2026 and 2027.",
           "ksefTokens": "The end of KSeF tokens",
           "ksefTokensHint": "If your invoicing software connects to KSeF with a token."
         }
@@ -499,7 +499,7 @@
         "helpPrivacy": "A subscribed calendar fetches the deadlines from our server. The link contains only the answers you ticked here, none of your personal data.",
         "profileChanged": "After changing your answers, add the calendar again: the subscription uses the answers saved in the link.",
         "calendarName": "Business calendar 2027 (ksefuj.to)",
-        "calendarDescription": "Tax and ZUS deadlines for 2027 for Polish sole traders (JDG) without employees, moved off weekends and public holidays. Sources (in Polish): {url}",
+        "calendarDescription": "Tax and ZUS deadlines from December 2026 to January 2028 for Polish sole traders (JDG) without employees, moved off weekends and public holidays. Sources (in Polish): {url}",
         "button": "Add to calendar"
       },
       "footer": {
@@ -674,8 +674,20 @@
           "description": "The KSeF technical team has announced that tokens issued until the end of 2026 will work until this date, although the regulation still says 31 December 2026. If your invoicing software connects to KSeF with a token, ask its provider how it will connect afterwards."
         },
         "ikze": {
-          "title": "IKZE: last day to pay in for 2027",
-          "description": "Only payments made in 2027 count towards the 2027 relief, up to PLN 18,059.40. Transfer the money a few days early, because the rules don’t say whether the date your account is debited counts, or the date the provider receives it."
+          "title": "IKZE: last day to pay in for {year}",
+          "description": "Only payments made in {year} count towards the {year} relief, up to {limit}. Transfer the money a few days early, because the rules don’t say whether the date your account is debited counts, or the date the provider receives it."
+        },
+        "ikzeLimit": {
+          "2026": "PLN 16,956",
+          "2027": "PLN 18,059.40"
+        },
+        "pkdSelfChange": {
+          "title": "PKD: last day to switch the codes yourself",
+          "description": "Until the end of the day you can replace your PKD 2007 codes with PKD 2025 yourself, using the CEIDG-1 form. The change is free. If you don’t, CEIDG will switch the codes automatically by 31 January, and an entry with no PKD code at all will be struck off after that date. Check your CEIDG entry."
+        },
+        "ksefPenalties": {
+          "title": "KSeF: penalties from 1 January 2028",
+          "description": "From today the tax office can impose a penalty under art. 106ni of the VAT Act for an invoice issued outside KSeF when it should have gone through KSeF, or for an invoice that doesn’t match the template. The date was moved from 1 January 2027 by the act of 6 November 2026 (Journal of Laws 2026, item 1745)."
         }
       },
       "periodWithYear": "{label} {year}",
@@ -687,7 +699,7 @@
         "viewLabel": "Calendar view",
         "viewMonth": "Month",
         "viewYear": "Year",
-        "yearHeading": "2027 and January 2028",
+        "yearHeading": "December 2026, 2027 and January 2028",
         "todayMark": "today",
         "noEvents": "no deadlines",
         "close": "Close",
@@ -864,54 +876,6 @@
       "disclaimer": "You can unsubscribe at any time.",
       "poweredBy": "Powered by"
     },
-    "calendar": {
-      "title": "KSeF calendar",
-      "intro": "The key KSeF dates and what follows from them. Each one links to an article that explains it.",
-      "uncertainBadge": "may change",
-      "nextLabel": "Next key date",
-      "checkLink": "Check whether KSeF applies to you",
-      "status": {
-        "inDays": "in {days, plural, one {# day} other {# days}}",
-        "inDaysUncertain": "in {days, plural, one {# day} other {# days}}",
-        "startsToday": "in force from today",
-        "inForce": "in force",
-        "lastDay": "last day today",
-        "ended": "no longer in force",
-        "checkCurrent": "check the current legal position"
-      },
-      "items": {
-        "largeTaxpayers": {
-          "title": "KSeF mandatory for the largest companies",
-          "description": "Applies to taxpayers whose 2024 sales, including VAT, exceeded PLN 200 million."
-        },
-        "allTaxpayers": {
-          "title": "KSeF mandatory for all other VAT taxpayers",
-          "description": "The obligation covers both active and VAT-exempt taxpayers, including those exempt under art. 113. Until the end of 2026 the exceptions below apply."
-        },
-        "reliefsEnd": {
-          "title": "End of the transitional period",
-          "description": "Until 31 December 2026 you may issue invoices outside KSeF as long as your total sales documented by invoices do not exceed PLN 10,000 including tax in a month (art. 145m). Until the same date you may also issue invoices from a cash register (art. 145n)."
-        },
-        "penalties": {
-          "title": "Art. 106ni penalties moved to 2028",
-          "description": "The penalties were due to apply from 1 January 2027. The Act of 6 November 2026 (Dz.U. 2026 poz. 1745) moved them to 1 January 2028. The obligation to issue invoices in KSeF is unchanged."
-        }
-      },
-      "timeline": {
-        "ariaLabel": "KSeF timeline: 1 February 2026, mandatory for the largest companies; 1 April 2026, for all other VAT taxpayers; 31 December 2026, end of the exceptions; 1 January 2028, penalties under art. 106ni of the VAT Act begin. Details in the list below.",
-        "largeTaxpayers": "largest companies",
-        "allTaxpayers": "other VAT taxpayers",
-        "reliefsEndPenalties": "end of exceptions",
-        "penaltiesDraft": "penalties begin",
-        "today": "today"
-      },
-      "notify": {
-        "title": "Find out when a date changes",
-        "text": "We’ll send a short email when any of these dates or the KSeF rules change.",
-        "button": "Notify me",
-        "jumpLink": "notify me"
-      }
-    },
     "topics": {
       "title": "Topics",
       "allWithCount": "All ({count})",
@@ -994,9 +958,14 @@
     },
     "terminyTeaser": {
       "title": "Business calendar",
-      "subtitle": "ZUS, tax advance and VAT deadlines for 2027, tailored to your business.",
+      "subtitle": "ZUS, tax advance and VAT deadlines that you can tailor to your business.",
       "cta": "Open the business calendar",
       "gridLabel": "Calendar deadlines: {month}"
+    },
+    "nextDeadline": {
+      "label": "Next deadline",
+      "inDays": "{days, plural, =0 {today} =1 {tomorrow} one {in # day} other {in # days}}",
+      "link": "See it in the calendar"
     }
   },
   "privacy": {

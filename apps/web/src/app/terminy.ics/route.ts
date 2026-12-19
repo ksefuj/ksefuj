@@ -43,7 +43,7 @@ export async function GET(request: Request): Promise<Response> {
   const body = buildCalendar({
     name: t("export.calendarName"),
     description: t("export.calendarDescription", { url: postUrl }),
-    prodId: "-//ksefuj.to//Terminy 2027//PL",
+    prodId: "-//ksefuj.to//Terminy//PL",
     timezone: "Europe/Warsaw",
     dtstamp: DEADLINES_DATA_VERSION,
     events,
@@ -54,7 +54,7 @@ export async function GET(request: Request): Promise<Response> {
     "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=604800",
   };
   if (searchParams.get("download") === "1") {
-    headers["Content-Disposition"] = 'attachment; filename="terminy-2027.ics"';
+    headers["Content-Disposition"] = 'attachment; filename="terminy.ics"';
   }
   return new Response(body, { headers });
 }

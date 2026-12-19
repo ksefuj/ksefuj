@@ -6,7 +6,7 @@ export interface MonthRef {
   month: number;
 }
 
-export const FIRST_MONTH: MonthRef = { year: 2027, month: 1 };
+export const FIRST_MONTH: MonthRef = { year: 2026, month: 12 };
 export const LAST_MONTH: MonthRef = { year: 2028, month: 1 };
 
 function index({ year, month }: MonthRef): number {
@@ -15,6 +15,14 @@ function index({ year, month }: MonthRef): number {
 
 export function isMonthInRange(ref: MonthRef): boolean {
   return index(ref) >= index(FIRST_MONTH) && index(ref) <= index(LAST_MONTH);
+}
+
+/** `ref` itself when in range, else the nearest end of the range. */
+export function clampMonth(ref: MonthRef): MonthRef {
+  if (index(ref) < index(FIRST_MONTH)) {
+    return FIRST_MONTH;
+  }
+  return index(ref) > index(LAST_MONTH) ? LAST_MONTH : ref;
 }
 
 export function shiftMonth(ref: MonthRef, delta: number): MonthRef {

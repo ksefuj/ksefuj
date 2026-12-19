@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { Badge } from "@/components/badge";
 import { cn } from "@/lib/utils";
-import { getMilestoneStatus } from "@/lib/ksef-calendar";
+import { getDeadlineStatus } from "@/lib/warsaw-day";
 import { holidayOn } from "@/lib/polish-holidays";
 import { formatDate, type Translate } from "@/lib/terminy-render";
 import { CATEGORY_STYLES, categoryOf } from "./categories";
@@ -12,7 +12,7 @@ import type { EventView } from "./types";
 /** Today / tomorrow / passed / uncertain / noShift badges of one event. */
 export function EventBadges({ t, item, now }: { t: Translate; item: EventView; now: Date | null }) {
   const { event } = item;
-  const status = now ? getMilestoneStatus(event, now) : null;
+  const status = now ? getDeadlineStatus(event, now) : null;
   return (
     <>
       {status?.phase === "today" && <Badge variant="info">{t("list.today")}</Badge>}
@@ -139,7 +139,7 @@ export function DayDetails({
         <ul className="space-y-2">
           {upcoming.map((item) => {
             const { event, view } = item;
-            const status = getMilestoneStatus(event, now);
+            const status = getDeadlineStatus(event, now);
             const days = status.phase === "upcoming" ? status.days : 0;
             return (
               <li key={event.id}>

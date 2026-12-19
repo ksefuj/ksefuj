@@ -6,7 +6,6 @@ import { SiteFooter } from "@/components/site-footer";
 import { HeroSection } from "./sections/hero-section";
 import { HeroNewsletter } from "./sections/hero-newsletter";
 import { NextDeadlineSection } from "./sections/next-deadline-section";
-import { CalendarSection } from "./sections/calendar-section";
 import { TerminyTeaserSection } from "./sections/terminy-teaser-section";
 import { TopicsSection } from "./sections/topics-section";
 import { RecentSection } from "./sections/recent-section";
@@ -68,14 +67,11 @@ export default async function Home({ params }: Props) {
           <HeroNewsletter locale={locale} />
         </HeroSection>
 
-        <ScopedMessages locale={locale} namespaces={["landing.calendar"]}>
+        <ScopedMessages locale={locale} namespaces={["landing.nextDeadline"]}>
           <NextDeadlineSection locale={locale} />
         </ScopedMessages>
         <RecentSection locale={locale} />
         <TopicsSection locale={locale} />
-        <ScopedMessages locale={locale} namespaces={["landing.calendar", "landing.newsletter"]}>
-          <CalendarSection locale={locale} />
-        </ScopedMessages>
         <TerminyTeaserSection locale={locale} />
         <ToolsSection locale={locale} />
         <NewsletterSection locale={locale} />

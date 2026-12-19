@@ -63,8 +63,8 @@ describe("hand-written dates", () => {
   it("uses the 20th and 25th as statutory dates", () => {
     expect(ZUS_DATES.every((e) => e.statutory.endsWith("-20"))).toBe(true);
     expect(JPK_DATES.every((e) => e.statutory.endsWith("-25"))).toBe(true);
-    expect(ZUS_DATES).toHaveLength(13);
-    expect(JPK_DATES).toHaveLength(13);
+    expect(ZUS_DATES).toHaveLength(14);
+    expect(JPK_DATES).toHaveLength(14);
   });
 });
 
@@ -85,9 +85,31 @@ function dates(events: readonly { date: string }[]): string[] {
 describe("buildEvents", () => {
   it("builds the default profile (monthly VAT, monthly advances, scale)", () => {
     const events = buildEvents(DEFAULT_PROFILE);
-    // 1 KSeF + 13 ZUS + 1 health + 13 JPK + 1 PKD + 1 annual return
-    expect(events).toHaveLength(30);
-    expect(events[0]).toMatchObject({ id: "2027-01-01-ksef-start", date: "2027-01-01" });
+    // 2 KSeF + 14 ZUS + 1 health + 14 JPK + 2 PKD + 1 annual return
+    expect(events).toHaveLength(34);
+    // December 2026 comes first.
+    expect(events[0]).toMatchObject({
+      id: "2026-12-21-zus-advance",
+      originalDate: "2026-12-20",
+      params: { month: 11, year: 2026 },
+    });
+    expect(events.find((e) => e.id === "2026-12-28-jpk-vat")).toMatchObject({
+      templateKey: "jpkV7m",
+      originalDate: "2026-12-25",
+      params: { month: 11, year: 2026 },
+    });
+    expect(events.find((e) => e.id === "2026-12-31-pkd")).toMatchObject({
+      templateKey: "pkdSelfChange",
+      badges: [],
+    });
+    expect(events.find((e) => e.id === "2026-12-31-pkd")?.originalDate).toBeUndefined();
+    expect(events.find((e) => e.id === "2027-01-01-ksef-start")).toBeDefined();
+    expect(events.find((e) => e.id === "2028-01-01-ksef-penalties")).toMatchObject({
+      templateKey: "ksefPenalties",
+      badges: [],
+      appliesTo: ["everyone"],
+    });
+    expect(events.find((e) => e.type === "ksefPenalties")?.originalDate).toBeUndefined();
     const jan20 = events.find((e) => e.id === "2027-01-20-zus-advance");
     expect(jan20).toMatchObject({
       templateKey: "zusAdvanceMonthly",
@@ -104,7 +126,7 @@ describe("buildEvents", () => {
       titleKey: "titleWithJpk",
       notes: ["annualReturn.jpkPkpirNote"],
     });
-    expect(events.filter((e) => e.templateKey === "jpkV7m")).toHaveLength(13);
+    expect(events.filter((e) => e.templateKey === "jpkV7m")).toHaveLength(14);
     expect(events.find((e) => e.date === "2027-09-27")?.originalDate).toBe("2027-09-25");
   });
 
@@ -128,7 +150,7 @@ describe("buildEvents", () => {
       "2027-10-20",
       "2028-01-20",
     ]);
-    expect(zus.filter((e) => e.templateKey === "zusOnly")).toHaveLength(8);
+    expect(zus.filter((e) => e.templateKey === "zusOnly")).toHaveLength(9);
     expect(zus.find((e) => e.date === "2027-01-20")?.params).toMatchObject({
       quarter: 4,
       year: 2026,
@@ -147,6 +169,7 @@ describe("buildEvents", () => {
     ]);
     const records = events.filter((e) => e.templateKey === "jpkV7kRecords");
     expect(dates(records)).toEqual([
+      "2026-12-28",
       "2027-02-25",
       "2027-03-25",
       "2027-05-25",
@@ -182,7 +205,7 @@ describe("buildEvents", () => {
     const nine = events.filter((e) => e.type === "vat9m");
     expect(dates(ue)).toEqual(dates(JPK_DATES));
     expect(dates(nine)).toEqual(dates(JPK_DATES));
-    expect(ue[0].params).toMatchObject({ month: 12, year: 2026 });
+    expect(ue[0].params).toMatchObject({ month: 11, year: 2026 });
     expect(events.find((e) => e.type === "annualReturn")?.notes).toEqual([
       "annualReturn.jpkLaterNote",
     ]);
@@ -204,6 +227,7 @@ describe("buildEvents", () => {
     const events = buildEvents({ ...DEFAULT_PROFILE, vat: "exempt", extras: allExtras });
     const holiday = events.filter((e) => e.type === "contributionHoliday");
     expect(dates(holiday)).toEqual([
+      "2026-12-31",
       "2027-01-31",
       "2027-02-28",
       "2027-03-31",
@@ -217,7 +241,9 @@ describe("buildEvents", () => {
       "2027-11-30",
       "2027-12-31",
     ]);
-    expect(holiday.map((e) => e.params.monthNext)).toEqual([2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 1]);
+    expect(holiday.map((e) => e.params.monthNext)).toEqual([
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 1,
+    ]);
     expect(holiday.filter((e) => e.badges.includes("noShift")).map((e) => e.date)).toEqual([
       "2027-01-31",
       "2027-02-28",
@@ -236,10 +262,13 @@ describe("buildEvents", () => {
       date: "2027-11-30",
       badges: ["uncertain"],
     });
-    expect(events.find((e) => e.type === "ikze")).toMatchObject({
-      date: "2027-12-31",
-      badges: ["noShift"],
-    });
+    const ikze = events.filter((e) => e.type === "ikze");
+    expect(ikze.map((e) => [e.date, e.params.year])).toEqual([
+      ["2026-12-31", 2026],
+      ["2027-12-31", 2027],
+    ]);
+    expect(ikze.every((e) => e.badges.includes("noShift"))).toBe(true);
+    expect(holiday[0].params).toMatchObject({ month: 12, year: 2026, monthNext: 1 });
     expect(events.find((e) => e.id === "2027-02-22-zus-advance")?.notes).toEqual([
       "malyZusPlusAnnualNote",
     ]);
