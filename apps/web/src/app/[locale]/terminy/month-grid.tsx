@@ -79,7 +79,7 @@ function MonthCell({
         onClick={() => onSelect(isoDay)}
         onKeyDown={(event) => onKeyDown(event, isoDay)}
         className={cn(
-          "flex h-full min-h-[3.5rem] w-full flex-col gap-1 p-1 text-left transition-colors focus:outline-none focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-violet-400 md:min-h-[6.75rem] md:p-1.5",
+          "flex h-full min-h-[3.5rem] w-full flex-col gap-1 p-1 text-left transition-colors focus:outline-none focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-violet-400 md:min-h-[5.5rem] md:p-1.5",
           "hover:bg-violet-50/60",
           selected && "bg-violet-50 ring-2 ring-inset ring-violet-300",
           isToday && "ring-2 ring-inset ring-violet-500",
@@ -104,13 +104,15 @@ function MonthCell({
               <span
                 key={event.id}
                 className={cn(
-                  "flex min-w-0 items-center gap-1 rounded-md px-1.5 py-0.5 text-[11px] font-medium leading-tight",
+                  "flex min-w-0 items-start gap-1 rounded-md px-1.5 py-0.5 text-[11px] font-medium leading-[1.2]",
                   CATEGORY_STYLES[categoryOf(event.type)].chip,
                   uncertain && "ring-1 ring-inset ring-amber-400",
                 )}
               >
-                {uncertain && <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" />}
-                <span className="truncate">{view.title}</span>
+                {uncertain && (
+                  <span className="mt-[3px] h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" />
+                )}
+                <span className="line-clamp-2 break-words">{view.title}</span>
               </span>
             );
           })}

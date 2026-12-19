@@ -331,36 +331,36 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
                   />
                 )}
               </Popover>
-              {hintVisible && (
-                <div
-                  role="note"
-                  className="absolute left-0 top-full z-30 mt-2 flex w-72 md:left-auto md:right-0 max-w-[calc(100vw-2rem)] items-start gap-2 rounded-xl border border-violet-200 bg-violet-50 p-3 text-sm text-violet-900 shadow-sm"
-                >
-                  <p className="flex-1">{t("profile.hint")}</p>
-                  <button
-                    type="button"
-                    onClick={dismissHint}
-                    aria-label={t("profile.hintDismiss")}
-                    className="-m-1 rounded-md p-1 text-violet-500 transition-colors hover:bg-violet-100 focus:outline-none focus:ring-2 focus:ring-violet-300"
-                  >
-                    <svg
-                      viewBox="0 0 20 20"
-                      className="h-4 w-4"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.75"
-                      strokeLinecap="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M5 5l10 10M15 5L5 15" />
-                    </svg>
-                  </button>
-                </div>
-              )}
             </div>
             <ExportMenu t={t} locale={locale} profile={profile} origin={origin} />
           </div>
         </div>
+        {hintVisible && (
+          <div
+            role="note"
+            className="flex items-center gap-3 rounded-xl bg-violet-50 px-3.5 py-2 text-sm text-violet-900"
+          >
+            <p className="flex-1">{t("profile.hint")}</p>
+            <button
+              type="button"
+              onClick={dismissHint}
+              aria-label={t("profile.hintDismiss")}
+              className="-m-1 rounded-md p-1 text-violet-500 transition-colors hover:bg-violet-100 focus:outline-none focus:ring-2 focus:ring-violet-300"
+            >
+              <svg
+                viewBox="0 0 20 20"
+                className="h-4 w-4"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+                aria-hidden="true"
+              >
+                <path d="M5 5l10 10M15 5L5 15" />
+              </svg>
+            </button>
+          </div>
+        )}
       </div>
 
       <div className={cn("grid gap-6", showPanel && "lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]")}>
@@ -410,7 +410,16 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
         )}
       </div>
 
-      {view === "month" && <MonthAgenda t={t} month={month} items={monthItems} now={now} />}
+      {view === "month" && (
+        <MonthAgenda
+          t={t}
+          month={month}
+          items={monthItems}
+          now={now}
+          selectedDay={selectedDay}
+          onSelect={selectDay}
+        />
+      )}
     </div>
   );
 }
