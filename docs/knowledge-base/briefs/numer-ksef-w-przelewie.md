@@ -101,6 +101,10 @@ odroczony.
     art. 106nd ust. 2 pkt 8, art. 106nh ust. 4 i art. 145e ust. 1 ustawy o VAT oraz art. 106ni ust.
     1 pkt 2 i art. 23 ustawy z 16.06.2023; art. 108a, art. 108g i art. 17 tej ustawy pozostają bez
     zmian (sprawdzono 2026-10-07). Confidence: HIGH (wersja projektu z 22.09.2026)
+    - **Update 2026-12-19:** ustawa ogłoszona 18.12.2026 jako Dz.U. 2026 poz. 1745 (w życie
+      31.12.2026) ma ten sam zakres zmian: art. 108a, art. 108g i art. 17 ustawy z 16.06.2023 nie są
+      zmienione; numer KSeF w przelewie nadal od 1.01.2027.
+      https://dziennikustaw.gov.pl/DU/2026/1745 Tier 1. HIGH.
 
 ## Unsettled Questions
 
@@ -115,8 +119,8 @@ odroczony.
   sprawdzaliśmy; poza źródłami MF.
 - Konsekwencje naruszenia art. 108g: tekst jednolity nie przypisuje mu sankcji; nie sprawdzaliśmy
   interpretacji ani praktyki organów (eureka.mf.gov.pl).
-- Czy projekt UD477 lub inna zmiana przesunie termin 2027-01-01 dla art. 108g: brak takiej
-  informacji w sprawdzonych źródłach.
+- Czy inna zmiana przesunie termin 2027-01-01 dla art. 108g (UD477, Dz.U. 2026 poz. 1745, go nie
+  przesuwa; sprawdzono 2026-12-19): brak takiej informacji w sprawdzonych źródłach.
 
 ## Suggested Sources Section
 
@@ -149,8 +153,7 @@ odroczony.
   identyfikator").
 
 **Freshness:** 2026-10-07. Re-check: Dz.U. (zmiany art. 17 ustawy z 16.06.2023 lub art. 108g),
-projekt UD477, strona MF „Podstawy prawne oraz kluczowe terminy", FAQ MF, pytanie o termin numeru w
-przelewie.
+strona MF „Podstawy prawne oraz kluczowe terminy", FAQ MF, pytanie o termin numeru w przelewie.
 
 ## Update 2026-12-14: identyfikator zbiorczy (cz. III 06.11.2026, nowe FAQ MF)
 

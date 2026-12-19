@@ -79,9 +79,12 @@ sprzedaży z kasy musi być wystawiona w KSeF (Podręcznik KSeF 2.0 cz. I, s. 14
     automatycznie (FAQ). HIGH.
 15. **Kary (art. 106ni ust. 1):** brak wystawienia w KSeF, faktura w trybie awaryjnym/offline24
     niezgodna ze wzorem, spóźnione przesłanie; do 100% VAT z faktury albo do 18,7% kwoty brutto, gdy
-    brak VAT; wg ustawy od 1.01.2027. MF zapowiedziało 2026-09-16 odroczenie do końca 2027; projekt
-    UD477 (wersja 2026-09-22, etap uzgodnień) przesuwa ust. 1-3 i 5-7 na 1.01.2028. To nie jest
-    jeszcze prawo.
+    brak VAT. MF zapowiedziało 2026-09-16 odroczenie do końca 2027; ustawa z 6.11.2026 (UD477),
+    ogłoszona 18.12.2026 w Dz.U. 2026 poz. 1745, w życie 31.12.2026, przesuwa ust. 1-3 i 5-7 z
+    1.01.2027 na 1.01.2028 (zmieniono 2026-12-19; wcześniej „projekt, nie prawo"). Art. 145n i art.
+    1 pkt 30 ustawy z 16.06.2023 (art. 111 ust. 3a pkt 1, paragon z każdej sprzedaży) zostają przy
+    1.01.2027 (Dz.U. 2026 poz. 1745 art. 2 pkt 2 lit. a). https://dziennikustaw.gov.pl/DU/2026/1745
+    Tier 1. HIGH.
 
 ## Unsettled Questions
 
@@ -91,8 +94,7 @@ sprzedaży z kasy musi być wystawiona w KSeF (Podręcznik KSeF 2.0 cz. I, s. 14
 - Jak ująć w JPK_V7 fakturę KSeF do sprzedaży już zaewidencjonowanej w raporcie dobowym, żeby nie
   zdublować sprzedaży w 2027: odpowiednik art. 145n ust. 4 nie został znaleziony w tekście
   jednolitym; źródła MF sprawdzone w tym briefie tego nie opisują.
-- Czy ścieżka karna za brak faktury w KSeF zostanie odroczona do 2028: projekt UD477 nie jest
-  prawem.
+- Resolved 2026-12-19: kary z art. 106ni ust. 1-3 i 5-7 od 1.01.2028 (Dz.U. 2026 poz. 1745).
 - Czy paragon z NIP dla nabywcy bez faktury ma jakąkolwiek odrębną rolę w 2027 poza warunkiem z art.
   106b ust. 5: źródła milczą.
 
@@ -108,6 +110,7 @@ sprzedaży z kasy musi być wystawiona w KSeF (Podręcznik KSeF 2.0 cz. I, s. 14
 - FAQ KSeF 2.0: https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/
 - MF, odroczenie kar:
   https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
+- Ustawa z 6.11.2026, Dz.U. 2026 poz. 1745: https://dziennikustaw.gov.pl/DU/2026/1745
 - Projekt UD477: https://legislacja.rcl.gov.pl/projekt/12414954
 
 ## Warning: Common Misconceptions
@@ -118,4 +121,5 @@ sprzedaży z kasy musi być wystawiona w KSeF (Podręcznik KSeF 2.0 cz. I, s. 14
 
 ## Freshness
 
-2026-10-07. Review after publication of any act amending art. 106ni / 145n or the UD477 outcome.
+2026-10-07; UD477 outcome added 2026-12-19 (Dz.U. 2026 poz. 1745; art. 145n not amended). Review
+after publication of any further act amending art. 106ni / 145n, and after 1.01.2027.

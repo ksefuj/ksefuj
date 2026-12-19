@@ -398,7 +398,7 @@
       "text": "We’ll send a short email when KSeF rules or deadlines change. We only write then, so you won’t hear from us often.",
       "deadlines": {
         "title": "Find out when a deadline changes",
-        "text": "The penalty date may still move. We’ll send a short email when any KSeF deadline or the rules change.",
+        "text": "We’ll send a short email when any KSeF deadline or the rules change.",
         "button": "Notify me"
       },
       "changeAlert": {
@@ -541,21 +541,21 @@
           "description": "Until 31 December 2026 you may issue invoices outside KSeF as long as your total sales documented by invoices do not exceed PLN 10,000 including tax in a month (art. 145m). Until the same date you may also issue invoices from a cash register (art. 145n)."
         },
         "penalties": {
-          "title": "Penalties under art. 106ni of the VAT Act",
-          "description": "Under current law the penalties apply from 1 January 2027. The Ministry of Finance has announced a deferral to the end of 2027. Draft UD477, not yet enacted, sets 1 January 2028."
+          "title": "Art. 106ni penalties moved to 2028",
+          "description": "The penalties were due to apply from 1 January 2027. The Act of 6 November 2026 (Dz.U. 2026 poz. 1745) moved them to 1 January 2028. The obligation to issue invoices in KSeF is unchanged."
         }
       },
       "timeline": {
-        "ariaLabel": "KSeF timeline: 1 February 2026, mandatory for the largest companies; 1 April 2026, for all other VAT taxpayers; 31 December 2026, end of the exceptions; 1 January 2027, penalties under the current law; 1 January 2028, penalties under draft UD477, not yet enacted. Details in the list below.",
+        "ariaLabel": "KSeF timeline: 1 February 2026, mandatory for the largest companies; 1 April 2026, for all other VAT taxpayers; 31 December 2026, end of the exceptions; 1 January 2028, penalties under art. 106ni of the VAT Act begin. Details in the list below.",
         "largeTaxpayers": "largest companies",
         "allTaxpayers": "other VAT taxpayers",
-        "reliefsEndPenalties": "end of exceptions · penalties under the law",
-        "penaltiesDraft": "penalties under draft UD477",
+        "reliefsEndPenalties": "end of exceptions",
+        "penaltiesDraft": "penalties begin",
         "today": "today"
       },
       "notify": {
         "title": "Find out when a date changes",
-        "text": "The penalty date may still move. We’ll send a short email when any of these dates or the KSeF rules change.",
+        "text": "We’ll send a short email when any of these dates or the KSeF rules change.",
         "button": "Notify me",
         "jumpLink": "notify me"
       }
@@ -705,7 +705,7 @@
       },
       {
         "question": "What happens if I don't issue an invoice through KSeF?",
-        "answer": "In 2026, a transitional protection period applies — no financial penalties are imposed for KSeF violations. From January 1, 2027, penalties of up to 100% of the VAT amount on the invoice, or up to 18.7% of the gross invoice value, may be applied. Traditional paper invoices and PDFs will no longer be recognized as valid accounting documents in domestic B2B transactions."
+        "answer": "Penalties under art. 106ni of the VAT Act apply from 1 January 2028, so the tax office does not impose them in 2026 or 2027. From 2028, an invoice issued outside KSeF can bring a penalty of up to 100% of the VAT on that invoice, or up to 18.7% of the total amount due when the invoice shows no VAT. The Act of 6 November 2026 (Dz.U. 2026 poz. 1745) moved the start date from 1 January 2027. The obligation to issue invoices in KSeF is unchanged."
       },
       {
         "question": "What is the FA(3) XML format?",
@@ -733,7 +733,7 @@
       },
       {
         "question": "What are the penalties for KSeF non-compliance?",
-        "answer": "In 2026, a protection period applies with no financial penalties. From January 1, 2027, penalties can reach up to 100% of the VAT amount on the invoice or up to 18.7% of the gross value (when VAT is not separately stated). Penalties apply for not issuing invoices through KSeF, delays in uploading offline-issued invoices, and data errors. The tax authority will assess each case individually."
+        "answer": "Penalties under art. 106ni of the VAT Act apply from 1 January 2028, so the tax office does not impose them in 2026 or 2027. From 2028, the penalty can reach 100% of the VAT on the invoice, or 18.7% of the total amount due when the invoice shows no VAT. It covers, among other things, not issuing an invoice in KSeF and sending invoices issued offline or during an outage to KSeF late. The Act of 6 November 2026 (Dz.U. 2026 poz. 1745) moved the start date from 1 January 2027."
       },
       {
         "question": "Is there a free KSeF validator?",

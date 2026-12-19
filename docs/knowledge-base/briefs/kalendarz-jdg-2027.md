@@ -47,7 +47,8 @@ KB, verify) and 31 December (IKZE payments for 2027).
 - **ZUS relief in use:** Mały ZUS Plus, wakacje składkowe, preferencyjne (facts 17–20).
 - **Weekend/holiday shift** (facts 1–5) and whether it applies to non-payment acts (registration
   with ZUS, RWS application: it does not for RWS, fact 19).
-- **Publication of UD477** in Dz.U. before 31.12.2026 (penalty date, fact 23).
+- ~~Publication of UD477 in Dz.U. before 31.12.2026~~ Resolved: published 18.12.2026, Dz.U. 2026
+  poz. 1745 (penalty date 1.01.2028, fact 23).
 - **The December/Q4 advance rule** (fact 8): unresolved in the KB.
 
 ## Key Facts (ready to use)

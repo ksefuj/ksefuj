@@ -44,16 +44,18 @@ quotes it; English paraphrases in `mf-faq-podreczniki-2026.md` are marked as par
   fiskalnych z NIP nabywcy", „Możliwe stosowanie sankcji za niedopełnienie obowiązków KSeF").
 - [VAT] Dz.U. 2026 poz. 1263 (ELI status „obowiązujący"): art. 86 ust. 10b pkt 1, 106e ust. 5 pkt 3
   (450 zł / 100 euro), 106ga ust. 2 pkt 1–6, 106na ust. 3–4, 106nda ust. 2, 3, 11, 106nh ust. 4
-  (odsyła do art. 106nda ust. 4–15), 106ni ust. 1 („Wejdzie w życie z dniem 1 stycznia 2027 r."),
-  145m, 145n.
+  (odsyła do art. 106nda ust. 4–15), 106ni ust. 1 („Wejdzie w życie z dniem 1 stycznia 2027 r."; od
+  31.12.2026: 1.01.2028 per [DU1745]), 145m, 145n.
 - [MF0916]: „organy KAS będą reagować w przypadkach wystawiania faktur poza KSeF (z wyjątkiem
   ustawowo określonych przypadków) oraz badać, czy niestosowanie systemu nie prowadzi do
   nierzetelnego rozliczania podatku." Verbatim.
-- [UD477] RCL: see fakt 22 for the stage on 2026-10-16.
+- [UD477] RCL: see fakt 22 for the stage on 2026-10-16. Published 18.12.2026 as Dz.U. 2026 poz. 1745
+  ([DU1745]), in force 31.12.2026.
 
 **Abbreviations:** [VAT] ustawa o VAT, Dz.U. 2026 poz. 1263; [NP] MF FAQ „Najczęstsze pytania";
 [CZ2] Podręcznik KSeF 2.0 cz. II; [CZ1] Podręcznik KSeF 2.0 cz. I; [MF0916] komunikat MF z
-16.09.2026; [UD477] projekt UD477 (RCL). URLs in „Suggested Sources Section".
+16.09.2026; [UD477] projekt UD477 (RCL); [DU1745] ustawa z 6.11.2026, Dz.U. 2026 poz. 1745. URLs in
+„Suggested Sources Section".
 
 **COMBINATION** = the fact joins two or more KB facts; no single KB sentence states it. Do not
 attribute a COMBINATION sentence to MF as a quote.
@@ -89,9 +91,8 @@ KSeF (art. 106na ust. 3) ([CZ2] pkt 1.7, 5.1).
 - **Data: 1 stycznia 2027.** Koniec art. 145m i 145n; stanowisko MF o odliczeniu w [CZ2] pkt 1.7 ma
   tytuł „Odliczenie podatku VAT z faktur wystawionych poza KSeF w okresie od lutego do grudnia 2026
   r.", [NP] pyt. 1 nie ma ograniczenia w czasie: NIE wiadomo, czy MF je powtórzy na 2027. Kary z
-  art. 106ni (dla wystawcy) wchodzą 1.01.2027 według obowiązującej ustawy; MF zapowiedziało
-  odroczenie do końca 2027, projekt UD477 (15.10.2026 skierowany do Rady Ministrów, nieuchwalony)
-  przesuwa je na 1.01.2028. Fakty 16–21.
+  art. 106ni ust. 1–3 i 5–7 (dla wystawcy) obowiązują od 1.01.2028: [DU1745] (Dz.U. 2026 poz. 1745,
+  ogłoszona 18.12.2026, w życie 31.12.2026; zmieniono 2026-12-19). Fakty 16–22.
 - **Status nabywcy:** czynny podatnik VAT odlicza; zwolniony (art. 113) nie odlicza (temat
   odliczenia go nie dotyczy).
 
@@ -215,8 +216,8 @@ KSeF (art. 106na ust. 3) ([CZ2] pkt 1.7, 5.1).
     - Statute: art. 106nda ust. 2 (termin), ust. 3 (nabywca z krajowym NIP otrzymuje fakturę
       wyłącznie w KSeF), ust. 11 (data otrzymania) (`awaria-ksef-offline.md` fakty 3, 4, 6).
     - Niedostępność (art. 106nh): ust. 4 odsyła do art. 106nda ust. 4–15 „odpowiednio", więc ust. 11
-      też (`jak-odebrac-fakture-ksef.md` fakt 22). HIGH. UD477 widens the reference to ust. 3–15
-      (draft).
+      też (`jak-odebrac-fakture-ksef.md` fakt 22). HIGH. [DU1745] widens the reference to ust. 3–15
+      from 31.12.2026 (enacted, Dz.U. 2026 poz. 1745 art. 1 pkt 2).
     - Source: [CZ2] pkt 1.8 (s. 31–32 per `awaria-ksef-offline.md` fakt 6). Tier 2. HIGH.
       Krystyna-relevant: yes.
 
@@ -348,10 +349,14 @@ KSeF (art. 106na ust. 3) ([CZ2] pkt 1.7, 5.1).
     to art. 106nda ust. 3–15 (still includes ust. 11).
     - Source: [VAT]; [UD477] https://legislacja.rcl.gov.pl/projekt/12414954 (stages 2–4, 9, 12).
       HIGH (as of 2026-10-16).
+    - **Update 2026-12-19 (historical entry above kept):** enacted unchanged and published
+      18.12.2026 as [DU1745] (Dz.U. 2026 poz. 1745), in force 31.12.2026: art. 106ni ust. 1–3 i 5–7
+      from 1.01.2028; art. 106nh ust. 4 refers to art. 106nda ust. 3–15 from 31.12.2026.
+      https://dziennikustaw.gov.pl/DU/2026/1745 Tier 1. HIGH.
     - Older MF materials say „Do 31 grudnia 2026 r. podatnicy nie będą karani" ([CZ2] s. 32) and
       [NP] pyt. 2: „za 2026 rok nie będą nakładane sankcje"; [NP] pyt. 3: kary „dopiero za
       naruszenia dokonane od 1 stycznia 2027 roku" — all predate [MF0916] (`sankcje-ksef-ud477.md`
-      fakt 8). HIGH as quotes; pyt. 3 outdated if UD477 is enacted.
+      fakt 8). HIGH as quotes; pyt. 3 outdated since [DU1745] (18.12.2026).
 
 ### E. Duplikaty (ta sama faktura poza KSeF i w KSeF)
 
@@ -405,8 +410,8 @@ KSeF (art. 106na ust. 3) ([CZ2] pkt 1.7, 5.1).
 
 - Czy stanowisko MF o zachowaniu odliczenia (pyt. 1, pkt 1.7) obowiązuje także dla faktur poza KSeF
   wystawionych w 2027 r. (fakt 20).
-- Czy UD477 zostanie uchwalony i opublikowany do 31.12.2026 (fakt 22). Do not write „kary od 2028"
-  as law.
+- Resolved 2026-12-19: UD477 published as Dz.U. 2026 poz. 1745 (fakt 22); „kary od 1.01.2028" is the
+  law from 31.12.2026.
 - Jak konkretnie KAS „zareaguje" w 2027 i czy czynności sprawdzające obejmą nabywców (fakt 21):
   komunikat i uzasadnienie opisują zamiar, nie procedurę.
 - Czy i kiedy MF zaktualizuje [NP] pyt. 2/3 po komunikacie z 16.09.2026 (FAQ modified 2026-04-29).
@@ -439,6 +444,7 @@ fetched live on 2026-10-14; [NP], [CZ1], [CZ2], [VAT], [MF0916] and [UD477] were
   https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001263)
 - MF, „Przedłużenie odroczenia kar za błędy w stosowaniu KSeF do końca 2027 r." (16.09.2026):
   https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
+- [DU1745] Ustawa z 6.11.2026, Dz.U. 2026 poz. 1745: https://dziennikustaw.gov.pl/DU/2026/1745
 - Projekt UD477 (RCL): https://legislacja.rcl.gov.pl/projekt/12414954
 - MF, Podstawy prawne oraz kluczowe terminy (wyłączenia do końca 2026):
   https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/podstawy-prawne-oraz-kluczowe-terminy/
@@ -474,12 +480,14 @@ Internal links (published, link don't restate): `/blog/kary-ksef-2027-2028`,
   establishment is excluded (art. 106ga ust. 2 pkt 1–2); invoices TO foreign buyers go through KSeF.
 - **„Potwierdzenie transakcji to faktura."** „propozycja biznesowa, nie dokument podatkowy" ([CZ2]
   pkt 1.6.6).
-- **„Kary są od 2028 r."** Only MF announcement + draft UD477; the law in force says 1.01.2027.
+- **„Kary są od 1.01.2027 r."** Outdated since [DU1745] (18.12.2026, in force 31.12.2026): art.
+  106ni ust. 1–3 i 5–7 from 1.01.2028. (Earlier entry „Kary są od 2028 r." as a misconception was
+  correct until publication.)
 - **„Brak kar = można wystawiać poza KSeF."** [MF0916]: „Odroczenie kar nie oznacza braku obowiązku
   stosowania KSeF".
 - **„Kary grożą też kupującemu."** Art. 106ni targets the issuer (fakt 18; COMBINATION, MEDIUM).
-- **„Do 31 grudnia 2026 r. podatnicy nie będą karani" as the full story** — true for 2026 but the
-  2027 date is in flux; FAQ pyt. 3 and Podręcznik s. 32 predate 16.09.2026.
+- **„Do 31 grudnia 2026 r. podatnicy nie będą karani" as the full story** — true for 2026, but
+  penalties now start 1.01.2028 ([DU1745]); FAQ pyt. 3 and Podręcznik s. 32 predate 16.09.2026.
 - **„Limit 10 000 zł i paragony z NIP zostają w 2027."** Both end 31.12.2026 (art. 145m, 145n; [CZ1]
   s. 14).
 - **„Faktury z awarii całkowitej później trafiają do KSeF."** They do not (art. 106ng).
@@ -487,7 +495,7 @@ Internal links (published, link don't restate): `/blog/kary-ksef-2027-2028`,
 ## Freshness
 
 2026-10-14 (KB baseline 2026-10-07). Re-check: [NP] pyt. 1–5 after any update (sanctions wording,
-2027 deduction scope); UD477 stage (RCL → Sejm → Dz.U.) before 2026-12-31; 2027-01-01 (art.
-145m/145n expiry, art. 106ni entry into force unless amended); a new Podręcznik cz. II edition (pkt
-1.7 title, 1.8 wording); cz. II 06.08.2026 s. 29–32 re-read verbatim 2026-10-16 (done). UD477: on
-the Rada Ministrów agenda from 2026-10-16; re-check adoption and Sejm print.
+2027 deduction scope); 2027-01-01 (art. 145m/145n expiry); 2028-01-01 (art. 106ni ust. 1–3 i 5–7
+entry into force per [DU1745]); a new Podręcznik cz. II edition (pkt 1.7 title, 1.8 wording); cz. II
+06.08.2026 s. 29–32 re-read verbatim 2026-10-16 (done). UD477: published 18.12.2026 (Dz.U. 2026 poz.
+1745), in force 31.12.2026 (updated 2026-12-19).

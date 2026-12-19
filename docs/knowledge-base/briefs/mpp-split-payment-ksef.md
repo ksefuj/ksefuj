@@ -116,6 +116,14 @@ existing KB briefs whose own fetch dates are given per fact.
     payment: co zmienia art. 108a"). Confidence: HIGH. Fetched live: no.
 14. **Projekt UD477 nie zmienia art. 108a** (wersja z 22.09.2026; sprawdzono 2026-10-07) — brief
     `numer-ksef-w-przelewie.md` fakt 14. Confidence: HIGH dla tej wersji projektu. Fetched live: no.
+    **Potwierdzone 2026-12-19 na tekście ogłoszonym** (Dz.U. 2026 poz. 1745, w życie 31.12.2026):
+    ustawa zmienia art. 106nd ust. 2 pkt 8, 106nh ust. 4 i 145e ust. 1 ustawy o VAT oraz art. 106ni
+    ust. 1 pkt 2 i art. 23 ustawy z 16.06.2023; art. 108a i art. 17 ustawy z 16.06.2023 bez zmian.
+    Jedyny związek z MPP: art. 145h („nie stosuje się przepisu art. 108a ust. 1a" do usług w
+    zakresie przenoszenia uprawnień do emisji gazów cieplarnianych „zgodnie z art. 145e ust. 1") nie
+    jest zmieniony, a okres z art. 145e ust. 1 trwa teraz do 30.06.2030 (było: 31.12.2026). Nie
+    dotyczy typowej JDG. https://dziennikustaw.gov.pl/DU/2026/1745 ; Dz.U. 2026 poz. 1263 art. 145h.
+    Confidence: HIGH (tekst), Fetched live: yes (2026-12-19).
 
 ### D. Waluta obca
 
@@ -180,12 +188,12 @@ Only URLs already present in the KB or published posts:
   `P_18A` jest obowiązkowy i osobny. Żadne źródło nie wiąże automatycznie GTU z MPP.
 - „Numer KSeF w komunikacie MPP obowiązuje już teraz": nie, dla płatności od 1.01.2027 (art. 17
   ustawy z 16.06.2023).
-- „Odroczenie kar z 16.09.2026 (UD477) przesuwa też MPP": wersja projektu z 22.09.2026 nie zmienia
-  art. 108a (brief `numer-ksef-w-przelewie.md`, fakt 14).
+- „Odroczenie kar z 16.09.2026 (UD477) przesuwa też MPP": nie; ustawa ogłoszona w Dz.U. 2026 poz.
+  1745 nie zmienia art. 108a (fakt 14; brief `numer-ksef-w-przelewie.md`, fakt 14).
 - „Próg 15 000 zł dotyczy tylko faktur w PLN": adnotacja XSD wprost obejmuje równowartość w walucie
   obcej.
 
-**Freshness:** 2026-10-22. Re-check: projekt UD477 (czy dotknie art. 108a), Dz.U. (zmiany art. 108a
-lub art. 17 ustawy z 16.06.2023), nowa wersja schematu FA lub broszury (`pnpm update-schemas`),
-status interpretacji KIS 0114-KDIP1-1.4012.566.2026.1.MM gdy eureka będzie osiągalna. Po 2027-01-01
-przepisać fakty 12-13 na czas teraźniejszy.
+**Freshness:** 2026-10-22; UD477 re-checked 2026-12-19 (Dz.U. 2026 poz. 1745, art. 108a bez zmian).
+Re-check: Dz.U. (zmiany art. 108a lub art. 17 ustawy z 16.06.2023), nowa wersja schematu FA lub
+broszury (`pnpm update-schemas`), status interpretacji KIS 0114-KDIP1-1.4012.566.2026.1.MM gdy
+eureka będzie osiągalna. Po 2027-01-01 przepisać fakty 12-13 na czas teraźniejszy.

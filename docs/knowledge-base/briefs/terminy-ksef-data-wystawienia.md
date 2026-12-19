@@ -312,8 +312,9 @@ facts joined, no single source sentence states it (do not attribute to MF).
    example (P_1 = 1.02, sent 3.02) applies ust. 16, matching the API (any earlier calendar day →
    offline). Still open: whether the ust. 2 deadline applies to an invoice converted under ust. 16
    (ust. 16 does not list ust. 2 among provisions applied "odpowiednio"). KSeF does not reject (fakt
-   2); sanction art. 106ni ust. 1 pkt 3 from 1.01.2027 under current law, deferral to 1.01.2028 only
-   in government bill UD477 (not yet passed). Do not describe consequences beyond that.
+   2); sanction art. 106ni ust. 1 pkt 3 from 1.01.2028 (Dz.U. 2026 poz. 1745, published 18.12.2026,
+   in force 31.12.2026; was 1.01.2027; updated 2026-12-19). Do not describe consequences beyond
+   that.
 4. **Data otrzymania w trybie awaryjnym (106nf) i awarii całkowitej (106ng):** SETTLED for 106nf by
    art. 106nf ust. 10 (Dz.U. 2026 poz. 1263, verified 2026-10-23, see fakt 4); 106ng has no separate
    rule.
@@ -375,9 +376,10 @@ All URLs below already appear in `docs/knowledge-base/` or published posts.
 - **„Faktura offline24 = ma 24 godziny."** Deadline is the next business day after the day of issue
   (fakt 9), not 24 hours.
 - **„Do 31 grudnia 2026 r. podatnicy nie będą karani"** (Podręcznik cz. II pkt 1.7, 2026-02-01
-  extract): stale vs MF communication of 2026-09-16; art. 106ni from 1.01.2027 under current law,
-  1.01.2028 only in draft UD477 (`sankcje-ksef-ud477.md`).
+  extract): stale vs MF communication of 2026-09-16; art. 106ni ust. 1–3, 5–7 from 1.01.2028 (Dz.U.
+  2026 poz. 1745; `sankcje-ksef-ud477.md`).
 
-**Freshness:** 2026-10-23. Re-check: VAT Act / UD477 after publication in Dz.U.; art. 145m after
-2027-01-01 (fact 19 becomes historical); ksef-api docs on new releases (automatic offline rule, UPO
-schema version v4-3); Podręcznik cz. II next edition (re-extract pkt 1.4, 5.1 verbatim).
+**Freshness:** 2026-10-23; UD477 publication (Dz.U. 2026 poz. 1745) added 2026-12-19. Re-check: next
+VAT Act consolidated text; art. 145m after 2027-01-01 (fact 19 becomes historical); ksef-api docs on
+new releases (automatic offline rule, UPO schema version v4-3); Podręcznik cz. II next edition
+(re-extract pkt 1.4, 5.1 verbatim).

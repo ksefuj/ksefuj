@@ -100,15 +100,17 @@ from 1 Jan 2027 there is no limit.
     private person (pkt 4), art. 106s regulation (pkt 5). Art. 106gb ust. 4 pkt 4: invoice to a
     buyer using 113a is shared in an agreed way. Confidence: HIGH Persona-relevant: only to say
     „this is not you"
-13. **Sanctions, art. 106ni** (ust. 1–3, 5–7 in force from 1 Jan 2027, footnote 23): penalty up to
-    100% of tax shown on the invoice issued outside KSeF, „a w przypadku faktury bez wykazanego
-    podatku – … do 18,7 % kwoty należności ogółem" (the case of an exempt seller, whose invoice
-    shows no VAT). MF announcement (16 Sep 2026): deferral of penalties to 31 Dec 2027; „Odroczenie
-    kar nie oznacza braku obowiązku stosowania KSeF"; KAS will react to invoices issued outside
-    KSeF. Source:
+13. **Sanctions, art. 106ni** (ust. 1–3, 5–7: footnote 23 in Dz.U. 2026 poz. 1263 says 1 Jan 2027;
+    from 31 Dec 2026 the date is 1 Jan 2028 per Dz.U. 2026 poz. 1745, updated 2026-12-19): penalty
+    up to 100% of tax shown on the invoice issued outside KSeF, „a w przypadku faktury bez
+    wykazanego podatku – … do 18,7 % kwoty należności ogółem" (the case of an exempt seller, whose
+    invoice shows no VAT). MF announcement (16 Sep 2026): deferral of penalties to 31 Dec 2027;
+    „Odroczenie kar nie oznacza braku obowiązku stosowania KSeF"; KAS will react to invoices issued
+    outside KSeF. Source:
     https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
-    Draft UD477: https://legislacja.rcl.gov.pl/projekt/12414954 (stage: uzgodnienia; not law).
-    Confidence: HIGH (text and announcement), draft status may change Persona-relevant: yes
+    Draft UD477: https://legislacja.rcl.gov.pl/projekt/12414954 (stage on 2026-10-07: uzgodnienia).
+    Enacted unchanged: Dz.U. 2026 poz. 1745 (published 18.12.2026, in force 31.12.2026):
+    https://dziennikustaw.gov.pl/DU/2026/1745 Confidence: HIGH Persona-relevant: yes
 14. **Access without an accountant:** MF FAQ (Uprawnienia, Q2, Q3, Q4): a sole trader who is a VAT
     taxpayer and has a NIP gets owner permission automatically, nothing to file; logs in with Profil
     Zaufany or a qualified electronic signature; ZAW-FA only when the signature contains neither NIP
@@ -137,7 +139,7 @@ from 1 Jan 2027 there is no limit.
   traders in general; Ordynacja podatkowa text not checked.
 - Whether login via mObywatel (Węzeł Krajowy) is live; FAQ only says it was planned from 1 Apr 2026.
   Not stated in the post.
-- Whether the draft UD477 will be enacted unchanged (penalties from 2028).
+- Resolved 2026-12-19: UD477 enacted unchanged (Dz.U. 2026 poz. 1745), penalties from 1 Jan 2028.
 - Art. 113 ust. 13 excludes some service types (legal, consulting, jewellery, debt collection) from
   the exemption; not covered in the post.
 
@@ -149,6 +151,8 @@ from 1 Jan 2027 there is no limit.
 - MF: Aplikacja Podatnika KSeF 2.0
 - MF: Czy trzeba mieć płatny program, żeby wystawiać faktury w KSeF?
 - MF: Przedłużenie odroczenia kar za błędy w stosowaniu KSeF do końca 2027 r.
+- Ustawa z 6.11.2026, Dz.U. 2026 poz. 1745: https://dziennikustaw.gov.pl/DU/2026/1745
 
-**Freshness:** 2026-10-07. Recheck after: enactment of UD477, any amendment of art. 145m or 113, new
-FAQ entries on rachunek or exempt taxpayers, 1 Jan 2027.
+**Freshness:** 2026-10-07; UD477 published (Dz.U. 2026 poz. 1745), updated 2026-12-19. Recheck
+after: any amendment of art. 145m or 113, new FAQ entries on rachunek or exempt taxpayers, 1
+Jan 2027.

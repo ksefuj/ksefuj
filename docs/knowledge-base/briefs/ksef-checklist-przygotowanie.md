@@ -11,15 +11,14 @@ the date on which the KB last verified them.
 brutto miesięcznie) i art. 145n (faktury z kas i paragony z NIP), więc od 1 stycznia 2027 r. każda
 faktura dla innego podatnika idzie przez KSeF bez względu na kwotę, a stałe pozostają tylko wyjątki
 z art. 106ga ust. 2 i rozporządzenia Dz.U. 2025 poz. 1740 (Dz.U. 2026 poz. 1263; Podręcznik KSeF 2.0
-cz. I, s. 14). Kary z art. 106ni wchodzą według obowiązującej ustawy 1 stycznia 2027 r., MF
-zapowiedziało 16.09.2026 odroczenie do końca 2027 r., a rządowy projekt UD477 (druk sejmowy nr 3245,
-pierwsze czytanie 21.10.2026) przesuwa je na 1 stycznia 2028 r., ale nie jest prawem.
+cz. I, s. 14). Kary z art. 106ni ust. 1–3 i 5–7 obowiązują od 1 stycznia 2028 r.: przesuwa je ustawa
+z 6.11.2026 (UD477, druk 3245), ogłoszona 18.12.2026 w Dz.U. 2026 poz. 1745, w życie 31.12.2026
+(zmieniono 2026-12-19; wcześniej: „nie jest prawem”).
 
 **What changes the answer:**
 
-- Ogłoszenie UD477 w Dz.U. przed 31.12.2026 (art. 3 projektu: wejście w życie 31.12.2026). Bez tego
-  art. 106ni ust. 1–3 i 5–7 obowiązuje od 1.01.2027 (`sankcje-ksef-ud477.md` fakt 6;
-  `kary-ksef-2027-2028.md` Fact B).
+- Resolved 2026-12-19: UD477 ogłoszony 18.12.2026 (Dz.U. 2026 poz. 1745), w życie 31.12.2026; art.
+  106ni ust. 1–3 i 5–7 od 1.01.2028 (`sankcje-ksef-ud477.md` fakty 6, 6a).
 - Nowelizacja rozporządzenia Dz.U. 2025 poz. 1815 w sprawie tokenów (brak w KB na 2026-10-19).
 - Nabywca konsument (art. 106ga ust. 2 pkt 4) i art. 113a (pkt 6): poza obowiązkiem na stałe.
 - Data wystawienia faktury, nie data sprzedaży (FAQ MF; `koniec-limitu-10000-zl.md` fakt 7).
@@ -101,7 +100,8 @@ pierwsze czytanie 21.10.2026) przesuwa je na 1 stycznia 2028 r., ale nie jest pr
 15. **Ustawa w mocy: art. 106ni ust. 1–3 i 5–7 „Wejdzie w życie z dniem 1 stycznia 2027 r."; do 100%
     podatku z faktury, a bez podatku do 18,7% kwoty należności ogółem; m.in. za niewystawienie
     faktury w KSeF i spóźnione dosłanie faktur offline/awaryjnych.** — Dz.U. 2026 poz. 1263, art.
-    106ni (przypis 23). Tier 1. HIGH. Artykuł to 106ni, nie 106gc.
+    106ni (przypis 23). Tier 1. HIGH. Artykuł to 106ni, nie 106gc. **Od 31.12.2026 data to 1
+    stycznia 2028 r.** (Dz.U. 2026 poz. 1745, art. 2 pkt 2 lit. b; zmieniono 2026-12-19; fakt 17).
 16. **MF 16.09.2026: „Przedłużenie odroczenia kar za błędy w stosowaniu KSeF do końca 2027 r.";
     „Odroczenie kar nie oznacza braku obowiązku stosowania KSeF"; „Proponowane wydłużenie okresu
     odroczenia kar wymaga zmian ustawowych."** —
@@ -113,13 +113,18 @@ pierwsze czytanie 21.10.2026) przesuwa je na 1 stycznia 2028 r., ale nie jest pr
     Komisji Finansów Publicznych; nieuchwalony, nieogłoszony w Dz.U.; art. 106ni ust. 1–3 i 5–7 od
     1.01.2028; art. 3: wejście w życie 31.12.2026.** Government bill. HIGH (as of 2026-10-23; RCL +
     Sejm API /sejm/term10/processes/3245). Druki 3249/3249-A to inny projekt VAT, nie cytować. KB:
-    `faktura-poza-ksef-odliczenie-vat.md` fakt 22; `kary-ksef-2027-2028.md` Fact B.
+    `faktura-poza-ksef-odliczenie-vat.md` fakt 22; `kary-ksef-2027-2028.md` Fact B. **Stan
+    2026-12-19:** uchwalony bez zmian, ogłoszony 18.12.2026 jako Dz.U. 2026 poz. 1745, w życie
+    31.12.2026; art. 106ni ust. 1–3 i 5–7 od 1.01.2028. https://dziennikustaw.gov.pl/DU/2026/1745
+    Tier 1. HIGH.
 18. **UD477 nie zmienia art. 145m ani 145n.** Treść projektu w KB: art. 1 (106nd ust. 2 pkt 8, 106nh
     ust. 4, 145e do 30.06.2030), art. 2 (106ni ust. 1 pkt 2 bez „lub 3"; art. 23 pkt 5 ustawy z
     16.06.2023: 1.01.2028), art. 3. Uzasadnienie wprost: od 1.01.2027 nie będzie faktur z kas ani
     wyłączenia do 10 tys. zł. — `sankcje-ksef-ud477.md` fakt 6; `kary-ksef-2027-2028.md` fakty 8–9.
     HIGH (dla wersji 22.09; wersja 15.10 opisana w KB tylko co do 106ni, 106nh i art. 3: MEDIUM).
     WATCHLIST „UD477 art. 3 ... confirm publication": publikacja niepotwierdzona (UNVERIFIED).
+    **Stan 2026-12-19:** tekst ogłoszony (Dz.U. 2026 poz. 1745) przeczytany w całości: art. 145m i
+    145n niezmienione; treść art. 1–3 jak wyżej. HIGH.
 19. **Art. 106ni ust. 4 (brak postępowania karnego skarbowego za naruszenie m.in. art. 106ga ust. 1)
     obowiązuje już teraz i nie jest w wykazie dat z 2027.** — Dz.U. 2026 poz. 1263;
     `awaria-ksef-offline.md` pkt 8. HIGH. Ania: no (zbyt techniczne).
@@ -187,7 +192,7 @@ Limit i kasa (1, 3, 8), tokeny u dostawcy (13), przelewy z numerem KSeF (20), ka
 
 ## Unsettled Questions
 
-- Czy UD477 zostanie przyjęty i ogłoszony przed 31.12.2026 (stan w KB: 2026-10-23, druk 3245 w KFP).
+- Resolved 2026-12-19: UD477 ogłoszony 18.12.2026 (Dz.U. 2026 poz. 1745), w życie 31.12.2026.
 - Nowelizacja § 13 rozporządzenia 1815; co KSeF zrobi 1.01.2027, jeśli jej nie będzie.
 - Faktury z art. 145m z 2026 a KSeF w 2027 (fakt 4); offline24 na przełomie roku (fakt 5).
 - Odliczenie z faktur poza KSeF wystawionych w 2027 (fakt 6); JPK dla faktur do paragonów (fakt 10).
@@ -209,6 +214,7 @@ Limit i kasa (1, 3, 8), tokeny u dostawcy (13), przelewy z numerem KSeF (20), ka
   https://ksef.podatki.gov.pl/ponizej-10-000-zl/
 - MF 16.09.2026:
   https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
+- Ustawa z 6.11.2026, Dz.U. 2026 poz. 1745: https://dziennikustaw.gov.pl/DU/2026/1745
 - Projekt UD477: https://legislacja.rcl.gov.pl/projekt/12414954
 - CIRFMF/ksef-api#834: https://github.com/CIRFMF/ksef-api/issues/834
 - Internal links: `/blog/koniec-limitu-10000-zl`, `/blog/faktura-z-kasy-fiskalnej-ksef-2027`,
@@ -218,7 +224,9 @@ Limit i kasa (1, 3, 8), tokeny u dostawcy (13), przelewy z numerem KSeF (20), ka
 ## Warning: Common Misconceptions
 
 - „KSeF obowiązkowy dopiero od 2027": nie, od 1.04.2026; w 2027 znika tylko limit i kasy (S1).
-- „Kary od 2028 to już prawo": nie, projekt UD477 (fakt 17).
+- „Kary od 1 stycznia 2027”: nieaktualne od ogłoszenia Dz.U. 2026 poz. 1745 (18.12.2026); kary z
+  art. 106ni ust. 1–3 i 5–7 od 1.01.2028 (fakt 17). Wcześniejszy wpis („Kary od 2028 to już prawo":
+  nie) był poprawny do 18.12.2026.
 - „Tokeny przestają działać 1.01.2027" / „tokeny zostają na zawsze": oba przesadzone (fakty 11–14).
 - „Paragon z NIP nadal faktura w 2027": nie (fakt 8).
 - „Konsumentom też w KSeF od 2027": nie, dobrowolnie (fakt 21).
@@ -231,8 +239,8 @@ rely on KB verification dates: Dz.U. 2026 poz. 1263, Dz.U. 2025 poz. 1815 / 2026
 and Podręczniki (2026-10-07; [NP], cz. I/II PDFs, MF 16.09 re-read 2026-10-16); UD477 (RCL
 2026-10-16; Sejm API 2026-10-23); CIRFMF #834, #718 (2026-10-07 / 2026-10-19).
 
-**Freshness:** 2026-10-21. Re-check UD477 stage, Dz.U. (rozporządzenie 1815, ustawa o VAT) and FAQ
-pyt. 2–3 before publishing and again on 2026-12-15 and 2027-01-02.
+**Freshness:** 2026-10-21; UD477 status updated 2026-12-19 (Dz.U. 2026 poz. 1745). Re-check Dz.U.
+(rozporządzenie 1815, ustawa o VAT) and FAQ pyt. 2–3 before publishing and again on 2027-01-02.
 
 ## Update 2026-12-06: ZAW-FA wording
 

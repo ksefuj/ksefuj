@@ -40,12 +40,12 @@ Search Console shows thousands of impressions per post and a click-through rate 
 and description are the cheapest thing to improve.
 
 - **Title** = the answer when it's settled, otherwise the reader's question, in natural Polish:
-  „Limit 10 000 zł w KSeF liczysz miesięcznie i brutto”, „Czy kary za KSeF przesuną się na 2028
-  rok?”. Vary the form; section 8 says how, and caps questions at about one in three. Use a number,
-  date, or outcome when there is one. Aim for 48 characters or fewer, so the template can append „ —
-  ksefuj.to” (12 characters, added only when the result fits in 60). Up to 58 is fine when the
-  shorter version would need a verbless fragment: a natural title beats the brand suffix. Google
-  truncates at about 60. See section 8 for what „natural” means.
+  „Limit 10 000 zł w KSeF liczysz miesięcznie i brutto”, „Do kiedy działają tokeny KSeF?”. Vary the
+  form; section 8 says how, and caps questions at about one in three. Use a number, date, or outcome
+  when there is one. Aim for 48 characters or fewer, so the template can append „ — ksefuj.to” (12
+  characters, added only when the result fits in 60). Up to 58 is fine when the shorter version
+  would need a verbless fragment: a natural title beats the brand suffix. Google truncates at
+  about 60. See section 8 for what „natural” means.
 - **Description** (under 160 characters) = the answer in short form, not a table of contents. Bad:
   „Jak liczyć, od kiedy obowiązuje, kto jest zwolniony. Konkretne przykłady.” Good: „Limit liczy się
   miesięcznie, od kwot brutto, tylko z faktur B2B. Po przekroczeniu nie ma powrotu do PDF.”
@@ -149,8 +149,8 @@ tego nie nazwie, ale poczuje, że pisał to ktoś „nie stąd”.
     trafić do KSeF”, „Limit 10 000 zł w KSeF liczysz miesięcznie i brutto”;
   - **tryb rozkazujący**, gdy tekst mówi, co zrobić: „Fałszywa faktura w KSeF: nie płać i zgłoś
     nadużycie”;
-  - **pytanie**, gdy odpowiedź zależy od sytuacji czytelnika albo nie jest przesądzona: „Czy kary za
-    KSeF przesuną się na 2028 rok?”. Pytanie kończy się znakiem zapytania;
+  - **pytanie**, gdy odpowiedź zależy od sytuacji czytelnika albo nie jest przesądzona: „Do kiedy
+    działają tokeny KSeF?”. Pytanie kończy się znakiem zapytania;
   - **rzeczownikowa etykieta**, gdy czytelnik szuka nazwy rzeczy (strony błędów walidatora, listy):
     „Błędny numer rachunku bankowego w FA(3)”, „Lista kontrolna KSeF przed 1 stycznia 2027 r.”.
 - **Formuła „X: Y” najwyżej od czasu do czasu.** To angielski szablon SEO („X: how to Y”).

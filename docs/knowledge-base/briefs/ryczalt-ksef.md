@@ -30,8 +30,8 @@ obowiązkiem.
   (art. 106ga ust. 2 pkt 4, ust. 4). Fact 10.
 - **Data wystawienia faktury:** do 31.12.2026 limit 10 000 zł (art. 145m) i faktury z kasy (art.
   145n); od 1.01.2027 bez limitu. Facts 6–7.
-- **Kary:** art. 106ni od 1.01.2027 w obowiązującej ustawie; UD477 (przesunięcie na 1.01.2028)
-  uchwalona przez Sejm 6.11.2026, nie jest jeszcze prawem. Facts 13–14.
+- **Kary:** art. 106ni ust. 1–3 i 5–7 od 1.01.2028: UD477 ogłoszony 18.12.2026 w Dz.U. 2026 poz.
+  1745, w życie 31.12.2026 (zmieniono 2026-12-19). Facts 13–14.
 - **Rolnik ryczałtowy** to inny reżim (VAT), nie ryczałt ewidencjonowany. Fact 15.
 
 ## Key Facts (ready to use)
@@ -173,8 +173,9 @@ obowiązkiem.
 
 ### F. Kary
 
-13. **Law in force: art. 106ni from 1.01.2027.** Penalty „do 100 % kwoty podatku wykazanego na tej
-    fakturze wystawionej poza Krajowym Systemem e-Faktur", for invoices without tax „do 18,7 % kwoty
+13. **Art. 106ni: consolidated text says 1.01.2027; from 31.12.2026 the date is 1.01.2028 (Dz.U.
+    2026 poz. 1745, fact 14 update).** Penalty „do 100 % kwoty podatku wykazanego na tej fakturze
+    wystawionej poza Krajowym Systemem e-Faktur", for invoices without tax „do 18,7 % kwoty
     należności ogółem" (the zwolniony case). Source: Dz.U. 2026 poz. 1263 art. 106ni,
     https://api.sejm.gov.pl/eli/acts/DU/2026/1263 — KB: `sankcje-ksef-ud477.md` fact 1,
     `zwolniony-z-vat-ksef.md` fact 13. Tier 1. Confidence: HIGH. Article is 106ni, not 106gc.
@@ -191,7 +192,11 @@ obowiązkiem.
     https://api.sejm.gov.pl/sejm/term10/votings/68/65 ,
     https://legislacja.rcl.gov.pl/projekt/12414954 — KB: `sankcje-ksef-ud477.md` facts 4–5.
     Confidence: HIGH (status as of 2026-11-07). Suggested wording per KB: „Sejm uchwalił 6 listopada
-    2026 r., ustawa czeka na Senat i Prezydenta". Ania-relevant: yes.
+    2026 r., ustawa czeka na Senat i Prezydenta" (historical; superseded). Ania-relevant: yes.
+    - **Update 2026-12-19:** Senate no amendments 2026-11-26, signed 2026-12-16, published
+      18.12.2026 as Dz.U. 2026 poz. 1745 (art. 2 pkt 2 lit. b: art. 106ni ust. 1–3 i 5–7 from
+      1.01.2028; art. 3: in force 31.12.2026); art. 145m/145n not amended.
+      https://dziennikustaw.gov.pl/DU/2026/1745 Tier 1. Confidence: HIGH.
 
 ### G. Rolnik ryczałtowy (pointer only)
 
@@ -215,7 +220,7 @@ obowiązkiem.
   window): no MF answer; text points to KSeF (`zwolniony-z-vat-ksef.md`, `koniec-limitu-10000-zl.md`
   fact 7, MEDIUM).
 - **Rachunek MF FAQ Q12** was given to a budget unit; Ordynacja podatkowa art. 87 not extracted.
-- **UD477** after 2026-11-07: Senate stage unknown; recheck before publication.
+- Resolved 2026-12-19: UD477 published (Dz.U. 2026 poz. 1745), fact 14.
 - **Art. 106ga ust. 2 pkt 4 and ust. 4:** KB holds a fragment / paraphrase only, no full verbatim.
 
 ## Suggested Sources Section
@@ -244,8 +249,9 @@ obowiązkiem.
   only art. 113a (EU SME, foreign seat) is excluded permanently.
 - „Zwolniony może wystawić rachunek zamiast faktury": wrong (Podręcznik cz. II §1.3; FAQ Q12).
 - „Rolnik ryczałtowy i ryczałt ewidencjonowany to to samo": wrong (Fact 15).
-- „Kary od 2028 są przesądzone": not yet law as of the KB record (2026-11-07).
+- „Kary od 1.01.2027": outdated since Dz.U. 2026 poz. 1745 (18.12.2026); from 1.01.2028. (Earlier
+  entry „Kary od 2028 są przesądzone": not yet law as of 2026-11-07 — correct then.)
 - „Limit 10 000 zł to netto / obowiązuje w 2027": gross, ends 31.12.2026.
 
-**Freshness:** 2026-11-10 (KB baseline 2026-10-07 / UD477 status 2026-11-07). Recheck: UD477 Senate
-and publication; 1.01.2027 (end of 145m/145n); any FAQ entry on PIT forms.
+**Freshness:** 2026-11-10 (KB baseline 2026-10-07 / UD477 status 2026-11-07; publication in Dz.U.
+2026 poz. 1745 added 2026-12-19). Recheck: 1.01.2027 (end of 145m/145n); any FAQ entry on PIT forms.

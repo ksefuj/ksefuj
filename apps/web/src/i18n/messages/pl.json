@@ -398,7 +398,7 @@
       "text": "Wyślemy krótki e-mail, gdy zmienią się przepisy albo terminy KSeF. Piszemy tylko wtedy, więc rzadko.",
       "deadlines": {
         "title": "Dowiedz się, gdy termin się zmieni",
-        "text": "Termin kar może się jeszcze przesunąć. Wyślemy krótki e-mail, gdy zmieni się któryś termin albo przepisy KSeF.",
+        "text": "Wyślemy krótki e-mail, gdy zmieni się któryś termin albo przepisy KSeF.",
         "button": "Powiadom mnie"
       },
       "changeAlert": {
@@ -541,21 +541,21 @@
           "description": "Do 31 grudnia 2026 r. można wystawiać faktury poza KSeF, dopóki łączna sprzedaż udokumentowana fakturami nie przekracza w miesiącu 10 000 zł brutto (art. 145m). Do tego dnia można też wystawiać faktury z kasy rejestrującej (art. 145n)."
         },
         "penalties": {
-          "title": "Kary z art. 106ni ustawy o VAT",
-          "description": "Według obecnych przepisów kary obowiązują od 1 stycznia 2027 r. MF zapowiedziało przesunięcie tego terminu na koniec 2027 r. Projekt UD477, jeszcze nieuchwalony, wskazuje 1 stycznia 2028 r."
+          "title": "Kary z art. 106ni przesunięte na 2028 r.",
+          "description": "Kary miały obowiązywać od 1 stycznia 2027 r. Ustawa z 6 listopada 2026 r. (Dz.U. 2026 poz. 1745) przesunęła je na 1 stycznia 2028 r. Obowiązek wystawiania faktur w KSeF się nie zmienia."
         }
       },
       "timeline": {
-        "ariaLabel": "Oś czasu KSeF: 1 lutego 2026 r. obowiązek dla największych firm, 1 kwietnia 2026 r. dla pozostałych podatników VAT, 31 grudnia 2026 r. koniec wyjątków, 1 stycznia 2027 r. kary według obecnej ustawy, 1 stycznia 2028 r. kary według nieuchwalonego jeszcze projektu UD477. Szczegóły na liście poniżej.",
+        "ariaLabel": "Oś czasu KSeF: 1 lutego 2026 r. obowiązek dla największych firm, 1 kwietnia 2026 r. dla pozostałych podatników VAT, 31 grudnia 2026 r. koniec wyjątków, 1 stycznia 2028 r. początek kar z art. 106ni ustawy o VAT. Szczegóły na liście poniżej.",
         "largeTaxpayers": "największe firmy",
         "allTaxpayers": "pozostali podatnicy VAT",
-        "reliefsEndPenalties": "koniec wyjątków · kary wg ustawy",
-        "penaltiesDraft": "kary wg projektu UD477",
+        "reliefsEndPenalties": "koniec wyjątków",
+        "penaltiesDraft": "początek kar",
         "today": "dziś"
       },
       "notify": {
         "title": "Dowiedz się, gdy termin się zmieni",
-        "text": "Termin kar może się jeszcze przesunąć. Wyślemy krótki e-mail, gdy zmieni się któraś z tych dat albo przepisy KSeF.",
+        "text": "Wyślemy krótki e-mail, gdy zmieni się któraś z tych dat albo przepisy KSeF.",
         "button": "Powiadom mnie",
         "jumpLink": "powiadom mnie"
       }
@@ -705,7 +705,7 @@
       },
       {
         "question": "Co się stanie, jeśli nie wystawię faktury w KSeF?",
-        "answer": "W 2026 r. urząd nie nakłada kar finansowych za błędy w stosowaniu KSeF. Według obowiązującej ustawy (art. 106ni) od 1 stycznia 2027 r. za fakturę wystawioną poza KSeF grozi kara do 100% kwoty VAT z tej faktury albo do 18,7% kwoty należności ogółem, gdy faktura nie wykazuje VAT. MF zapowiedziało, że kar nie będzie do końca 2027 r. Projekt ustawy, który przesuwa je na 1 stycznia 2028 r. (druk sejmowy nr 3245), nie został jeszcze uchwalony."
+        "answer": "Kary z art. 106ni ustawy o VAT zaczną obowiązywać 1 stycznia 2028 r., więc w 2026 i 2027 r. urząd ich nie nakłada. Od 2028 r. za fakturę wystawioną poza KSeF grozi kara do 100% kwoty VAT z tej faktury albo do 18,7% kwoty należności ogółem, gdy faktura nie wykazuje VAT. Ustawa z 6 listopada 2026 r. (Dz.U. 2026 poz. 1745) przesunęła ten termin z 1 stycznia 2027 r. Przesunięcie nie zmienia obowiązku wystawiania faktur w KSeF."
       },
       {
         "question": "Czym jest format XML FA(3)?",
@@ -733,7 +733,7 @@
       },
       {
         "question": "Jakie kary grożą za nieprzestrzeganie przepisów o KSeF?",
-        "answer": "W 2026 r. urząd nie nakłada kar finansowych za błędy w stosowaniu KSeF. Według obowiązującej ustawy (art. 106ni) od 1 stycznia 2027 r. kara może wynieść do 100% kwoty VAT z faktury albo do 18,7% kwoty należności ogółem, gdy faktura nie wykazuje VAT. Dotyczy m.in. niewystawienia faktury w KSeF i spóźnionego przesłania do KSeF faktur wystawionych offline lub w czasie awarii. MF zapowiedziało, że kar nie będzie do końca 2027 r., a projekt ustawy, który przesuwa je na 1 stycznia 2028 r. (druk sejmowy nr 3245), nie został jeszcze uchwalony."
+        "answer": "Kary z art. 106ni ustawy o VAT zaczną obowiązywać 1 stycznia 2028 r., więc w 2026 i 2027 r. urząd ich nie nakłada. Od 2028 r. kara może wynieść do 100% kwoty VAT z faktury albo do 18,7% kwoty należności ogółem, gdy faktura nie wykazuje VAT. Dotyczy m.in. niewystawienia faktury w KSeF i spóźnionego przesłania do KSeF faktur wystawionych offline lub w czasie awarii. Ustawa z 6 listopada 2026 r. (Dz.U. 2026 poz. 1745) przesunęła ten termin z 1 stycznia 2027 r."
       },
       {
         "question": "Czy istnieje darmowy walidator faktur KSeF?",

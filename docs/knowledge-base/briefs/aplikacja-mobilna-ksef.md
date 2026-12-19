@@ -222,10 +222,10 @@ The backlog path `/mobilna-ksef-20/` does NOT appear in the KB or any post. Do n
 
 ## Freshness Markers
 
-| Claim                             | Basis                                       | Re-check when                                 |
-| --------------------------------- | ------------------------------------------- | --------------------------------------------- |
-| Mobile scope (PLN, domestic, own) | Mobile manual 2026-08-31                    | New mobile manual edition / app release notes |
-| Mobile offline status             | Not in KB                                   | Any MF statement; next live fetch of MF page  |
-| AP online only (FAQ Q11)          | FAQ modified 2026-04-29                     | FAQ edit                                      |
-| Free tools as target from 2027    | Podręcznik 2026-08-06                       | New Podręcznik edition                        |
-| Penalty start date                | UD477 (signed 2026-12-16, not yet in Dz.U.) | Dz.U. publication                             |
+| Claim                             | Basis                                        | Re-check when                                 |
+| --------------------------------- | -------------------------------------------- | --------------------------------------------- |
+| Mobile scope (PLN, domestic, own) | Mobile manual 2026-08-31                     | New mobile manual edition / app release notes |
+| Mobile offline status             | Not in KB                                    | Any MF statement; next live fetch of MF page  |
+| AP online only (FAQ Q11)          | FAQ modified 2026-04-29                      | FAQ edit                                      |
+| Free tools as target from 2027    | Podręcznik 2026-08-06                        | New Podręcznik edition                        |
+| Penalty start date                | 1.01.2028 (Dz.U. 2026 poz. 1745, 18.12.2026) | Next VAT Act consolidated text; any new act   |

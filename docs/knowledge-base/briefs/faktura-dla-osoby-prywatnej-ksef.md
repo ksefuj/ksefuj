@@ -218,10 +218,10 @@ w sposób z Tobą uzgodniony, z kodem QR (art. 106gb ust. 4; Podręcznik KSeF 2.
 18. **Art. 106ni penalties concern failing the KSeF obligation; consumer invoices are outside the
     obligation, so the sanction does not apply to issuing them outside KSeF.** The second half is a
     logical inference: KB does not contain an MF statement on it. Timeline for the post if needed:
-    art. 106ni in force from 2027-01-01 per the law; MF announced 2026-09-16 a deferral to end of
-    2027; draft UD477 (not law) moves it to 2028-01-01. Source: CLAUDE.md; `sankcje-ksef-ud477.md`;
-    `kary-ksef-2027-2028.md`. Confidence: HIGH (timeline), LOW (inference). Suggest omitting from
-    the post or one sentence linking `/blog/kary-ksef-2027-2028`.
+    art. 106ni ust. 1–3, 5–7 apply from 2028-01-01 (act of 6.11.2026, UD477, Dz.U. 2026 poz. 1745,
+    published 18.12.2026, in force 2026-12-31; was 2027-01-01; updated 2026-12-19). Source:
+    CLAUDE.md; `sankcje-ksef-ud477.md`; `kary-ksef-2027-2028.md`. Confidence: HIGH (timeline), LOW
+    (inference). Suggest omitting from the post or one sentence linking `/blog/kary-ksef-2027-2028`.
 
 ### F. Konsument a logowanie do KSeF
 
@@ -303,6 +303,7 @@ All URLs below already appear in the KB or a published post (location noted).
 
 ## Freshness
 
-2026-10-08. Review when: UD477 or any act amending art. 106ga / 106gb is published; a new Podręcznik
-cz. II edition appears (section numbers); gov.pl becomes reachable (verify verbatim of art. 106ga
-ust. 2 pkt 4 and ust. 4).
+2026-10-08 (penalty date in fact 18 updated 2026-12-19: UD477 published, Dz.U. 2026 poz. 1745, no
+change to art. 106ga / 106gb). Review when: any act amending art. 106ga / 106gb is published; a new
+Podręcznik cz. II edition appears (section numbers); gov.pl becomes reachable (verify verbatim of
+art. 106ga ust. 2 pkt 4 and ust. 4).
