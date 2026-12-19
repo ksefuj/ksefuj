@@ -7,12 +7,10 @@ import { getMilestoneStatus, type Milestone, statusKey } from "@/lib/ksef-calend
 const TONES: Partial<Record<ReturnType<typeof statusKey>, string>> = {
   inForce: "text-emerald-700",
   startsToday: "text-emerald-700",
-  checkCurrent: "text-amber-700",
-  inDaysUncertain: "text-amber-700",
 };
 
 interface CalendarStatusProps {
-  milestone: Pick<Milestone, "date" | "kind" | "uncertain">;
+  milestone: Pick<Milestone, "date" | "kind">;
   /** ISO time the page was rendered at. Used for the first paint so hydration matches. */
   renderedAt: string;
 }

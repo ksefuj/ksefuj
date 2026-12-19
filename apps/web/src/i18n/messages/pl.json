@@ -515,17 +515,14 @@
     "calendar": {
       "title": "Kalendarz KSeF",
       "intro": "Najważniejsze terminy KSeF i to, co z nich wynika. Przy każdym znajdziesz artykuł z wyjaśnieniem.",
-      "uncertainBadge": "może się zmienić",
       "nextLabel": "Najbliższy termin",
       "checkLink": "Sprawdź, czy KSeF Cię dotyczy",
       "status": {
         "inDays": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
-        "inDaysUncertain": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
         "startsToday": "obowiązuje od dziś",
         "inForce": "obowiązuje",
         "lastDay": "dziś ostatni dzień",
-        "ended": "już nie obowiązuje",
-        "checkCurrent": "sprawdź aktualny stan prawny"
+        "ended": "już nie obowiązuje"
       },
       "items": {
         "largeTaxpayers": {
@@ -556,8 +553,7 @@
       "notify": {
         "title": "Dowiedz się, gdy termin się zmieni",
         "text": "Wyślemy krótki e-mail, gdy zmieni się któraś z tych dat albo przepisy KSeF.",
-        "button": "Powiadom mnie",
-        "jumpLink": "powiadom mnie"
+        "button": "Powiadom mnie"
       }
     },
     "topics": {

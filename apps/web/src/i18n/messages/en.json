@@ -515,17 +515,14 @@
     "calendar": {
       "title": "KSeF calendar",
       "intro": "The key KSeF dates and what follows from them. Each one links to an article that explains it.",
-      "uncertainBadge": "may change",
       "nextLabel": "Next key date",
       "checkLink": "Check whether KSeF applies to you",
       "status": {
         "inDays": "in {days, plural, one {# day} other {# days}}",
-        "inDaysUncertain": "in {days, plural, one {# day} other {# days}}",
         "startsToday": "in force from today",
         "inForce": "in force",
         "lastDay": "last day today",
-        "ended": "no longer in force",
-        "checkCurrent": "check the current legal position"
+        "ended": "no longer in force"
       },
       "items": {
         "largeTaxpayers": {
@@ -556,8 +553,7 @@
       "notify": {
         "title": "Find out when a date changes",
         "text": "We’ll send a short email when any of these dates or the KSeF rules change.",
-        "button": "Notify me",
-        "jumpLink": "notify me"
+        "button": "Notify me"
       }
     },
     "topics": {
