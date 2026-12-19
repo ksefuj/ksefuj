@@ -91,16 +91,13 @@ export default async function TerminyPage({ params }: Props) {
       />
       <SiteHeader locale={locale} languagePicker={<LanguagePicker currentLocale={locale} />} />
       <main className="min-h-screen">
-        <SectionContainer>
-          <div className="space-y-12">
-            <div className="space-y-3">
-              <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">
+        <SectionContainer wide className="py-8 md:py-10">
+          <div className="space-y-8">
+            <div className="space-y-2">
+              <h1 className="text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">
                 {t("title")}
               </h1>
-              <p className="text-lg text-slate-600 max-w-2xl">{t("intro")}</p>
-              <p className="text-sm text-slate-500 max-w-2xl">
-                {t("scope")} {t("privacy")}
-              </p>
+              <p className="text-base text-slate-600 max-w-2xl">{t("intro")}</p>
             </div>
 
             <ScopedMessages locale={locale} namespaces={["content.terminy"]}>
@@ -108,6 +105,9 @@ export default async function TerminyPage({ params }: Props) {
             </ScopedMessages>
 
             <div className="space-y-3 border-t border-slate-200 pt-6 text-sm text-slate-500 max-w-2xl">
+              <p>
+                {t("scope")} {t("privacy")}
+              </p>
               <p>{t("shiftRule")}</p>
               <p>
                 {checkedOn} {t("footer.disclaimer")}

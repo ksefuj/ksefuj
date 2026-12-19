@@ -10,58 +10,14 @@ import {
   type Profile,
   ZUS_DATES,
 } from "./tax-deadlines";
+import { addDays, easterSunday, polishHolidays } from "./polish-holidays";
 
-// --- Holiday helper: Polish public holidays, computed independently of the data ----------------
+// --- Holiday helper: Polish public holidays, from the shared table the calendar page uses -------
 
-function iso(date: Date): string {
-  return date.toISOString().slice(0, 10);
-}
-
-function addDays(isoDay: string, days: number): string {
-  const [y, m, d] = isoDay.split("-").map(Number);
-  return iso(new Date(Date.UTC(y, m - 1, d + days)));
-}
-
-/** Easter Sunday (anonymous Gregorian algorithm). */
-function easter(year: number): string {
-  const a = year % 19;
-  const b = Math.floor(year / 100);
-  const c = year % 100;
-  const d = Math.floor(b / 4);
-  const e = b % 4;
-  const f = Math.floor((b + 8) / 25);
-  const g = Math.floor((b - f + 1) / 3);
-  const h = (19 * a + b - d - g + 15) % 30;
-  const i = Math.floor(c / 4);
-  const k = c % 4;
-  const l = (32 + 2 * e + 2 * i - h - k) % 7;
-  const m = Math.floor((a + 11 * h + 22 * l) / 451);
-  const month = Math.floor((h + l - 7 * m + 114) / 31);
-  const day = ((h + l - 7 * m + 114) % 31) + 1;
-  return iso(new Date(Date.UTC(year, month - 1, day)));
-}
+const easter = easterSunday;
 
 function holidays(year: number): Set<string> {
-  const fixed = [
-    "01-01",
-    "01-06",
-    "05-01",
-    "05-03",
-    "08-15",
-    "11-01",
-    "11-11",
-    "12-24",
-    "12-25",
-    "12-26",
-  ];
-  const easterDay = easter(year);
-  return new Set([
-    ...fixed.map((md) => `${year}-${md}`),
-    easterDay,
-    addDays(easterDay, 1), // Easter Monday
-    addDays(easterDay, 49), // Pentecost Sunday
-    addDays(easterDay, 60), // Corpus Christi
-  ]);
+  return new Set(polishHolidays(year).keys());
 }
 
 function isWorkingDay(isoDay: string): boolean {

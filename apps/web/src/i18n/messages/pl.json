@@ -399,12 +399,12 @@
       "metaDescription": "Terminy ZUS, zaliczek, VAT i zeznań rocznych na 2027 r. dla Twojej JDG, już przesunięte z weekendów i świąt. Dodaj je do kalendarza w telefonie.",
       "ogImageTitle": "Terminy podatkowe i ZUS na 2027 r.",
       "title": "Terminy podatkowe i ZUS na 2027 r.",
-      "intro": "Zaznacz, jak rozliczasz VAT i podatek, a zobaczysz tylko swoje terminy. Daty są już przesunięte z weekendów i świąt, a całość dodasz do kalendarza w telefonie.",
+      "intro": "Terminy ZUS, VAT i podatków na 2027 r., już przesunięte z weekendów i świąt. Dopasuj je do siebie i dodaj do kalendarza w telefonie.",
       "scope": "Kalendarz dotyczy jednoosobowej firmy bez pracowników, która płaci ZUS tylko za siebie.",
       "privacy": "Twoje odpowiedzi zapisujemy tylko w tej przeglądarce i w adresie strony.",
       "shiftRule": "Gdy termin wypada w sobotę, niedzielę lub święto, przesuwa się na najbliższy dzień roboczy (art. 12 § 5 Ordynacji podatkowej). Daty na tej stronie są już przesunięte. Nie przesuwają się wniosek o wakacje składkowe i wpłaty na IKZE, a przy zgłoszeniu do Małego ZUS Plus i zmianie formy opodatkowania przesunięcie nie jest pewne.",
       "profile": {
-        "title": "Twoja firma",
+        "title": "Twoja sytuacja",
         "vat": {
           "title": "Jak rozliczasz VAT?",
           "monthly": "Płacę VAT co miesiąc (JPK_V7M)",
@@ -445,21 +445,19 @@
           "ksefTokens": "Końcu tokenów KSeF",
           "ksefTokensHint": "Jeśli Twój program do faktur łączy się z KSeF tokenem."
         },
-        "reset": "Wyczyść odpowiedzi"
+        "reset": "Wyczyść odpowiedzi",
+        "hint": "Pokazujemy terminy dla czynnego podatnika VAT na skali. Dopasuj do siebie.",
+        "hintDismiss": "Zamknij podpowiedź"
       },
       "upcoming": {
         "title": "Najbliższe terminy",
-        "empty": "Do końca 2027 r. nie masz już żadnych terminów.",
-        "inDays": "{days, plural, =0 {dziś} =1 {jutro} one {za # dzień} few {za # dni} many {za # dni} other {za # dnia}}",
-        "daysLeft": "{days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}"
+        "empty": "W kalendarzu nie ma już dla Ciebie terminów.",
+        "inDays": "{days, plural, =0 {dziś} =1 {jutro} one {za # dzień} few {za # dni} many {za # dni} other {za # dnia}}"
       },
       "list": {
-        "title": "Wszystkie terminy w 2027 r.",
         "monthHeading": "{month} {year}",
         "monthCount": "{count, plural, one {# termin} few {# terminy} many {# terminów} other {# terminu}}",
         "emptyMonth": "W {monthLoc} nie masz żadnych terminów.",
-        "showPast": "Pokaż minione terminy",
-        "hidePast": "Ukryj minione terminy",
         "date": "{weekday}, {day} {monthGen}",
         "dateShort": "{weekdayShort} {day}.{monthNumber}",
         "today": "Dziś",
@@ -471,8 +469,7 @@
         "noShiftHint": "Ten termin nie przesuwa się z weekendu na poniedziałek.",
         "uncertain": "Termin niepewny",
         "uncertainHint": "Urzędy nie potwierdziły jeszcze tej daty. Szczegóły są w opisie.",
-        "appliesTo": "Dotyczy:",
-        "nextYearNote": "Terminy za grudzień i IV kwartał 2027 r. wypadają na początku 2028 r."
+        "appliesTo": "Dotyczy:"
       },
       "appliesTo": {
         "everyone": "każdej JDG",
@@ -493,21 +490,21 @@
         "ikze": "oszczędzających na IKZE"
       },
       "export": {
-        "title": "Dodaj terminy do kalendarza",
         "text": "Do kalendarza trafią tylko terminy z Twojego profilu.",
         "subscribe": "Subskrybuj w Apple lub Outlooku",
         "google": "Dodaj do Kalendarza Google",
         "download": "Pobierz plik kalendarza (.ics)",
         "copyLink": "Kopiuj link do subskrypcji",
         "linkCopied": "Skopiowano link",
-        "helpTitle": "Subskrypcja czy plik?",
+        "helpTitle": "Jak to działa?",
         "helpSubscribe": "Subskrypcja aktualizuje się sama: jeśli któryś termin się zmieni, poprawimy go, a Twój kalendarz pobierze zmianę.",
         "helpDownload": "Pobrany plik to jednorazowa kopia. Gdy termin się zmieni, w Twoim kalendarzu zostanie stara data.",
         "helpGoogle": "Otworzy się Kalendarz Google z prośbą o dodanie subskrypcji. Google odświeża ją sam i nie podaje, jak często, więc zmiany mogą dotrzeć z opóźnieniem.",
         "helpPrivacy": "Subskrybowany kalendarz pobiera terminy z naszego serwera. Link zawiera tylko zaznaczone tu odpowiedzi, bez Twoich danych.",
         "profileChanged": "Po zmianie odpowiedzi dodaj kalendarz jeszcze raz, bo subskrypcja korzysta z odpowiedzi zapisanych w linku.",
         "calendarName": "Terminy JDG 2027 (ksefuj.to)",
-        "calendarDescription": "Terminy podatkowe i ZUS na 2027 r. dla JDG bez pracowników, przesunięte z weekendów i świąt. Źródła: {url}"
+        "calendarDescription": "Terminy podatkowe i ZUS na 2027 r. dla JDG bez pracowników, przesunięte z weekendów i świąt. Źródła: {url}",
+        "button": "Dodaj do kalendarza"
       },
       "footer": {
         "checkedOn": "Daty sprawdziliśmy {date} r.",
@@ -685,7 +682,64 @@
           "description": "Do ulgi za 2027 r. liczą się wpłaty z 2027 r., najwyżej 18 059,40 zł. Przelej pieniądze kilka dni wcześniej, bo przepisy nie mówią, czy liczy się dzień obciążenia Twojego konta, czy wpływu do instytucji."
         }
       },
-      "periodWithYear": "{label} {year} r."
+      "periodWithYear": "{label} {year} r.",
+      "calendar": {
+        "gridLabel": "Kalendarz terminów",
+        "prevMonth": "Poprzedni miesiąc",
+        "nextMonth": "Następny miesiąc",
+        "today": "Dziś",
+        "viewLabel": "Widok kalendarza",
+        "viewMonth": "Miesiąc",
+        "viewYear": "Rok",
+        "yearHeading": "Rok 2027 i styczeń 2028",
+        "todayMark": "dziś",
+        "noEvents": "brak terminów",
+        "close": "Zamknij",
+        "legendLabel": "Legenda kolorów"
+      },
+      "categories": {
+        "zus": "ZUS i zaliczki",
+        "vat": "VAT i JPK",
+        "annual": "Roczne i jednorazowe",
+        "reminder": "Twoje przypomnienia"
+      },
+      "summary": {
+        "vat": {
+          "monthly": "VAT miesięcznie",
+          "quarterly": "VAT kwartalnie",
+          "exempt": "bez VAT"
+        },
+        "taxForm": {
+          "scale": "skala",
+          "linear": "liniowy",
+          "lumpSum": "ryczałt"
+        },
+        "reminders": "{count, plural, one {# przypomnienie} few {# przypomnienia} many {# przypomnień} other {# przypomnienia}}"
+      },
+      "details": {
+        "back": "Najbliższe terminy",
+        "empty": "Na ten dzień nie masz żadnych terminów.",
+        "hint": "Wybierz dzień w kalendarzu, żeby zobaczyć szczegóły."
+      },
+      "agenda": {
+        "title": "Wszystkie terminy w {monthLoc} {year} r."
+      },
+      "holidays": {
+        "newYear": "Nowy Rok",
+        "epiphany": "Trzech Króli",
+        "easter": "Wielkanoc",
+        "easterMonday": "Poniedziałek Wielkanocny",
+        "labourDay": "Święto Pracy",
+        "constitutionDay": "Święto Konstytucji 3 Maja",
+        "pentecost": "Zielone Świątki",
+        "corpusChristi": "Boże Ciało",
+        "assumption": "Wniebowzięcie Najświętszej Maryi Panny",
+        "allSaints": "Wszystkich Świętych",
+        "independenceDay": "Narodowe Święto Niepodległości",
+        "christmasEve": "Wigilia Bożego Narodzenia",
+        "christmas": "Boże Narodzenie",
+        "boxingDay": "Drugi dzień Bożego Narodzenia"
+      }
     },
     "newsletter": {
       "title": "Nie przegap zmian w KSeF",

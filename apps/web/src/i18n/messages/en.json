@@ -399,12 +399,12 @@
       "metaDescription": "Your 2027 ZUS, tax advance, VAT and annual return deadlines as a Polish sole trader, already moved off weekends and holidays. Add them to your calendar.",
       "ogImageTitle": "Tax and ZUS deadlines for 2027",
       "title": "Tax and ZUS deadlines for 2027",
-      "intro": "Tell us how you settle VAT and income tax, and you’ll see only the deadlines that apply to you. The dates are already moved off weekends and public holidays, and you can add them all to your phone calendar.",
+      "intro": "ZUS, VAT and tax deadlines for 2027, already moved off weekends and public holidays. Tailor them to your business and add them to your phone calendar.",
       "scope": "The calendar covers a sole trader (JDG, jednoosobowa działalność gospodarcza) with no employees who pays ZUS social security contributions only for themselves.",
       "privacy": "We save your answers only in this browser and in the page address.",
       "shiftRule": "When a deadline falls on a Saturday, Sunday or public holiday, it moves to the next working day (art. 12 § 5 of the Tax Ordinance, Ordynacja podatkowa). The dates on this page already include that shift. The application for a ZUS contribution holiday and IKZE payments don’t move, and for Mały ZUS Plus registration and a change of tax form the shift isn’t certain.",
       "profile": {
-        "title": "Your business",
+        "title": "Your situation",
         "vat": {
           "title": "How do you settle VAT?",
           "monthly": "I pay VAT monthly (JPK_V7M)",
@@ -445,21 +445,19 @@
           "ksefTokens": "The end of KSeF tokens",
           "ksefTokensHint": "If your invoicing software connects to KSeF with a token."
         },
-        "reset": "Clear answers"
+        "reset": "Clear answers",
+        "hint": "We show deadlines for an active VAT taxpayer on the tax scale. Adjust them to fit you.",
+        "hintDismiss": "Dismiss the tip"
       },
       "upcoming": {
         "title": "Coming up",
-        "empty": "You have no more deadlines until the end of 2027.",
-        "inDays": "{days, plural, =0 {today} =1 {tomorrow} one {in # day} other {in # days}}",
-        "daysLeft": "{days, plural, one {# day} other {# days}}"
+        "empty": "There are no more deadlines for you in the calendar.",
+        "inDays": "{days, plural, =0 {today} =1 {tomorrow} one {in # day} other {in # days}}"
       },
       "list": {
-        "title": "All deadlines in 2027",
         "monthHeading": "{month} {year}",
         "monthCount": "{count, plural, one {# deadline} other {# deadlines}}",
         "emptyMonth": "You have no deadlines in {monthLoc}.",
-        "showPast": "Show past deadlines",
-        "hidePast": "Hide past deadlines",
         "date": "{weekday}, {day} {monthGen}",
         "dateShort": "{weekdayShort} {day}/{monthNumber}",
         "today": "Today",
@@ -471,8 +469,7 @@
         "noShiftHint": "This deadline doesn’t move from a weekend to Monday.",
         "uncertain": "Date uncertain",
         "uncertainHint": "The authorities haven’t confirmed this date yet. Details are in the description.",
-        "appliesTo": "Applies to:",
-        "nextYearNote": "Deadlines for December and Q4 2027 fall at the start of 2028."
+        "appliesTo": "Applies to:"
       },
       "appliesTo": {
         "everyone": "every sole trader",
@@ -493,21 +490,21 @@
         "ikze": "IKZE savers"
       },
       "export": {
-        "title": "Add the deadlines to your calendar",
         "text": "Only the deadlines from your profile go into the calendar.",
         "subscribe": "Subscribe in Apple Calendar or Outlook",
         "google": "Add to Google Calendar",
         "download": "Download calendar file (.ics)",
         "copyLink": "Copy subscription link",
         "linkCopied": "Link copied",
-        "helpTitle": "Subscription or file?",
+        "helpTitle": "How does it work?",
         "helpSubscribe": "A subscription updates itself: if a deadline changes, we correct it and your calendar picks up the change.",
         "helpDownload": "A downloaded file is a one-off copy. If a deadline changes, your calendar keeps the old date.",
         "helpGoogle": "Google Calendar opens and asks you to add the subscription. Google refreshes it on its own schedule and doesn’t say how often, so changes may arrive late.",
         "helpPrivacy": "A subscribed calendar fetches the deadlines from our server. The link contains only the answers you ticked here, none of your personal data.",
         "profileChanged": "After changing your answers, add the calendar again: the subscription uses the answers saved in the link.",
         "calendarName": "Sole trader deadlines 2027 (ksefuj.to)",
-        "calendarDescription": "Tax and ZUS deadlines for 2027 for Polish sole traders (JDG) without employees, moved off weekends and public holidays. Sources (in Polish): {url}"
+        "calendarDescription": "Tax and ZUS deadlines for 2027 for Polish sole traders (JDG) without employees, moved off weekends and public holidays. Sources (in Polish): {url}",
+        "button": "Add to calendar"
       },
       "footer": {
         "checkedOn": "We checked these dates on {date}.",
@@ -685,7 +682,64 @@
           "description": "Only payments made in 2027 count towards the 2027 relief, up to PLN 18,059.40. Transfer the money a few days early, because the rules don’t say whether the date your account is debited counts, or the date the provider receives it."
         }
       },
-      "periodWithYear": "{label} {year}"
+      "periodWithYear": "{label} {year}",
+      "calendar": {
+        "gridLabel": "Deadline calendar",
+        "prevMonth": "Previous month",
+        "nextMonth": "Next month",
+        "today": "Today",
+        "viewLabel": "Calendar view",
+        "viewMonth": "Month",
+        "viewYear": "Year",
+        "yearHeading": "2027 and January 2028",
+        "todayMark": "today",
+        "noEvents": "no deadlines",
+        "close": "Close",
+        "legendLabel": "Colour key"
+      },
+      "categories": {
+        "zus": "ZUS and advances",
+        "vat": "VAT and JPK",
+        "annual": "Annual and one-off",
+        "reminder": "Your reminders"
+      },
+      "summary": {
+        "vat": {
+          "monthly": "VAT monthly",
+          "quarterly": "VAT quarterly",
+          "exempt": "no VAT"
+        },
+        "taxForm": {
+          "scale": "tax scale",
+          "linear": "flat tax",
+          "lumpSum": "ryczałt"
+        },
+        "reminders": "{count, plural, one {# reminder} other {# reminders}}"
+      },
+      "details": {
+        "back": "Coming up",
+        "empty": "You have no deadlines on this day.",
+        "hint": "Pick a day in the calendar to see the details."
+      },
+      "agenda": {
+        "title": "All deadlines in {monthLoc} {year}"
+      },
+      "holidays": {
+        "newYear": "New Year’s Day",
+        "epiphany": "Epiphany",
+        "easter": "Easter Sunday",
+        "easterMonday": "Easter Monday",
+        "labourDay": "Labour Day",
+        "constitutionDay": "Constitution Day (3 May)",
+        "pentecost": "Pentecost",
+        "corpusChristi": "Corpus Christi",
+        "assumption": "Assumption of Mary",
+        "allSaints": "All Saints’ Day",
+        "independenceDay": "Independence Day",
+        "christmasEve": "Christmas Eve",
+        "christmas": "Christmas Day",
+        "boxingDay": "Second day of Christmas"
+      }
     },
     "newsletter": {
       "title": "Don’t miss KSeF changes",
