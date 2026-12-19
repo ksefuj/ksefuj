@@ -9,6 +9,7 @@ const TOOLS = [
   { id: "check", href: "/czy-musze-ksef" },
   { id: "preview", href: "/podglad" },
   { id: "rates", href: "/waluty" },
+  { id: "terminy", href: "/terminy" },
   { id: "assistant", href: "/asystent-ai" },
 ] as const;
 

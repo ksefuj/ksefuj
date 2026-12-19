@@ -249,7 +249,8 @@
     "ksefCheckCta": "Check whether KSeF applies to you",
     "asystentAi": "AI assistant",
     "toggleMenu": "Open or close menu",
-    "mainNav": "Main menu"
+    "mainNav": "Main menu",
+    "terminy": "2027 deadlines"
   },
   "translationBanner": {
     "body": "This article isn't available in your language yet. You're reading the {language} original.",
@@ -393,6 +394,299 @@
       "readMore": "Read →",
       "source": "Source: NBP — exchange rates"
     },
+    "terminy": {
+      "metaTitle": "Tax and ZUS deadlines 2027 for sole traders — ksefuj.to",
+      "metaDescription": "Your 2027 ZUS, tax advance, VAT and annual return deadlines as a Polish sole trader, already moved off weekends and holidays. Add them to your calendar.",
+      "ogImageTitle": "Tax and ZUS deadlines for 2027",
+      "title": "Tax and ZUS deadlines for 2027",
+      "intro": "Tell us how you settle VAT and income tax, and you’ll see only the deadlines that apply to you. The dates are already moved off weekends and public holidays, and you can add them all to your phone calendar.",
+      "scope": "The calendar covers a sole trader (JDG, jednoosobowa działalność gospodarcza) with no employees who pays ZUS social security contributions only for themselves.",
+      "privacy": "We save your answers only in this browser and in the page address.",
+      "shiftRule": "When a deadline falls on a Saturday, Sunday or public holiday, it moves to the next working day (art. 12 § 5 of the Tax Ordinance, Ordynacja podatkowa). The dates on this page already include that shift. The application for a ZUS contribution holiday and IKZE payments don’t move, and for Mały ZUS Plus registration and a change of tax form the shift isn’t certain.",
+      "profile": {
+        "title": "Your business",
+        "vat": {
+          "title": "How do you settle VAT?",
+          "monthly": "I pay VAT monthly (JPK_V7M)",
+          "quarterly": "I pay VAT quarterly (JPK_V7K)",
+          "exempt": "I’m exempt from VAT",
+          "exemptHint": "For example because your sales don’t exceed PLN 240,000 a year."
+        },
+        "advances": {
+          "title": "How often do you pay income tax advances?",
+          "hint": "If you’re on ryczałt, this means the ryczałt you pay during the year.",
+          "monthly": "Monthly",
+          "quarterly": "Quarterly"
+        },
+        "taxForm": {
+          "title": "How do you pay income tax?",
+          "scale": "Tax scale",
+          "scaleHint": "PIT-36 annual return",
+          "linear": "Flat tax (podatek liniowy)",
+          "linearHint": "PIT-36L annual return",
+          "lumpSum": "Ryczałt (flat-rate tax on revenue)",
+          "lumpSumHint": "PIT-28 annual return"
+        },
+        "extras": {
+          "title": "Also remind me about",
+          "hint": "Tick the ones that apply to you.",
+          "vatUe": "Sales to businesses in other EU countries",
+          "vatUeHint": "For every month with such sales (or with purchases of goods from EU businesses) you file a VAT-UE summary. This also applies to VAT-exempt businesses registered for VAT-UE.",
+          "vat9m": "Services bought from foreign businesses",
+          "vat9mHint": "For example Google or Meta ads. If you’re exempt from VAT, you file a VAT-9M return for them.",
+          "contributionHoliday": "ZUS contribution holiday",
+          "contributionHolidayHint": "We’ll remind you to apply at the end of every month. You can take the holiday once a year.",
+          "malyZusPlus": "Mały ZUS Plus (reduced contributions)",
+          "malyZusPlusHint": "Registration, if you want to pay lower contributions from January.",
+          "taxFormChange": "Changing my tax form",
+          "taxFormChangeHint": "If you want to switch to a different tax form from 2027.",
+          "ikze": "IKZE payments (tax-deductible retirement account)",
+          "ikzeHint": "The last day to pay in with tax relief for 2027.",
+          "ksefTokens": "The end of KSeF tokens",
+          "ksefTokensHint": "If your invoicing software connects to KSeF with a token."
+        },
+        "reset": "Clear answers"
+      },
+      "upcoming": {
+        "title": "Coming up",
+        "empty": "You have no more deadlines until the end of 2027.",
+        "inDays": "{days, plural, =0 {today} =1 {tomorrow} one {in # day} other {in # days}}",
+        "daysLeft": "{days, plural, one {# day} other {# days}}"
+      },
+      "list": {
+        "title": "All deadlines in 2027",
+        "monthHeading": "{month} {year}",
+        "monthCount": "{count, plural, one {# deadline} other {# deadlines}}",
+        "emptyMonth": "You have no deadlines in {monthLoc}.",
+        "showPast": "Show past deadlines",
+        "hidePast": "Hide past deadlines",
+        "date": "{weekday}, {day} {monthGen}",
+        "dateShort": "{weekdayShort} {day}/{monthNumber}",
+        "today": "Today",
+        "tomorrow": "Tomorrow",
+        "passed": "Passed",
+        "shiftedFrom": "Moved from {originalDate}",
+        "shiftedFromHint": "The statutory date is {originalDate}, but that’s a non-working day, so the deadline moves to the next working day.",
+        "noShift": "Not moved",
+        "noShiftHint": "This deadline doesn’t move from a weekend to Monday.",
+        "uncertain": "Date uncertain",
+        "uncertainHint": "The authorities haven’t confirmed this date yet. Details are in the description.",
+        "appliesTo": "Applies to:",
+        "nextYearNote": "For December 2027, ZUS and the tax advance are due by Thursday 20 January 2028, and JPK_V7 and VAT by Tuesday 25 January 2028."
+      },
+      "appliesTo": {
+        "everyone": "every sole trader",
+        "activeVat": "active VAT taxpayers",
+        "vatMonthly": "monthly VAT filers",
+        "vatQuarterly": "quarterly VAT filers",
+        "vatExempt": "VAT-exempt businesses",
+        "vatUe": "businesses selling to EU companies",
+        "vat9m": "VAT-exempt businesses buying services from abroad",
+        "b2bInvoices": "businesses invoicing other businesses",
+        "contributionHoliday": "anyone taking a contribution holiday in {monthNextLoc}",
+        "malyZusPlus": "anyone joining Mały ZUS Plus",
+        "taxFormChange": "anyone changing their tax form",
+        "scale": "tax scale payers",
+        "linear": "flat tax payers",
+        "lumpSum": "ryczałt payers",
+        "ksefTokens": "anyone connecting to KSeF with a token",
+        "ikze": "IKZE savers"
+      },
+      "export": {
+        "title": "Add the deadlines to your calendar",
+        "text": "Only the deadlines from your profile go into the calendar.",
+        "subscribe": "Subscribe in Apple Calendar or Outlook",
+        "google": "Add to Google Calendar",
+        "download": "Download calendar file (.ics)",
+        "copyLink": "Copy subscription link",
+        "linkCopied": "Link copied",
+        "helpTitle": "Subscription or file?",
+        "helpSubscribe": "A subscription updates itself: if a deadline changes, we correct it and your calendar picks up the change.",
+        "helpDownload": "A downloaded file is a one-off copy. If a deadline changes, your calendar keeps the old date.",
+        "helpGoogle": "Google Calendar opens and asks you to add the subscription. Google refreshes it on its own schedule and doesn’t say how often, so changes may arrive late.",
+        "helpPrivacy": "A subscribed calendar fetches the deadlines from our server. The link contains only the answers you ticked here, none of your personal data.",
+        "profileChanged": "After changing your answers, add the calendar again: the subscription uses the answers saved in the link.",
+        "calendarName": "Sole trader deadlines 2027 (ksefuj.to)",
+        "calendarDescription": "Tax and ZUS deadlines for 2027 for Polish sole traders (JDG) without employees, moved off weekends and public holidays. Sources (in Polish): {url}"
+      },
+      "footer": {
+        "checkedOn": "We checked these dates on {date}.",
+        "disclaimer": "This is general information, not tax advice. If in doubt, ask your accountant or Krajowa Informacja Skarbowa (the national tax information service).",
+        "sources": "The legal basis and sources for every deadline are in our article “<link>Tax and ZUS calendar for sole traders, 2027</link>” (in Polish).",
+        "readPost": "Read the explanations and sources (in Polish)"
+      },
+      "months": {
+        "nominative": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        },
+        "genitive": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        },
+        "locative": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        }
+      },
+      "weekdays": {
+        "long": {
+          "1": "Monday",
+          "2": "Tuesday",
+          "3": "Wednesday",
+          "4": "Thursday",
+          "5": "Friday",
+          "6": "Saturday",
+          "7": "Sunday"
+        },
+        "short": {
+          "1": "Mon",
+          "2": "Tue",
+          "3": "Wed",
+          "4": "Thu",
+          "5": "Fri",
+          "6": "Sat",
+          "7": "Sun"
+        }
+      },
+      "quarters": {
+        "1": "Q1",
+        "2": "Q2",
+        "3": "Q3",
+        "4": "Q4"
+      },
+      "events": {
+        "readMore": "Details and sources (in Polish): {url}",
+        "shiftNote": "The statutory deadline is {originalDate}, but that’s a non-working day, so it moves to {date}.",
+        "zusAdvanceMonthly": {
+          "title": "ZUS and tax advance for {month}",
+          "description": "Pay your ZUS contributions and {advance} for {period}."
+        },
+        "zusOnly": {
+          "title": "ZUS for {month}",
+          "description": "Pay your ZUS contributions for {period}. You pay your tax advance quarterly, so there’s none this month."
+        },
+        "zusAdvanceQuarterly": {
+          "title": "ZUS for {month}, tax advance for {quarter}",
+          "description": "Pay your ZUS contributions for {period} and {advance} for {quarter}."
+        },
+        "advance": {
+          "scale": "your income tax (PIT) advance",
+          "linear": "your income tax (PIT) advance",
+          "lumpSum": "your ryczałt"
+        },
+        "yearEndAdvanceNote": "This is the last advance for {year}. You settle the whole year in your annual return, due by law by 30 April {nextYear}.",
+        "malyZusPlusAnnualNote": "If you’re on Mały ZUS Plus, your settlement for January also includes the annual figures.",
+        "jpkV7m": {
+          "title": "JPK_V7M and VAT for {month}",
+          "titleWithVatUe": "JPK_V7M, VAT and VAT-UE for {month}",
+          "description": "Submit JPK_V7M for {period} and pay the VAT."
+        },
+        "jpkV7kRecords": {
+          "title": "JPK_V7K: records for {month}",
+          "titleWithVatUe": "JPK_V7K and VAT-UE for {month}",
+          "description": "Submit JPK_V7K with just the VAT records for {period}. You file the declaration and pay VAT only after the quarter ends, so there’s nothing to pay this month."
+        },
+        "jpkV7kQuarter": {
+          "title": "JPK_V7K and VAT for {quarter}",
+          "titleWithVatUe": "JPK_V7K, VAT and VAT-UE for {quarter}",
+          "description": "Submit JPK_V7K with the VAT records for {period} and the declaration for {quarter}, then pay the VAT for the quarter."
+        },
+        "vatUeNote": "If you sold to businesses in other EU countries or bought goods from them in {monthLoc}, also file the VAT-UE summary.",
+        "vatUe": {
+          "title": "VAT-UE for {month}",
+          "description": "If you sold to businesses in other EU countries or bought goods from them in {monthLoc}, file the VAT-UE summary. If you’re exempt from VAT, you file it when you’re registered for VAT-UE."
+        },
+        "vat9m": {
+          "title": "VAT-9M for {month}",
+          "description": "If your business bought a service from a foreign company in {monthLoc}, for example Google or Meta ads, file VAT-9M and pay the VAT. Being exempt from VAT doesn’t change that."
+        },
+        "ksefStart": {
+          "title": "KSeF: the PLN 10,000 limit ends",
+          "description": "From today, every invoice to a business goes through KSeF whatever the amount, including when you’re exempt from VAT (apart from a few statutory exceptions). The PLN 10,000 limit ends and cash registers no longer issue invoices; invoices to private individuals may stay outside KSeF."
+        },
+        "contributionHoliday": {
+          "title": "ZUS holiday request for {monthNext}",
+          "description": "If you want a contribution holiday in {monthNextLoc}, submit the RWS application in eZUS this month, by this date at the latest; ZUS won’t consider an application filed earlier. This deadline doesn’t move off weekends. You can take the holiday once a year, and you still pay the health contribution as usual."
+        },
+        "malyZusPlus": {
+          "title": "Mały ZUS Plus: register for 2027",
+          "description": "If you want lower contributions from January, register for the relief by Friday 29 January to be safe: the statutory deadline is Sunday 31 January, and ZUS hasn’t said whether it will accept registrations on the Monday. If you already use the relief, you don’t register again."
+        },
+        "pkd": {
+          "title": "PKD: automatic code switch ends",
+          "description": "Until this date CEIDG, the business register, replaces old PKD activity codes with PKD 2025 codes where possible. Where it can’t, the entry is struck off ex officio, so check your CEIDG entry."
+        },
+        "taxFormChange": {
+          "title": "Change of income tax form",
+          "description": "If you’re changing your tax form from 2027 and your first revenue comes in January, file a statement. The statutory deadline, 20 February, is a Saturday. In our view it moves to Monday, but no authority has confirmed that, so it’s safer to file by Friday 19 February."
+        },
+        "annualReturn": {
+          "scale": {
+            "title": "PIT-36 for 2026",
+            "titleWithJpk": "PIT-36 and JPK_PKPIR for 2026",
+            "description": "File your PIT-36 return for 2026 and pay any tax still due."
+          },
+          "linear": {
+            "title": "PIT-36L for 2026",
+            "titleWithJpk": "PIT-36L and JPK_PKPIR for 2026",
+            "description": "File your PIT-36L return for 2026 and pay any tax still due."
+          },
+          "lumpSum": {
+            "title": "PIT-28 for 2026",
+            "titleWithJpk": "PIT-28 and JPK_EWP for 2026",
+            "description": "File your PIT-28 return for 2026."
+          },
+          "jpkPkpirNote": "On the same day, submit JPK_PKPIR, the electronic version of your revenue and expense ledger. According to the Ministry of Finance, for 2026 this applies to those who file JPK_V7M.",
+          "jpkEwpNote": "On the same day, submit JPK_EWP, the electronic version of your revenue records. According to the Ministry of Finance, for 2026 this applies to those who file JPK_V7M.",
+          "jpkLaterNote": "You’ll submit JPK_PKPIR or JPK_EWP for the first time for 2027, which means in 2028.",
+          "ikzeNote": "You deduct your 2026 IKZE payments in this return, in the PIT/O annex."
+        },
+        "healthAnnual": {
+          "title": "Annual health contribution settlement",
+          "description": "In your ZUS DRA declaration for April, you also report the annual settlement of your health contribution for the previous year."
+        },
+        "ksefTokens": {
+          "title": "KSeF tokens stop working",
+          "description": "The KSeF technical team has announced that tokens issued until the end of 2026 will work until this date, although the regulation still says 31 December 2026. If your invoicing software connects to KSeF with a token, ask its provider how it will connect afterwards."
+        },
+        "ikze": {
+          "title": "IKZE: last day to pay in for 2027",
+          "description": "Only payments made in 2027 count towards the 2027 relief, up to PLN 18,059.40. Transfer the money a few days early, because the rules don’t say whether the date your account is debited counts, or the date the provider receives it."
+        }
+      },
+      "periodWithYear": "{label} {year}"
+    },
     "newsletter": {
       "title": "Don’t miss KSeF changes",
       "text": "We’ll send a short email when KSeF rules or deadlines change. We only write then, so you won’t hear from us often.",
@@ -433,7 +727,8 @@
     "forOffices": "For accountants",
     "info": "Information",
     "officesHow": "How to publish with us",
-    "officesWrite": "Suggest a topic"
+    "officesWrite": "Suggest a topic",
+    "terminy": "2027 deadlines"
   },
   "articleFeedback": {
     "question": "Was this article helpful?",
@@ -604,6 +899,10 @@
           "description": "Free skills that let an AI assistant turn a PDF or a description into invoice XML and help you issue a corrective invoice.",
           "badge": "New",
           "cta": "See how it works"
+        },
+        "terminy": {
+          "title": "2027 deadline calendar",
+          "description": "ZUS, advance, VAT and annual return deadlines for your sole proprietorship, already moved off weekends and holidays. Add them to your phone's calendar."
         }
       },
       "validatorChecks": [
@@ -695,6 +994,9 @@
     },
     "profiles": {
       "description": "Next to articles and comments in guides we count clicks on the author’s profile, and on accounting office pages we count clicks on the contact details (website, email, phone). For these we record which profile the click was on, what was clicked and the page language. We also count clicks on invitations for accountants and on the button that opens an email to us. For those we record only the page language and where on the site the click was made. We do not use this data to identify individuals."
+    },
+    "terminy": {
+      "description": "When you add the deadline calendar (ksefuj.to/terminy) to a calendar app, the subscription address contains only the options chosen on the page, such as how you settle VAT, and no personal data. The calendar app fetches the file from ksefuj.to periodically, so ordinary requests reach our server. The answers in the form are remembered only in your browser and in the page address. In Amplitude we count changes of answers and clicks on the calendar buttons: the event carries only the chosen options and the page language."
     }
   },
   "structuredData": {

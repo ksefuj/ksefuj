@@ -71,6 +71,7 @@ export function SiteFooter() {
             <FooterLink href={`${p}/validator`}>{t("validator")}</FooterLink>
             <FooterLink href={`${p}/podglad`}>{t("preview")}</FooterLink>
             <FooterLink href={`${p}/waluty`}>{t("waluty")}</FooterLink>
+            <FooterLink href={`${p}/terminy`}>{t("terminy")}</FooterLink>
             <FooterLink href={`${p}/asystent-ai`}>{t("assistant")}</FooterLink>
           </FooterColumn>
 
