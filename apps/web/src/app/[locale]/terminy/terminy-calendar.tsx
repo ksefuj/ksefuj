@@ -253,7 +253,7 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
   const showPanel = view === "month";
 
   return (
-    <div className="space-y-6">
+    <div data-popover-boundary className="space-y-6">
       <div className="space-y-4">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-3 md:flex-nowrap">
           <CalendarToolbar

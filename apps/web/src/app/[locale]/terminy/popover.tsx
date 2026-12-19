@@ -1,6 +1,14 @@
 "use client";
 
-import { type ReactNode, useCallback, useEffect, useId, useRef, useState } from "react";
+import {
+  type ReactNode,
+  useCallback,
+  useEffect,
+  useId,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { cn } from "@/lib/utils";
 
 const FOCUSABLE =
@@ -36,6 +44,26 @@ export function Popover({
   const panelRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const titleId = useId();
+  const [flip, setFlip] = useState(false);
+
+  // Collision handling (desktop): if the panel would pass the page container or the viewport on the
+  // right, align its right edge with the trigger's instead.
+  useLayoutEffect(() => {
+    const panel = panelRef.current;
+    if (!open) {
+      setFlip(false);
+      return;
+    }
+    if (!panel || !window.matchMedia("(min-width: 768px)").matches) {
+      return;
+    }
+    const boundary = triggerRef.current?.closest("[data-popover-boundary]");
+    const limit = Math.min(
+      window.innerWidth - 16,
+      boundary ? boundary.getBoundingClientRect().right : Infinity,
+    );
+    setFlip(panel.getBoundingClientRect().right > limit + 0.5);
+  }, [open]);
 
   const change = useCallback(
     (next: boolean) => {
@@ -113,8 +141,9 @@ export function Popover({
             className={cn(
               "z-50 overflow-y-auto border border-slate-200 bg-white p-5 shadow-lg",
               "fixed inset-x-0 bottom-0 max-h-[85vh] rounded-t-2xl pb-8",
-              "md:absolute md:inset-x-auto md:bottom-auto md:right-0 md:top-full md:mt-2 md:max-h-[75vh] md:rounded-2xl md:pb-5",
+              "md:absolute md:inset-x-auto md:bottom-auto md:right-0 md:top-full md:mt-2 md:max-h-[70vh] md:rounded-2xl md:pb-5",
               panelClassName,
+              flip && "md:left-auto md:right-0",
             )}
           >
             <div className="mb-4 flex items-center justify-between gap-3">
