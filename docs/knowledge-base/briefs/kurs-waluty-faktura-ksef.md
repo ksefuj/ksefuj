@@ -76,8 +76,10 @@ mainly `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 775 read in full 2026-08-12; FA
   art. 31b, art. 19a (other than ust. 8 and ust. 7 as quoted) or art. 106e ust. 11 read the same in
   Dz.U. 2026 poz. 1263. Not re-checked. The post may quote them, but the Judge should know the
   verbatim text is from the 2025 consolidation (in force 2026-08-12 per the amendment scan).
-- UD477 (Sejm druk 3245, not law) touches art. 106ni only (`WATCHLIST.md`); nothing in KB says it
-  touches art. 31a.
+- UD477 (Sejm druk 3245; published 18.12.2026 as Dz.U. 2026 poz. 1745, in force 31.12.2026) amends
+  VAT Act art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 and, in the 2023 act, art. 106ni ust. 1
+  pkt 2 and the art. 106ni entry-into-force date; it does not touch art. 31a (text read 2026-12-19;
+  `sankcje-ksef-ud477.md` fact 6). Corrected 2026-12-19: earlier note said „art. 106ni only".
 
 ## Key Facts (ready to use)
 

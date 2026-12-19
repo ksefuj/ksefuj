@@ -9,9 +9,10 @@ context:** ksefuj.to — free KSeF XML validator
 
 > **Freshness: 2026-10-07 update.**
 >
-> - Penalty article is art. 106ni (not 106gc); applies from 2027-01-01 in the law in force (Dz.U.
->   2026 poz. 1263) but MF announced on 2026-09-16 a deferral to the end of 2027 and draft UD477
->   moves art. 106ni ust. 1-3, 5-7 to 2028-01-01 (not yet enacted). See `sankcje-ksef-ud477.md`.
+> - Penalty article is art. 106ni (not 106gc). Updated 2026-12-19: art. 106ni ust. 1-3, 5-7 apply
+>   from 2028-01-01 (act of 6.11.2026, UD477, published 18.12.2026 as Dz.U. 2026 poz. 1745, in force
+>   2026-12-31; the consolidated text Dz.U. 2026 poz. 1263 still shows 2027-01-01). MF announced the
+>   deferral on 2026-09-16. See `sankcje-ksef-ud477.md`.
 > - Tokens: regulation text ends them 2026-12-31, but MF decided to keep them (cz. I of the manual,
 >   ed. 2026-08-06) and the API team says tokens issued by 31.12.2026 stay valid to 2027-11-30
 >   (issue #834). See `rozporzadzenie-ksef-i-tokeny.md`.
@@ -581,6 +582,9 @@ context:** ksefuj.to — free KSeF XML validator
   referencing Art. 106ni; not independently verified against Tier 1 text in this extraction)
 - **Ania-relevant:** ✅ Relieves immediate panic — but the article MUST NOT encourage delay
 - **⚠️ Freshness flag:** Review after 1 January 2027
+- **SUPERSEDED 2026-12-19:** art. 106ni ust. 1–3 i 5–7 apply from **1 January 2028** (act of
+  6.11.2026, UD477, Dz.U. 2026 poz. 1745, published 18.12.2026, in force 31.12.2026; art. 2 pkt 2
+  lit. b). Tier 1. Confidence: HIGH. Details: `sankcje-ksef-ud477.md` facts 6, 6a.
 
 ---
 
@@ -700,9 +704,9 @@ For the article's "Źródła" footer:
 ## Warning: Common Misconceptions
 
 1. **"Kary zaczynają się od 1 kwietnia"** — WRONG. The obligation starts April 1, 2026, but
-   **penalties are deferred to 1 January 2027** (Art. 106ni framework). However, a rejected or
-   non-KSeF invoice is still legally invalid from day one — deferred penalties ≠ deferred
-   obligation.
+   **penalties are deferred to 1 January 2028** (art. 106ni ust. 1–3 i 5–7; Dz.U. 2026 poz. 1745,
+   updated 2026-12-19; was 1 January 2027). However, a rejected or non-KSeF invoice is still legally
+   invalid from day one — deferred penalties ≠ deferred obligation.
 
 2. **"Wyślę PDF jak zawsze i będzie dobrze"** — WRONG after April 1, 2026 for B2B. PDF is not a
    legally valid invoice once KSeF is mandatory. The XML in KSeF is the binding record. PDF can
@@ -756,13 +760,13 @@ For the article's "Źródła" footer:
 
 ## Freshness Tracker (date-sensitive claims)
 
-| Claim                                                       | Expires / Review trigger                                         | Priority |
-| ----------------------------------------------------------- | ---------------------------------------------------------------- | -------- |
-| KSeF mandatory from 1 April 2026 (all active VAT)           | Stable — based on Art. 145m                                      | LOW      |
-| Penalty grace period until 1 January 2027                   | Review on 1 January 2027                                         | HIGH     |
-| Test environment URL: `https://ap-test.ksef.mf.gov.pl/web/` | Verify before publication; may change with MF infra updates      | MEDIUM   |
-| Production AP URL: `https://ap.ksef.mf.gov.pl/`             | Verify before publication                                        | MEDIUM   |
-| FA(3) schema URL: `https://crd.gov.pl/wzor/...`             | Verify before publication; stable since June 2025                | LOW      |
-| MF helpdesk contact details                                 | Must be sourced fresh before publication — NOT in corpus         | HIGH     |
-| Commercial software KSeF support status                     | Changes frequently; avoid naming specific vendors without caveat | MEDIUM   |
-| e-mikrofirma "limited KSeF support"                         | Review after any MF update to the tool                           | MEDIUM   |
+| Claim                                                            | Expires / Review trigger                                         | Priority |
+| ---------------------------------------------------------------- | ---------------------------------------------------------------- | -------- |
+| KSeF mandatory from 1 April 2026 (all active VAT)                | Stable — based on Art. 145m                                      | LOW      |
+| Penalty grace period until 1 January 2028 (Dz.U. 2026 poz. 1745) | Review on 1 January 2028                                         | HIGH     |
+| Test environment URL: `https://ap-test.ksef.mf.gov.pl/web/`      | Verify before publication; may change with MF infra updates      | MEDIUM   |
+| Production AP URL: `https://ap.ksef.mf.gov.pl/`                  | Verify before publication                                        | MEDIUM   |
+| FA(3) schema URL: `https://crd.gov.pl/wzor/...`                  | Verify before publication; stable since June 2025                | LOW      |
+| MF helpdesk contact details                                      | Must be sourced fresh before publication — NOT in corpus         | HIGH     |
+| Commercial software KSeF support status                          | Changes frequently; avoid naming specific vendors without caveat | MEDIUM   |
+| e-mikrofirma "limited KSeF support"                              | Review after any MF update to the tool                           | MEDIUM   |

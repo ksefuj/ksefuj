@@ -70,8 +70,8 @@ PDF „pustą fakturą" i nie rozstrzyga, który dokument przeważa przy rozbie�
 - **Czy sprzedawca w ogóle wystawia w KSeF.** Do 31.12.2026 sprzedawca w limicie 10 000 zł (art.
   145m) lub z kasy (art. 145n) może wystawić fakturę papierową / PDF poza KSeF; wtedy PDF jest
   fakturą elektroniczną (art. 2 pkt 32), a nie wizualizacją (cz. II pkt 1.1, 1.7). Fact 2.
-- **Data:** kary z art. 106ni od 1.01.2027 w ustawie; MF zapowiada przesunięcie do końca 2027 r.,
-  projekt UD477 (nieuchwalony) do 1.01.2028 (`sankcje-ksef-ud477.md`). Not central here.
+- **Data:** kary z art. 106ni ust. 1–3 i 5–7 od 1.01.2028 (UD477 ogłoszony 18.12.2026, Dz.U. 2026
+  poz. 1745, w życie 31.12.2026; zmieniono 2026-12-19; `sankcje-ksef-ud477.md`). Not central here.
 
 ---
 
@@ -521,6 +521,6 @@ Re-checked live on 2026-10-16 against [CZ2], [VAT] and [FAQ] (section H).
 | Claim                                        | Re-check when                                        |
 | -------------------------------------------- | ---------------------------------------------------- |
 | pkt 1.6.5 / 6.2 / 6.3 wording                | Next cz. II edition; line-by-line diff of 06.08.2026 |
-| Art. 106ni penalties from 1.01.2027 (law)    | UD477 publication in Dz.U. (`sankcje-ksef-ud477.md`) |
+| Art. 106ni penalties from 1.01.2028 (law)    | Any act amending art. 106ni; next VAT t.j.           |
 | Art. 145m / 145n (PDF invoices outside KSeF) | After 1.01.2027                                      |
 | ksef-pdf-generator behaviour                 | New releases (WATCHLIST)                             |

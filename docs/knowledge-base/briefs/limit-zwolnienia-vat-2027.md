@@ -185,9 +185,11 @@ a live verification, that is noted.
       2026-12-10) per `sankcje-ksef-ud477.md`; `dzialalnosc-nierejestrowana-ksef.md` records the
       last position as 1660 of 2026-12-10. No other VAT-Act amendment found. **Checked up to
       2026-12-10.**
-    - UD477 (Sejm druk 3245, with the President, not in Dz.U. as of 2026-12-10) concerns art. 106ni
-      (penalties to 1.01.2028) and art. 145e, per KB (`sankcje-ksef-ud477.md`, CHANGELOG). The KB
-      does not record it touching art. 113.
+    - UD477 (Sejm druk 3245) was published 18.12.2026 as Dz.U. 2026 poz. 1745 (in force 31.12.2026;
+      updated 2026-12-19). Its full text (read 2026-12-19) amends VAT Act art. 106nd ust. 2 pkt 8,
+      106nh ust. 4, 145e ust. 1 and, via the 2023 act, art. 106ni (penalties to 1.01.2028). It does
+      not amend art. 113 (art. 145e ust. 1 pkt 4 only refers to art. 113 ust. 1 i 9 and is unchanged
+      in that respect). `sankcje-ksef-ud477.md` fact 6. HIGH.
     - RCL drafts: none in the KB on the art. 113 amount. The KB has not scanned RCL for it, so „no
       draft" means „none recorded", not „none exists".
     - Tier 1 (Dz.U.). Confidence: HIGH up to 2026-12-10 for Dz.U.; MEDIUM for drafts. Live: no.
@@ -271,7 +273,7 @@ https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/), FAQ KSeF 2.0, MF stages
 - Dz.U. 2026 poz. 1446 and 1509: confirm they do not touch art. 113 (KB says so; no URL for them in
   the KB, use the ELI list below).
 - Dziennik Ustaw after 2026-12-10: https://api.sejm.gov.pl/eli/acts/DU/2026: any act amending art.
-  113 (and the UD477 publication).
+  113 (UD477 publication done: Dz.U. 2026 poz. 1745, no art. 113 change).
 - RCL (https://legislacja.gov.pl): any draft changing the art. 113 amount (not scanned by the KB).
 - Ustawa z 24 czerwca 2025 r., Dz.U. 2025 poz. 896 (amount 240 000 zł from 1.01.2026): no URL in the
   KB. Locate on ISAP if the post cites it.
@@ -325,5 +327,5 @@ https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/), FAQ KSeF 2.0, MF stages
   doradztwo, usługi prawnicze (fact 7).
 
 **Freshness:** 2026-12-14 (KB-only, Live: no). Recheck: Dz.U. after 2026-12-10 for art. 113
-amendments; 1.01.2027 (ust. 1a in force, art. 145m expired); UD477 publication; any MF explanation
-of ust. 1a.
+amendments; 1.01.2027 (ust. 1a in force, art. 145m expired); UD477 published 2026-12-18 (Dz.U. 2026
+poz. 1745, no art. 113 change; added 2026-12-19); any MF explanation of ust. 1a.

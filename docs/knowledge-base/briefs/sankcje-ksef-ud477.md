@@ -1,33 +1,34 @@
-# Research Brief: Kary za błędy w KSeF: art. 106ni i projekt UD477
+# Research Brief: Kary za błędy w KSeF: art. 106ni i ustawa UD477 (Dz.U. 2026 poz. 1745)
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-19 (process
-status and Dz.U. publication) **For content:** update of posts that say "kary od 1 stycznia 2027"
-(see CONTENT IMPACT in the PR)
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-19 (act
+published in Dz.U. 2026 poz. 1745; full text read; consolidated VAT Act Dz.U. 2026 poz. 1263 and
+2023 act Dz.U. 2023 poz. 1598 / 2025 poz. 1203 re-read) **For content:** update of posts that say
+"kary od 1 stycznia 2027" (see CONTENT IMPACT in the PR)
 
 **Target query:** "kary KSeF od kiedy", "sankcje KSeF 2027", "UD477"
 
-**Answer in two sentences:** In the law in force (consolidated VAT Act, Dz.U. 2026 poz. 1263) the
-financial penalty of art. 106ni applies from 1 January 2027. The Ministry of Finance announced on
-2026-09-16 that it will defer it to the end of 2027; the government bill UD477 (Sejm print 3245),
-which moves art. 106ni ust. 1–3 and 5–7 to 1 January 2028, was passed by the Sejm on 2026-11-06
-without amendments (437 for, 1 against, 1 abstaining); the Senate made no amendments on 2026-11-26
-and the act went to the President on 2026-11-27. The President signed it on 2026-12-16 (President's
-list „Ustawy podpisane w grudniu 2026 r.", item 17) and it was published on 2026-12-18 as **Dz.U.
-2026 poz. 1745**; it enters into force on 2026-12-31 (art. 3), so from that day the penalties of
-art. 106ni ust. 1–3 and 5–7 apply from 1 January 2028 (see the live check of 2026-12-19 below).
+**Answer in two sentences:** The financial penalties of art. 106ni ust. 1–3 and 5–7 VAT Act apply
+from **1 January 2028**: the act of 6 November 2026 (government bill UD477, Sejm print 3245),
+published on 18 December 2026 as **Dz.U. 2026 poz. 1745** and in force from 31 December 2026 (art.
+3), moves them from 1 January 2027 (art. 2 pkt 2 lit. b, new art. 23 pkt 5 of the 2023 KSeF act).
+Art. 106ni ust. 4 (no fiscal-criminal proceedings for breaching art. 106ga ust. 1 or the KSeF
+sending deadlines) is not deferred: it is already in force and the act does not touch it (fact 6a).
 
-**What changes the answer:** nothing pending for the date: the act is published (Dz.U. 2026
-poz. 1745) and enters into force on 31 December 2026 (art. 3). Until that day the consolidated text
-still says 1 January 2027; the 2028 date applies before any penalty could arise.
+**What changes the answer:** nothing pending for the date. Until 30 December 2026 the consolidated
+text (Dz.U. 2026 poz. 1263) still carries the footnote „Wejdzie w życie z dniem 1 stycznia 2027 r."
+on art. 106ni ust. 1–3 and 5–7; the amendment enters into force on 31 December 2026, before any
+penalty could arise, so no day exists on which the 2027 date applies. A later act could move the
+date again (none known as of 2026-12-19). The MF FAQ (Q2/Q3) still states the 2027 date (fact 8).
 
 ## Key Facts (ready to use)
 
-1. **Binding text today: penalty from 2027-01-01.** Art. 106ni VAT Act is marked „Wejdzie w życie z
-   dniem 1 stycznia 2027 r." Penalty: „do 100 % kwoty podatku wykazanego na tej fakturze wystawionej
-   poza Krajowym Systemem e-Faktur", and for invoices without tax „do 18,7 % kwoty należności
-   ogółem". Imposed by the naczelnik urzędu skarbowego by decision; payable within 14 days (ust. 3).
-   — Dz.U. 2026 poz. 1263, art. 106ni (https://api.sejm.gov.pl/eli/acts/DU/2026/1263) Tier 1
-   Confidence: HIGH Ania-relevant: yes
+1. **Consolidated text (Dz.U. 2026 poz. 1263): footnote 23 „Wejdzie w życie z dniem 1 stycznia 2027
+   r." on art. 106ni ust. 1–3 and 5–7 (not on ust. 4). Superseded for the date by Dz.U. 2026 poz.
+   1745 from 31.12.2026: those parts now enter into force on 1 January 2028 (fact 6).** Penalty: „do
+   100 % kwoty podatku wykazanego na tej fakturze wystawionej poza Krajowym Systemem e-Faktur", and
+   for invoices without tax „do 18,7 % kwoty należności ogółem". Imposed by the naczelnik urzędu
+   skarbowego by decision; payable within 14 days (ust. 3). — Dz.U. 2026 poz. 1263, art. 106ni
+   (https://api.sejm.gov.pl/eli/acts/DU/2026/1263) Tier 1 Confidence: HIGH Ania-relevant: yes
 2. **The penalty article is 106ni, not 106gc.** Older briefs and posts cite „art. 106gc"; the
    penalty provision in the consolidated text is art. 106ni. — same source Confidence: HIGH
    Ania-relevant: yes (correctness of citations)
@@ -190,39 +191,97 @@ still says 1 January 2027; the 2028 date applies before any penalty could arise.
      ELI API (https://api.sejm.gov.pl/eli/acts/DU/2026) still ended at poz. 1728 and the Sejm
      process API still showed no ELI at the time of the check; dziennikustaw.gov.pl is ahead of
      both. President's list re-read: item 17, „podpisana 16 grudnia 2026 r.”. Confidence: HIGH.
-6. **Content of UD477 (draft text):**
-   - art. 2 pkt 1: in art. 106ni ust. 1 pkt 2 the words „lub 3" are struck;
-   - art. 2 pkt 2: new art. 23 pkt 5 of the 2023 amending act: art. 1 pkt 24 „w zakresie art. 106ni
-     ust. 1–3 i 5–7" enters into force on **1 January 2028**; pkt 4 (art. 1 pkt 30) stays 1 January
-     2027;
-   - art. 1 pkt 1: art. 106nd ust. 2 pkt 8 reworded („przydzielania fakturom ustrukturyzowanym
-     numeru identyfikującego te faktury w Krajowym Systemie e-Faktur");
-   - art. 1 pkt 2: art. 106nh ust. 4 cross-reference „art. 106nda ust. 4–15" -> „ust. 3–15";
-   - art. 1 pkt 3: art. 145e ust. 1 (reverse charge on gas, electricity, emission allowances) „do
-     dnia 31 grudnia 2026 r." -> „do dnia 30 czerwca 2030 r.";
-   - art. 3: entry into force 31 December 2026. Confidence: HIGH (draft text) Ania-relevant: partly
+6. **Content of the act as published (Dz.U. 2026 poz. 1745, read in full 2026-12-19; identical to
+   druk 3245 / Senate druk 922).** Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy o podatku od
+   towarów i usług oraz ustawy o zmianie ustawy o podatku od towarów i usług oraz niektórych innych
+   ustaw; „Warszawa, dnia 18 grudnia 2026 r."; three articles:
+   - **Art. 1 pkt 1 (VAT Act art. 106nd ust. 2 pkt 8):** new wording „8) przydzielania fakturom
+     ustrukturyzowanym numeru identyfikującego te faktury w Krajowym Systemie e-Faktur;". Old
+     wording (Dz.U. 2026 poz. 1263, s. 131): „8) oznaczania faktur ustrukturyzowanych numerem
+     identyfikującym przydzielonym w Krajowym Systemie e-Faktur;". Art. 106nd ust. 2 lists what KSeF
+     „jest systemem teleinformatycznym służącym do"; the change rewords one item of that list from
+     marking invoices with the number to assigning the number. In force 31.12.2026.
+   - **Art. 1 pkt 2 (VAT Act art. 106nh ust. 4):** „przepisy art. 106nda ust. 4–15" → „przepisy art.
+     106nda ust. 3–15". Art. 106nh ust. 4 makes art. 106nda apply „odpowiednio" to invoices issued
+     during niedostępność KSeF (art. 106nh ust. 1). The newly covered art. 106nda ust. 3 reads:
+     „Faktura, o której mowa w ust. 1, jest otrzymywana przez nabywcę przy użyciu Krajowego Systemu
+     e-Faktur." So from 31.12.2026 the statute itself says that a niedostępność invoice is received
+     by the buyer through KSeF, as an offline24 invoice is; before, ust. 3 was not in the
+     cross-reference (the rule appeared only in MF's Tabela trybów; `awaria-ksef-offline.md` fact
+     6). Ust. 4–15 (incl. ust. 11, date of receipt = date the KSeF number is assigned) applied
+     before and still apply. In force 31.12.2026.
+   - **Art. 1 pkt 3 (VAT Act art. 145e ust. 1):** „do dnia 31 grudnia 2026 r." → „do dnia 30 czerwca
+     2030 r." in the introduction to the list. Art. 145e (Rozdział 1c „Czasowe odwrotne obciążenie
+     podatkiem gazu w systemie gazowym, energii elektrycznej w systemie elektroenergetycznym i usług
+     w zakresie przenoszenia uprawnień do emisji gazów cieplarnianych") makes the buyer the taxpayer
+     („podatnikami są ... nabywcą tego gazu, tej energii lub usługobiorcą tych uprawnień") when all
+     conditions of ust. 1 pkt 1–4 are met: the buyer of gas/electricity is a VAT czynny reseller
+     with insignificant own use (pkt 1), the buyer of emission-allowance services is VAT czynny (pkt
+     2), the transaction is concluded on a giełda towarowa, rynek regulowany or OTF, directly or
+     through an authorised entity (pkt 3), and the supplier is registered and not exempt under art.
+     113 ust. 1 i 9 or art. 113a ust. 1 (pkt 4). The period now runs „od dnia 1 kwietnia 2023 r. do
+     dnia 30 czerwca 2030 r." (was to 31.12.2026). Art. 145f–145i (no output VAT for the supplier,
+     invoice without rate/tax and with „odwrotne obciążenie", art. 145h: no art. 108a ust. 1a MPP
+     for the emission-allowance services, notification to the naczelnik) are tied to „czynności, o
+     których mowa w art. 145e ust. 1" and are not amended, so they follow the extended period. In
+     force 31.12.2026. Not relevant to typical JDG.
+   - **Art. 2 pkt 1 (2023 act, art. 1 pkt 24, text of art. 106ni ust. 1 pkt 2):** the words „lub 3"
+     are struck. From 1.01.2028 pkt 2 covers an invoice issued „niezgodnie z udostępnionym wzorem"
+     in the period of awaria under art. 106ne ust. 1, niedostępność under art. 106ne ust. 4 or
+     offline24 (art. 106nda ust. 1), and no longer awaria announced in the mass media (art. 106ne
+     ust. 3), when art. 106ng lets the taxpayer issue „faktury w postaci papierowej lub faktury
+     elektroniczne".
+   - **Art. 2 pkt 2 (2023 act, art. 23):** lit. a: pkt 4 now reads „4) art. 1 pkt 30, który wchodzi
+     w życie z dniem 1 stycznia 2027 r.;" (before, as worded by Dz.U. 2025 poz. 1203: „art. 1 pkt 24
+     w zakresie art. 106ni ust. 1–3 i 5–7 i pkt 30, które wchodzą w życie z dniem 1 stycznia 2027
+     r."). Art. 1 pkt 30 of the 2023 act is the art. 111 ust. 3a pkt 1 wording „wystawić i wydać
+     nabywcy paragon fiskalny z każdej sprzedaży:" and keeps 1.01.2027. lit. b adds „5) art. 1 pkt
+     24 w zakresie art. 106ni ust. 1–3 i 5–7, który wchodzi w życie z dniem 1 stycznia 2028 r.".
+   - **Art. 3:** „Ustawa wchodzi w życie z dniem 31 grudnia 2026 r."
+   - **Not amended:** art. 145m (10 000 zł) and art. 145n (cash-register invoices) keep 31.12.2026;
+     art. 106ga, 106gb, 108a, 108g and art. 17 of the 2023 act are not touched.
+   - Source: https://dziennikustaw.gov.pl/DU/2026/1745 (PDF
+     https://dziennikustaw.gov.pl/D2026000174501.pdf); before-state: Dz.U. 2026 poz. 1263 art.
+     106nd, 106nh, 106ni, 145e–145i (https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf, s.
+     131–135, 191–192); 2023 act Dz.U. 2023 poz. 1598 art. 1 pkt 24 and 30, art. 23; Dz.U. 2025 poz.
+     1203 art. 2 pkt 5. Tier 1 (binding). Confidence: HIGH Ania-relevant: the penalty date yes; art.
+     106nh ust. 4 partly; art. 106nd and 145e no.
+   - **6a. Art. 106ni ust. 4 is not deferred.** Neither the old art. 23 pkt 4 nor the new pkt 5
+     lists ust. 4 („ust. 1–3 i 5–7"), and in the consolidated text ust. 4 is the only paragraph of
+     art. 106ni without footnote 23 „Wejdzie w życie z dniem 1 stycznia 2027 r." (Dz.U. 2026 poz.
+     1263, s. 135); footnote 21 says the 2023 act „weszła w życie z dniem 1 lutego 2026 r." Text: „W
+     przypadku niedopełnienia przez podatnika obowiązku, o którym mowa w art. 106ga ust. 1, art.
+     106nda ust. 2, art. 106nf ust. 4 lub art. 106nh ust. 2, nie wszczyna się postępowania w
+     sprawach o przestępstwa skarbowe lub wykroczenia skarbowe." It is not a penalty; it excludes
+     fiscal-penal proceedings and is in force now. Confidence: HIGH Ania-relevant: yes (if asked)
 7. **From the draft's uzasadnienie (per MF/legislative summary, verify in the RCL file before
    quoting):** from 1.01.2027 the 10 000 zł exemption (art. 145m) and cash-register invoices (art.
    145n) are not available; KAS intends to remind first, then verify (art. 272 Ordynacja podatkowa).
    Confidence: MEDIUM
 8. **MF FAQ „Najczęstsze pytania" (modified 29.04.2026):** „za 2026 rok nie będą nakładane sankcje
    za błędy popełnione podczas korzystania z KSeF" (Q2) and penalties „dopiero za naruszenia
-   dokonane od 1 stycznia 2027 roku" (Q3, citing art. 106ni). Q3 is now outdated if UD477 is
-   adopted. — https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/ Tier 3 Confidence: HIGH
+   dokonane od 1 stycznia 2027 roku" (Q3, citing art. 106ni). Q3 is outdated since Dz.U. 2026 poz.
+   1745 (published 18.12.2026; not updated by MF as of the 2026-12-19 KB record). —
+   https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/ Tier 3 Confidence: HIGH
 
 ## Unsettled Questions
 
 - Resolved 2026-12-19: published as Dz.U. 2026 poz. 1745 (18.12.2026), in force 31.12.2026. Say
   „kary z art. 106ni ust. 1–3 i 5–7 obowiązują od 1 stycznia 2028 r. (Dz.U. 2026 poz. 1745)”.
-- The official text after third reading (3245_u3.pdf) was not retrievable (HTTP 404); re-check and
-  quote from it once available. sejm.gov.pl pages return 403 to non-browser clients.
-- Does the deferral to 2028 also move art. 106ni ust. 4 (penalty for not issuing offline24 invoice
-  etc.)? The draft keeps ust. 4 outside the deferred list; read the consolidated text before
-  claiming anything about ust. 4.
+- Resolved 2026-12-19: the third-reading text (3245_u3.pdf, HTTP 404 on 2026-11-07) is no longer
+  needed; quote the Dz.U. 2026 poz. 1745 text (fact 6).
+- Resolved 2026-12-19: art. 106ni ust. 4 is not deferred; it is already in force and is not a
+  penalty (fact 6a).
+- When MF will publish the next consolidated VAT Act text incorporating poz. 1745 (art. 106nd,
+  106nh, 145e wording; art. 106ni footnote with 1 January 2028).
 - Whether MF will publish an updated FAQ answer for Q2/Q3 and the legal-basis page.
 
 ## Suggested Sources Section
 
+- Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy o
+  zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw, Dz.U. 2026 poz. 1745
+  (ogłoszona 18.12.2026, w życie 31.12.2026): https://dziennikustaw.gov.pl/DU/2026/1745 (PDF
+  https://dziennikustaw.gov.pl/D2026000174501.pdf)
 - Ustawa o VAT, tekst jednolity, Dz.U. 2026 poz. 1263, art. 106ni:
   https://api.sejm.gov.pl/eli/acts/DU/2026/1263
 - MF, „Przedłużenie odroczenia kar za błędy w stosowaniu KSeF do końca 2027 r.", 2026-09-16:
@@ -244,14 +303,18 @@ still says 1 January 2027; the 2028 date applies before any penalty could arise.
 
 ## Warning: Common Misconceptions
 
-- „Kary od 1 stycznia 2027" is the law as of 2026-10-07 but MF has announced a deferral; write both.
+- „Kary od 1 stycznia 2027": outdated. Dz.U. 2026 poz. 1745 (in force 31.12.2026) moves art. 106ni
+  ust. 1–3 i 5–7 to 1 January 2028. Older MF materials (FAQ Q3, Podręcznik) still say 2027.
+- „Ustawa odracza też art. 106ni ust. 4": no; ust. 4 is in force and is not a penalty (fact 6a).
+- „UD477 przedłuża limit 10 000 zł / faktury z kasy": no; art. 145m/145n are not amended and end on
+  31.12.2026.
 - „Brak kar = brak obowiązku": wrong. Obligation stands since 1.04.2026 (1.02.2026 for large); an
   invoice outside KSeF is a formal defect (MF FAQ Q4), and the deduction right is kept if art. 86 is
   met (Q1).
 - „Kary to art. 106gc": wrong, art. 106ni.
-- „Sejm uchwalił, więc kary są od 2028": not yet. The Senate passed it without amendments
-  (2026-11-26) and the President signed it on 2026-12-16, but as of 2026-12-17 it still needs
-  publication in Dz.U. (entry into force 2026-12-31).
+- „Sejm uchwalił, więc kary są od 2028" (written before publication): the date became law only with
+  publication in Dz.U. 2026 poz. 1745 (18.12.2026) and entry into force on 31.12.2026. Historical
+  status entries above (facts 5 and its live checks) describe the state on their dates.
 - „PiS chciał zwolnić z KSeF firmy wystawiające faktury do 10 000 zł miesięcznie" (press summaries):
   the amendment text (druk 3286-A) covers mikroprzedsiębiorcy (Prawo przedsiębiorców, art. 7 ust. 1
   pkt 1) from 1.12.2026 to 31.12.2027, with no 10 000 zł threshold. It was rejected.

@@ -12,9 +12,10 @@ ksefuj.to — free KSeF XML validator
 >
 > - VAT-exempt (art. 113, threshold 240 000 zl from 2026-01-01) taxpayers are in KSeF on the same
 >   stages as everyone (MF FAQ KSeF 2.0 Q10); see corrections inline.
-> - Penalty article is art. 106ni (not 106gc); applies from 2027-01-01 in the law in force (Dz.U.
->   2026 poz. 1263) but MF announced on 2026-09-16 a deferral to the end of 2027 and draft UD477
->   moves art. 106ni ust. 1-3, 5-7 to 2028-01-01 (not yet enacted). See `sankcje-ksef-ud477.md`.
+> - Penalty article is art. 106ni (not 106gc). Updated 2026-12-19: art. 106ni ust. 1-3, 5-7 apply
+>   from 2028-01-01 (act of 6.11.2026, UD477, published 18.12.2026 as Dz.U. 2026 poz. 1745, in force
+>   2026-12-31; the consolidated text Dz.U. 2026 poz. 1263 still shows 2027-01-01). MF announced the
+>   deferral on 2026-09-16. See `sankcje-ksef-ud477.md`.
 > - MF FAQ "Najczestsze pytania" Q12-Q14 (modified 2026-04-29): consumer invoices and cash-register
 >   sales to consumers do not count toward the 10 000 zl limit; once exceeded the KSeF obligation
 >   applies from that invoice on, later months below the limit do not matter. Legal-basis page
@@ -283,6 +284,9 @@ See **Critical Discrepancy** section.
   naruszenie zaczną być egzekwowane dopiero od 2027 roku."
 - **Confidence:** HIGH (consistent, with Art. 106ni cited as source)
 - **Legal basis cited:** Art. 106ni ustawy o VAT
+- **SUPERSEDED 2026-12-19:** art. 106ni ust. 1–3 i 5–7 apply from **1 January 2028** (act of
+  6.11.2026, UD477, Dz.U. 2026 poz. 1745, published 18.12.2026, in force 31.12.2026; art. 2 pkt 2
+  lit. b). Tier 1. Confidence: HIGH. Details: `sankcje-ksef-ud477.md` facts 6, 6a.
 
 ---
 
@@ -485,7 +489,7 @@ For the article's "Źródła" footer:
 | Claim                                                                                                   | Expires / Review trigger                                         | Priority |
 | ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | -------- |
 | Exemption expires 31 December 2026                                                                      | Review on 1 January 2027; monitor for further amendments         | HIGH     |
-| Penalty grace period until 1 January 2027                                                               | Review on 1 January 2027                                         | HIGH     |
+| Penalty grace period until 1 January 2028 (Dz.U. 2026 poz. 1745; was 1 January 2027)                    | Review on 1 January 2028                                         | HIGH     |
 | Threshold rules "były kilkakrotnie nowelizowane" — current version is Dz. U. z 2025 r., poz. 775 ze zm. | Review after any new amending act is published in Dziennik Ustaw | HIGH     |
 | All czynni podatnicy VAT mandatory from 1 April 2026                                                    | Past date — verify compliance state                              | MEDIUM   |
 | ~~VAT-exempt entities join from 1 January 2027~~ (wrong; in scope now, corrected 2026-10-07)            | Done                                                             | HIGH     |

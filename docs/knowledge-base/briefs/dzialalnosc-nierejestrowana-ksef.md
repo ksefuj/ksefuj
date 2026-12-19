@@ -31,8 +31,8 @@ bo kończy się limit 10 000 zł z art. 145m, a do jej wystawienia potrzebny jes
   13, 14).
 - **Kasa fiskalna:** kto ma kasę, ma NIP; faktury z kasy poza KSeF tylko do 31.12.2026 (art. 145n)
   (fact 19).
-- **Kary (art. 106ni):** w obowiązującej ustawie od 1.01.2027; UD477 (przesunięcie na 1.01.2028) nie
-  jest prawem na 2026-12-10 (fact 18).
+- **Kary (art. 106ni):** od 1.01.2028; UD477 ogłoszony 18.12.2026 w Dz.U. 2026 poz. 1745, w życie
+  31.12.2026 (fact 18; zmieniono 2026-12-19).
 
 ## Provenance and limits
 
@@ -264,13 +264,15 @@ bo kończy się limit 10 000 zł z art. 145m, a do jej wystawienia potrzebny jes
 
 ### F. Kary (point 6)
 
-18. **Art. 106ni: w obowiązującej ustawie od 1.01.2027; UD477 nie jest prawem.** Penalty „do 100 %
-    kwoty podatku wykazanego na tej fakturze wystawionej poza Krajowym Systemem e-Faktur", for an
-    invoice without tax (the exempt seller's case) „do 18,7 % kwoty należności ogółem". MF announced
-    2026-09-16 deferral to end of 2027. UD477 (druk 3245) moves art. 106ni ust. 1–3, 5–7 to
-    1.01.2028: passed by the Sejm 2026-11-06 without amendments (437/1/1), Senate no amendments
-    2026-11-26, sent to the President 2026-11-27; **not in Dz.U. as of 2026-12-10** (signature
-    status not verifiable from the Sejm API) (entry into force 2026-12-31 once published).
+18. **Art. 106ni: od 1.01.2028 (Dz.U. 2026 poz. 1745, ogłoszona 18.12.2026, w życie 31.12.2026);
+    updated 2026-12-19. Historical heading: „w obowiązującej ustawie od 1.01.2027; UD477 nie jest
+    prawem” (state as of 2026-12-10).** Penalty „do 100 % kwoty podatku wykazanego na tej fakturze
+    wystawionej poza Krajowym Systemem e-Faktur", for an invoice without tax (the exempt seller's
+    case) „do 18,7 % kwoty należności ogółem". MF announced 2026-09-16 deferral to end of 2027.
+    UD477 (druk 3245) moves art. 106ni ust. 1–3, 5–7 to 1.01.2028: passed by the Sejm 2026-11-06
+    without amendments (437/1/1), Senate no amendments 2026-11-26, sent to the President 2026-11-27;
+    **not in Dz.U. as of 2026-12-10** (signature status not verifiable from the Sejm API) (entry
+    into force 2026-12-31 once published).
     - Source: Tier 1, Dz.U. 2026 poz. 1263 art. 106ni, https://api.sejm.gov.pl/eli/acts/DU/2026/1263
       ; Tier 3,
       https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
@@ -278,6 +280,9 @@ bo kończy się limit 10 000 zł z art. 145m, a do jej wystawienia potrzebny jes
       https://api.sejm.gov.pl/sejm/term10/processes/3245 (`sankcje-ksef-ud477.md` facts 1, 4, 5).
     - Confidence: HIGH (status as of 2026-12-10). Live: no (status may have changed on 2026-12-11).
       Ania: yes, one sentence + link `/blog/kary-ksef-2027-2028`.
+    - **Update 2026-12-19:** signed 2026-12-16, published 18.12.2026 as Dz.U. 2026 poz. 1745 (art. 2
+      pkt 2 lit. b: art. 106ni ust. 1–3 i 5–7 from 1.01.2028; art. 3: in force 31.12.2026); art.
+      145m/145n not amended. https://dziennikustaw.gov.pl/DU/2026/1745 Tier 1. Confidence: HIGH.
 
 ### G. Kasa fiskalna (point 7)
 
@@ -311,13 +316,15 @@ Fetched live on 2026-12-11; overrides "Live: no" above where it conflicts.
 
 - UD477: Sejm process 3245 ends at „Ustawę przekazano Prezydentowi do podpisu" (2026-11-27). Dz.U.
   2026 list (api.sejm.gov.pl/eli/acts/DU/2026, last pos. 1660 of 2026-12-10): not published.
+  (Superseded: published 18.12.2026 as Dz.U. 2026 poz. 1745; see fact 18 update.)
 - Dz.U. 2026 poz. 1263: art. 106b ust. 2, ust. 3 pkt 2 (3 months, incl. payment), 106ga ust. 2 pkt 4
-  and ust. 4, 106ni (100% / 18,7%, from 1.01.2027), 113 ust. 1, 5, 9, 13 (pkt 2 lit. a–d: prawnicze,
-  doradztwo, jubilerskie, ściąganie długów; pkt 1 lit. a → załącznik nr 12 incl. CN 7113 artykuły
-  biżuteryjne z metalu szlachetnego), 145m, 145n: confirmed. Poz. 1270 (from 1.01.2027) changes in
-  art. 106b ust. 3 pkt 2 only „art. 117 pkt 1" → „art. 117 ust. 1 pkt 1" and adds art. 113 ust. 1a
-  (art. 13 ust. 3 counted into the limit; 2026 sales under old rules, art. 5). Poz. 1446 and 1509 do
-  not touch 106b, 106ga, 106ni, 113 ust. 1–13, 145m, 145n.
+  and ust. 4, 106ni (100% / 18,7%, from 1.01.2027 in this text; 1.01.2028 per Dz.U. 2026 poz. 1745),
+  113 ust. 1, 5, 9, 13 (pkt 2 lit. a–d: prawnicze, doradztwo, jubilerskie, ściąganie długów; pkt 1
+  lit. a → załącznik nr 12 incl. CN 7113 artykuły biżuteryjne z metalu szlachetnego), 145m, 145n:
+  confirmed. Poz. 1270 (from 1.01.2027) changes in art. 106b ust. 3 pkt 2 only „art. 117 pkt 1" →
+  „art. 117 ust. 1 pkt 1" and adds art. 113 ust. 1a (art. 13 ust. 3 counted into the limit; 2026
+  sales under old rules, art. 5). Poz. 1446 and 1509 do not touch 106b, 106ga, 106ni, 113 ust. 1–13,
+  145m, 145n.
 - Podręcznik cz. II (06.08.2026) s. 8–12 verbatim: NIP exception for nierejestrowana with VAT
   registration or kasa rejestrująca; „obowiązek wystąpienia o NIP u tych podmiotów, wystąpi
   zasadniczo dopiero 1 stycznia 2027 r., ponieważ [art. 145m limit]"; registration „ze statusem »VAT
@@ -354,7 +361,7 @@ Fetched live on 2026-12-11; overrides "Live: no" above where it conflicts.
   exempt taxpayer, CEIDG duties): NOT IN KB. Do not state.
 - **Art. 113 ust. 13 exclusions** and kasa obligations for nierejestrowana: NOT IN KB (facts 3, 19).
 - **Art. 5 Prawa przedsiębiorców limit**: NOT IN KB (fact 20).
-- **UD477** status after 2026-12-10 (fact 18).
+- Resolved 2026-12-19: UD477 published (Dz.U. 2026 poz. 1745) (fact 18).
 
 ## Not fetched live (human must check locally before publishing)
 
@@ -375,7 +382,8 @@ Nothing was fetched on 2026-12-11. Check:
 - MF Etapy wdrożenia: https://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/
 - SME FAQ Q37 (wording):
   https://www.podatki.gov.pl/pozostale/procedura-szczegolna-sme/pytania-i-odpowiedzi
-- UD477 signature / Dz.U. publication: https://api.sejm.gov.pl/sejm/term10/processes/3245
+- UD477 as published: https://dziennikustaw.gov.pl/DU/2026/1745 (process:
+  https://api.sejm.gov.pl/sejm/term10/processes/3245)
 - Prawo przedsiębiorców art. 5 (definition and limit of działalność nierejestrowana) and the 2027
   minimum wage: no URL in KB; a human must locate the current consolidated text (the KB has t.j.
   Dz.U. 2025 poz. 1480, https://api.sejm.gov.pl/eli/acts/DU/2025/1480/text.pdf , checked only for
@@ -413,6 +421,7 @@ Nothing was fetched on 2026-12-11. Check:
 - **„Wystawię rachunek."** MF: dokument dla sprzedaży zwolnionej to faktura (fact 6).
 - **„Wystawię w KSeF na PESEL."** KSeF wymaga NIP sprzedawcy (facts 13, 14).
 - **„Limit 10 000 zł działa w 2027."** Kończy się 31.12.2026 (facts 9, 10).
-- **„Kary od 2028 to już prawo."** Not as of 2026-12-10 (fact 18).
+- **„Kary od 1.01.2027."** Outdated since Dz.U. 2026 poz. 1745 (18.12.2026): from 1.01.2028 (fact
+  18). (Earlier entry „Kary od 2028 to już prawo" — not as of 2026-12-10 — was correct then.)
 - **Limit działalności nierejestrowanej = limit 240 000 zł.** Different limits; the first is not in
   KB (fact 20).

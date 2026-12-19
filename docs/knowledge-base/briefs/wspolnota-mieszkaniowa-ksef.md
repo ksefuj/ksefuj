@@ -168,10 +168,11 @@ wspólnoty w polu NIP nabywcy trafiają do niej w KSeF automatycznie.
     rachunkiem. … Taka faktura będzie wystawiana w KSeF." Answer given to a budget unit; Ordynacja
     podatkowa not checked. Per `zwolniony-z-vat-ksef.md` fact 11. Confidence: MEDIUM. Persona:
     accountant.
-19. **Penalties (art. 106ni) in the law in force from 1.01.2027, deferral announced, not enacted.**
-    Up to 100% of tax on an invoice issued outside KSeF, „a w przypadku faktury bez wykazanego
-    podatku – … do 18,7 % kwoty należności ogółem". MF announcement 2026-09-16: deferral to the end
-    of 2027. Bill UD477 (Sejm druk 3245, first reading 2026-10-21) moves art. 106ni ust. 1–3, 5–7 to
+19. **Penalties (art. 106ni): from 1.01.2028 (UD477 published 18.12.2026, Dz.U. 2026 poz. 1745, in
+    force 31.12.2026; updated 2026-12-19). Below: the state as of 2026-11-02 (historical).** Up to
+    100% of tax on an invoice issued outside KSeF, „a w przypadku faktury bez wykazanego podatku – …
+    do 18,7 % kwoty należności ogółem". MF announcement 2026-09-16: deferral to the end of 2027.
+    Bill UD477 (Sejm druk 3245, first reading 2026-10-21) moves art. 106ni ust. 1–3, 5–7 to
     1.01.2028; not passed or published (status checked 2026-11-02: Komisja FPB sitting 347 planned
     2026-11-04, committee report on the agenda of Sejm sitting 68, 5–6.11.2026). Source: Dz.U. 2026
     poz. 1263, art. 106ni;
@@ -179,6 +180,11 @@ wspólnoty w polu NIP nabywcy trafiają do niej w KSeF automatycznie.
     https://legislacja.rcl.gov.pl/projekt/12414954;
     https://api.sejm.gov.pl/sejm/term10/prints/3245/3245.pdf. Per `sankcje-ksef-ud477.md` facts 1,
     4, 5. Confidence: HIGH (state as of 2026-11-02). Persona: both.
+    - **Update 2026-12-19:** passed by the Sejm 2026-11-06, no Senate amendments 2026-11-26, signed
+      2026-12-16, published 18.12.2026 as Dz.U. 2026 poz. 1745 (art. 2 pkt 2 lit. b: art. 106ni ust.
+      1–3 i 5–7 from 1.01.2028; art. 3: in force 31.12.2026).
+      https://dziennikustaw.gov.pl/DU/2026/1745 Tier 1. Confidence: HIGH (`sankcje-ksef-ud477.md`
+      fact 6).
 
 ## Unsettled Questions
 
@@ -202,7 +208,7 @@ wspólnoty w polu NIP nabywcy trafiają do niej w KSeF automatycznie.
   or say who decides the purpose (`faktura-dla-osoby-prywatnej-ksef.md` fact 10).
 - **Zarządca as Podmiot3 or entity grantee:** KB has no MF statement on how a professional zarządca
   should be set up (entity permission vs ZAW-FA person); only the general mechanisms (facts 15–16).
-- **Whether UD477 is enacted** before 31.12.2026; do not state 2028 as law.
+- Resolved 2026-12-19: UD477 published (Dz.U. 2026 poz. 1745); 1.01.2028 is the law from 31.12.2026.
 - **Stale line in the KB extract:** Podręcznik cz. II pkt 1.2 (2026-02-01 edition) says „Od 1
   stycznia 2027 r. — podatnicy zwolnieni, u których limit 10 000 zł nie jest przekroczony"; read
   with FAQ Q10/Q22 (fact 3), exempt taxpayers are in KSeF now, subject to art. 145m.
@@ -231,6 +237,7 @@ All of the following are relied on via the KB only; none was fetched in this run
 - MF, formularz ZAW-FA(3) w e-US — https://www.gov.pl/web/finanse/formularz-zaw-fa3-dostepny-w-e-us
 - MF announcement 2026-09-16 —
   https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
+- Ustawa z 6.11.2026, Dz.U. 2026 poz. 1745 — https://dziennikustaw.gov.pl/DU/2026/1745
 - UD477 — https://legislacja.rcl.gov.pl/projekt/12414954 ; Sejm druk 3245 —
   https://api.sejm.gov.pl/sejm/term10/prints/3245/3245.pdf
 - Interpelacja 17044 and MF training PDF `/media/hb0mye13/`: not in KB, no URL, not used.
@@ -258,8 +265,11 @@ All of the following are relied on via the KB only; none was fetched in this run
   11).
 - „Każda opłata dla właściciela musi iść przez KSeF": invoices to private owners are outside the
   obligation (fact 6); noty księgowe never go to KSeF (fact 17).
-- „Kary od 1.01.2027 są odwołane": still the law until UD477 is published (fact 19).
+- „Kary od 1.01.2027": outdated; UD477 published 18.12.2026 (Dz.U. 2026 poz. 1745), penalties from
+  1.01.2028 (fact 19). The earlier entry („Kary od 1.01.2027 są odwołane": still the law until UD477
+  is published) was correct until publication.
 
 **Freshness:** 2026-10-30 (KB baseline 2026-10-07; UD477 status 2026-11-02; MF sources checked live
-2026-11-02). Recheck after: publication of UD477, 1.01.2027 (expiry of art. 145m/145n), any MF FAQ
-entry on wspólnoty or spółdzielnie, a KB extract of the interpelacja 17044 answer.
+2026-11-02; UD477 publication added 2026-12-19). Recheck after: 1.01.2027 (expiry of art.
+145m/145n), any MF FAQ entry on wspólnoty or spółdzielnie, a KB extract of the interpelacja 17044
+answer.

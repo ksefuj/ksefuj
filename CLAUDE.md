@@ -21,12 +21,13 @@ art. 106ga ust. 2 cases (e.g. consumer buyers, art. 113a EU SME scheme) and the 
 2025 poz. 1740 §2. Until December 31, 2026 (art. 145m) a taxpayer may issue paper/electronic
 invoices if monthly sales documented by them are at most 10 000 zł (incl. tax); cash-register
 invoices (art. 145n) are also allowed until then. The financial penalty of art. 106ni (up to 100% of
-tax, 18.7% of the total when no tax is shown) applies from January 1, 2027 in the law in force, but
-MF announced on 2026-09-16 a deferral to the end of 2027; government bill UD477 (Sejm druk 3245),
-passed by the Sejm without amendments on 2026-11-06 (437/1/1), moves it to January 1, 2028. The
-Senate made no amendments (2026-11-26); sent to the President 2026-11-27; signed by the President
-2026-12-16. Not yet published in Dz.U. as of 2026-12-17 (entry into force 2026-12-31 once
-published); until then the act in force still says January 1, 2027. Details:
+tax, 18.7% of the total when no tax is shown; ust. 1–3 and 5–7) applies from January 1, 2028: the
+act of 6 November 2026 (government bill UD477, Sejm druk 3245), published 2026-12-18 as Dz.U. 2026
+poz. 1745 and in force from 2026-12-31, moved it from January 1, 2027 (MF had announced the deferral
+on 2026-09-16). The same act extends the art. 145e domestic reverse charge (gas, electricity,
+emission allowances) to June 30, 2030 and makes art. 106nh ust. 4 refer to art. 106nda ust. 3–15; it
+does not change art. 145m/145n. Art. 106ni ust. 4 (no fiscal-criminal proceedings for breaching art.
+106ga ust. 1 or the KSeF sending deadlines) is not deferred and already applies. Details:
 `docs/knowledge-base/briefs/sankcje-ksef-ud477.md`. The XML schema is published by the Ministry of
 Finance.
 

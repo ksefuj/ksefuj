@@ -123,9 +123,10 @@ faktur w KSeF, lecz w ich pobieraniu z systemu.”
   issues only online per MF; not re-verified here, post only links.
 - Liability split (civil) between client and office for late or wrong invoices: not an MF topic;
   depends on the contract. Not stated as fact.
-- Penalties (art. 106ni) for the issuer apply from 1.01.2027 under current law; MF announced
-  deferral to end of 2027; UD477 (druk 3245) not passed as of 2026-10-26. See
-  `sankcje-ksef-ud477.md`. Post does not need it beyond a mention, if any.
+- Penalties (art. 106ni ust. 1–3, 5–7) for the issuer apply from 1.01.2028: UD477 (druk 3245)
+  published 18.12.2026 as Dz.U. 2026 poz. 1745, in force 31.12.2026 (updated 2026-12-19; on
+  2026-10-26 it was not passed). See `sankcje-ksef-ud477.md`. Post does not need it beyond a
+  mention, if any.
 
 ## Suggested Sources Section
 

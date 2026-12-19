@@ -6,6 +6,67 @@ validator, none).
 
 ---
 
+## 2026-12-19 (targeted update: UD477 published in Dz.U. 2026 poz. 1745; `Last checked` not updated)
+
+Verified on 2026-12-19 from the published PDF (https://dziennikustaw.gov.pl/D2026000174501.pdf; the
+local copy has the same SHA-256 as the official file), read against the consolidated VAT Act (Dz.U.
+2026 poz. 1263, https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf), the 2023 KSeF act (Dz.U.
+2023 poz. 1598) and its amendment Dz.U. 2025 poz. 1203 (art. 23 pkt 4). Not a full weekly run.
+
+### Law
+
+- **Dz.U. 2026 poz. 1745** (published 18.12.2026; in force 31.12.2026, art. 3): Ustawa z dnia 6
+  listopada 2026 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy o zmianie ustawy o
+  podatku od towarów i usług oraz niektórych innych ustaw (government bill UD477, Sejm druk 3245).
+  Text identical to druk 3245 / Senate druk 922. https://dziennikustaw.gov.pl/DU/2026/1745
+  - Art. 2 pkt 2: art. 106ni ust. 1–3 and 5–7 (penalties) enter into force on **1 January 2028**
+    (new art. 23 pkt 5 of the 2023 act); art. 23 pkt 4 now covers only art. 1 pkt 30 (art. 111 ust.
+    3a pkt 1, „paragon fiskalny z każdej sprzedaży”), still 1 January 2027.
+  - Art. 2 pkt 1: art. 106ni ust. 1 pkt 2 loses „lub 3”: from 2028 no penalty ground for an invoice
+    not matching the template during an awaria announced in the mass media (art. 106ne ust. 3 /
+    106ng).
+  - Art. 106ni ust. 4 (no fiscal-criminal proceedings for breaching art. 106ga ust. 1, 106nda ust.
+    2, 106nf ust. 4, 106nh ust. 2) is not in either list and has no „Wejdzie w życie” footnote in
+    poz. 1263: already in force, not deferred.
+  - Art. 1 pkt 1: art. 106nd ust. 2 pkt 8 (KSeF functions) reworded from „oznaczania faktur
+    ustrukturyzowanych numerem identyfikującym przydzielonym w Krajowym Systemie e-Faktur” to
+    „przydzielania fakturom ustrukturyzowanym numeru identyfikującego te faktury w Krajowym Systemie
+    e-Faktur”.
+  - Art. 1 pkt 2: art. 106nh ust. 4: „art. 106nda ust. 4–15” → „ust. 3–15”; from 31.12.2026 an
+    invoice issued during niedostępność KSeF is by statute „otrzymywana przez nabywcę przy użyciu
+    Krajowego Systemu e-Faktur” (art. 106nda ust. 3 „odpowiednio”).
+  - Art. 1 pkt 3: art. 145e ust. 1 (temporary domestic reverse charge on gas, electricity and
+    emission-allowance services traded on a giełda towarowa / rynek regulowany / OTF): end date
+    31.12.2026 → 30.06.2030; art. 145f–145i (incl. art. 145h, no art. 108a ust. 1a MPP) follow.
+  - Not amended: art. 145m, 145n (end 31.12.2026), 106ga, 106gb, 108a, 108g, art. 17 of the 2023
+    act, art. 31a, art. 113.
+- Impact: `sankcje-ksef-ud477.md` (answer, fact 1, fact 6 rewritten as the published text, new fact
+  6a on ust. 4, unsettled, sources, misconceptions); `kary-ksef-2027-2028.md` (new section „Update
+  2026-12-19”, facts 4 and 8, unsettled, sources, misconceptions, freshness); status claims („not
+  law”, „not enacted”, „law in force says 1.01.2027”, „awaits publication”) updated, with dated
+  history kept, in `koniec-limitu-10000-zl.md`, `limit-10000-zl.md`, `ksef-dla-jdg.md`,
+  `checklist-przygotowanie.md`, `faktury-scamowe.md`, `ksef-checklist-przygotowanie.md`,
+  `faktura-poza-ksef-odliczenie-vat.md`, `faktura-z-kasy-fiskalnej-ksef-2027.md`,
+  `faktura-dla-osoby-prywatnej-ksef.md`, `kurs-waluty-faktura-ksef.md` (corrected: UD477 is not
+  „art. 106ni only”), `zwolniony-z-vat-ksef.md`, `terminy-ksef-data-wystawienia.md`,
+  `wspolnota-mieszkaniowa-ksef.md`, `dzialalnosc-nierejestrowana-ksef.md`, `ryczalt-ksef.md`,
+  `najem-lokalu-ksef.md`, `limit-zwolnienia-vat-2027.md`, `aplikacja-mobilna-ksef.md`,
+  `pusta-faktura-pdf-xml.md`, `numer-ksef-w-przelewie.md`, `awaria-ksef-offline.md` (fact 6: the
+  art. 106nh ust. 4 widening is enacted, from 31.12.2026), `biuro-rachunkowe-ksef-kto-co-robi.md`,
+  `mpp-split-payment-ksef.md` (art. 108a confirmed unchanged on the published text; art. 145h link),
+  `kalendarz-jdg-2027.md`; triggers in `jak-odebrac-fakture-ksef.md`,
+  `korekta-faktury-spoza-ksef-2027.md`, `nota-korygujaca-ksef.md`. `WATCHLIST.md` UD477 row; root
+  `CLAUDE.md` „What is KSeF”. Posts and i18n (apps/web) are updated separately. Validator: none (no
+  FA(3) schema or semantic rule depends on these provisions).
+
+### MF guidance and documentation
+
+- Not re-checked in this update: MF FAQ „Najczęstsze pytania” Q2/Q3 still say penalties from 1
+  January 2027 as of the KB record; the consolidated VAT Act (poz. 1263) still shows the 2027
+  footnote on art. 106ni until a new tekst jednolity is published.
+
+---
+
 ## 2026-12-17 (targeted update from `pnpm check:sources`: new AP, AP pages moved, JPK_ST exemption; `Last checked` updated)
 
 Verified live from a local run on 2026-12-17 (curl, pdftotext, api.sejm.gov.pl, Wayback Machine

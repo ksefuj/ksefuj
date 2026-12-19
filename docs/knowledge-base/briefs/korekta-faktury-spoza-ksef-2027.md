@@ -71,7 +71,8 @@ formie korekty decyduje obowiązek z dnia jej wystawienia, ale struktura FA(3) i
   faktur; korekta dla podatnika → KSeF (MEDIUM), szczegóły paragonu NOT VERIFIED (fakty 10–12).
 - **Kary z art. 106ni**: korekta dla podatnika wystawiona w 2027 r. poza KSeF mimo obowiązku byłaby
   „niewystawieniem w KSeF" tylko przy założeniu z odpowiedzi 1 (LOW, inference). Status kar:
-  `sankcje-ksef-ud477.md`.
+  `sankcje-ksef-ud477.md` (od 2026-12-19: art. 106ni ust. 1–3 i 5–7 od 1.01.2028, Dz.U. 2026 poz.
+  1745).
 
 ---
 
@@ -540,5 +541,6 @@ formie korekty decyduje obowiązek z dnia jej wystawienia, ale struktura FA(3) i
 
 2026-11-11, built from the KB (live checks of sibling briefs 2026-10-16 to 2026-10-26); no live
 access in this run. Review: after 1.01.2027 (MF may publish guidance on corrections of 2026
-out-of-KSeF invoices); when a new [CZ2] / [FAQ] / [NP] edition or VAT t.j. appears; after UD477
-publication (does not touch art. 145m/145n per `sankcje-ksef-ud477.md`, re-check).
+out-of-KSeF invoices); when a new [CZ2] / [FAQ] / [NP] edition or VAT t.j. appears. UD477 published
+2026-12-18 (Dz.U. 2026 poz. 1745): confirmed on the published text 2026-12-19 that it does not touch
+art. 145m/145n.

@@ -9,9 +9,10 @@ validator
 
 > **Freshness: 2026-10-07 update.**
 >
-> - Penalty article is art. 106ni (not 106gc); applies from 2027-01-01 in the law in force (Dz.U.
->   2026 poz. 1263) but MF announced on 2026-09-16 a deferral to the end of 2027 and draft UD477
->   moves art. 106ni ust. 1-3, 5-7 to 2028-01-01 (not yet enacted). See `sankcje-ksef-ud477.md`.
+> - Penalty article is art. 106ni (not 106gc). Updated 2026-12-19: art. 106ni ust. 1-3, 5-7 apply
+>   from 2028-01-01 (act of 6.11.2026, UD477, published 18.12.2026 as Dz.U. 2026 poz. 1745, in force
+>   2026-12-31; the consolidated text Dz.U. 2026 poz. 1263 still shows 2027-01-01). MF announced the
+>   deferral on 2026-09-16. See `sankcje-ksef-ud477.md`.
 > - Tokens: regulation text ends them 2026-12-31, but MF decided to keep them (cz. I of the manual,
 >   ed. 2026-08-06) and the API team says tokens issued by 31.12.2026 stay valid to 2027-11-30
 >   (issue #834). See `rozporzadzenie-ksef-i-tokeny.md`.
@@ -20,9 +21,10 @@ validator
 >   does not resolve and must not be cited.
 > - VAT-exempt (art. 113, threshold 240 000 zl from 2026-01-01) taxpayers are in KSeF on the same
 >   stages as everyone (MF FAQ KSeF 2.0 Q10); see corrections inline.
-> - 10 000 zl rule (art. 145m) ends 2026-12-31 in the law in force; the draft UD477 reasoning says
->   no 10k exemption from 2027-01-01. MF FAQ "Najczestsze pytania" (2026-04-29) Q12-Q14 clarify what
->   counts toward the limit (only invoices that must be issued in KSeF).
+> - 10 000 zl rule (art. 145m) ends 2026-12-31; UD477 (Dz.U. 2026 poz. 1745) does not amend art.
+>   145m/145n, and its reasoning says no 10k exemption from 2027-01-01. MF FAQ "Najczestsze pytania"
+>   (2026-04-29) Q12-Q14 clarify what counts toward the limit (only invoices that must be issued in
+>   KSeF).
 
 ## Source Corpus Used
 
@@ -383,6 +385,9 @@ validator
   independently verified against Tier 1 source in this extraction)
 - **Ania-relevant:** ✅ Relieves immediate panic — but the article should NOT encourage delay
 - **⚠️ Freshness flag:** Review after 1 January 2027
+- **SUPERSEDED 2026-12-19:** art. 106ni ust. 1–3 i 5–7 apply from **1 January 2028** (act of
+  6.11.2026, UD477, Dz.U. 2026 poz. 1745, published 18.12.2026, in force 31.12.2026; art. 2 pkt 2
+  lit. b). Tier 1. Confidence: HIGH. Details: `sankcje-ksef-ud477.md` facts 6, 6a.
 
 ---
 
@@ -590,8 +595,8 @@ validator
 - **Answer:** Offline24h mode allows issuing a local invoice and submitting it to KSeF by the end of
   the next business day. Emergency mode (declared by MF during outages) allows 7 business days.
   Outside these formal modes, an invoice issued outside KSeF in violation of the obligation is
-  legally invalid. Penalties are deferred to 1 January 2027, but the invoice's legal non-existence
-  is immediate.
+  legally invalid. Penalties are deferred to 1 January 2027 [superseded: 1 January 2028 per Dz.U.
+  2026 poz. 1745], but the invoice's legal non-existence is immediate.
 - **Source:** Blog `ksef-od-1-kwietnia-2026.mdx`, §"Tryby pracy w KSeF" and §"Co grozi za fakturę
   wystawioną poza KSeF"
 - **Confidence:** HIGH
@@ -646,7 +651,9 @@ validator
 
 3. **Scope of the penalty grace period** — Art. 106ni is cited for penalties; the grace period until
    1 January 2027 is stated in the blog without citing a specific amending act. Verify before
-   publishing any penalty amounts or specific grace period details.
+   publishing any penalty amounts or specific grace period details. RESOLVED 2026-12-19: the date is
+   set by art. 23 of the 2023 KSeF act; since Dz.U. 2026 poz. 1745 (in force 31.12.2026) it is 1
+   January 2028 for art. 106ni ust. 1–3 i 5–7 (`sankcje-ksef-ud477.md`).
 
 4. **e-mikrofirma KSeF support scope** — The FAQ states e-mikrofirma "obsługuje KSeF w ograniczonym
    zakresie" but does not specify what is limited. Avoid claiming it is a full substitute for
@@ -684,8 +691,9 @@ For the article's "Źródła" footer:
 ## Warning: Common Misconceptions
 
 1. **"Od 1 kwietnia kary zaczną być naliczane"** — WRONG. The obligation starts April 1, 2026, but
-   **penalties are deferred to 1 January 2027** (Art. 106ni). However, a rejected invoice is still
-   legally non-existent from day one — this is not a safe excuse for non-compliance.
+   **penalties are deferred to 1 January 2028** (Art. 106ni ust. 1–3 i 5–7; Dz.U. 2026 poz. 1745,
+   updated 2026-12-19; was 1 January 2027). However, a rejected invoice is still legally
+   non-existent from day one — this is not a safe excuse for non-compliance.
 
 2. **"Jestem na zwolnieniu z VAT, więc mnie to nie dotyczy wcale"** — WRONG (corrected 2026-10-07).
    VAT-exempt taxpayers (art. 113, threshold 240 000 zł from 1.01.2026) follow the same KSeF stages
@@ -726,7 +734,7 @@ For the article's "Źródła" footer:
 | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | -------- |
 | 10,000 PLN monthly exemption valid until 31 Dec 2026                                    | Review on 1 January 2027                                         | HIGH     |
 | ~~VAT-exempt entity obligation: 1 January 2027~~ (wrong; exempt taxpayers in scope now) | Corrected 2026-10-07                                             | HIGH     |
-| Penalty grace period: 1 January 2027                                                    | Review on 1 January 2027                                         | HIGH     |
+| Penalty grace period: 1 January 2028 (Dz.U. 2026 poz. 1745; was 1 January 2027)         | Review on 1 January 2028                                         | HIGH     |
 | Test environment URL: `https://web2te-ksef.mf.gov.pl/`                                  | Verify before publication and after any MF infrastructure change | MEDIUM   |
 | Commercial software list (Fakturownia, inFakt, wFirma, Comarch, Symfonia)               | Review if any major provider drops KSeF support                  | LOW      |
 | e-mikrofirma "limited KSeF support" claim                                               | Review after any MF update to the tool                           | MEDIUM   |

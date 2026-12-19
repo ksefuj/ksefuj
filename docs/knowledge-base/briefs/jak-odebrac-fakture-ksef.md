@@ -257,7 +257,9 @@ II pkt 3.1, 5.2, 6.2; cz. I s. 20).
       so ust. 11 (receipt = date the KSeF number is assigned) applies. Statute text quoted in
       `kurs-waluty-art-31a.md` (Dz.U. 2025 poz. 1203); current wording confirmed in
       `sankcje-ksef-ud477.md` (UD477 widens the range to ust. 3–15). Found by the constitutional
-      judge on 2026-10-10. Confidence: HIGH.
+      judge on 2026-10-10. Confidence: HIGH. Update 2026-12-19: the widening is enacted (Dz.U. 2026
+      poz. 1745 art. 1 pkt 2, in force 31.12.2026); from that day art. 106nda ust. 3 (buyer receives
+      via KSeF) also applies to niedostępność invoices; ust. 11 unchanged.
 
 ### F. Przechowywanie i moc prawna kopii
 
@@ -421,5 +423,6 @@ official hosts not retried). Every item below is cited from the KB or a publishe
 
 2026-10-10. Review when: a new Podręcznik cz. II / AP / mobile manual edition appears; cz. III is
 extracted (ukrycie / scam reporting); gov.pl becomes reachable (verbatim art. 106gb, 106na; AP menu
-names); after 2026-12-31 (art. 145m/145n expiry, tokens); 2027-01-01 (art. 108g in force); UD477
-publication (106nh cross-reference).
+names); after 2026-12-31 (art. 145m/145n expiry, tokens); 2027-01-01 (art. 108g in force). UD477
+published 2026-12-18 (Dz.U. 2026 poz. 1745; 106nh cross-reference ust. 3–15 from 2026-12-31; added
+2026-12-19).

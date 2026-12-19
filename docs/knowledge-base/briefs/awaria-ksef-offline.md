@@ -1,8 +1,9 @@
 # Research Brief: Awaria KSeF: tryb offline24 i offline krok po kroku
 
-**Requested by:** Orchestrator **Date:** 2026-10-07 **Freshness:** 2026-10-07 **For content:** Blog
-post `awaria-ksef-offline` **Target query:** „awaria KSeF co robić" **Target personas:** Ania (JDG,
-2-3 faktury miesięcznie), Pani Krystyna (biuro rachunkowe), Marek (integrator)
+**Requested by:** Orchestrator **Date:** 2026-10-07 **Freshness:** 2026-10-07 (UD477 items in facts
+6 and 8 updated 2026-12-19: Dz.U. 2026 poz. 1745) **For content:** Blog post `awaria-ksef-offline`
+**Target query:** „awaria KSeF co robić" **Target personas:** Ania (JDG, 2-3 faktury miesięcznie),
+Pani Krystyna (biuro rachunkowe), Marek (integrator)
 
 ## Answer in two sentences
 
@@ -70,11 +71,14 @@ KSeF nie wysyła.
 
 **6. Nabywca w międzyczasie**
 
-- Nabywca z krajowym NIP otrzymuje fakturę wyłącznie w KSeF (106nda ust. 3; Tabela). Uwaga: art.
-  106nh ust. 4 odsyła tylko do art. 106nda ust. 4-15; dla niedostępności zasadę podaje Tabela, a
-  odesłanie do ust. 3 dodaje projekt UD477 (art. 1 pkt 2; uzasadnienie: „błąd legislacyjny"). Przed
-  nadaniem numeru sprzedawca może wydać dobrowolne „potwierdzenie transakcji" z dwoma kodami QR (cz.
-  II pkt 1.6.6, s. 22-26), niebędące fakturą.
+- Nabywca z krajowym NIP otrzymuje fakturę wyłącznie w KSeF (106nda ust. 3; Tabela). Art. 106nh ust.
+  4 do 30.12.2026 odsyła tylko do art. 106nda ust. 4-15 (Dz.U. 2026 poz. 1263); dla niedostępności
+  zasadę podawała Tabela. **Od 31.12.2026 odesłanie obejmuje ust. 3–15**: ustawa z 6.11.2026, Dz.U.
+  2026 poz. 1745, art. 1 pkt 2 („wyrazy „przepisy art. 106nda ust. 4–15” zastępuje się wyrazami
+  „przepisy art. 106nda ust. 3–15”"), w życie 31.12.2026 (art. 3); zweryfikowano z tekstem
+  ogłoszonym 2026-12-19 (wcześniej: „dodaje projekt UD477"; uzasadnienie projektu: „błąd
+  legislacyjny"). HIGH. Przed nadaniem numeru sprzedawca może wydać dobrowolne „potwierdzenie
+  transakcji" z dwoma kodami QR (cz. II pkt 1.6.6, s. 22-26), niebędące fakturą.
 - Nabywca z art. 106gb ust. 4 (konsument, zagraniczny, bez NIP, art. 113a) dostaje fakturę w
   uzgodniony sposób z dwoma kodami (OFFLINE i CERTYFIKAT); po nadaniu numeru wystarczy jeden kod z
   numerem.
@@ -115,7 +119,11 @@ KSeF nie wysyła.
   ust. 2, 106nf ust. 4, 106nh ust. 2.
 - MF 16.09.2026: kary odroczone do 31.12.2027, wymaga zmiany ustawy. Projekt UD477 (22.09.2026, RCL:
   uzgodnienia): art. 2 pkt 2 przesuwa ust. 1-3 i 5-7 na 1.01.2028, art. 2 pkt 1 skreśla „lub 3" w
-  pkt 2 (uzasadnienie: „oczywisty błąd"), wejście w życie 31.12.2026. Nie jest prawem.
+  pkt 2 (uzasadnienie: „oczywisty błąd"), wejście w życie 31.12.2026. **Uchwalony bez zmian i
+  ogłoszony 18.12.2026: Dz.U. 2026 poz. 1745, w życie 31.12.2026** (zmieniono 2026-12-19; wcześniej
+  „Nie jest prawem"). Od 1.01.2028 ust. 1 pkt 2 nie obejmuje awarii z art. 106ne ust. 3 (awaria
+  całkowita, art. 106ng). Ust. 4 nie jest odroczony i obowiązuje. `sankcje-ksef-ud477.md` fakty 6,
+  6a. HIGH.
 - Zdanie z Podręcznika „Do 31 grudnia 2026 r. podatnicy nie będą karani" jest przestarzałe wobec
   komunikatu MF z 16.09.2026.
 
@@ -155,6 +163,7 @@ KSeF nie wysyła.
 - Latarnia: https://github.com/CIRFMF/ksef-latarnia
 - MF o karach:
   https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
+- Ustawa z 6.11.2026, Dz.U. 2026 poz. 1745: https://dziennikustaw.gov.pl/DU/2026/1745
 - UD477: https://legislacja.rcl.gov.pl/projekt/12414954
 
 ## Warning: Common Misconceptions
@@ -163,7 +172,9 @@ KSeF nie wysyła.
 - „Awaria całkowita to to samo co awaria": nie, faktur z 106ng nie wysyła się do KSeF.
 - „Zlecone mapowanie 106nf = niedostępność": błędne, 106nf to awaria, 106nh to niedostępność.
 - „Art. 106nda ust. 3-15 reguluje odrzucenie": nie, odrzucenie opisuje Podręcznik cz. II.
-- „Kary od 1.01.2027": MF zapowiedziało odroczenie do końca 2027, ale zmiana ustawy to projekt.
+- „Kary od 1.01.2027": nieaktualne; ustawa ogłoszona 18.12.2026 (Dz.U. 2026 poz. 1745, w życie
+  31.12.2026) przesuwa art. 106ni ust. 1–3 i 5–7 na 1.01.2028 (zmieniono 2026-12-19; wcześniej
+  „zmiana ustawy to projekt").
 - „Komunikat o utrudnieniach aplikacji = awaria z 106ne": niepotwierdzone.
 
 ## Update 2026-11-04: pobieranie niedostępne, wysyłka działa

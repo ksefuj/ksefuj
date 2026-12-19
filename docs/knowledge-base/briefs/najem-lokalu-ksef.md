@@ -28,8 +28,8 @@ zł brutto miesięcznie (art. 145m); od 1 stycznia 2027 r. limitu nie ma (Podrę
   zwolnienia) lub JDG: faktury dla firm w KSeF jak u każdego podatnika (fakt 13).
 - **NIP:** bez NIP nie wystawisz faktury w KSeF; osoba bez JDG ma zwykle tylko PESEL, NIP uzyskuje
   przez VAT-R + NIP-7 (fakty 14, 15).
-- **Kary:** art. 106ni od 1.01.2027 wg obowiązującej ustawy; MF zapowiedział odroczenie do końca
-  2027 r., projekt UD477 (druk 3245) nieuchwalony (fakt 12).
+- **Kary:** art. 106ni ust. 1–3 i 5–7 od 1.01.2028: UD477 (druk 3245) ogłoszony 18.12.2026 w Dz.U.
+  2026 poz. 1745, w życie 31.12.2026 (fakt 12; zmieniono 2026-12-19).
 
 ## Live verification (2026-11-02)
 
@@ -53,7 +53,8 @@ below.
   cross-reference only; art. 113 ust. 1a (art. 13 ust. 3 supplies) is not relevant to rental.
 - **UD477.** Sejm process 3245 on 2026-11-02: first reading 2026-10-21, referred to FPB,
   `passed: false`. FPB sitting 347 planned for 2026-11-04; the agenda of Sejm sitting 68 (5–6.11)
-  lists the committee report. Re-check before merging if those dates have passed.
+  lists the committee report. Re-check before merging if those dates have passed. (Superseded:
+  published 18.12.2026 as Dz.U. 2026 poz. 1745; fact 12 update.)
 
 ## Provenance and limits
 
@@ -196,12 +197,13 @@ below.
     and facts 1–3; MF stages page https://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/. Tier 1/3. HIGH.
     Ania: yes.
 
-12. **Kary (art. 106ni).** Law in force: penalty from 1.01.2027, „do 100 % kwoty podatku wykazanego
-    na tej fakturze wystawionej poza Krajowym Systemem e-Faktur", for invoices without tax (the
-    exempt landlord's case) „do 18,7 % kwoty należności ogółem". MF announced 2026-09-16 deferral to
-    end of 2027; bill UD477 (Sejm druk 3245, first reading 2026-10-21) moves art. 106ni ust. 1–3,
-    5–7 to 1.01.2028, **not passed, not published** (status checked 2026-10-23). FAQ „Najczęstsze
-    pytania" Q2: „za 2026 rok nie będą nakładane sankcje".
+12. **Kary (art. 106ni).** From 1.01.2028 (Dz.U. 2026 poz. 1745; update below). State as of
+    2026-10-23: penalty from 1.01.2027, „do 100 % kwoty podatku wykazanego na tej fakturze
+    wystawionej poza Krajowym Systemem e-Faktur", for invoices without tax (the exempt landlord's
+    case) „do 18,7 % kwoty należności ogółem". MF announced 2026-09-16 deferral to end of 2027; bill
+    UD477 (Sejm druk 3245, first reading 2026-10-21) moves art. 106ni ust. 1–3, 5–7 to 1.01.2028,
+    **not passed, not published** (status checked 2026-10-23). FAQ „Najczęstsze pytania" Q2: „za
+    2026 rok nie będą nakładane sankcje".
     - Source: Dz.U. 2026 poz. 1263 art. 106ni, https://api.sejm.gov.pl/eli/acts/DU/2026/1263 (Tier
       1, HIGH);
       https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
@@ -209,6 +211,10 @@ below.
       `sankcje-ksef-ud477.md` facts 1, 4, 5, 8. Ania: yes, one sentence + link
       `/blog/kary-ksef-2027-2028`.
     - UD477 status after 2026-10-23: NOT RE-VERIFIED in this run.
+    - **Update 2026-12-19:** Senate no amendments 2026-11-26, signed 2026-12-16, published
+      18.12.2026 as Dz.U. 2026 poz. 1745 (art. 2 pkt 2 lit. b: art. 106ni ust. 1–3 i 5–7 from
+      1.01.2028; art. 3: in force 31.12.2026); art. 145m/145n not amended.
+      https://dziennikustaw.gov.pl/DU/2026/1745 Tier 1. Confidence: HIGH.
 
 ### D. Wynajmujący czynny VAT i JDG (pytanie 5)
 
@@ -321,7 +327,7 @@ below.
   6, 10).
 - Private landlord as a buyer: consumer or taxpayer without NIP? (fact 18)
 - Refakturowanie mediów (fact 19).
-- UD477 status after 2026-10-23 (fact 12).
+- Resolved 2026-12-19: UD477 published (Dz.U. 2026 poz. 1745), fact 12.
 
 ## Suggested Sources Section
 
@@ -351,7 +357,8 @@ Internal links (published, link instead of restating): `/blog/zwolniony-z-vat-ks
   MF).
 - **„Wystawię rachunek."** Zwolniony podatnik dokumentuje fakturą, nie rachunkiem (fact 8).
 - **„Limit 10 000 zł działa dalej w 2027."** Art. 145m kończy się 31.12.2026 (facts 10, 11).
-- **„Kary od 2028 to już prawo."** UD477 nieuchwalony; ustawa mówi 1.01.2027 (fact 12).
+- **„Kary od 1.01.2027."** Nieaktualne od ogłoszenia Dz.U. 2026 poz. 1745 (18.12.2026): od 1.01.2028
+  (fact 12). (Wcześniejszy wpis „Kary od 2028 to już prawo": nieuchwalony — poprawny do publikacji.)
 - **„Faktura w KSeF na PESEL."** KSeF wymaga NIP sprzedawcy (fact 15).
 - **Art. 106gc as penalty article:** stale; the penalty is art. 106ni (`sankcje-ksef-ud477.md` fact
   2).

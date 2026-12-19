@@ -541,4 +541,5 @@ Legend: **Live** = fetched from an official host in this run (always „no" here
 2026-10-16 (live-verified the same day: [CZ2] 06.08.2026, [VAT], [A1598], [VAT2025], [FAQ], [BRO]).
 Review when: a new cz. II edition or VAT consolidated text appears; cz. III extracted (self-billing,
 ukrywanie, zgłoszenie nadużycia); after 31.12.2026 (art. 145m/145n expiry changes which invoices can
-exist outside KSeF); UD477 publication.
+exist outside KSeF). UD477 published 2026-12-18 (Dz.U. 2026 poz. 1745): no change to art. 106k or
+145m/145n (checked 2026-12-19).

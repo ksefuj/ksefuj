@@ -20,7 +20,8 @@ faktur, a paragon z NIP przestaje być fakturą uproszczoną (Podręcznik KSeF 2
 - Sprzedawcy bez siedziby ani stałego miejsca działalności w Polsce (art. 106ga ust. 2 pkt 1) oraz
   sprzedawcy ze stałym miejscem w Polsce, które nie uczestniczy w dostawie (pkt 2), i inne przypadki
   z rozporządzenia wydanego na podstawie art. 106s: faktury poza KSeF.
-- Kary z art. 106ni: według ustawy od 2027-01-01, ale MF zapowiada odroczenie (patrz Unsettled).
+- Kary z art. 106ni ust. 1–3 i 5–7: od 2028-01-01 (ustawa z 6.11.2026, UD477, Dz.U. 2026 poz. 1745,
+  ogłoszona 18.12.2026, w życie 31.12.2026; fakt 18). Art. 145m i 145n nie zostały zmienione.
 
 ## Key Facts (ready to use)
 
@@ -94,18 +95,20 @@ faktur, a paragon z NIP przestaje być fakturą uproszczoną (Podręcznik KSeF 2
     (data), nie badano formatu.
 17. **Kary, art. 106ni ust. 1:** do 100 % podatku z faktury lub do 18,7 % kwoty należności ogółem
     gdy bez podatku; dotyczą niewystawienia faktury w KSeF, faktury w awarii/offline24 niezgodnej ze
-    wzorem, spóźnionego przesłania faktur offline/awaryjnych. Wchodzi w życie 1.01.2027. — Dz.U.
-    2026 poz. 1263, art. 106ni i przypis 23. Confidence: HIGH (ustawa).
+    wzorem, spóźnionego przesłania faktur offline/awaryjnych. Tekst jednolity: wchodzi w życie
+    1.01.2027 (przypis 23); od 31.12.2026 data to 1.01.2028 (fakt 18). — Dz.U. 2026 poz. 1263, art.
+    106ni i przypis 23; Dz.U. 2026 poz. 1745. Confidence: HIGH (ustawa).
 18. **Odroczenie kar:** komunikat MF z 2026-09-16 (do 31.12.2027, wymaga zmiany ustawy); projekt
     UD477 (wersja z 2026-09-22, etap uzgodnień): art. 106ni ust. 1–3 i 5–7 od 1.01.2028. — gov.pl;
-    https://legislacja.rcl.gov.pl/projekt/12414954. Confidence: HIGH (stan), projekt nie jest
-    prawem.
+    https://legislacja.rcl.gov.pl/projekt/12414954. **Uchwalone bez zmian i ogłoszone 18.12.2026:**
+    Dz.U. 2026 poz. 1745, art. 2 pkt 2 lit. b (nowy art. 23 pkt 5 ustawy z 16.06.2023), w życie
+    31.12.2026 (art. 3); art. 145m/145n bez zmian. https://dziennikustaw.gov.pl/DU/2026/1745 Tier 1.
+    Confidence: HIGH.
 
 ## Unsettled Questions
 
-- Czy i kiedy zostanie uchwalone odroczenie kar (UD477)? Na 2026-10-07 to projekt na etapie
-  uzgodnień. FAQ MF nadal podaje starą datę „kary odroczone do 1 stycznia 2027", co jest nieaktualne
-  względem komunikatu z 2026-09-16.
+- Resolved 2026-12-19: odroczenie kar ogłoszone w Dz.U. 2026 poz. 1745 (fakt 18). FAQ MF (stan KB)
+  nadal podaje starą datę „kary odroczone do 1 stycznia 2027", co jest nieaktualne.
 - Czy rozporządzenie zostanie znowelizowane tak, by tokeny działały po 31.12.2026? Zapowiedź MF
   jest, tekstu zmiany nie ma.
 - Brak osobnego wyjaśnienia MF o fakturze za grudzień 2026 wystawionej w styczniu 2027 (wniosek z
@@ -125,6 +128,7 @@ faktur, a paragon z NIP przestaje być fakturą uproszczoną (Podręcznik KSeF 2
   (06.08.2026), adresy w specyfikacji zlecenia
 - Komunikat MF 2026-09-16 o odroczeniu kar:
   https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
+- Ustawa z 6.11.2026, Dz.U. 2026 poz. 1745: https://dziennikustaw.gov.pl/DU/2026/1745
 - Projekt UD477: https://legislacja.rcl.gov.pl/projekt/12414954
 
 ## Warning: Common Misconceptions
@@ -134,8 +138,9 @@ faktur, a paragon z NIP przestaje być fakturą uproszczoną (Podręcznik KSeF 2
 - „Zwolniony z VAT nie musi być w KSeF": zwolniony wystawia fakturę tylko na żądanie nabywcy, ale
   gdy ją wystawia dla innego podatnika, robi to w KSeF (wyłączony na stałe jest tylko art. 113a).
 - „Paragon z NIP zastąpi fakturę": nie od 1.01.2027.
-- „Kary od 1 stycznia 2027": według ustawy tak, ale odroczenie jest zapowiedziane i w projekcie.
+- „Kary od 1 stycznia 2027": nieaktualne; od 31.12.2026 art. 106ni ust. 1–3 i 5–7 wchodzą w życie
+  1.01.2028 (Dz.U. 2026 poz. 1745). Obowiązek KSeF bez limitu od 1.01.2027 bez zmian.
 
 **Freshness:** 2026-10-07 (VAT Act Dz.U. 2026 poz. 1263; latest amending act checked Dz.U. 2026 poz.
-1270 without KSeF changes). Re-check UD477, the token regulation and the FAQ on 2026-12-15 and
-before publishing updates.
+1270 without KSeF changes). UD477 updated 2026-12-19 (published, Dz.U. 2026 poz. 1745). Re-check the
+token regulation and the FAQ before publishing updates; art. 145m/145n expiry after 1.01.2027.
