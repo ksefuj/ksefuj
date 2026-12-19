@@ -5,7 +5,6 @@ import { useLocale, useTranslations } from "next-intl";
 import {
   getMilestoneStatus,
   KSEF_MILESTONES,
-  PENALTIES_RANGE_END,
   timelinePercent,
   warsawDay,
 } from "@/lib/ksef-calendar";
@@ -19,10 +18,6 @@ interface CalendarTimelineProps {
 const TRACK_TOP = "5rem";
 const LABEL_ABOVE = { bottom: "5.9rem" } as const;
 const LABEL_BELOW = { top: "5.9rem" } as const;
-
-const dash = (color: string): CSSProperties => ({
-  backgroundImage: `repeating-linear-gradient(90deg, ${color} 0 6px, transparent 6px 10px)`,
-});
 
 function Label({
   title,
@@ -67,7 +62,6 @@ export function CalendarTimeline({ renderedAt }: CalendarTimelineProps) {
   const fmt = (iso: string, options: Intl.DateTimeFormatOptions) =>
     day(iso).toLocaleDateString(locale, { timeZone: "UTC", ...options });
   const full = { day: "numeric", month: "short", year: "numeric" } as const;
-  const dayMonth = { day: "numeric", month: "short" } as const;
 
   const today = warsawDay(now);
   const todayPct = timelinePercent(today);
@@ -77,10 +71,8 @@ export function CalendarTimeline({ renderedAt }: CalendarTimelineProps) {
     large: timelinePercent(large.date),
     all: timelinePercent(all.date),
     mid: timelinePercent(reliefsEnd.date),
-    penaltiesStart: timelinePercent(penalties.date),
-    rangeEnd: timelinePercent(PENALTIES_RANGE_END),
+    penalties: timelinePercent(penalties.date),
   };
-  const midLabel = `${fmt(reliefsEnd.date, dayMonth)} / ${fmt(penalties.date, full)}`;
 
   const dotBase = "absolute size-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2";
   const dotState = (done: boolean) =>
@@ -95,21 +87,13 @@ export function CalendarTimeline({ renderedAt }: CalendarTimelineProps) {
           className="absolute left-0 h-0.5 bg-emerald-500"
           style={{ top: TRACK_TOP, width: `${todayPct}%` }}
         />
-        <div
-          className="absolute h-0.5"
-          style={{
-            top: TRACK_TOP,
-            left: `${pct.penaltiesStart}%`,
-            width: `${pct.rangeEnd - pct.penaltiesStart}%`,
-            ...dash("#f59e0b"),
-          }}
-        />
 
         {/* Milestone dots */}
         {[
           { left: pct.large, done: reached(large) },
           { left: pct.all, done: reached(all) },
           { left: pct.mid, done: reached(reliefsEnd) },
+          { left: pct.penalties, done: reached(penalties) },
         ].map(({ left, done }) => (
           <span
             key={left}
@@ -118,11 +102,6 @@ export function CalendarTimeline({ renderedAt }: CalendarTimelineProps) {
             style={{ top: TRACK_TOP, left: `${left}%` }}
           />
         ))}
-        <span
-          aria-hidden
-          className={`${dotBase} border-dashed border-amber-500 bg-[#FAFAF8]`}
-          style={{ top: TRACK_TOP, left: `${pct.rangeEnd}%` }}
-        />
 
         {/* Labels: alternate below/above so neighbours never collide */}
         <Label
@@ -137,16 +116,16 @@ export function CalendarTimeline({ renderedAt }: CalendarTimelineProps) {
           style={{ left: `${pct.all}%`, ...LABEL_ABOVE }}
         />
         <Label
-          title={midLabel}
+          title={fmt(reliefsEnd.date, full)}
           caption={t("reliefsEndPenalties")}
           className="-translate-x-1/2 text-center"
           style={{ left: `${pct.mid}%`, ...LABEL_BELOW }}
         />
         <Label
-          title={fmt(PENALTIES_RANGE_END, full)}
+          title={fmt(penalties.date, full)}
           caption={t("penaltiesDraft")}
           className="text-right"
-          style={{ right: `${100 - pct.rangeEnd}%`, ...LABEL_ABOVE }}
+          style={{ right: `${100 - pct.penalties}%`, ...LABEL_ABOVE }}
         />
 
         {/* Today */}

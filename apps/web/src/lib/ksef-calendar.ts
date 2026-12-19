@@ -3,7 +3,8 @@
  * and the status logic; copy lives in i18n under `landing.calendar`.
  *
  * Dates and legal bases: see the project CLAUDE.md ("What is KSeF") and
- * docs/knowledge-base/briefs/sankcje-ksef-ud477.md.
+ * docs/knowledge-base/briefs/sankcje-ksef-ud477.md. The art. 106ni penalties start on 1 January
+ * 2028 (Dz.U. 2026 poz. 1745).
  */
 
 export type MilestoneId = "largeTaxpayers" | "allTaxpayers" | "reliefsEnd" | "penalties";
@@ -14,8 +15,6 @@ export interface Milestone {
   date: string;
   /** `start`: a duty begins on `date`. `end`: `date` is the last day of a relief. */
   kind: "start" | "end";
-  /** The date itself is not settled (announced deferral, draft law). Rendered as uncertain. */
-  uncertain?: boolean;
   /** Polish slug of the blog post that covers the milestone. Resolved per locale at render. */
   articlePlSlug?: string;
 }
@@ -40,9 +39,8 @@ export const KSEF_MILESTONES: readonly Milestone[] = [
   },
   {
     id: "penalties",
-    date: "2027-01-01",
+    date: "2028-01-01",
     kind: "start",
-    uncertain: true,
     articlePlSlug: "kary-ksef-2027-2028",
   },
 ];
@@ -94,17 +92,11 @@ export function getNextMilestone(
     .find((milestone) => getMilestoneStatus(milestone, now).phase !== "past");
 }
 
-/**
- * i18n key (under `landing.calendar.status`) for a milestone's status line. Uncertain milestones
- * never claim to be in force: once their date passes the reader is sent to check the current law.
- */
+/** i18n key (under `landing.calendar.status`) for a milestone's status line. */
 export function statusKey(
-  milestone: Pick<Milestone, "kind" | "uncertain">,
+  milestone: Pick<Milestone, "kind">,
   status: MilestoneStatus,
-): "inDays" | "startsToday" | "inForce" | "lastDay" | "ended" | "checkCurrent" | "inDaysUncertain" {
-  if (milestone.uncertain) {
-    return status.phase === "upcoming" ? "inDaysUncertain" : "checkCurrent";
-  }
+): "inDays" | "startsToday" | "inForce" | "lastDay" | "ended" {
   if (status.phase === "upcoming") {
     return "inDays";
   }
@@ -114,13 +106,7 @@ export function statusKey(
   return status.phase === "today" ? "startsToday" : "inForce";
 }
 
-/**
- * End of the uncertain penalty range drawn on the homepage timeline. Comes from draft UD477 (not
- * yet enacted), which moves the art. 106ni penalties to 1 January 2028. Change it here only.
- */
-export const PENALTIES_RANGE_END = "2028-01-01";
-
-/** Timeline track bounds: the first milestone, and a margin after the end of the penalty range. */
+/** Timeline track bounds: the first milestone, and a margin after the last one (penalties). */
 export const TIMELINE_START = "2026-02-01";
 export const TIMELINE_END = "2028-03-01";
 

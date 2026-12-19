@@ -62,11 +62,6 @@ export function NextDeadline({ articles, renderedAt }: NextDeadlineProps) {
               <span className="text-sm font-semibold">
                 <CalendarStatus milestone={milestone} renderedAt={renderedAt} />
               </span>
-              {milestone.uncertain && (
-                <span className="rounded border border-amber-200 bg-amber-50 px-1.5 py-px text-xs font-medium text-amber-700">
-                  {t("uncertainBadge")}
-                </span>
-              )}
             </p>
           </div>
           <div className="md:border-l md:border-violet-200 md:pl-8">

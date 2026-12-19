@@ -4,7 +4,6 @@ import {
   getNextMilestone,
   KSEF_MILESTONES,
   type Milestone,
-  PENALTIES_RANGE_END,
   statusKey,
   TIMELINE_END,
   TIMELINE_START,
@@ -57,7 +56,6 @@ describe("getMilestoneStatus", () => {
 describe("statusKey", () => {
   const start: Milestone = KSEF_MILESTONES[1];
   const end: Milestone = KSEF_MILESTONES[2];
-  const penalties: Milestone = KSEF_MILESTONES[3];
 
   it("maps start milestones", () => {
     expect(statusKey(start, { phase: "upcoming", days: 3 })).toBe("inDays");
@@ -70,16 +68,17 @@ describe("statusKey", () => {
     expect(statusKey(end, { phase: "today" })).toBe("lastDay");
     expect(statusKey(end, { phase: "past" })).toBe("ended");
   });
-
-  it("never claims an uncertain milestone is in force", () => {
-    expect(penalties.uncertain).toBe(true);
-    expect(statusKey(penalties, { phase: "upcoming", days: 10 })).toBe("inDaysUncertain");
-    expect(statusKey(penalties, { phase: "today" })).toBe("checkCurrent");
-    expect(statusKey(penalties, { phase: "past" })).toBe("checkCurrent");
-  });
 });
 
 describe("KSEF_MILESTONES", () => {
+  it("puts the penalties on 1 January 2028, as settled law", () => {
+    const penalties = KSEF_MILESTONES.find((m) => m.id === "penalties");
+    expect(penalties?.date).toBe("2028-01-01");
+    expect(penalties).not.toHaveProperty("uncertain");
+    expect(statusKey(penalties!, { phase: "upcoming", days: 10 })).toBe("inDays");
+    expect(statusKey(penalties!, { phase: "past" })).toBe("inForce");
+  });
+
   it("is sorted by date and has unique ids", () => {
     const dates = KSEF_MILESTONES.map((x) => x.date);
     expect([...dates].sort()).toEqual(dates);
@@ -98,10 +97,8 @@ describe("timelinePercent", () => {
     expect(timelinePercent("2030-01-01")).toBe(100);
   });
 
-  it("orders milestones and the penalty range end left to right", () => {
-    const positions = [...KSEF_MILESTONES.map((m) => m.date), PENALTIES_RANGE_END].map(
-      timelinePercent,
-    );
+  it("orders milestones left to right and keeps the last one on the track", () => {
+    const positions = KSEF_MILESTONES.map((m) => timelinePercent(m.date));
     expect([...positions].sort((a, b) => a - b)).toEqual(positions);
     expect(positions[positions.length - 1]).toBeLessThan(100);
   });
@@ -116,10 +113,11 @@ describe("getNextMilestone", () => {
   it("keeps a milestone on its own day and moves on the day after (Polish time)", () => {
     expect(getNextMilestone(at("2026-12-31T12:00:00Z"))?.id).toBe("reliefsEnd");
     expect(getNextMilestone(at("2026-12-31T23:30:00Z"))?.id).toBe("penalties");
+    expect(getNextMilestone(at("2027-12-31T12:00:00Z"))?.id).toBe("penalties");
   });
 
   it("returns undefined once every milestone is in the past", () => {
-    expect(getNextMilestone(at("2027-01-02T10:00:00Z"))).toBeUndefined();
+    expect(getNextMilestone(at("2028-01-02T10:00:00Z"))).toBeUndefined();
   });
 
   it("does not depend on the order of the list", () => {

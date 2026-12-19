@@ -49,11 +49,6 @@ export async function CalendarSection({ locale }: CalendarSectionProps) {
                 </time>
                 <p className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium">
                   <CalendarStatus milestone={milestone} renderedAt={renderedAt} />
-                  {milestone.uncertain && (
-                    <span className="rounded border border-amber-200 bg-amber-50 px-1.5 py-px text-xs font-medium text-amber-700">
-                      {t("uncertainBadge")}
-                    </span>
-                  )}
                 </p>
               </div>
               <div>
@@ -61,16 +56,6 @@ export async function CalendarSection({ locale }: CalendarSectionProps) {
                 <p className="mt-1 line-clamp-2 max-w-2xl text-sm text-slate-600 md:line-clamp-none">
                   {t(`items.${milestone.id}.description`)}
                 </p>
-                {milestone.uncertain && (
-                  <p className="mt-1 text-sm font-medium text-amber-700">
-                    <a
-                      href="#calendar-notify"
-                      className="underline underline-offset-4 decoration-amber-300 hover:decoration-amber-700"
-                    >
-                      {t("notify.jumpLink")}
-                    </a>
-                  </p>
-                )}
               </div>
               <div className="text-sm md:text-right">
                 {article && (
