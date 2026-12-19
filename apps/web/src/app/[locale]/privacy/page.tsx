@@ -54,6 +54,7 @@ export default async function PrivacyPage({ params }: Props) {
         t("ksefCheck.description"),
         t("articleFeedback.description"),
         t("profiles.description"),
+        t("terminy.description"),
       ],
     },
     { title: t("correspondence.title"), description: t("correspondence.description") },

@@ -13,6 +13,7 @@ const pages = [
   "/dla-ksiegowych",
   "/podglad",
   "/waluty",
+  "/terminy",
   "/asystent-ai",
   "/privacy",
   "/terms",

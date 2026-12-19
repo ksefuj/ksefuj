@@ -392,7 +392,8 @@ the art. 9a / art. 9 shift (fact 10) and the Mały ZUS Plus date (fact 20).
 | Jan 2028 | 20.01.2028 (Thu), 25.01.2028 (Tue) | December 2027 ZUS/advance; December 2027 JPK + VAT                                                                                                                                                                                                                 | no shift                                      | as above                                                                 | as above                         |
 
 Not in the table, because no 2027 user deadline: JPK_ST (exempt 2026–2028, fact 26); 15th-day ZUS
-deadline (budget units only, fact 17); PKD self-change deadline (31.12.2026, already passed).
+deadline (budget units only, fact 17). The PKD self-change deadline (31.12.2026) has not passed as
+of 2026-12-19; the calendar lists it as a December 2026 event (`pkdSelfChange`).
 
 ## Contradictions & Ambiguities
 

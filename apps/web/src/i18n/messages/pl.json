@@ -249,7 +249,8 @@
     "ksefCheckCta": "Sprawdź, czy KSeF Cię dotyczy",
     "asystentAi": "Asystent AI",
     "toggleMenu": "Otwórz lub zamknij menu",
-    "mainNav": "Menu główne"
+    "mainNav": "Menu główne",
+    "terminy": "Kalendarz przedsiębiorcy"
   },
   "translationBanner": {
     "body": "Ten artykuł nie jest jeszcze dostępny w Twoim języku. Czytasz oryginalną wersję w języku {language}.",
@@ -393,6 +394,368 @@
       "readMore": "Czytaj →",
       "source": "Źródło: NBP — kursy walut"
     },
+    "terminy": {
+      "metaTitle": "Kalendarz przedsiębiorcy 2027: terminy ZUS, VAT i PIT",
+      "metaDescription": "Kalendarz przedsiębiorcy: terminy ZUS, zaliczek, VAT i PIT od grudnia 2026 r. i na cały 2027 r., przesunięte z weekendów i świąt. Dodaj je do telefonu.",
+      "ogImageTitle": "Kalendarz przedsiębiorcy 2027",
+      "title": "Kalendarz przedsiębiorcy",
+      "intro": "Terminy ZUS, zaliczek, VAT i zeznań rocznych, już przesunięte z weekendów i świąt. Dopasuj je do swojej firmy i dodaj do kalendarza w telefonie.",
+      "scope": "Kalendarz dotyczy jednoosobowej firmy bez pracowników, która płaci ZUS tylko za siebie.",
+      "privacy": "Twoje odpowiedzi zapisujemy tylko w tej przeglądarce i w adresie strony.",
+      "shiftRule": "Gdy termin wypada w sobotę, niedzielę lub święto, przesuwa się na najbliższy dzień roboczy (art. 12 § 5 Ordynacji podatkowej). Daty na tej stronie są już przesunięte. Nie przesuwają się wniosek o wakacje składkowe i wpłaty na IKZE, a przy zgłoszeniu do Małego ZUS Plus i zmianie formy opodatkowania przesunięcie nie jest pewne.",
+      "profile": {
+        "vat": {
+          "title": "Jak rozliczasz VAT?",
+          "monthly": "Płacę VAT co miesiąc (JPK_V7M)",
+          "quarterly": "Płacę VAT co kwartał (JPK_V7K)",
+          "exempt": "Korzystam ze zwolnienia z VAT",
+          "exemptHint": "Na przykład dlatego, że sprzedaż nie przekracza 240 000 zł rocznie."
+        },
+        "advances": {
+          "title": "Jak często płacisz zaliczkę na podatek?",
+          "hint": "Na ryczałcie chodzi o ryczałt, który płacisz w ciągu roku.",
+          "monthly": "Co miesiąc",
+          "quarterly": "Co kwartał"
+        },
+        "taxForm": {
+          "title": "Jak płacisz podatek dochodowy?",
+          "scale": "Skala podatkowa",
+          "scaleHint": "Zeznanie PIT-36",
+          "linear": "Podatek liniowy",
+          "linearHint": "Zeznanie PIT-36L",
+          "lumpSum": "Ryczałt",
+          "lumpSumHint": "Zeznanie PIT-28"
+        },
+        "extras": {
+          "title": "Przypomnij mi też o",
+          "hint": "Zaznacz, jeśli Cię dotyczy.",
+          "vatUe": "Sprzedaży dla firm z innych krajów UE",
+          "vatUeHint": "Za każdy miesiąc z taką sprzedażą (albo z zakupem towarów od firm z UE) składasz informację VAT-UE. Dotyczy też zwolnionych z VAT, którzy są zarejestrowani do VAT-UE.",
+          "vat9m": "Zakupach usług od firm z zagranicy",
+          "vat9mHint": "Na przykład reklam w Google lub Meta. Przy zwolnieniu z VAT składasz wtedy deklarację VAT-9M.",
+          "contributionHoliday": "Wakacjach składkowych",
+          "contributionHolidayHint": "Przypomnimy o wniosku pod koniec każdego miesiąca. Z wakacji korzystasz raz w roku.",
+          "malyZusPlus": "Małym ZUS Plus",
+          "malyZusPlusHint": "Zgłoszenie, jeśli chcesz płacić niższe składki od stycznia.",
+          "taxFormChange": "Zmianie formy opodatkowania",
+          "taxFormChangeHint": "Jeśli od 2027 r. chcesz przejść na inną formę.",
+          "ikze": "Wpłatach na IKZE",
+          "ikzeHint": "Ostatni dzień wpłat z ulgą za 2026 i 2027 r.",
+          "ksefTokens": "Końcu tokenów KSeF",
+          "ksefTokensHint": "Jeśli Twój program do faktur łączy się z KSeF tokenem."
+        }
+      },
+      "upcoming": {
+        "title": "Najbliższe terminy",
+        "empty": "Twoje terminy z tego kalendarza już minęły.",
+        "inDays": "{days, plural, =0 {dziś} =1 {jutro} one {za # dzień} few {za # dni} many {za # dni} other {za # dnia}}"
+      },
+      "list": {
+        "monthHeading": "{month} {year}",
+        "monthCount": "{count, plural, one {# termin} few {# terminy} many {# terminów} other {# terminu}}",
+        "emptyMonth": "W {monthLoc} nie masz żadnych terminów.",
+        "date": "{weekday}, {day} {monthGen}",
+        "dateShort": "{weekdayShort} {day}.{monthNumber}",
+        "today": "Dziś",
+        "tomorrow": "Jutro",
+        "passed": "Minął",
+        "shiftedFrom": "Przesunięty z {originalDate}",
+        "shiftedFromHint": "Ustawowo {originalDate}, ale to dzień wolny od pracy, więc termin przesuwa się na najbliższy dzień roboczy.",
+        "noShift": "Bez przesunięcia",
+        "noShiftHint": "Ten termin nie przesuwa się z weekendu na poniedziałek.",
+        "uncertain": "Termin niepewny",
+        "uncertainHint": "Urzędy nie potwierdziły jeszcze tej daty. Szczegóły są w opisie.",
+        "appliesTo": "Dotyczy:"
+      },
+      "appliesTo": {
+        "everyone": "każdej JDG",
+        "activeVat": "czynnych podatników VAT",
+        "vatMonthly": "rozliczających VAT co miesiąc",
+        "vatQuarterly": "rozliczających VAT co kwartał",
+        "vatExempt": "zwolnionych z VAT",
+        "vatUe": "sprzedających firmom z UE",
+        "vat9m": "zwolnionych z VAT, którzy kupują usługi z zagranicy",
+        "b2bInvoices": "wystawiających faktury firmom",
+        "contributionHoliday": "chcących wakacji składkowych w {monthNextLoc}",
+        "malyZusPlus": "wchodzących do Małego ZUS Plus",
+        "taxFormChange": "zmieniających formę opodatkowania",
+        "scale": "rozliczających się na skali",
+        "linear": "rozliczających się podatkiem liniowym",
+        "lumpSum": "rozliczających się ryczałtem",
+        "ksefTokens": "łączących się z KSeF tokenem",
+        "ikze": "oszczędzających na IKZE"
+      },
+      "export": {
+        "text": "Do kalendarza trafią tylko terminy, które pasują do Twoich odpowiedzi.",
+        "subscribe": "Subskrybuj w Apple lub Outlooku",
+        "google": "Dodaj do Kalendarza Google",
+        "download": "Pobierz plik kalendarza (.ics)",
+        "copyLink": "Kopiuj link do subskrypcji",
+        "linkCopied": "Skopiowano link",
+        "helpTitle": "Czym różnią się te opcje?",
+        "helpSubscribe": "Subskrypcja aktualizuje się sama: jeśli któryś termin się zmieni, poprawimy go, a Twój kalendarz pobierze zmianę.",
+        "helpDownload": "Pobrany plik to jednorazowa kopia. Gdy termin się zmieni, w Twoim kalendarzu zostanie stara data.",
+        "helpGoogle": "Otworzy się Kalendarz Google z prośbą o dodanie subskrypcji. Google odświeża ją sam i nie podaje, jak często, więc zmiany mogą dotrzeć z opóźnieniem.",
+        "helpPrivacy": "Subskrybowany kalendarz pobiera terminy z naszego serwera. Link zawiera tylko zaznaczone tu odpowiedzi, bez Twoich danych.",
+        "profileChanged": "Po zmianie odpowiedzi dodaj kalendarz jeszcze raz, bo subskrypcja korzysta z odpowiedzi zapisanych w linku.",
+        "calendarName": "Kalendarz przedsiębiorcy 2027 (ksefuj.to)",
+        "calendarDescription": "Terminy podatkowe i ZUS od grudnia 2026 r. do stycznia 2028 r. dla JDG bez pracowników, przesunięte z weekendów i świąt. Źródła: {url}",
+        "button": "Dodaj do kalendarza"
+      },
+      "footer": {
+        "checkedOn": "Daty sprawdziliśmy {date} r.",
+        "disclaimer": "To ogólna informacja, a nie porada podatkowa. W razie wątpliwości zapytaj księgową lub Krajową Informację Skarbową.",
+        "sources": "Podstawy prawne i źródła wszystkich terminów są w artykule „<link>Kalendarz podatkowy i ZUS dla JDG na 2027 r.</link>”.",
+        "readPost": "Przeczytaj objaśnienia i źródła"
+      },
+      "months": {
+        "nominative": {
+          "1": "styczeń",
+          "2": "luty",
+          "3": "marzec",
+          "4": "kwiecień",
+          "5": "maj",
+          "6": "czerwiec",
+          "7": "lipiec",
+          "8": "sierpień",
+          "9": "wrzesień",
+          "10": "październik",
+          "11": "listopad",
+          "12": "grudzień"
+        },
+        "genitive": {
+          "1": "stycznia",
+          "2": "lutego",
+          "3": "marca",
+          "4": "kwietnia",
+          "5": "maja",
+          "6": "czerwca",
+          "7": "lipca",
+          "8": "sierpnia",
+          "9": "września",
+          "10": "października",
+          "11": "listopada",
+          "12": "grudnia"
+        },
+        "locative": {
+          "1": "styczniu",
+          "2": "lutym",
+          "3": "marcu",
+          "4": "kwietniu",
+          "5": "maju",
+          "6": "czerwcu",
+          "7": "lipcu",
+          "8": "sierpniu",
+          "9": "wrześniu",
+          "10": "październiku",
+          "11": "listopadzie",
+          "12": "grudniu"
+        }
+      },
+      "weekdays": {
+        "long": {
+          "1": "poniedziałek",
+          "2": "wtorek",
+          "3": "środa",
+          "4": "czwartek",
+          "5": "piątek",
+          "6": "sobota",
+          "7": "niedziela"
+        },
+        "short": {
+          "1": "pn",
+          "2": "wt",
+          "3": "śr",
+          "4": "czw",
+          "5": "pt",
+          "6": "sob",
+          "7": "nd"
+        }
+      },
+      "quarters": {
+        "1": "I kwartał",
+        "2": "II kwartał",
+        "3": "III kwartał",
+        "4": "IV kwartał"
+      },
+      "events": {
+        "readMore": "Szczegóły i źródła: {url}",
+        "shiftNote": "Ustawowy termin to {originalDate}, ale wypada w dzień wolny od pracy, więc przesuwa się na {date}.",
+        "zusAdvanceMonthly": {
+          "title": "ZUS i zaliczka za {month}",
+          "description": "Zapłać składki ZUS i {advance} za {period}."
+        },
+        "zusOnly": {
+          "title": "ZUS za {month}",
+          "description": "Zapłać składki ZUS za {period}. Zaliczkę płacisz co kwartał, więc w tym miesiącu jej nie ma."
+        },
+        "zusAdvanceQuarterly": {
+          "title": "ZUS za {month}, zaliczka za {quarter}",
+          "description": "Zapłać składki ZUS za {period} i {advance} za {quarter}."
+        },
+        "advance": {
+          "scale": "zaliczkę na PIT",
+          "linear": "zaliczkę na PIT",
+          "lumpSum": "ryczałt"
+        },
+        "yearEndAdvanceNote": "To ostatnia zaliczka za {year} r. Cały rok rozliczysz w zeznaniu rocznym, ustawowo do 30 kwietnia {nextYear} r.",
+        "malyZusPlusAnnualNote": "Jeśli korzystasz z Małego ZUS Plus, w rozliczeniu za styczeń wykazujesz też roczne dane.",
+        "jpkV7m": {
+          "title": "JPK_V7M i VAT za {month}",
+          "titleWithVatUe": "JPK_V7M, VAT i VAT-UE za {month}",
+          "description": "Wyślij JPK_V7M za {period} i zapłać VAT."
+        },
+        "jpkV7kRecords": {
+          "title": "JPK_V7K: ewidencja za {month}",
+          "titleWithVatUe": "JPK_V7K i VAT-UE za {month}",
+          "description": "Wyślij JPK_V7K z samą ewidencją za {period}. Deklarację składasz i VAT płacisz dopiero po kwartale, więc w tym miesiącu nic nie płacisz."
+        },
+        "jpkV7kQuarter": {
+          "title": "JPK_V7K i VAT za {quarter}",
+          "titleWithVatUe": "JPK_V7K, VAT i VAT-UE za {quarter}",
+          "description": "Wyślij JPK_V7K z ewidencją za {period} i deklaracją za {quarter}, a potem zapłać VAT za kwartał."
+        },
+        "vatUeNote": "Jeśli w {monthLoc} była sprzedaż dla firm z innych krajów UE albo zakup towarów od nich, złóż też informację VAT-UE.",
+        "vatUe": {
+          "title": "VAT-UE za {month}",
+          "description": "Jeśli w {monthLoc} była sprzedaż dla firm z innych krajów UE albo zakup towarów od nich, złóż informację VAT-UE. Przy zwolnieniu z VAT składasz ją, gdy jesteś zarejestrowany do VAT-UE."
+        },
+        "vat9m": {
+          "title": "VAT-9M za {month}",
+          "description": "Jeśli w {monthLoc} Twoja firma kupiła usługę od firmy z zagranicy, na przykład reklamę w Google lub Meta, złóż VAT-9M i zapłać VAT. Zwolnienie z VAT tego nie zmienia."
+        },
+        "ksefStart": {
+          "title": "KSeF: koniec limitu 10 000 zł",
+          "description": "Od dziś fakturę dla firmy wystawiasz w KSeF bez względu na kwotę, także przy zwolnieniu z VAT (poza nielicznymi wyjątkami z przepisów). Kończy się limit 10 000 zł, a kasa fiskalna nie wystawia już faktur; faktury dla osób prywatnych mogą zostać poza KSeF."
+        },
+        "contributionHoliday": {
+          "title": "Wniosek o wakacje ZUS na {monthNext}",
+          "description": "Jeśli chcesz skorzystać z wakacji składkowych w {monthNextLoc}, złóż wniosek RWS w eZUS w tym miesiącu, najpóźniej tego dnia; wniosku złożonego wcześniej ZUS nie rozpatrzy. Ten termin nie przesuwa się z weekendu. Z wakacji korzystasz raz w roku, a składkę zdrowotną płacisz normalnie."
+        },
+        "malyZusPlus": {
+          "title": "Mały ZUS Plus: zgłoszenie na 2027 r.",
+          "description": "Jeśli od stycznia chcesz płacić niższe składki, zgłoś się do ulgi najlepiej do piątku 29 stycznia: ustawowy termin to niedziela 31 stycznia, a ZUS nie podał, czy przyjmie zgłoszenia w poniedziałek. Jeśli już korzystasz z ulgi, nie zgłaszasz się ponownie."
+        },
+        "pkd": {
+          "title": "PKD: koniec automatycznej zmiany kodów",
+          "description": "Do tego dnia CEIDG zamienia stare kody PKD na PKD 2025, jeśli to możliwe. Gdy się nie da, wpis zostaje wykreślony z urzędu, więc sprawdź swój wpis w CEIDG."
+        },
+        "taxFormChange": {
+          "title": "Zmiana formy opodatkowania",
+          "description": "Jeśli od 2027 r. zmieniasz formę opodatkowania, a pierwszy przychód masz w styczniu, złóż oświadczenie. Ustawowy termin 20 lutego to sobota i naszym zdaniem przesuwa się na poniedziałek, ale żaden urząd tego nie potwierdził, więc bezpieczniej złożyć je do piątku 19 lutego."
+        },
+        "annualReturn": {
+          "scale": {
+            "title": "PIT-36 za 2026 r.",
+            "titleWithJpk": "PIT-36 i JPK_PKPIR za 2026 r.",
+            "description": "Złóż zeznanie PIT-36 za 2026 r. i dopłać podatek, jeśli wyjdzie do zapłaty."
+          },
+          "linear": {
+            "title": "PIT-36L za 2026 r.",
+            "titleWithJpk": "PIT-36L i JPK_PKPIR za 2026 r.",
+            "description": "Złóż zeznanie PIT-36L za 2026 r. i dopłać podatek, jeśli wyjdzie do zapłaty."
+          },
+          "lumpSum": {
+            "title": "PIT-28 za 2026 r.",
+            "titleWithJpk": "PIT-28 i JPK_EWP za 2026 r.",
+            "description": "Złóż zeznanie PIT-28 za 2026 r."
+          },
+          "jpkPkpirNote": "Tego samego dnia wyślij JPK_PKPIR, czyli księgę przychodów i rozchodów. Według MF za 2026 r. robią to ci, którzy wysyłają JPK_V7M.",
+          "jpkEwpNote": "Tego samego dnia wyślij JPK_EWP, czyli ewidencję przychodów. Według MF za 2026 r. robią to ci, którzy wysyłają JPK_V7M.",
+          "jpkLaterNote": "JPK_PKPIR albo JPK_EWP wyślesz pierwszy raz za 2027 r., czyli w 2028 r.",
+          "ikzeNote": "Wpłaty na IKZE za 2026 r. odliczasz w tym zeznaniu, w załączniku PIT/O."
+        },
+        "healthAnnual": {
+          "title": "Roczne rozliczenie składki zdrowotnej",
+          "description": "W deklaracji ZUS DRA za kwiecień wykazujesz też roczne rozliczenie składki zdrowotnej za poprzedni rok."
+        },
+        "ksefTokens": {
+          "title": "Tokeny KSeF przestają działać",
+          "description": "Zespół techniczny KSeF zapowiedział, że tokeny wydane do końca 2026 r. zadziałają do tego dnia, choć rozporządzenie wciąż podaje 31 grudnia 2026 r. Jeśli Twój program do faktur łączy się z KSeF tokenem, ustal z jego dostawcą, jak będzie się łączył później."
+        },
+        "ikze": {
+          "title": "IKZE: ostatni dzień wpłat za {year} r.",
+          "description": "Do ulgi za {year} r. liczą się wpłaty z {year} r., najwyżej {limit}. Przelej pieniądze kilka dni wcześniej, bo przepisy nie mówią, czy liczy się dzień obciążenia Twojego konta, czy wpływu do instytucji."
+        },
+        "ikzeLimit": {
+          "2026": "16 956 zł",
+          "2027": "18 059,40 zł"
+        },
+        "pkdSelfChange": {
+          "title": "PKD: ostatni dzień na zmianę kodów",
+          "description": "Do końca dnia sam zamienisz kody PKD 2007 na PKD 2025 wnioskiem CEIDG-1. Zmiana jest bezpłatna. Jeśli tego nie zrobisz, CEIDG zamieni kody automatycznie do 31 stycznia, a wpis bez żadnego kodu PKD zostanie po tym dniu wykreślony. Sprawdź swój wpis w CEIDG."
+        },
+        "ksefPenalties": {
+          "title": "KSeF: kary od 1 stycznia 2028 r.",
+          "description": "Od dziś urząd może nałożyć karę z art. 106ni ustawy o VAT za fakturę wystawioną poza KSeF, gdy powinna trafić do KSeF, albo za fakturę niezgodną ze wzorem. Termin przesunęła z 1 stycznia 2027 r. ustawa z 6 listopada 2026 r. (Dz.U. 2026 poz. 1745)."
+        }
+      },
+      "periodWithYear": "{label} {year} r.",
+      "calendar": {
+        "gridLabel": "Kalendarz terminów",
+        "prevMonth": "Poprzedni miesiąc",
+        "nextMonth": "Następny miesiąc",
+        "today": "Dziś",
+        "viewLabel": "Widok kalendarza",
+        "viewMonth": "Miesiąc",
+        "viewYear": "Rok",
+        "yearHeading": "Grudzień 2026, rok 2027 i styczeń 2028",
+        "todayMark": "dziś",
+        "noEvents": "brak terminów",
+        "close": "Zamknij",
+        "legendLabel": "Legenda kolorów"
+      },
+      "categories": {
+        "zus": "ZUS i zaliczki",
+        "vat": "VAT i JPK",
+        "annual": "Roczne i jednorazowe",
+        "reminder": "Twoje przypomnienia"
+      },
+      "details": {
+        "back": "Pokaż najbliższe",
+        "empty": "Tego dnia nie masz żadnych terminów.",
+        "hint": "Wybierz dzień w kalendarzu, żeby zobaczyć szczegóły."
+      },
+      "agenda": {
+        "title": "Wszystkie terminy w {monthLoc} {year} r."
+      },
+      "holidays": {
+        "newYear": "Nowy Rok",
+        "epiphany": "Święto Trzech Króli",
+        "easter": "Wielkanoc",
+        "easterMonday": "Poniedziałek Wielkanocny",
+        "labourDay": "Święto Pracy",
+        "constitutionDay": "Święto Konstytucji 3 Maja",
+        "pentecost": "Zielone Świątki",
+        "corpusChristi": "Boże Ciało",
+        "assumption": "Wniebowzięcie Najświętszej Maryi Panny",
+        "allSaints": "Wszystkich Świętych",
+        "independenceDay": "Narodowe Święto Niepodległości",
+        "christmasEve": "Wigilia Bożego Narodzenia",
+        "christmas": "Boże Narodzenie",
+        "boxingDay": "Drugi dzień Bożego Narodzenia"
+      },
+      "filters": {
+        "label": "Dopasuj kalendarz do swojej firmy:",
+        "reminders": "Przypomnienia",
+        "remindersCount": "Przypomnienia ({count})",
+        "reset": "Resetuj",
+        "vat": {
+          "monthly": "VAT co miesiąc",
+          "quarterly": "VAT co kwartał",
+          "exempt": "Zwolnienie z VAT"
+        },
+        "advances": {
+          "monthly": "Zaliczki co miesiąc",
+          "quarterly": "Zaliczki co kwartał"
+        },
+        "taxForm": {
+          "scale": "Skala podatkowa",
+          "linear": "Podatek liniowy",
+          "lumpSum": "Ryczałt"
+        }
+      }
+    },
     "newsletter": {
       "title": "Nie przegap zmian w KSeF",
       "text": "Wyślemy krótki e-mail, gdy zmienią się przepisy albo terminy KSeF. Piszemy tylko wtedy, więc rzadko.",
@@ -433,7 +796,8 @@
     "forOffices": "Dla księgowych",
     "info": "Informacje",
     "officesHow": "Jak u nas publikować",
-    "officesWrite": "Zaproponuj temat"
+    "officesWrite": "Zaproponuj temat",
+    "terminy": "Kalendarz przedsiębiorcy"
   },
   "articleFeedback": {
     "question": "Czy ten artykuł był pomocny?",
@@ -512,54 +876,6 @@
       "disclaimer": "Możesz wypisać się w każdej chwili.",
       "poweredBy": "Wysyłamy przez"
     },
-    "calendar": {
-      "title": "Kalendarz KSeF",
-      "intro": "Najważniejsze terminy KSeF i to, co z nich wynika. Przy każdym znajdziesz artykuł z wyjaśnieniem.",
-      "uncertainBadge": "może się zmienić",
-      "nextLabel": "Najbliższy termin",
-      "checkLink": "Sprawdź, czy KSeF Cię dotyczy",
-      "status": {
-        "inDays": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
-        "inDaysUncertain": "za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
-        "startsToday": "obowiązuje od dziś",
-        "inForce": "obowiązuje",
-        "lastDay": "dziś ostatni dzień",
-        "ended": "już nie obowiązuje",
-        "checkCurrent": "sprawdź aktualny stan prawny"
-      },
-      "items": {
-        "largeTaxpayers": {
-          "title": "KSeF obowiązkowy dla największych firm",
-          "description": "Dotyczy podatników, których sprzedaż z VAT w 2024 r. przekroczyła 200 mln zł."
-        },
-        "allTaxpayers": {
-          "title": "KSeF obowiązkowy dla pozostałych podatników VAT",
-          "description": "Obowiązek obejmuje czynnych i zwolnionych podatników VAT, także zwolnionych na podstawie art. 113. Do końca 2026 r. działają wyjątki opisane niżej."
-        },
-        "reliefsEnd": {
-          "title": "Koniec okresu przejściowego",
-          "description": "Do 31 grudnia 2026 r. można wystawiać faktury poza KSeF, dopóki łączna sprzedaż udokumentowana fakturami nie przekracza w miesiącu 10 000 zł brutto (art. 145m). Do tego dnia można też wystawiać faktury z kasy rejestrującej (art. 145n)."
-        },
-        "penalties": {
-          "title": "Kary z art. 106ni przesunięte na 2028 r.",
-          "description": "Kary miały obowiązywać od 1 stycznia 2027 r. Ustawa z 6 listopada 2026 r. (Dz.U. 2026 poz. 1745) przesunęła je na 1 stycznia 2028 r. Obowiązek wystawiania faktur w KSeF się nie zmienia."
-        }
-      },
-      "timeline": {
-        "ariaLabel": "Oś czasu KSeF: 1 lutego 2026 r. obowiązek dla największych firm, 1 kwietnia 2026 r. dla pozostałych podatników VAT, 31 grudnia 2026 r. koniec wyjątków, 1 stycznia 2028 r. początek kar z art. 106ni ustawy o VAT. Szczegóły na liście poniżej.",
-        "largeTaxpayers": "największe firmy",
-        "allTaxpayers": "pozostali podatnicy VAT",
-        "reliefsEndPenalties": "koniec wyjątków",
-        "penaltiesDraft": "początek kar",
-        "today": "dziś"
-      },
-      "notify": {
-        "title": "Dowiedz się, gdy termin się zmieni",
-        "text": "Wyślemy krótki e-mail, gdy zmieni się któraś z tych dat albo przepisy KSeF.",
-        "button": "Powiadom mnie",
-        "jumpLink": "powiadom mnie"
-      }
-    },
     "topics": {
       "title": "Tematy",
       "allWithCount": "Wszystkie ({count})",
@@ -604,6 +920,10 @@
           "description": "Darmowe umiejętności, dzięki którym asystent AI przygotuje plik XML faktury z PDF-a albo opisu i pomoże wystawić korektę.",
           "badge": "Nowość",
           "cta": "Zobacz, jak to działa"
+        },
+        "terminy": {
+          "title": "Kalendarz przedsiębiorcy",
+          "description": "Terminy ZUS, zaliczek, VAT i zeznań dla Twojej JDG, już przesunięte z weekendów i świąt. Dodasz je do kalendarza w telefonie."
         }
       },
       "validatorChecks": [
@@ -635,6 +955,17 @@
       },
       "privacyLink": "Polityka prywatności",
       "cli": "Z wiersza poleceń:"
+    },
+    "terminyTeaser": {
+      "title": "Kalendarz przedsiębiorcy",
+      "subtitle": "Terminy ZUS, zaliczek i VAT, które dopasujesz do swojej firmy.",
+      "cta": "Otwórz kalendarz przedsiębiorcy",
+      "gridLabel": "Terminy w kalendarzu: {month}"
+    },
+    "nextDeadline": {
+      "label": "Najbliższy termin",
+      "inDays": "{days, plural, =0 {dziś} =1 {jutro} one {za # dzień} few {za # dni} many {za # dni} other {za # dnia}}",
+      "link": "Zobacz w kalendarzu"
     }
   },
   "privacy": {
@@ -695,6 +1026,9 @@
     },
     "profiles": {
       "description": "Przy artykułach i komentarzach w poradnikach liczymy kliknięcia w profil autora, a na stronach biur rachunkowych kliknięcia w dane kontaktowe (strona, e-mail, telefon). Zapisujemy przy tym, którego profilu dotyczy kliknięcie, w co kliknięto i w jakim języku była strona. Liczymy też kliknięcia w zaproszenia dla księgowych i w przycisk, który otwiera wiadomość e-mail do nas. Wtedy zapisujemy tylko język strony i miejsce kliknięcia. Nie identyfikujemy na tej podstawie konkretnych osób."
+    },
+    "terminy": {
+      "description": "Gdy dodajesz kalendarz terminów (ksefuj.to/terminy) do swojej aplikacji kalendarza, link do subskrypcji zawiera tylko odpowiedzi zaznaczone na stronie, na przykład sposób rozliczania VAT, i żadnych danych osobowych. Aplikacja co jakiś czas pobiera z tego linku terminy, więc jej zapytania trafiają do naszego serwera, tak jak przy zwykłym wejściu na stronę. Odpowiedzi zapamiętujemy tylko w Twojej przeglądarce i w adresie strony. W Amplitude liczymy zmiany odpowiedzi i kliknięcia w przyciski kalendarza; zdarzenie zawiera wyłącznie wybrane odpowiedzi i język strony."
     }
   },
   "structuredData": {

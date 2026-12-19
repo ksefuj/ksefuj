@@ -766,6 +766,7 @@ function validateInternalLinks() {
     "/dla-ksiegowych",
     "/podglad",
     "/waluty",
+    "/terminy",
     "/asystent-ai",
     "/privacy",
     "/terms",
