@@ -991,6 +991,12 @@
       },
       "privacyLink": "Privacy policy",
       "cli": "From the command line:"
+    },
+    "terminyTeaser": {
+      "title": "Business calendar",
+      "subtitle": "ZUS, tax advance and VAT deadlines for 2027, tailored to your business.",
+      "cta": "Open the business calendar",
+      "gridLabel": "Calendar deadlines: {month}"
     }
   },
   "privacy": {

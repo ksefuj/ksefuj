@@ -84,7 +84,14 @@ export function TerminyCalendar({ postHref }: { postHref: string }) {
     setNow(current);
     setOrigin(window.location.origin);
     const todayMonth = monthOf(warsawDay(current));
-    if (isMonthInRange(todayMonth)) {
+    // `?m=2027-03` (from the homepage teaser) opens that month; otherwise today's month.
+    const requested = /^(\d{4})-(\d{2})$/.exec(params.get("m") ?? "");
+    const requestedMonth = requested
+      ? { year: Number(requested[1]), month: Number(requested[2]) }
+      : null;
+    if (requestedMonth && requestedMonth.month >= 1 && isMonthInRange(requestedMonth)) {
+      setMonth(requestedMonth);
+    } else if (isMonthInRange(todayMonth)) {
       setMonth(todayMonth);
     }
   }, []);

@@ -7,6 +7,7 @@ import { HeroSection } from "./sections/hero-section";
 import { HeroNewsletter } from "./sections/hero-newsletter";
 import { NextDeadlineSection } from "./sections/next-deadline-section";
 import { CalendarSection } from "./sections/calendar-section";
+import { TerminyTeaserSection } from "./sections/terminy-teaser-section";
 import { TopicsSection } from "./sections/topics-section";
 import { RecentSection } from "./sections/recent-section";
 import { ToolsSection } from "./sections/tools-section";
@@ -75,6 +76,7 @@ export default async function Home({ params }: Props) {
         <ScopedMessages locale={locale} namespaces={["landing.calendar", "landing.newsletter"]}>
           <CalendarSection locale={locale} />
         </ScopedMessages>
+        <TerminyTeaserSection locale={locale} />
         <ToolsSection locale={locale} />
         <NewsletterSection locale={locale} />
         <AboutSection locale={locale} />

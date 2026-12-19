@@ -991,6 +991,12 @@
       },
       "privacyLink": "Polityka prywatności",
       "cli": "Z wiersza poleceń:"
+    },
+    "terminyTeaser": {
+      "title": "Kalendarz przedsiębiorcy",
+      "subtitle": "Terminy ZUS, zaliczek i VAT na 2027 r., dopasowane do Twojej firmy.",
+      "cta": "Otwórz kalendarz przedsiębiorcy",
+      "gridLabel": "Terminy w kalendarzu: {month}"
     }
   },
   "privacy": {
