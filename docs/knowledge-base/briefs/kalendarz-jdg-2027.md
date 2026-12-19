@@ -5,9 +5,12 @@ the repo KB only. Official hosts were blocked from this environment on 2026-12-1
 `api.sejm.gov.pl` → proxy 403). **No fact below was fetched live in this run.** Where the fact is
 already in a KB brief or a published post, that brief's own live-fetch date is given. Everything
 else is marked **NOT IN KB – statutory knowledge, verify locally** and listed again in "To verify
-locally" at the end. **For content:** blog post (PL) „Kalendarz JDG 2027: terminy podatków, ZUS i
-CEIDG miesiąc po miesiącu” (slug `kalendarz-jdg-2027`). **Persona:** Ania, JDG, no employees, either
-czynny podatnik VAT or zwolniona (art. 113).
+locally" at the end. **Update 2026-12-19 (local live check):** the statutory facts were read in the
+official texts that day; the facts below say so where they were updated, and older „NOT IN KB”
+markers elsewhere in this brief (e.g. in the two-sentence answer) are superseded by them. **For
+content:** blog post (PL) „Kalendarz JDG 2027: terminy podatków, ZUS i CEIDG miesiąc po miesiącu”
+(slug `kalendarz-jdg-2027`). **Persona:** Ania, JDG, no employees, either czynny podatnik VAT or
+zwolniona (art. 113).
 
 **Scope note:** recurring and one-off 2027 deadlines for a JDG that pays ZUS only for herself. No
 employer deadlines (PIT-4R, PIT-11, ZUS RCA for employees), no CIT, no spółki. Tier 1 = statutes
@@ -55,21 +58,21 @@ was fetched live, and when) · **KB** (yes = stated in an existing brief or post
 ### A. Weekend and holiday shift
 
 1. **Tax deadlines falling on Saturday or a public holiday move to the next working day.** Ordynacja
-   podatkowa art. 12 § 5 (wording to verify; from model knowledge: „Jeżeli ostatni dzień terminu
-   przypada na sobotę lub dzień ustawowo wolny od pracy, za ostatni dzień terminu uważa się następny
-   dzień po dniu lub dniach wolnych od pracy.”). Sunday counts as a „dzień ustawowo wolny od pracy”
-   under the public holidays act (art. 1). — Ordynacja podatkowa, t.j. Dz.U. 2026 poz. 622, art. 12
-   § 5: https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf (the KB cites this text only for art.
-   117ba and art. 70; note the later amendment Dz.U. 2026 poz. 846, in force 1.10.2026,
-   https://api.sejm.gov.pl/eli/acts/DU/2026/846/text.pdf; whether it touched art. 12 is not in the
-   KB). · Confidence: LOW (not in KB) · Live: no · KB: **NOT IN KB – statutory knowledge, verify
-   locally**
-2. **The shift also applies to ZUS contribution deadlines.** Social insurance system act art. 31
-   declares Ordynacja provisions, including art. 12, „odpowiednio” applicable to „należności z
-   tytułu składek” (from model knowledge; list of articles to verify). — t.j. Dz.U. 2026 poz. 1474,
-   art. 31: https://api.sejm.gov.pl/eli/acts/DU/2026/1474/text.pdf · Confidence: LOW · Live: no ·
-   KB: **NOT IN KB – verify locally**. The KB records this as an open item: `wakacje-skladkowe.md`
-   fact 57 („the rule moving the deadline was not read”) and `maly-zus-plus-2027.md` fact 15.
+   podatkowa art. 12 § 5, t.j. Dz.U. 2026 poz. 622: „Jeżeli ostatni dzień terminu przypada na sobotę
+   lub dzień ustawowo wolny od pracy, za ostatni dzień terminu uważa się następny dzień po dniu lub
+   dniach wolnych od pracy, chyba że ustawy podatkowe stanowią inaczej.” Dz.U. 2026 poz. 846 (art. 1
+   pkt 1, in force 1.10.2026 per art. 35) replaced „ostatni dzień terminu przypada” with „ostatni
+   dzień terminu do wykonania czynności przypada”; the rule is otherwise unchanged. Sundays are „dni
+   wolne od pracy” under the public holidays act art. 1 pkt 2 (t.j. Dz.U. 2025 poz. 296). —
+   https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf ;
+   https://api.sejm.gov.pl/eli/acts/DU/2026/846/text.pdf · Confidence: HIGH · Live: yes, 2026-12-19
+   · KB: yes (this brief)
+2. **The shift also applies to ZUS contribution deadlines.** Social insurance system act art. 31:
+   „Do należności z tytułu składek stosuje się odpowiednio: art. 7a, art. 12, art. 26, […] ustawy
+   […] – Ordynacja podatkowa.” — t.j. Dz.U. 2026 poz. 1474, art. 31:
+   https://api.sejm.gov.pl/eli/acts/DU/2026/1474/text.pdf · Confidence: HIGH · Live: yes, 2026-12-19
+   · KB: yes (this brief). The KB records this as an open item: `wakacje-skladkowe.md` fact 57 („the
+   rule moving the deadline was not read”) and `maly-zus-plus-2027.md` fact 15.
 3. **No shift for the wakacje składkowe application (RWS).** It must be filed in the calendar month
    before the relief month; neither the statute nor ZUS gives an extension when the month ends on a
    weekend, and the eZUS wizard always sets „miesiąc złożenia wniosku +1”. In 2027 the months ending
@@ -82,57 +85,65 @@ was fetched live, and when) · **KB** (yes = stated in an existing brief or post
    (Sun), 29.03 (Mon), 1.05 (Sat), 3.05 (Mon), 16.05 Zielone Świątki (Sun), 27.05 Boże Ciało (Thu),
    15.08 (Sun), 1.11 (Mon), 11.11 (Thu), 24.12 (Fri), 25.12 (Sat), 26.12 (Sun). Easter date computed
    with the Gregorian algorithm (python). — Ustawa z 18 stycznia 1951 r. o dniach wolnych od pracy,
-   art. 1: no ELI/ISAP URL for this act exists in the repo · Confidence: HIGH (arithmetic), LOW
-   (list of holidays, not in KB) · Live: no · KB: **NOT IN KB – verify locally**. The KB itself
-   flags holidays as unverified: `kurs-waluty-faktura-ksef.md` fact 18 („which days are public
-   holidays (e.g. 11 listopada, 24 grudnia): NOT IN KB”).
-5. **24 December: a public holiday since 2025 (per the requester and model knowledge), but it does
-   not move any 2027 deadline in this brief.** 24.12.2027 is a Friday; no 15th, 20th, 25th, 30 April
-   or 31 December deadline falls on it. 25.12.2027 (Sat, also a holiday) → Mon 27.12.2027 with or
-   without 24.12 as a holiday. The amending act was not located in the repo (do not cite a Dz.U.
-   position). · Confidence: HIGH (no effect, computed), LOW (holiday status) · Live: no · KB: **NOT
-   IN KB – verify locally**
+   art. 1, t.j. Dz.U. 2025 poz. 296 (24 grudnia added as lit. ka by Dz.U. 2024 poz. 1965):
+   https://api.sejm.gov.pl/eli/acts/DU/2025/296/text.pdf · Confidence: HIGH · Live: yes, 2026-12-19
+   · KB: yes (this brief). The KB itself flags holidays as unverified: `kurs-waluty-faktura-ksef.md`
+   fact 18 („which days are public holidays (e.g. 11 listopada, 24 grudnia): NOT IN KB”).
+5. **24 December: a public holiday (art. 1 pkt 1 lit. ka, added by Dz.U. 2024 poz. 1965), but it
+   does not move any 2027 deadline in this brief.** 24.12.2027 is a Friday; no 15th, 20th, 25th, 30
+   April or 31 December deadline falls on it. 25.12.2027 (Sat, also a holiday) → Mon 27.12.2027 with
+   or without 24.12 as a holiday. · Confidence: HIGH · Live: yes, 2026-12-19 (t.j. Dz.U. 2025
+   poz. 296) · KB: yes
    - Computed result (python, Mon–Fri working days, holidays from fact 4): **no 2027 deadline on the
      15th, 20th or 25th falls on a weekday holiday**. All shifts in 2027 are weekend shifts.
 
 ### B. PIT and ryczałt: advances, annual returns, form of taxation
 
 6. **PIT advances (skala, liniowy): monthly by the 20th of the following month.** PIT act art. 44
-   ust. 6 (wording to verify). Quarterly advances (mały podatnik, first year of business) by the
-   20th after each quarter: art. 44 ust. 3f–3h (to verify). — PIT act t.j. Dz.U. 2026 poz. 592:
-   https://api.sejm.gov.pl/eli/acts/DU/2026/592/text.pdf · Confidence: LOW · Live: no · KB: **NOT IN
-   KB – verify locally**. KB only has the related MF statement that IKZE cannot be deducted in
+   ust. 6: „Zaliczki miesięczne […] wpłaca się w terminie do 20 dnia każdego miesiąca za miesiąc
+   poprzedni. Zaliczki kwartalne […] do 20 dnia każdego miesiąca następującego po kwartale […].
+   Zaliczkę za ostatni miesiąc lub ostatni kwartał roku podatkowego podatnik wpłaca w terminie do 20
+   stycznia następnego roku podatkowego.” Quarterly option for mali podatnicy and those starting a
+   business: art. 44 ust. 3g (skala), 3h (liniowy, art. 30c); ust. 3f is the monthly rule for
+   liniowy. — PIT act t.j. Dz.U. 2026 poz. 592:
+   https://api.sejm.gov.pl/eli/acts/DU/2026/592/text.pdf · Confidence: HIGH · Live: yes, 2026-12-19
+   · KB: yes (this brief). KB only has the related MF statement that IKZE cannot be deducted in
    advances (`ike-ikze.md` fact 33).
-7. **Ryczałt: monthly by the 20th of the following month; quarterly by the 20th after the quarter
-   (art. 21 ust. 1a, revenue limit to verify).** Ryczałt act art. 21 ust. 1. — t.j. Dz.U. 2025 poz.
-   843: https://api.sejm.gov.pl/eli/acts/DU/2025/843/text.pdf · Confidence: LOW · Live: no · KB:
-   **NOT IN KB – verify locally**
-8. **December / Q4 advance: UNRESOLVED.** Model knowledge (not KB): under PIT art. 44 ust. 6 the
-   December (Q4) advance is paid by 20 January of the next year (20.01.2027, Wed, for 2026), and a
-   separate provision (believed to be art. 44 ust. 21) releases the taxpayer from it if the annual
-   return is filed and the tax paid by 20 January. For ryczałt the requester's two hypotheses
-   conflict (paid by 20 January vs „w terminie złożenia zeznania”); the researcher cannot tell from
-   the KB which wording of art. 21 ust. 1 is current. **Do not state a December rule for either form
-   until art. 44 ust. 6 / ust. 21 PIT and art. 21 ust. 1, 1a ryczałt are read.** · Confidence: LOW ·
-   Live: no · KB: **NOT IN KB – verify locally**
+7. **Ryczałt: monthly by the 20th of the following month; quarterly by the 20th after the quarter.**
+   Ryczałt act art. 21 ust. 1 (monthly, „a za miesiąc grudzień – w terminie do dnia 20 stycznia
+   następnego roku podatkowego”), ust. 1a (quarterly, last quarter by 20 January), ust. 1b
+   (quarterly only for those starting a business or with prior-year revenue up to the equivalent of
+   200 000 euro). — t.j. Dz.U. 2025 poz. 843: https://api.sejm.gov.pl/eli/acts/DU/2025/843/text.pdf
+   · Confidence: HIGH · Live: yes, 2026-12-19 · KB: yes (this brief)
+8. **December / Q4 advance: by 20 January of the next year, for both forms.** PIT art. 44 ust. 6
+   last sentence; ryczałt art. 21 ust. 1 and 1a (quoted in facts 6–7). For 2026: Wed 20.01.2027. No
+   provision in the current PIT text lets the taxpayer skip the December advance by filing early
+   (art. 44 ust. 21 concerns bad-debt adjustments; the only early-filing clause found concerns the
+   tax on revenue from buildings). · Confidence: HIGH · Live: yes, 2026-12-19 · KB: yes (this brief)
 9. **Annual returns for 2026 (PIT-36, PIT-36L, PIT-28): by 30 April 2027 (Friday, no shift).** PIT
-   act art. 45 ust. 1 (window believed to be 15 February – 30 April; verify); ryczałt act art. 21
-   ust. 2 (the KB cross-reference says „art. 21 ust. 2 pkt 2”: `jpk-st-zwolnienie-2026-2028.md` fact
-   5). Annual tax (or surcharge) is paid by the same date (art. 45 ust. 4 PIT; verify). ·
-   Confidence: LOW for the date (statutory, not in KB); HIGH that both acts tie the PKPIR/ewidencja
-   sending deadline to these provisions (fact 15) · Live: no · KB: **NOT IN KB (date) – verify
-   locally**
+   act art. 45 ust. 1 („w terminie od dnia 15 lutego do dnia 30 kwietnia roku następującego po roku
+   podatkowym”); ryczałt act art. 21 ust. 2 pkt 2 (same window). PIT: the difference is paid „przed
+   upływem terminu określonego na złożenie zeznania” (art. 45 ust. 4 pkt 1). Ryczałt: the act has no
+   equivalent payment clause (art. 21 ust. 4 only says the ryczałt in the return is the tax due); no
+   statutory deadline for an annual ryczałt surcharge was found. · Confidence: HIGH (dates, PIT
+   payment), unresolved (ryczałt surcharge deadline) · Live: yes, 2026-12-19 · KB: yes (this brief)
    - Related KB facts: IKZE is deducted only in the annual return, PIT-28 / PIT-36 / PIT-36L with
      PIT/O (`ike-ikze.md` fact 33, MF page, Tier 3, HIGH; live 2026-12-03).
 10. **Change of the form of taxation for 2027: written statement by the 20th of the month after the
     month of the first 2027 revenue; if the first revenue is in December, by the end of the tax
     year.** PIT act art. 9a ust. 2 (statement to the naczelnik urzędu skarbowego, filed via CEIDG
-    under ust. 2a, verify); ryczałt act art. 9 ust. 1a. First revenue in January 2027 → 20.02.2027
-    is Saturday → Monday 22.02.2027 if art. 12 § 5 OP applies to this statement (it is a deadline in
-    a tax act, so the shift should apply; MEDIUM). No change → the 2026 form continues. — PIT:
+    under ust. 2a, verify); ryczałt act art. 9 ust. 1 (choosing ryczałt: „do 20. dnia miesiąca
+    następującego po miesiącu, w którym osiągnął pierwszy przychód […] albo do końca roku
+    podatkowego, jeżeli pierwszy taki przychód osiągnął w grudniu”) and ust. 1a (leaving ryczałt
+    „przed upływem terminu, o którym mowa w ust. 1”); PIT art. 9a ust. 2 (choosing liniowy, same
+    wording) and ust. 2a (leaving liniowy „przed upływem terminu, o którym mowa w ust. 2”). Wording
+    read live 2026-12-19; HIGH. First revenue in January 2027 → 20.02.2027 is Saturday → Monday
+    22.02.2027 if art. 12 § 5 OP applies to this statement (since 1.10.2026 § 5 speaks of a „termin
+    do wykonania czynności”, which supports the shift, but no official source confirms it for this
+    statement; MEDIUM). No change → the 2026 form continues. — PIT:
     https://api.sejm.gov.pl/eli/acts/DU/2026/592/text.pdf ; ryczałt:
-    https://api.sejm.gov.pl/eli/acts/DU/2025/843/text.pdf · Confidence: LOW · Live: no · KB: **NOT
-    IN KB – verify locally**. The KB has no brief or post on changing the form of taxation.
+    https://api.sejm.gov.pl/eli/acts/DU/2025/843/text.pdf · Live: yes, 2026-12-19 (deadline wording)
+    · KB: the KB has no brief or post on changing the form of taxation.
 11. **2027 rates and limits: no change to the PIT scale (12% / 32%, threshold 120 000 zł, kwota
     zmniejszająca 3 600 zł), liniowy 19% or the ryczałt limit 2 000 000 euro; druk 3293 was vetoed,
     no override vote as of 2026-12-17.** New from 1.01.2027 on ryczałt: 17% / 15% rates for
@@ -155,13 +166,20 @@ was fetched live, and when) · **KB** (yes = stated in an existing brief or post
     `wdt-dowody-stawka-0.md` fact 6 · Confidence: HIGH · Live: yes, 2026-10-26 (brief) · KB: yes
     - That JPK_V7 is the form of the declaration and the ewidencja: `wdt-dowody-stawka-0.md` fact 4
       sub-bullet says this is general knowledge not re-verified (MEDIUM).
-    - **JPK_V7K: the ewidencja part is sent monthly by the 25th even for quarterly filers** (art.
-      109 ust. 3b and the JPK_VAT regulation, Dz.U. 2019 poz. 1988 as amended, base of
-      https://api.sejm.gov.pl/eli/acts/DU/2025/1800/text.pdf): **NOT IN KB – verify locally.**
+    - **JPK_V7K: the ewidencja part is sent monthly by the 25th even for quarterly filers.** Art.
+      109 ust. 3c (not ust. 3b, which covers monthly filers): ewidencja „za pierwszy i drugi miesiąc
+      danego kwartału – w terminie do 25. dnia miesiąca następującego odpowiednio po każdym z tych
+      miesięcy; za ostatni miesiąc danego kwartału, łącznie z deklaracją”. Live: yes, 2026-12-19;
+      HIGH.
 14. **VAT payment by the 25th (monthly) / 25th after the quarter (quarterly).** VAT Act art. 103
-    ust. 1 (monthly) and ust. 2 (quarterly), wording to verify. — Dz.U. 2026 poz. 1263:
-    https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf · Confidence: LOW · Live: no · KB: **NOT
-    IN KB – verify locally**
+    ust. 1 (monthly: „w terminie do 25. dnia miesiąca następującego po miesiącu, w którym powstał
+    obowiązek podatkowy”) and ust. 2 (quarterly filers under art. 99 ust. 2 and 3: „do 25. dnia
+    miesiąca następującego po kwartale”). — Dz.U. 2026 poz. 1263:
+    https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf · Confidence: HIGH · Live: yes,
+    2026-12-19 · KB: yes (this brief)
+    - Exempt taxpayers (art. 113): no JPK_V7 (art. 99 ust. 7, with exceptions in pkt 1–3), but a
+      VAT-9M by the 25th for import of services or similar (art. 99 ust. 9 with art. 17 ust. 1 pkt 4
+      and 5). Not covered in the post.
 15. **VAT-UE (informacja podsumowująca) monthly by the 25th**, if Ania made intra-EU supplies or
     services (art. 100 ust. 1, 3): „Informacje podsumowujące składa się za okresy miesięczne […] w
     terminie do 25. dnia miesiąca następującego po miesiącu, w którym: 1) powstał obowiązek
@@ -187,19 +205,31 @@ was fetched live, and when) · **KB** (yes = stated in an existing brief or post
     documents, quoted), MEDIUM (that pkt 4 also governs payment and covers every self-employed
     person paying only for herself: the KB quotes the deadline only through ust. 2fa) · Live: yes,
     2026-11-20 (brief) · KB: yes
-    - **The 5th / 10th / 15th deadlines.** The KB quotes only pkt 4 („do 20 dnia”). That the 5th and
-      10th were abolished from 1.01.2023, and that the 15th remains for jednostki budżetowe and
-      samorządowe zakłady budżetowe while the 20th applies to everyone else including self-employed
-      paying only for themselves: matches model knowledge, **NOT IN KB – verify locally** (read art.
-      47 ust. 1 pkt 1–4 in Dz.U. 2026 poz. 1474). For Ania the only date is the 20th.
-    - Whether a self-employed person paying only for herself must file DRA every month or may skip
-      it when nothing changes (art. 47 ust. 2a-type exemption): **NOT IN KB**; do not state it.
+    - **The other deadlines (read live 2026-12-19, art. 47 ust. 1, Dz.U. 2026 poz. 1474).** pkt 1
+      repealed; pkt 2: „do 5 dnia następnego miesiąca – dla jednostek budżetowych i samorządowych
+      zakładów budżetowych”; pkt 3: „do 15 dnia następnego miesiąca – dla płatników składek
+      posiadających osobowość prawną”; pkt 4: „do 20 dnia następnego miesiąca – dla pozostałych
+      płatników składek”. The same sentence covers sending the DRA and paying. For Ania the only
+      date is the 20th. HIGH.
+    - Monthly DRA: art. 47 ust. 2 (a payer paying only for herself sends only the DRA); ust. 2a is
+      repealed. The skip-if-unchanged exemptions in ust. 2d–2f cover clergy, collaborators (art. 7)
+      and payers reporting only art. 6 ust. 2d persons, not a JDG paying for herself; do not state
+      an exemption for Ania.
 18. **Annual health-contribution reconciliation (skala, liniowy, ryczałt) in the DRA for April, by
     20 May 2027 (Thursday, no shift).** Ustawa o świadczeniach opieki zdrowotnej finansowanych ze
-    środków publicznych, art. 81 (ust. 2a onward; exact unit to verify), plus any 2026–2027 changes
-    to the health contribution rules. No ELI/ISAP URL for this act exists in the repo. · Confidence:
-    LOW · Live: no · KB: **NOT IN KB – verify locally** (the KB has no health contribution brief;
-    `maly-zus-plus-2027.md` fact 8 only says Mały ZUS Plus does not reduce it).
+    środków publicznych, t.j. Dz.U. 2025 poz. 1461, art. 81: ust. 2 (skala, liniowy, IP Box: art.
+    27, 30c, 30ca PIT) and ust. 2e (ryczałt) set the annual base; ust. 2k: the difference
+    „wykazywana jest w dokumencie rozliczeniowym składanym za miesiąc, w którym upływa termin
+    złożenia zeznania, o którym mowa w art. 45 ust. 1” PIT (April); ust. 2ka: the annual
+    reconciliation goes in that document; ust. 2l: the surcharge is paid „w terminie płatności
+    składek za miesiąc, o którym mowa w ust. 2k” (art. 47 ust. 1 pkt 4 sus: 20 May). Later
+    amendments: Dz.U. 2026 poz. 1713 (published 16.12.2026) changes art. 81 ust. 2m–2zf (refund
+    mechanics) with effect 9 months after publication (art. 11 pkt 2, about mid-September 2027); it
+    does not touch ust. 2k–2l. Other amendments after the t.j. (2025 poz. 1537, 1739; 2026 poz. 203,
+    791, 972, 986, 1007, 1556) do not touch ust. 2k–2l. —
+    https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text.pdf ;
+    https://api.sejm.gov.pl/eli/acts/DU/2026/1713/text.pdf · Confidence: HIGH · Live: yes,
+    2026-12-19 · KB: yes (this brief)
 19. **Wakacje składkowe: RWS only in the calendar month before the relief month, via eZUS; filed at
     any other time it is left unexamined; one month per calendar year; the health contribution is
     still due; documents still due by the 20th.** — `wakacje-skladkowe.md` answer and facts 29, 36,
@@ -241,16 +271,21 @@ was fetched live, and when) · **KB** (yes = stated in an existing brief or post
     (2026-08-06) p. 14. JPK marker FP for cash-register invoices (§ 11c) also only until 31.12.2026.
     — `faktura-z-kasy-fiskalnej-ksef-2027.md` facts 1, 3; `jpk-vat-znaczniki-ksef.md` fact 5 (Dz.U.
     2025 poz. 1800 § 11c) · Confidence: HIGH · Live: yes (briefs) · KB: yes
-23. **Penalty (art. 106ni): in the law in force from 1.01.2027; UD477 (druk 3245) moves art. 106ni
-    ust. 1–3, 5–7 to 1.01.2028.** Passed by the Sejm 6.11.2026 (437/1/1), no Senate amendments
-    26.11.2026, signed by the President 16.12.2026; not published in Dz.U. as of 2026-12-17; entry
-    into force 31.12.2026 once published. Penalty: up to 100% of the tax on the invoice, 18,7% of
-    the gross amount when no tax is shown. MF announcement of 16.09.2026: deferral to the end
-    of 2027. — Dz.U. 2026 poz. 1263 art. 106ni; `sankcje-ksef-ud477.md` answer, facts 1, 4–5; MF:
+23. **Penalty (art. 106ni): moved to 1.01.2028 by UD477, published in Dz.U. 2026 poz. 1745.** Act of
+    6.11.2026 (druk 3245): passed by the Sejm 6.11.2026 (437/1/1), no Senate amendments 26.11.2026,
+    signed by the President 16.12.2026 (prezydent.pl December list, item 17), **published 18.12.2026
+    as Dz.U. 2026 poz. 1745**; in force 31.12.2026 (art. 3). Art. 2 pkt 2 lit. b adds art. 23 pkt 5
+    to the act of 16.06.2023: „art. 1 pkt 24 w zakresie art. 106ni ust. 1–3 i 5–7, który wchodzi w
+    życie z dniem 1 stycznia 2028 r.” Art. 2 pkt 1 also deletes „lub 3” in art. 106ni ust. 1 pkt 2.
+    Penalty: up to 100% of the tax on the invoice, 18,7% of the gross amount when no tax is shown.
+    MF announcement of 16.09.2026: deferral to the end of 2027. —
+    https://dziennikustaw.gov.pl/DU/2026/1745 (PDF
+    https://dziennikustaw.gov.pl/DU/2026/1745/D2026000174501.pdf); Dz.U. 2026 poz. 1263 art. 106ni;
+    `sankcje-ksef-ud477.md`; MF:
     https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
-    ; RCL https://legislacja.rcl.gov.pl/projekt/12414954 ; root CLAUDE.md · Confidence: HIGH (as of
-    2026-12-17) · Live: yes, 2026-12-17 (brief/CHANGELOG) · KB: yes. **Recheck Dz.U. before
-    publishing the post.**
+    · Confidence: HIGH · Live: yes, 2026-12-19 (dziennikustaw.gov.pl; the Sejm ELI API listed Dz.U.
+    2026 only up to poz. 1728 and the Sejm process API still showed no ELI) · KB: yes. Art. 106ni
+    ust. 4 is not in the deferred list; its effect is not covered here.
 24. **KSeF tokens and apps in 2027.** (a) The regulation in force still ends tokens on 31.12.2026
     (Dz.U. 2025 poz. 1815 § 13 ust. 1 pkt 1); a draft amendment (RCL 12416152, 27.10.2026) is not
     law. (b) CIRFMF (#834, Tier 3): tokens issued by 31.12.2026 usable until **30.11.2027**. (c) API
@@ -308,50 +343,52 @@ was fetched live, and when) · **KB** (yes = stated in an existing brief or post
 Weekdays computed with python (verified against the requester's list: 20.02 Sat, 20.03 Sat, 20.06
 Sun, 20.11 Sat, 25.04 Sun, 25.07 Sun, 25.09 Sat, 25.12 Sat, 15.05 Sat, 31.01 Sun: all match). The
 „shifted date” column applies Ordynacja art. 12 § 5 (fact 1) and, for ZUS, art. 31 sus (fact 2);
-both are **NOT IN KB**, so every shifted date is MEDIUM until verified. „KB” = whether the
-underlying deadline rule is verified in the KB.
+both were read live on 2026-12-19, and every weekday and shift was recomputed that day (2027
+holidays per fact 4, including 24.12). „KB” = whether the underlying deadline rule was verified in
+the KB before that live check; after it, every rule in the table is verified (facts 1–23), except
+the art. 9a / art. 9 shift (fact 10) and the Mały ZUS Plus date (fact 20).
 
-| Month    | Statutory deadline                 | What                                                                                                                                                                                                                                                                      | Shifted date (weekday)                        | Legal basis                                                              | KB                               |
-| -------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------- |
-| Jan      | 1.01 (Fri, holiday)                | KSeF for all B2B invoices; end of art. 145m 10 000 zł and art. 145n cash-register invoices; penalty in law in force (UD477 pending publication → 1.01.2028); new AP PROD; `rev2` tokens PROD; white-list cost sanction gone for new invoices; ryczałt related-party rates | n/a (date of change)                          | VAT art. 145m, 145n, 106ga, 106ni; UD477; Dz.U. 2026 poz. 1371, 1585     | yes                              |
-| Jan      | 20.01 (Wed)                        | ZUS DRA + contributions for December 2026                                                                                                                                                                                                                                 | 20.01 (Wed)                                   | sus art. 47 ust. 1 pkt 4                                                 | yes                              |
-| Jan      | 20.01 (Wed)                        | PIT/ryczałt advance for December / Q4 2026 (rule unresolved, fact 8)                                                                                                                                                                                                      | 20.01 (Wed)                                   | PIT art. 44 ust. 6 (+ust. 21?); ryczałt art. 21 ust. 1                   | **no**                           |
-| Jan      | 25.01 (Mon)                        | JPK_V7M December 2026 / JPK_V7K Q4 2026 + VAT payment; VAT-UE December                                                                                                                                                                                                    | 25.01 (Mon)                                   | VAT art. 99 ust. 1–3 (KB), art. 103 (not KB), art. 100 ust. 3 (KB)       | yes (99, 100) / no (103)         |
-| Jan      | 31.01 (Sun)                        | Mały ZUS Plus registration (new users)                                                                                                                                                                                                                                    | Mon 1.02 by 2021 ZUS practice; no 2027 notice | sus art. 18c, 36 ust. 4b; ZUS 2021 news                                  | yes (MEDIUM shift)               |
-| Jan      | 31.01 (Sun)                        | PKD 2025 automatic conversion in CEIDG/REGON ends; after it, entries without codes deleted                                                                                                                                                                                | n/a (registry deadline)                       | Dz.U. 2025 poz. 1792 art. 12                                             | yes                              |
-| Jan      | 31.01 (Sun)                        | Last day to file RWS for February                                                                                                                                                                                                                                         | **no shift**                                  | sus art. 36d ust. 1, 5                                                   | yes                              |
-| Feb      | 20.02 (Sat)                        | ZUS for January (continuing Mały ZUS Plus: annual data in DRA part II); PIT/ryczałt advance for January                                                                                                                                                                   | Mon 22.02                                     | sus art. 47 ust. 1 pkt 4; PIT art. 44 ust. 6; ryczałt art. 21 ust. 1     | ZUS yes / PIT no                 |
-| Feb      | 20.02 (Sat)                        | Statement changing the form of taxation, if the first 2027 revenue was in January                                                                                                                                                                                         | Mon 22.02 (if art. 12 § 5 applies)            | PIT art. 9a ust. 2; ryczałt art. 9 ust. 1a                               | **no**                           |
-| Feb      | 25.02 (Thu)                        | JPK_V7M January (+ V7K monthly ewidencja, not KB) + VAT; VAT-UE                                                                                                                                                                                                           | 25.02 (Thu)                                   | VAT art. 99, 100 ust. 3, 103                                             | yes / no (103, V7K)              |
-| Feb      | 28.02 (Sun)                        | Last day to file RWS for March                                                                                                                                                                                                                                            | **no shift**                                  | sus art. 36d                                                             | yes                              |
-| Mar      | 20.03 (Sat)                        | ZUS for February; advance for February                                                                                                                                                                                                                                    | Mon 22.03                                     | as above                                                                 | ZUS yes / PIT no                 |
-| Mar      | 25.03 (Thu)                        | JPK_V7M February + VAT; VAT-UE                                                                                                                                                                                                                                            | 25.03 (Thu)                                   | VAT art. 99, 100, 103                                                    | yes / no (103)                   |
-| Apr      | 20.04 (Tue)                        | ZUS for March; advance for March / Q1                                                                                                                                                                                                                                     | 20.04 (Tue)                                   | as above                                                                 | ZUS yes / PIT no                 |
-| Apr      | 25.04 (Sun)                        | JPK_V7M March / JPK_V7K Q1 + VAT; VAT-UE                                                                                                                                                                                                                                  | Mon 26.04                                     | VAT art. 99, 100, 103                                                    | yes / no (103)                   |
-| Apr      | 30.04 (Fri)                        | PIT-36 / PIT-36L / PIT-28 for 2026 + annual tax; IKZE deduction (PIT/O)                                                                                                                                                                                                   | 30.04 (Fri)                                   | PIT art. 45 ust. 1; ryczałt art. 21 ust. 2                               | **no** (date)                    |
-| Apr      | 30.04 (Fri)                        | JPK_PKPIR / JPK_EWP for 2026 (monthly JPK_VAT filers per MF; JPK_ST exempt)                                                                                                                                                                                               | 30.04 (Fri)                                   | PIT art. 24a ust. 1e; ryczałt art. 15 ust. 12; Dz.U. 2026 poz. 1695/1697 | yes (MEDIUM group)               |
-| May      | 20.05 (Thu)                        | ZUS for April incl. annual health-contribution reconciliation; advance for April                                                                                                                                                                                          | 20.05 (Thu)                                   | sus art. 47; health act art. 81                                          | ZUS yes / health **no** / PIT no |
-| May      | 25.05 (Tue)                        | JPK_V7M April + VAT; VAT-UE                                                                                                                                                                                                                                               | 25.05 (Tue)                                   | VAT                                                                      | yes / no (103)                   |
-| Jun      | 20.06 (Sun)                        | ZUS for May; advance for May                                                                                                                                                                                                                                              | Mon 21.06                                     | as above                                                                 | ZUS yes / PIT no                 |
-| Jun      | 25.06 (Fri)                        | JPK_V7M May + VAT; VAT-UE                                                                                                                                                                                                                                                 | 25.06 (Fri)                                   | VAT                                                                      | yes / no (103)                   |
-| Jul      | 20.07 (Tue)                        | ZUS for June; advance for June / Q2                                                                                                                                                                                                                                       | 20.07 (Tue)                                   | as above                                                                 | ZUS yes / PIT no                 |
-| Jul      | 25.07 (Sun)                        | JPK_V7M June / JPK_V7K Q2 + VAT; VAT-UE                                                                                                                                                                                                                                   | Mon 26.07                                     | VAT                                                                      | yes / no (103)                   |
-| Jul      | 31.07 (Sat)                        | Last day to file RWS for August                                                                                                                                                                                                                                           | **no shift**                                  | sus art. 36d                                                             | yes                              |
-| Aug      | 20.08 (Fri)                        | ZUS for July; advance for July                                                                                                                                                                                                                                            | 20.08 (Fri)                                   | as above                                                                 | ZUS yes / PIT no                 |
-| Aug      | 25.08 (Wed)                        | JPK_V7M July + VAT; VAT-UE                                                                                                                                                                                                                                                | 25.08 (Wed)                                   | VAT                                                                      | yes / no (103)                   |
-| Sep      | 20.09 (Mon)                        | ZUS for August; advance for August                                                                                                                                                                                                                                        | 20.09 (Mon)                                   | as above                                                                 | ZUS yes / PIT no                 |
-| Sep      | 25.09 (Sat)                        | JPK_V7M August + VAT; VAT-UE                                                                                                                                                                                                                                              | Mon 27.09                                     | VAT                                                                      | yes / no (103)                   |
-| Sep      | 30.09 (Thu)                        | Old KSeF token API endpoints withdrawn (software only)                                                                                                                                                                                                                    | n/a                                           | CIRFMF API 2.10.0 changelog (Tier 3)                                     | yes                              |
-| Oct      | 20.10 (Wed)                        | ZUS for September; advance for September / Q3                                                                                                                                                                                                                             | 20.10 (Wed)                                   | as above                                                                 | ZUS yes / PIT no                 |
-| Oct      | 25.10 (Mon)                        | JPK_V7M September / JPK_V7K Q3 + VAT; VAT-UE                                                                                                                                                                                                                              | 25.10 (Mon)                                   | VAT                                                                      | yes / no (103)                   |
-| Oct      | 31.10 (Sun)                        | Last day to file RWS for November                                                                                                                                                                                                                                         | **no shift**                                  | sus art. 36d                                                             | yes                              |
-| Nov      | 20.11 (Sat)                        | ZUS for October; advance for October                                                                                                                                                                                                                                      | Mon 22.11                                     | as above                                                                 | ZUS yes / PIT no                 |
-| Nov      | 25.11 (Thu)                        | JPK_V7M October + VAT; VAT-UE                                                                                                                                                                                                                                             | 25.11 (Thu)                                   | VAT                                                                      | yes / no (103)                   |
-| Nov      | 30.11 (Tue)                        | Tokens issued by 31.12.2026 stop working (API team statement; regulation not amended)                                                                                                                                                                                     | n/a                                           | CIRFMF #834; draft RCL 12416152                                          | yes (MEDIUM)                     |
-| Dec      | 20.12 (Mon)                        | ZUS for November; advance for November                                                                                                                                                                                                                                    | 20.12 (Mon)                                   | as above                                                                 | ZUS yes / PIT no                 |
-| Dec      | 25.12 (Sat, holiday)               | JPK_V7M November + VAT; VAT-UE                                                                                                                                                                                                                                            | Mon 27.12 (26.12 Sun is a holiday too)        | VAT                                                                      | yes / no (103)                   |
-| Dec      | 31.12 (Fri)                        | IKZE payments for 2027 (limit 18 059,40 zł for JDG); change of form if first 2027 revenue in December; end of the MF-announced penalty deferral (UD477: 1.01.2028)                                                                                                        | 31.12 (Fri)                                   | PIT art. 26 ust. 1 pkt 2b; M.P. 2026 poz. 1062; PIT art. 9a ust. 2       | IKZE yes / form no               |
-| Jan 2028 | 20.01.2028 (Thu), 25.01.2028 (Tue) | December 2027 ZUS/advance; December 2027 JPK + VAT                                                                                                                                                                                                                        | no shift                                      | as above                                                                 | as above                         |
+| Month    | Statutory deadline                 | What                                                                                                                                                                                                                                                               | Shifted date (weekday)                        | Legal basis                                                              | KB                               |
+| -------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------- |
+| Jan      | 1.01 (Fri, holiday)                | KSeF for all B2B invoices; end of art. 145m 10 000 zł and art. 145n cash-register invoices; penalty moved to 1.01.2028 (UD477, Dz.U. 2026 poz. 1745); new AP PROD; `rev2` tokens PROD; white-list cost sanction gone for new invoices; ryczałt related-party rates | n/a (date of change)                          | VAT art. 145m, 145n, 106ga, 106ni; UD477; Dz.U. 2026 poz. 1371, 1585     | yes                              |
+| Jan      | 20.01 (Wed)                        | ZUS DRA + contributions for December 2026                                                                                                                                                                                                                          | 20.01 (Wed)                                   | sus art. 47 ust. 1 pkt 4                                                 | yes                              |
+| Jan      | 20.01 (Wed)                        | PIT/ryczałt advance for December / Q4 2026 (fact 8)                                                                                                                                                                                                                | 20.01 (Wed)                                   | PIT art. 44 ust. 6; ryczałt art. 21 ust. 1, 1a                           | **no**                           |
+| Jan      | 25.01 (Mon)                        | JPK_V7M December 2026 / JPK_V7K Q4 2026 + VAT payment; VAT-UE December                                                                                                                                                                                             | 25.01 (Mon)                                   | VAT art. 99 ust. 1–3 (KB), art. 103 (not KB), art. 100 ust. 3 (KB)       | yes (99, 100) / no (103)         |
+| Jan      | 31.01 (Sun)                        | Mały ZUS Plus registration (new users)                                                                                                                                                                                                                             | Mon 1.02 by 2021 ZUS practice; no 2027 notice | sus art. 18c, 36 ust. 4b; ZUS 2021 news                                  | yes (MEDIUM shift)               |
+| Jan      | 31.01 (Sun)                        | PKD 2025 automatic conversion in CEIDG/REGON ends; after it, entries without codes deleted                                                                                                                                                                         | n/a (registry deadline)                       | Dz.U. 2025 poz. 1792 art. 12                                             | yes                              |
+| Jan      | 31.01 (Sun)                        | Last day to file RWS for February                                                                                                                                                                                                                                  | **no shift**                                  | sus art. 36d ust. 1, 5                                                   | yes                              |
+| Feb      | 20.02 (Sat)                        | ZUS for January (continuing Mały ZUS Plus: annual data in DRA part II); PIT/ryczałt advance for January                                                                                                                                                            | Mon 22.02                                     | sus art. 47 ust. 1 pkt 4; PIT art. 44 ust. 6; ryczałt art. 21 ust. 1     | ZUS yes / PIT no                 |
+| Feb      | 20.02 (Sat)                        | Statement changing the form of taxation, if the first 2027 revenue was in January                                                                                                                                                                                  | Mon 22.02 (if art. 12 § 5 applies)            | PIT art. 9a ust. 2; ryczałt art. 9 ust. 1a                               | **no**                           |
+| Feb      | 25.02 (Thu)                        | JPK_V7M January (+ V7K monthly ewidencja, not KB) + VAT; VAT-UE                                                                                                                                                                                                    | 25.02 (Thu)                                   | VAT art. 99, 100 ust. 3, 103                                             | yes / no (103, V7K)              |
+| Feb      | 28.02 (Sun)                        | Last day to file RWS for March                                                                                                                                                                                                                                     | **no shift**                                  | sus art. 36d                                                             | yes                              |
+| Mar      | 20.03 (Sat)                        | ZUS for February; advance for February                                                                                                                                                                                                                             | Mon 22.03                                     | as above                                                                 | ZUS yes / PIT no                 |
+| Mar      | 25.03 (Thu)                        | JPK_V7M February + VAT; VAT-UE                                                                                                                                                                                                                                     | 25.03 (Thu)                                   | VAT art. 99, 100, 103                                                    | yes / no (103)                   |
+| Apr      | 20.04 (Tue)                        | ZUS for March; advance for March / Q1                                                                                                                                                                                                                              | 20.04 (Tue)                                   | as above                                                                 | ZUS yes / PIT no                 |
+| Apr      | 25.04 (Sun)                        | JPK_V7M March / JPK_V7K Q1 + VAT; VAT-UE                                                                                                                                                                                                                           | Mon 26.04                                     | VAT art. 99, 100, 103                                                    | yes / no (103)                   |
+| Apr      | 30.04 (Fri)                        | PIT-36 / PIT-36L / PIT-28 for 2026 + annual tax; IKZE deduction (PIT/O)                                                                                                                                                                                            | 30.04 (Fri)                                   | PIT art. 45 ust. 1; ryczałt art. 21 ust. 2                               | **no** (date)                    |
+| Apr      | 30.04 (Fri)                        | JPK_PKPIR / JPK_EWP for 2026 (monthly JPK_VAT filers per MF; JPK_ST exempt)                                                                                                                                                                                        | 30.04 (Fri)                                   | PIT art. 24a ust. 1e; ryczałt art. 15 ust. 12; Dz.U. 2026 poz. 1695/1697 | yes (MEDIUM group)               |
+| May      | 20.05 (Thu)                        | ZUS for April incl. annual health-contribution reconciliation; advance for April                                                                                                                                                                                   | 20.05 (Thu)                                   | sus art. 47; health act art. 81                                          | ZUS yes / health **no** / PIT no |
+| May      | 25.05 (Tue)                        | JPK_V7M April + VAT; VAT-UE                                                                                                                                                                                                                                        | 25.05 (Tue)                                   | VAT                                                                      | yes / no (103)                   |
+| Jun      | 20.06 (Sun)                        | ZUS for May; advance for May                                                                                                                                                                                                                                       | Mon 21.06                                     | as above                                                                 | ZUS yes / PIT no                 |
+| Jun      | 25.06 (Fri)                        | JPK_V7M May + VAT; VAT-UE                                                                                                                                                                                                                                          | 25.06 (Fri)                                   | VAT                                                                      | yes / no (103)                   |
+| Jul      | 20.07 (Tue)                        | ZUS for June; advance for June / Q2                                                                                                                                                                                                                                | 20.07 (Tue)                                   | as above                                                                 | ZUS yes / PIT no                 |
+| Jul      | 25.07 (Sun)                        | JPK_V7M June / JPK_V7K Q2 + VAT; VAT-UE                                                                                                                                                                                                                            | Mon 26.07                                     | VAT                                                                      | yes / no (103)                   |
+| Jul      | 31.07 (Sat)                        | Last day to file RWS for August                                                                                                                                                                                                                                    | **no shift**                                  | sus art. 36d                                                             | yes                              |
+| Aug      | 20.08 (Fri)                        | ZUS for July; advance for July                                                                                                                                                                                                                                     | 20.08 (Fri)                                   | as above                                                                 | ZUS yes / PIT no                 |
+| Aug      | 25.08 (Wed)                        | JPK_V7M July + VAT; VAT-UE                                                                                                                                                                                                                                         | 25.08 (Wed)                                   | VAT                                                                      | yes / no (103)                   |
+| Sep      | 20.09 (Mon)                        | ZUS for August; advance for August                                                                                                                                                                                                                                 | 20.09 (Mon)                                   | as above                                                                 | ZUS yes / PIT no                 |
+| Sep      | 25.09 (Sat)                        | JPK_V7M August + VAT; VAT-UE                                                                                                                                                                                                                                       | Mon 27.09                                     | VAT                                                                      | yes / no (103)                   |
+| Sep      | 30.09 (Thu)                        | Old KSeF token API endpoints withdrawn (software only)                                                                                                                                                                                                             | n/a                                           | CIRFMF API 2.10.0 changelog (Tier 3)                                     | yes                              |
+| Oct      | 20.10 (Wed)                        | ZUS for September; advance for September / Q3                                                                                                                                                                                                                      | 20.10 (Wed)                                   | as above                                                                 | ZUS yes / PIT no                 |
+| Oct      | 25.10 (Mon)                        | JPK_V7M September / JPK_V7K Q3 + VAT; VAT-UE                                                                                                                                                                                                                       | 25.10 (Mon)                                   | VAT                                                                      | yes / no (103)                   |
+| Oct      | 31.10 (Sun)                        | Last day to file RWS for November                                                                                                                                                                                                                                  | **no shift**                                  | sus art. 36d                                                             | yes                              |
+| Nov      | 20.11 (Sat)                        | ZUS for October; advance for October                                                                                                                                                                                                                               | Mon 22.11                                     | as above                                                                 | ZUS yes / PIT no                 |
+| Nov      | 25.11 (Thu)                        | JPK_V7M October + VAT; VAT-UE                                                                                                                                                                                                                                      | 25.11 (Thu)                                   | VAT                                                                      | yes / no (103)                   |
+| Nov      | 30.11 (Tue)                        | Tokens issued by 31.12.2026 stop working (API team statement; regulation not amended)                                                                                                                                                                              | n/a                                           | CIRFMF #834; draft RCL 12416152                                          | yes (MEDIUM)                     |
+| Dec      | 20.12 (Mon)                        | ZUS for November; advance for November                                                                                                                                                                                                                             | 20.12 (Mon)                                   | as above                                                                 | ZUS yes / PIT no                 |
+| Dec      | 25.12 (Sat, holiday)               | JPK_V7M November + VAT; VAT-UE                                                                                                                                                                                                                                     | Mon 27.12 (26.12 Sun is a holiday too)        | VAT                                                                      | yes / no (103)                   |
+| Dec      | 31.12 (Fri)                        | IKZE payments for 2027 (limit 18 059,40 zł for JDG); change of form if first 2027 revenue in December; end of the MF-announced penalty deferral (UD477: 1.01.2028)                                                                                                 | 31.12 (Fri)                                   | PIT art. 26 ust. 1 pkt 2b; M.P. 2026 poz. 1062; PIT art. 9a ust. 2       | IKZE yes / form no               |
+| Jan 2028 | 20.01.2028 (Thu), 25.01.2028 (Tue) | December 2027 ZUS/advance; December 2027 JPK + VAT                                                                                                                                                                                                                 | no shift                                      | as above                                                                 | as above                         |
 
 Not in the table, because no 2027 user deadline: JPK_ST (exempt 2026–2028, fact 26); 15th-day ZUS
 deadline (budget units only, fact 17); PKD self-change deadline (31.12.2026, already passed).
@@ -371,25 +408,26 @@ deadline (budget units only, fact 17); PKD self-change deadline (31.12.2026, alr
   and not applications such as RWS or the Mały ZUS Plus registration. The Mały ZUS Plus 1.02 shift
   rests on ZUS practice, not on art. 12 § 5. Keep the three cases separate in the post.
 - **Art. 47 ust. 1 pkt 4 scope.** The KB quote reaches pkt 4 only through ust. 2fa (wakacje). That
-  the same point is the general deadline for every self-employed person paying only for herself is
-  MEDIUM until art. 47 ust. 1 is read in full.
+  the same point is the general deadline for every self-employed person paying only for herself:
+  resolved 2026-12-19, art. 47 ust. 1 read in full (pkt 4 covers „pozostałych płatników składek”,
+  fact 17).
 
 ## Unsettled Questions (do not answer definitively)
 
-- December / Q4 advance for skala/liniowy and ryczałt (fact 8).
 - Whether the change-of-form statement (art. 9a ust. 2) moves to 22.02.2027 (fact 10): legally
   likely (tax-act deadline), not confirmed by any source in the KB.
 - Exact Mały ZUS Plus deadline in 2027 (no ZUS notice; fact 20).
 - JPK_PKPIR / JPK_EWP: which group a quarterly or VAT-exempt JDG belongs to (fact 27).
-- Health contribution: annual reconciliation rules for 2026 and any 2027 changes (fact 18).
-- Whether DRA must be filed monthly by a self-employed person whose amounts do not change (fact 17).
+- Deadline for paying an annual ryczałt surcharge from PIT-28 (fact 9): no statutory clause found.
 - Invoice for a 2026 sale issued in January 2027 under art. 145m (fact 21).
-- UD477 publication (fact 23) and the token regulation amendment (fact 24).
+- The token regulation amendment (fact 24).
 
 ## To verify locally
 
-Every item below is **NOT IN KB – statutory knowledge, verify locally**. Read the provision in the
-listed text (ELI URL only where the act already appears in the repo).
+Written as **NOT IN KB – statutory knowledge, verify locally**. **Live check 2026-12-19:** V1–V13
+and V16 read in the official texts (results in facts 1–23); V14 (no ZUS 2027 notice found in this
+check) and V15 (statutory wording of art. 66 not read; MF page re-read live and unchanged) stay
+open.
 
 | #   | Claim                                                                                                                                                                                                                   | Provision                                                                            | Text to read                                                                                                                     |
 | --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -451,15 +489,16 @@ Internal links for the post: `/blog/maly-zus-plus-2027`, `/blog/wakacje-skladkow
   application would count for the next month (fact 3).
 - **„Od 2027 r. KSeF nie dotyczy zwolnionych z VAT”**: wrong; from 1.01.2027 every B2B invoice goes
   through KSeF, the 10 000 zł option ends (fact 21).
-- **„Kary za KSeF od 1 stycznia 2027 r.” / „kary od 2028 r. to już prawo”**: both incomplete until
-  UD477 is published in Dz.U. (fact 23).
+- **„Kary za KSeF od 1 stycznia 2027 r.”**: wrong since UD477 was published (Dz.U. 2026 poz. 1745,
+  18.12.2026; in force 31.12.2026): art. 106ni ust. 1–3 and 5–7 apply from 1.01.2028 (fact 23).
 - **„Do 31 grudnia 2026 r. trzeba wysłać JPK_ST”**: JPK_ST is exempt for 2026–2028 (fact 26).
 - **„Weto = żadnych zmian podatkowych w 2027 r.”**: ryczałt related-party rates change from
   1.01.2027 (fact 11).
 
 ## Freshness Markers
 
-- UD477 publication: check Dz.U. before 31.12.2026 and before publishing (fact 23).
+- UD477: published 18.12.2026 (Dz.U. 2026 poz. 1745), in force 31.12.2026; nothing left to track for
+  the post (fact 23).
 - ZUS 2027 contribution amounts and any Mały ZUS Plus notice: January 2027 (facts 17, 20).
 - Token regulation amendment (RCL 12416152): check Dz.U. (fact 24).
 - Veto override (druk 3293): Sejm processes (fact 11).
