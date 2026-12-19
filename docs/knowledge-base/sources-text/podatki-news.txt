@@ -1,4 +1,7 @@
-333
+334
+Zmiana godzin pracy Konsultantów Infolinii Krajowej Administracji Skarbowej.
+18.12.2026
+Ogłoszenia i wiadomości
 Uwaga na fałszywe strony podszywające się pod serwis podatki.gov.pl
 Ostrzegamy przed fałszywymi stronami internetowymi, które podszywają się pod oficjalny serwis podatki.gov.pl.
 17.12.2026
@@ -13,9 +16,6 @@ Informujemy, że testowa wersja Nowej Aplikacji Podatnika KSeF jest już dostęp
 Ogłoszenia i wiadomości
 Informacja o niedostępności serwisu eUrząd Skarbowy
 Informujemy o pracach technicznych w serwisie eUrząd Skarbowy
-16.12.2026
-Komunikaty techniczne
-Wykaz Podatników VAT
 16.12.2026
 Komunikaty techniczne
 1
