@@ -399,12 +399,12 @@
       "metaDescription": "Your 2027 ZUS, tax advance, VAT and annual return deadlines as a Polish sole trader, already moved off weekends and holidays. Add them to your calendar.",
       "ogImageTitle": "Tax and ZUS deadlines for 2027",
       "title": "Tax and ZUS deadlines for 2027",
-      "intro": "ZUS, VAT and tax deadlines for 2027, already moved off weekends and public holidays. Tailor them to your business and add them to your phone calendar.",
+      "intro": "ZUS, income tax advance, VAT and annual return deadlines, already moved off weekends and public holidays. Tailor them to your business and add them to your phone calendar.",
       "scope": "The calendar covers a sole trader (JDG, jednoosobowa działalność gospodarcza) with no employees who pays ZUS social security contributions only for themselves.",
       "privacy": "We save your answers only in this browser and in the page address.",
       "shiftRule": "When a deadline falls on a Saturday, Sunday or public holiday, it moves to the next working day (art. 12 § 5 of the Tax Ordinance, Ordynacja podatkowa). The dates on this page already include that shift. The application for a ZUS contribution holiday and IKZE payments don’t move, and for Mały ZUS Plus registration and a change of tax form the shift isn’t certain.",
       "profile": {
-        "title": "Your situation",
+        "title": "Your business",
         "vat": {
           "title": "How do you settle VAT?",
           "monthly": "I pay VAT monthly (JPK_V7M)",
@@ -446,12 +446,12 @@
           "ksefTokensHint": "If your invoicing software connects to KSeF with a token."
         },
         "reset": "Clear answers",
-        "hint": "We show deadlines for an active VAT taxpayer on the tax scale. Adjust them to fit you.",
+        "hint": "To start, we show deadlines for a business that pays VAT and income tax advances monthly and is taxed on the tax scale. If that’s not you, click “VAT monthly · tax scale” and change your answers.",
         "hintDismiss": "Dismiss the tip"
       },
       "upcoming": {
         "title": "Coming up",
-        "empty": "There are no more deadlines for you in the calendar.",
+        "empty": "All your deadlines in this calendar have passed.",
         "inDays": "{days, plural, =0 {today} =1 {tomorrow} one {in # day} other {in # days}}"
       },
       "list": {
@@ -490,13 +490,13 @@
         "ikze": "IKZE savers"
       },
       "export": {
-        "text": "Only the deadlines from your profile go into the calendar.",
+        "text": "Only the deadlines that match your answers go into your calendar.",
         "subscribe": "Subscribe in Apple Calendar or Outlook",
         "google": "Add to Google Calendar",
         "download": "Download calendar file (.ics)",
         "copyLink": "Copy subscription link",
         "linkCopied": "Link copied",
-        "helpTitle": "How does it work?",
+        "helpTitle": "What’s the difference?",
         "helpSubscribe": "A subscription updates itself: if a deadline changes, we correct it and your calendar picks up the change.",
         "helpDownload": "A downloaded file is a one-off copy. If a deadline changes, your calendar keeps the old date.",
         "helpGoogle": "Google Calendar opens and asks you to add the subscription. Google refreshes it on its own schedule and doesn’t say how often, so changes may arrive late.",
@@ -707,7 +707,7 @@
         "vat": {
           "monthly": "VAT monthly",
           "quarterly": "VAT quarterly",
-          "exempt": "no VAT"
+          "exempt": "VAT-exempt"
         },
         "taxForm": {
           "scale": "tax scale",
@@ -717,7 +717,7 @@
         "reminders": "{count, plural, one {# reminder} other {# reminders}}"
       },
       "details": {
-        "back": "Coming up",
+        "back": "Show upcoming",
         "empty": "You have no deadlines on this day.",
         "hint": "Pick a day in the calendar to see the details."
       },
@@ -726,7 +726,7 @@
       },
       "holidays": {
         "newYear": "New Year’s Day",
-        "epiphany": "Epiphany",
+        "epiphany": "Epiphany (Three Kings’ Day)",
         "easter": "Easter Sunday",
         "easterMonday": "Easter Monday",
         "labourDay": "Labour Day",
@@ -738,7 +738,7 @@
         "independenceDay": "Independence Day",
         "christmasEve": "Christmas Eve",
         "christmas": "Christmas Day",
-        "boxingDay": "Second day of Christmas"
+        "boxingDay": "Second Day of Christmas"
       }
     },
     "newsletter": {
@@ -1050,7 +1050,7 @@
       "description": "Next to articles and comments in guides we count clicks on the author’s profile, and on accounting office pages we count clicks on the contact details (website, email, phone). For these we record which profile the click was on, what was clicked and the page language. We also count clicks on invitations for accountants and on the button that opens an email to us. For those we record only the page language and where on the site the click was made. We do not use this data to identify individuals."
     },
     "terminy": {
-      "description": "When you add the deadline calendar (ksefuj.to/terminy) to a calendar app, the subscription address contains only the options chosen on the page, such as how you settle VAT, and no personal data. The calendar app fetches the file from ksefuj.to periodically, so ordinary requests reach our server. The answers in the form are remembered only in your browser and in the page address. In Amplitude we count changes of answers and clicks on the calendar buttons: the event carries only the chosen options and the page language."
+      "description": "When you add the deadline calendar (ksefuj.to/terminy) to your calendar app, the subscription link contains only the answers you selected on the page, such as how you settle VAT, and no personal data. Your app fetches the deadlines from that link every so often, so its requests reach our server, just as when you visit the site. We store your answers only in your browser and in the page address. In Amplitude we count answer changes and clicks on the calendar buttons; the event contains only the selected answers and the page language."
     }
   },
   "structuredData": {

@@ -399,12 +399,12 @@
       "metaDescription": "Terminy ZUS, zaliczek, VAT i zeznań rocznych na 2027 r. dla Twojej JDG, już przesunięte z weekendów i świąt. Dodaj je do kalendarza w telefonie.",
       "ogImageTitle": "Terminy podatkowe i ZUS na 2027 r.",
       "title": "Terminy podatkowe i ZUS na 2027 r.",
-      "intro": "Terminy ZUS, VAT i podatków na 2027 r., już przesunięte z weekendów i świąt. Dopasuj je do siebie i dodaj do kalendarza w telefonie.",
+      "intro": "Terminy ZUS, zaliczek, VAT i zeznań rocznych, już przesunięte z weekendów i świąt. Dopasuj je do swojej firmy i dodaj do kalendarza w telefonie.",
       "scope": "Kalendarz dotyczy jednoosobowej firmy bez pracowników, która płaci ZUS tylko za siebie.",
       "privacy": "Twoje odpowiedzi zapisujemy tylko w tej przeglądarce i w adresie strony.",
       "shiftRule": "Gdy termin wypada w sobotę, niedzielę lub święto, przesuwa się na najbliższy dzień roboczy (art. 12 § 5 Ordynacji podatkowej). Daty na tej stronie są już przesunięte. Nie przesuwają się wniosek o wakacje składkowe i wpłaty na IKZE, a przy zgłoszeniu do Małego ZUS Plus i zmianie formy opodatkowania przesunięcie nie jest pewne.",
       "profile": {
-        "title": "Twoja sytuacja",
+        "title": "Twoja firma",
         "vat": {
           "title": "Jak rozliczasz VAT?",
           "monthly": "Płacę VAT co miesiąc (JPK_V7M)",
@@ -446,12 +446,12 @@
           "ksefTokensHint": "Jeśli Twój program do faktur łączy się z KSeF tokenem."
         },
         "reset": "Wyczyść odpowiedzi",
-        "hint": "Pokazujemy terminy dla czynnego podatnika VAT na skali. Dopasuj do siebie.",
+        "hint": "Na start pokazujemy terminy dla firmy, która płaci VAT i zaliczki co miesiąc, a podatek liczy według skali. Jeśli u Ciebie jest inaczej, kliknij „VAT miesięcznie · skala” i zmień odpowiedzi.",
         "hintDismiss": "Zamknij podpowiedź"
       },
       "upcoming": {
         "title": "Najbliższe terminy",
-        "empty": "W kalendarzu nie ma już dla Ciebie terminów.",
+        "empty": "Twoje terminy z tego kalendarza już minęły.",
         "inDays": "{days, plural, =0 {dziś} =1 {jutro} one {za # dzień} few {za # dni} many {za # dni} other {za # dnia}}"
       },
       "list": {
@@ -490,13 +490,13 @@
         "ikze": "oszczędzających na IKZE"
       },
       "export": {
-        "text": "Do kalendarza trafią tylko terminy z Twojego profilu.",
+        "text": "Do kalendarza trafią tylko terminy, które pasują do Twoich odpowiedzi.",
         "subscribe": "Subskrybuj w Apple lub Outlooku",
         "google": "Dodaj do Kalendarza Google",
         "download": "Pobierz plik kalendarza (.ics)",
         "copyLink": "Kopiuj link do subskrypcji",
         "linkCopied": "Skopiowano link",
-        "helpTitle": "Jak to działa?",
+        "helpTitle": "Czym różnią się te opcje?",
         "helpSubscribe": "Subskrypcja aktualizuje się sama: jeśli któryś termin się zmieni, poprawimy go, a Twój kalendarz pobierze zmianę.",
         "helpDownload": "Pobrany plik to jednorazowa kopia. Gdy termin się zmieni, w Twoim kalendarzu zostanie stara data.",
         "helpGoogle": "Otworzy się Kalendarz Google z prośbą o dodanie subskrypcji. Google odświeża ją sam i nie podaje, jak często, więc zmiany mogą dotrzeć z opóźnieniem.",
@@ -707,7 +707,7 @@
         "vat": {
           "monthly": "VAT miesięcznie",
           "quarterly": "VAT kwartalnie",
-          "exempt": "bez VAT"
+          "exempt": "zwolnienie z VAT"
         },
         "taxForm": {
           "scale": "skala",
@@ -717,8 +717,8 @@
         "reminders": "{count, plural, one {# przypomnienie} few {# przypomnienia} many {# przypomnień} other {# przypomnienia}}"
       },
       "details": {
-        "back": "Najbliższe terminy",
-        "empty": "Na ten dzień nie masz żadnych terminów.",
+        "back": "Pokaż najbliższe",
+        "empty": "Tego dnia nie masz żadnych terminów.",
         "hint": "Wybierz dzień w kalendarzu, żeby zobaczyć szczegóły."
       },
       "agenda": {
@@ -726,7 +726,7 @@
       },
       "holidays": {
         "newYear": "Nowy Rok",
-        "epiphany": "Trzech Króli",
+        "epiphany": "Święto Trzech Króli",
         "easter": "Wielkanoc",
         "easterMonday": "Poniedziałek Wielkanocny",
         "labourDay": "Święto Pracy",
@@ -1050,7 +1050,7 @@
       "description": "Przy artykułach i komentarzach w poradnikach liczymy kliknięcia w profil autora, a na stronach biur rachunkowych kliknięcia w dane kontaktowe (strona, e-mail, telefon). Zapisujemy przy tym, którego profilu dotyczy kliknięcie, w co kliknięto i w jakim języku była strona. Liczymy też kliknięcia w zaproszenia dla księgowych i w przycisk, który otwiera wiadomość e-mail do nas. Wtedy zapisujemy tylko język strony i miejsce kliknięcia. Nie identyfikujemy na tej podstawie konkretnych osób."
     },
     "terminy": {
-      "description": "Gdy dodajesz kalendarz terminów (ksefuj.to/terminy) do aplikacji kalendarza, adres subskrypcji zawiera tylko opcje wybrane na stronie, na przykład sposób rozliczania VAT, i nie ma w nim żadnych danych osobowych. Aplikacja kalendarza pobiera plik z ksefuj.to co jakiś czas, więc zwykłe żądania trafiają do naszego serwera. Odpowiedzi z formularza zapamiętujemy tylko w Twojej przeglądarce i w adresie strony. W Amplitude liczymy zmiany odpowiedzi i kliknięcia w przyciski kalendarza: zdarzenie zawiera wyłącznie wybrane opcje i język strony."
+      "description": "Gdy dodajesz kalendarz terminów (ksefuj.to/terminy) do swojej aplikacji kalendarza, link do subskrypcji zawiera tylko odpowiedzi zaznaczone na stronie, na przykład sposób rozliczania VAT, i żadnych danych osobowych. Aplikacja co jakiś czas pobiera z tego linku terminy, więc jej zapytania trafiają do naszego serwera, tak jak przy zwykłym wejściu na stronę. Odpowiedzi zapamiętujemy tylko w Twojej przeglądarce i w adresie strony. W Amplitude liczymy zmiany odpowiedzi i kliknięcia w przyciski kalendarza; zdarzenie zawiera wyłącznie wybrane odpowiedzi i język strony."
     }
   },
   "structuredData": {
