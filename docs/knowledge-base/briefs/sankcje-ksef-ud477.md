@@ -1,8 +1,8 @@
 # Research Brief: Kary za błędy w KSeF: art. 106ni i projekt UD477
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-17 (process
-status only) **For content:** update of posts that say "kary od 1 stycznia 2027" (see CONTENT IMPACT
-in the PR)
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-19 (process
+status and Dz.U. publication) **For content:** update of posts that say "kary od 1 stycznia 2027"
+(see CONTENT IMPACT in the PR)
 
 **Target query:** "kary KSeF od kiedy", "sankcje KSeF 2027", "UD477"
 
@@ -12,12 +12,13 @@ financial penalty of art. 106ni applies from 1 January 2027. The Ministry of Fin
 which moves art. 106ni ust. 1–3 and 5–7 to 1 January 2028, was passed by the Sejm on 2026-11-06
 without amendments (437 for, 1 against, 1 abstaining); the Senate made no amendments on 2026-11-26
 and the act went to the President on 2026-11-27. The President signed it on 2026-12-16 (President's
-list „Ustawy podpisane w grudniu 2026 r.", item 17); as of 2026-12-17 it is not yet published in
-Dz.U., so it is not yet in force (see the live check below).
+list „Ustawy podpisane w grudniu 2026 r.", item 17) and it was published on 2026-12-18 as **Dz.U.
+2026 poz. 1745**; it enters into force on 2026-12-31 (art. 3), so from that day the penalties of
+art. 106ni ust. 1–3 and 5–7 apply from 1 January 2028 (see the live check of 2026-12-19 below).
 
-**What changes the answer:** whether the act, signed on 2026-12-16, is published in Dziennik Ustaw
-before 31 December 2026 (entry into force: 31 December 2026, art. 3). Until it is published and in
-force the binding text still says 1 January 2027.
+**What changes the answer:** nothing pending for the date: the act is published (Dz.U. 2026
+poz. 1745) and enters into force on 31 December 2026 (art. 3). Until that day the consolidated text
+still says 1 January 2027; the 2028 date applies before any penalty could arise.
 
 ## Key Facts (ready to use)
 
@@ -178,6 +179,17 @@ force the binding text still says 1 January 2027.
      Prezydentowi do podpisu" 2026-11-27 (no signature stage, `ELI` empty); the API lags the
      President's list. Confidence: HIGH (signature date from the official KPRP list), HIGH (not in
      Dz.U. as of the check).
+   - **Live check 2026-12-19 (morning CET). PUBLISHED: Dz.U. 2026 poz. 1745.**
+     https://dziennikustaw.gov.pl/DU/2026/1745 (PDF
+     https://dziennikustaw.gov.pl/DU/2026/1745/D2026000174501.pdf): „Warszawa, dnia 18 grudnia 2026
+     r. Poz. 1745 USTAWA z dnia 6 listopada 2026 r. o zmianie ustawy o podatku od towarów i usług
+     oraz ustawy o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw”, signed
+     „Prezydent Rzeczypospolitej Polskiej: K. Nawrocki”. Art. 2 pkt 2 lit. b: „5) art. 1 pkt 24 w
+     zakresie art. 106ni ust. 1–3 i 5–7, który wchodzi w życie z dniem 1 stycznia 2028 r.”; art. 3:
+     „Ustawa wchodzi w życie z dniem 31 grudnia 2026 r.” The published text matches fact 6. The Sejm
+     ELI API (https://api.sejm.gov.pl/eli/acts/DU/2026) still ended at poz. 1728 and the Sejm
+     process API still showed no ELI at the time of the check; dziennikustaw.gov.pl is ahead of
+     both. President's list re-read: item 17, „podpisana 16 grudnia 2026 r.”. Confidence: HIGH.
 6. **Content of UD477 (draft text):**
    - art. 2 pkt 1: in art. 106ni ust. 1 pkt 2 the words „lub 3" are struck;
    - art. 2 pkt 2: new art. 23 pkt 5 of the 2023 amending act: art. 1 pkt 24 „w zakresie art. 106ni
@@ -200,10 +212,8 @@ force the binding text still says 1 January 2027.
 
 ## Unsettled Questions
 
-- Will the act, signed on 2026-12-16, be published in Dz.U. by 31 December 2026? Do NOT state 2028
-  as the law in force until it is published; say "Prezydent podpisał ustawę 16 grudnia 2026 r.; do
-  publikacji w Dzienniku Ustaw i wejścia w życie (31 grudnia 2026 r.) obowiązuje termin 1 stycznia
-  2027 r." (as of 2026-12-17). Once published, record the Dz.U. poz. here.
+- Resolved 2026-12-19: published as Dz.U. 2026 poz. 1745 (18.12.2026), in force 31.12.2026. Say
+  „kary z art. 106ni ust. 1–3 i 5–7 obowiązują od 1 stycznia 2028 r. (Dz.U. 2026 poz. 1745)”.
 - The official text after third reading (3245_u3.pdf) was not retrievable (HTTP 404); re-check and
   quote from it once available. sejm.gov.pl pages return 403 to non-browser clients.
 - Does the deferral to 2028 also move art. 106ni ust. 4 (penalty for not issuing offline24 invoice
