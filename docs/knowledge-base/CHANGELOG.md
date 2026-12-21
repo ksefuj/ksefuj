@@ -12,7 +12,8 @@ Official Tier 1–2 hosts were unreachable from this session (proxy
 `CONNECT tunnel failed, response 403`): ksef.podatki.gov.pl, api.sejm.gov.pl, legislacja.rcl.gov.pl,
 dziennikustaw.gov.pl, isap.sejm.gov.pl, www.sejm.gov.pl, www.gov.pl, eureka.mf.gov.pl, crd.gov.pl.
 `pnpm update-schemas` could not download (`fetch failed`) and kept the bundled schemas. CIRFMF
-issues (API) were not readable; git history was.
+issues (API) were not readable; git history was. Law, RCL, issue #885 and the new-AP DEMO date were
+then checked live from a local machine on 2026-12-21 (below).
 
 ### Technical (API/schemas/GitHub)
 
@@ -24,7 +25,7 @@ issues (API) were not readable; git history was.
   `/tokens`: „Token wygenerowany od 08.11.2026 jest ważny do końca 90. dnia od dnia wygenerowania”.
   Commit `0899f8e` (same day) only changes example tokens (`internalid`).
   https://github.com/CIRFMF/ksef-api/commit/816b17471f48e4c68f25cfb4bf8d8a6c3d42a28b. Impact: briefs
-  `rozporzadzenie-ksef-i-tokeny.md` (facts 4–5), `tokeny-ksef-po-2026.md` (fact 17(b)); posts:
+  `rozporzadzenie-ksef-i-tokeny.md` (facts 4–5), `tokeny-ksef-po-2026.md` (fact 16(b)); posts:
   `blog/tokeny-ksef-po-2026` (wording of the validity limits); validator: none.
 - ksef-client-java **3.0.31** (2026-12-16, API 2.10.0–2.11.0): `/tokens/rev2`, token approval,
   `/auth/rev2`, context-restricted certificates, `Deprecation`/`Sunset` headers.
@@ -37,10 +38,39 @@ issues (API) were not readable; git history was.
 - ksef-client-csharp (2.11.0), ksef-schematy (2026-05-11), ksef-latarnia (2026-01-23): no new
   commits. Impact: none.
 
+### Verified live from a local machine (2026-12-21)
+
+All GitHub items above re-checked against the commits, `open-api.json` (raw, main) and the release
+notes: quotes match verbatim. Also checked:
+
+- **Law:** ELI https://api.sejm.gov.pl/eli/acts/DU/2025/1815 still `IN_FORCE`, „Akty zmieniające”
+  only DU/2026/169. Dz.U. 2026 after poz. 1745 (ELI to poz. 1747; poz. 1734, 1735, 1739–1741 and
+  1748 read from the dziennikustaw.gov.pl PDFs, poz. 1749+ not yet published): nothing on KSeF or
+  tokens. RCL list of acts awaiting publication (https://wykaz.rcl.gov.pl/): the KSeF regulation is
+  not on it.
+- **RCL 12416152:** still „Status projektu: otwarty”, but stage 9 „Komisja Prawnicza” filled
+  (16-12-2026, „KP RCL.zip”). MF sent the draft „Projekt z dnia 7 grudnia 2026 r.” to the komisja
+  prawnicza on 8.12.2026; RCL letter of 15.12.2026 (RCL.DPGF.555.166.2026) „odstępuje od
+  rozpatrzenia projektu przez komisję prawniczą”, while listing unresolved remarks and suggested
+  corrections (incl. § 6 ust. 2d and § 13). Stages 10–12 (notyfikacja, podpis, ogłoszenie) empty.
+  The 7.12 text differs from the 26.10 draft: § 13 ust. 1 pkt 1 „31 grudnia 2026 r.” → „29 grudnia
+  2027 r.”; new § 13 ust. 3: old tokens generated „przed dniem 1 stycznia 2027 r. jest ważny do dnia
+  30 listopada 2027 r.” and „od dnia 1 stycznia 2027 r. do dnia 30 września 2027 r. jest ważny 90
+  dni od dnia jego wytworzenia”; § 6 ust. 2d adds the 90-day default („W przypadku braku wskazania
+  przez podmiot wytwarzający okresu obowiązywania tokena KSeF jest on ważny przez okres 90 dni od
+  dnia jego wytworzenia.”). Uzasadnienie: „okres ważności tokenu KSeF liczony jest według dni
+  kalendarzowych”. Still a draft, not law. Impact: briefs `rozporzadzenie-ksef-i-tokeny.md`,
+  `tokeny-ksef-po-2026.md`; posts: `blog/tokeny-ksef-po-2026` (see brief „Stale claims”).
+- **CIRFMF/ksef-api #885:** open, 27 comments. Since 2026-12-12 one MF comment (`kw-cirf`,
+  2026-12-18) announcing the calendar-day counting of commit `816b174` („Zmiana dostosowuje sposób
+  liczenia terminów do obowiązujących przepisów”); the rest are community comments.
+- **New AP DEMO:** https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (zmodyfikowano
+  16.12.2026) still „Od 30 grudnia 2026 r. planujemy udostępnienie …(Demo)”, PROD 1 stycznia 2027.
+- `pnpm check:sources --offline`: no stale ksef.podatki.gov.pl/media citations.
+
 ### Not checked
 
-Law (Dz.U. after poz. 1745, RCL 12416152 token regulation), MF portal (news, FAQ, documentation, new
-AP DEMO date 2026-12-30), gov.pl releases, EUREKA, CRD schemas.
+MF portal news/FAQ/documentation beyond the new-AP page, gov.pl releases, EUREKA, CRD schemas.
 
 ---
 
