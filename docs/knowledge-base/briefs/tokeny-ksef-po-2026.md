@@ -1,8 +1,9 @@
 # Research Brief: Tokeny KSeF po 31 grudnia 2026
 
 **Requested by:** human (content backlog item `tokeny-ksef-po-2026`) **Date:** 2026-10-07, updated
-2026-10-25, 2026-11-09, 2026-11-21 and 2026-11-23 **For content:** blog post "Tokeny KSeF po 31
-grudnia 2026" (PL) and "KSeF tokens after 2026" (EN)
+2026-10-25, 2026-11-09, 2026-11-21 and 2026-11-23 **Freshness:** 2026-12-21 (fact 16(b)–(c) token
+validity wording and RCL draft of 7.12.2026, checked live) **For content:** blog post "Tokeny KSeF
+po 31 grudnia 2026" (PL) and "KSeF tokens after 2026" (EN)
 
 **Target query:** „token KSeF 2027"
 
@@ -199,23 +200,31 @@ only, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16). On 2
     lub podpisu w formacie XAdES". „Maksymalna liczba tokenów w kontekście to 100 [...] niezależnie
     od autora i rewizji endpointu". Source:
     https://github.com/CIRFMF/ksef-api/blob/main/open-api.json (raw file fetched 2026-11-21; this is
-    the spec deployed on TEST only). Consistent with the issue 885 draft (fact 15). (c) Discrepancy:
-    the deprecated `POST /tokens` description in the same spec says „Token wygenerowany od
-    07.11.2026 jest ważny przez 90 dni od momentu wygenerowania, o ile nie zostanie wcześniej
+    the spec deployed on TEST only). Consistent with the issue 885 draft (fact 15). Update
+    2026-12-18 (ksef-api commit `816b174`, „tokens: clarify token validity rules”): the limits now
+    read „najpóźniej na koniec 60. dnia od dnia zainicjowania”, „najpóźniej na koniec 365. dnia od
+    dnia `validFrom`” and „token jest ważny do końca 90. dnia od dnia `validFrom`”, and the
+    deprecated `POST /tokens` text „ważny do końca 90. dnia od dnia wygenerowania”; counting is by
+    calendar day to the end of the day (brief `rozporzadzenie-ksef-i-tokeny.md` facts 4–5). (c)
+    Discrepancy: the deprecated `POST /tokens` description in the same spec says „Token wygenerowany
+    od 07.11.2026 jest ważny przez 90 dni od momentu wygenerowania, o ile nie zostanie wcześniej
     unieważniony." The issue 885 draft (fact 15) dates this rule from 2027-01-01. Neither source
     explains the difference; it is likely TEST-only, but that is not stated. Do not present it as a
-    production rule. The spec does not mention the 30.11.2027 limit for pre-2027 tokens. (d) Issue
-    885 (read via web fetch 2026-11-21): still open, pinned by `kw-cirf` on 2026-11-12. `kw-cirf`
-    comments: 2026-11-07, expiry reminders belong in client applications, not in Aplikacja
-    Podatnika; `POST /auth/ksef-token` gets no new revision and accepts `rev2` tokens; an
-    `X-System-Warning` for upcoming expiry was rejected. 2026-11-12, TEST deployment of the new
-    token features announced for Friday 13 November, with changes possible until the discussion
-    closes on 20 November. 2026-11-16, version 2.10.0 released (link to changelog). No MF comment
-    reports a change to 90/365 days, 24 h, 100 tokens, 30.09.2027 or 30.11.2027. Community members
-    asked to extend the 24 h approval window (e.g. to 7 days); no MF reply visible. Source:
-    https://github.com/CIRFMF/ksef-api/issues/885. Confidence: HIGH that this is what the sources
-    say on 2026-11-21; it is a TEST deployment and technical documentation, not law, and the dates
-    for DEMO/PROD are not announced.
+    production rule. The spec does not mention the 30.11.2027 limit for pre-2027 tokens.
+    CONTRADICTION (checked 2026-12-21): the RCL draft of 7.12.2026 (§ 13 ust. 3) keeps pre-2027
+    tokens until 30.11.2027 and gives 90 days only to old tokens generated 1.01–30.09.2027 (brief
+    `rozporzadzenie-ksef-i-tokeny.md`, „Re-checked live 2026-12-21”); MF (`kw-cirf`, issue 885,
+    2026-12-18) confirmed the calendar-day counting. (d) Issue 885 (read via web fetch 2026-11-21):
+    still open, pinned by `kw-cirf` on 2026-11-12. `kw-cirf` comments: 2026-11-07, expiry reminders
+    belong in client applications, not in Aplikacja Podatnika; `POST /auth/ksef-token` gets no new
+    revision and accepts `rev2` tokens; an `X-System-Warning` for upcoming expiry was rejected.
+    2026-11-12, TEST deployment of the new token features announced for Friday 13 November, with
+    changes possible until the discussion closes on 20 November. 2026-11-16, version 2.10.0 released
+    (link to changelog). No MF comment reports a change to 90/365 days, 24 h, 100 tokens, 30.09.2027
+    or 30.11.2027. Community members asked to extend the 24 h approval window (e.g. to 7 days); no
+    MF reply visible. Source: https://github.com/CIRFMF/ksef-api/issues/885. Confidence: HIGH that
+    this is what the sources say on 2026-11-21; it is a TEST deployment and technical documentation,
+    not law, and the dates for DEMO/PROD are not announced.
 
 17. **API 2.10.0: the rest of the release, read 2026-11-23 (Tier 2/3, official MF repo).** (a)
     Tokens: DELETE `/tokens/{referenceNumber}` documents the existing code `21409` („token o podanym

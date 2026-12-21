@@ -1,8 +1,8 @@
 # Research Brief: Rozporządzenie w sprawie KSeF (Dz.U. 2025 poz. 1815) i przyszłość tokenów
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-08 (API
-changelog, OpenAPI, ELI amendment list, RCL draft page and issues #834/#885 re-read live 2026-12-08;
-see "Live check 2026-12-08") **For content:** updates of posts and briefs on tokens vs certificates
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-21 (OpenAPI
+token-validity wording, facts 4–5; ELI, Dz.U., RCL draft and issue #885 re-read live 2026-12-21, see
+"Re-checked live 2026-12-21") **For content:** updates of posts and briefs on tokens vs certificates
 
 **Target query:** "tokeny KSeF po 2026", "czy tokeny KSeF będą działać w 2027"
 
@@ -146,17 +146,28 @@ changelog entry moving the DEMO/PROD dates.
    (fact 7), which has entry into force 2027-01-01 in the draft. Confidence: HIGH for the changelog
    text; LOW for any conclusion about the regulation's status (the changelog does not say whether
    the amendment was published).
-4. **`rev2` validity (OpenAPI, unchanged since 2026-11-21).** POST `/tokens/rev2`: „`validFrom` może
-   przypadać najpóźniej 60 dni po zainicjowaniu generowania tokena."; „`validTo` może przypadać
-   najpóźniej 365 dni po `validFrom`. Jeśli nie zostanie podana, okres ważności wynosi 90 dni od
-   `validFrom`." Approval: „Na zatwierdzenie przewidziano 24 godziny od nadania statusu
-   `AwaitingApproval`." Limit: „Maksymalna liczba tokenów w kontekście to 100." Confidence: HIGH.
+4. **`rev2` validity (OpenAPI; wording changed 2026-12-18, commit `816b174` „tokens: clarify token
+   validity rules”).** POST `/tokens/rev2` now: „`validFrom` może przypadać najpóźniej na koniec 60.
+   dnia od dnia zainicjowania generowania tokena."; „`validTo` może przypadać najpóźniej na
+   koniec 365. dnia od dnia `validFrom`. Jeśli nie zostanie podana, token jest ważny do końca 90.
+   dnia od dnia `validFrom`." (until 2026-12-18: „najpóźniej 60 dni po …”, „najpóźniej 365 dni po
+   `validFrom`”, „okres ważności wynosi 90 dni od `validFrom`”). The limits are now counted in
+   calendar days to the end of the day, not as 90 × 24 h from the moment. Same change in the
+   `validFrom`/`validTo` schema descriptions. Approval: „Na zatwierdzenie przewidziano 24 godziny od
+   nadania statusu `AwaitingApproval`." Limit: „Maksymalna liczba tokenów w kontekście to 100."
+   Confidence: HIGH.
 5. **Old endpoint validity (OpenAPI, deprecated POST `/tokens`):** „Token wygenerowany od 08.11.2026
    jest ważny przez 90 dni od momentu wygenerowania, o ile nie zostanie wcześniej unieważniony."
-   NOTE: brief `tokeny-ksef-po-2026.md` fact 16(c) recorded the same sentence on 2026-11-21 with
-   „07.11.2026"; today's file says „08.11.2026". The issue 885 draft dated this rule from
-   2027-01-01. Which date applies on PROD is not stated anywhere in the spec. Confidence: MEDIUM
-   (ambiguous scope). Do not present it as a production rule.
+   Since commit `816b174` (2026-12-18): „… jest ważny do końca 90. dnia od dnia wygenerowania, o ile
+   nie zostanie wcześniej unieważniony.” NOTE: brief `tokeny-ksef-po-2026.md` fact 16(c) recorded
+   the same sentence on 2026-11-21 with „07.11.2026"; today's file says „08.11.2026". The issue 885
+   draft dated this rule from 2027-01-01. Which date applies on PROD is not stated anywhere in the
+   spec. CONTRADICTION with the RCL draft of 7.12.2026 (§ 13 ust. 3): old tokens generated before
+   1.01.2027 are valid until 30.11.2027, only those generated 1.01–30.09.2027 get 90 days.
+   Confidence: MEDIUM (ambiguous scope). Do not present it as a production rule. MF comment on issue
+   885 (`kw-cirf`, 2026-12-18) confirms the calendar-day counting of fact 4: „uwzględniamy pełne dni
+   kalendarzowe” … „Zmiana dostosowuje sposób liczenia terminów do obowiązujących przepisów” (the
+   regulation it refers to is still a draft).
 6. **30.11.2027 limit for pre-2027 tokens: not in the API spec or changelog.** Neither
    `api-changelog.md` nor `open-api.json` mentions „30.11.2027" or „30 listopada 2027" (text search
    2026-12-08). The date rests only on issue #834 (2026-09-10), the issue #885 draft and the RCL
@@ -189,6 +200,18 @@ changelog entry moving the DEMO/PROD dates.
   poz. 169. Still a draft. MF now cites this draft as the source of the „uprawnienie do obsługi
   identyfikatorów zbiorczych” in Podręcznik cz. III (06.11.2026) pkt 6.3.1, footnote 8 („Proces
   legislacyjny w toku”) and on „Numer KSeF i zbiorczy identyfikator” (zmodyfikowano 10.11.2026).
+- **Re-checked live 2026-12-21:** ELI 1815: „Akty zmieniające” still only DU/2026/169; Dz.U. 2026 to
+  poz. 1748 (21.12.2026) has nothing on KSeF; not on the RCL list of acts awaiting publication
+  (wykaz.rcl.gov.pl). RCL page: still „otwarty”, stage 9 „Komisja Prawnicza” dated 16-12-2026 with
+  „KP RCL.zip”: MF letter of 8.12.2026 sending „Projekt z dnia 7 grudnia 2026 r.”, RCL letter of
+  15.12.2026 that „odstępuje od rozpatrzenia projektu przez komisję prawniczą” (with remarks on § 6
+  ust. 2d and § 13, so further edits are possible); stages 10–12 empty. Changes in the 7.12 text vs
+  fact 7: § 13 ust. 1 pkt 1 date „29 grudnia 2027 r.” (old tokens usable for authentication until
+  then); § 13 ust. 3: generated „przed dniem 1 stycznia 2027 r. jest ważny do dnia 30 listopada 2027
+  r.”, generated „od dnia 1 stycznia 2027 r. do dnia 30 września 2027 r. jest ważny 90 dni od dnia
+  jego wytworzenia”; § 6 ust. 2d: „podmiot wytwarzający” instead of „podatnik” and the 90-day
+  default; uzasadnienie: calendar days, Ordynacja deadline rules do not apply. Entry into force
+  unchanged (1.01.2027; § 1 pkt 4 on 31.12.2026). Still a draft, not law.
 
 ### Stale claims to fix in content
 
@@ -199,3 +222,6 @@ changelog entry moving the DEMO/PROD dates.
 - "Na 7 października 2026 r. rozporządzenia jeszcze nie zmieniono": out of date as a timestamp. The
   draft was published on RCL on 2026-10-27 (fact 7). On 2026-12-08 it was still a draft (ELI and RCL
   checked live); content should say it was a draft as of 8 December 2026.
+- „Projekt o tym milczy” (90-day default) and „30 listopada 2027” as the only old-token date: stale
+  against the 7.12.2026 draft (90-day default in § 6 ust. 2d; old tokens can still be generated
+  1.01–30.09.2027 with 90 days' validity, authentication until 29.12.2027). Still a draft.
