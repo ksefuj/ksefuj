@@ -1,7 +1,8 @@
 # Research Brief: Tokeny KSeF po 31 grudnia 2026
 
 **Requested by:** human (content backlog item `tokeny-ksef-po-2026`) **Date:** 2026-10-07, updated
-2026-10-25, 2026-11-09, 2026-11-21 and 2026-11-23 **For content:** blog post "Tokeny KSeF po 31
+2026-10-25, 2026-11-09, 2026-11-21 and 2026-11-23 **Freshness:** 2026-12-21 (fact 17(b) token
+validity wording only, CIRFMF/ksef-api git history) **For content:** blog post "Tokeny KSeF po 31
 grudnia 2026" (PL) and "KSeF tokens after 2026" (EN)
 
 **Target query:** „token KSeF 2027"
@@ -199,9 +200,14 @@ only, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16). On 2
     lub podpisu w formacie XAdES". „Maksymalna liczba tokenów w kontekście to 100 [...] niezależnie
     od autora i rewizji endpointu". Source:
     https://github.com/CIRFMF/ksef-api/blob/main/open-api.json (raw file fetched 2026-11-21; this is
-    the spec deployed on TEST only). Consistent with the issue 885 draft (fact 15). (c) Discrepancy:
-    the deprecated `POST /tokens` description in the same spec says „Token wygenerowany od
-    07.11.2026 jest ważny przez 90 dni od momentu wygenerowania, o ile nie zostanie wcześniej
+    the spec deployed on TEST only). Consistent with the issue 885 draft (fact 15). Update
+    2026-12-18 (ksef-api commit `816b174`, „tokens: clarify token validity rules”): the limits now
+    read „najpóźniej na koniec 60. dnia od dnia zainicjowania”, „najpóźniej na koniec 365. dnia od
+    dnia `validFrom`” and „token jest ważny do końca 90. dnia od dnia `validFrom`”, and the
+    deprecated `POST /tokens` text „ważny do końca 90. dnia od dnia wygenerowania”; counting is by
+    calendar day to the end of the day (brief `rozporzadzenie-ksef-i-tokeny.md` facts 4–5). (c)
+    Discrepancy: the deprecated `POST /tokens` description in the same spec says „Token wygenerowany
+    od 07.11.2026 jest ważny przez 90 dni od momentu wygenerowania, o ile nie zostanie wcześniej
     unieważniony." The issue 885 draft (fact 15) dates this rule from 2027-01-01. Neither source
     explains the difference; it is likely TEST-only, but that is not stated. Do not present it as a
     production rule. The spec does not mention the 30.11.2027 limit for pre-2027 tokens. (d) Issue

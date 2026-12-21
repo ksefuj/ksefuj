@@ -1,8 +1,9 @@
 # Research Brief: Rozporządzenie w sprawie KSeF (Dz.U. 2025 poz. 1815) i przyszłość tokenów
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-08 (API
-changelog, OpenAPI, ELI amendment list, RCL draft page and issues #834/#885 re-read live 2026-12-08;
-see "Live check 2026-12-08") **For content:** updates of posts and briefs on tokens vs certificates
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-21 (OpenAPI
+token-validity wording, git history of CIRFMF/ksef-api only; facts 4–5). Law, RCL draft and issues
+last read live 2026-12-08 (see "Live check 2026-12-08") **For content:** updates of posts and briefs
+on tokens vs certificates
 
 **Target query:** "tokeny KSeF po 2026", "czy tokeny KSeF będą działać w 2027"
 
@@ -146,17 +147,23 @@ changelog entry moving the DEMO/PROD dates.
    (fact 7), which has entry into force 2027-01-01 in the draft. Confidence: HIGH for the changelog
    text; LOW for any conclusion about the regulation's status (the changelog does not say whether
    the amendment was published).
-4. **`rev2` validity (OpenAPI, unchanged since 2026-11-21).** POST `/tokens/rev2`: „`validFrom` może
-   przypadać najpóźniej 60 dni po zainicjowaniu generowania tokena."; „`validTo` może przypadać
-   najpóźniej 365 dni po `validFrom`. Jeśli nie zostanie podana, okres ważności wynosi 90 dni od
-   `validFrom`." Approval: „Na zatwierdzenie przewidziano 24 godziny od nadania statusu
-   `AwaitingApproval`." Limit: „Maksymalna liczba tokenów w kontekście to 100." Confidence: HIGH.
+4. **`rev2` validity (OpenAPI; wording changed 2026-12-18, commit `816b174` „tokens: clarify token
+   validity rules”).** POST `/tokens/rev2` now: „`validFrom` może przypadać najpóźniej na koniec 60.
+   dnia od dnia zainicjowania generowania tokena."; „`validTo` może przypadać najpóźniej na
+   koniec 365. dnia od dnia `validFrom`. Jeśli nie zostanie podana, token jest ważny do końca 90.
+   dnia od dnia `validFrom`." (until 2026-12-18: „najpóźniej 60 dni po …”, „najpóźniej 365 dni po
+   `validFrom`”, „okres ważności wynosi 90 dni od `validFrom`”). The limits are now counted in
+   calendar days to the end of the day, not as 90 × 24 h from the moment. Same change in the
+   `validFrom`/`validTo` schema descriptions. Approval: „Na zatwierdzenie przewidziano 24 godziny od
+   nadania statusu `AwaitingApproval`." Limit: „Maksymalna liczba tokenów w kontekście to 100."
+   Confidence: HIGH.
 5. **Old endpoint validity (OpenAPI, deprecated POST `/tokens`):** „Token wygenerowany od 08.11.2026
    jest ważny przez 90 dni od momentu wygenerowania, o ile nie zostanie wcześniej unieważniony."
-   NOTE: brief `tokeny-ksef-po-2026.md` fact 16(c) recorded the same sentence on 2026-11-21 with
-   „07.11.2026"; today's file says „08.11.2026". The issue 885 draft dated this rule from
-   2027-01-01. Which date applies on PROD is not stated anywhere in the spec. Confidence: MEDIUM
-   (ambiguous scope). Do not present it as a production rule.
+   Since commit `816b174` (2026-12-18): „… jest ważny do końca 90. dnia od dnia wygenerowania, o ile
+   nie zostanie wcześniej unieważniony.” NOTE: brief `tokeny-ksef-po-2026.md` fact 16(c) recorded
+   the same sentence on 2026-11-21 with „07.11.2026"; today's file says „08.11.2026". The issue 885
+   draft dated this rule from 2027-01-01. Which date applies on PROD is not stated anywhere in the
+   spec. Confidence: MEDIUM (ambiguous scope). Do not present it as a production rule.
 6. **30.11.2027 limit for pre-2027 tokens: not in the API spec or changelog.** Neither
    `api-changelog.md` nor `open-api.json` mentions „30.11.2027" or „30 listopada 2027" (text search
    2026-12-08). The date rests only on issue #834 (2026-09-10), the issue #885 draft and the RCL

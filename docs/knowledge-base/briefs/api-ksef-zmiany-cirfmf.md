@@ -1,6 +1,6 @@
 # Research Brief: Zmiany w API KSeF 2.x (CIRFMF) istotne dla integratorów, kwiecień–wrzesień 2026
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-14 (CIRFMF
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-21 (CIRFMF
 GitHub git history only; issues not readable) **For content:** developer-facing posts; validator
 context. INTERNAL reference.
 
@@ -89,8 +89,16 @@ dates below are PROD unless stated.
     `GetKsefTokenLimitsAsync` (`GET /tokens/limits`), invoice download with the `x-ms-meta-*`
     headers, .NET 11 target; the `[Obsolete]` mark on the old token methods (`POST`/`GET /tokens`,
     `GET /tokens/{referenceNumber}`) is removed and „zostanie przywrócone wraz z udostępnieniem
-    endpointów `/tokens/rev2` na produkcji”. No API change on the MF side.
-    https://github.com/CIRFMF/ksef-client-java/blob/main/RELEASE_NOTES.md,
+    endpointów `/tokens/rev2` na produkcji”. No API change on the MF side. ksef-client-java 3.0.31
+    (2026-12-16, API 2.10.0, 2.10.1, 2.11.0): `/tokens/rev2` endpoints (validity
+    `validFrom`/`validTo`, statuses `NotYetActive`, `AwaitingApproval`, `ApprovalExpired`,
+    `Expired`), `POST /tokens/{referenceNumber}/approve`, `/auth/rev2`, token limit in
+    `GET /rate-limits/context`, context-restricted certificates (OU attribute in the CSR),
+    `Deprecation`/`Sunset` and `x-ms-meta-*` header constants; notes that tag 3.0.30 carried version
+    3.0.29. ksef-pdf-generator 1.1.54 (changelog „Zaplanowana data wydania 18.12.2026”): payment
+    link made clickable and payment description display fixed (`generators/*/Platnosc.ts`), JSON
+    translation files removed, vite/vitest updated; no other FA(3) rendering change. No API change
+    on the MF side. https://github.com/CIRFMF/ksef-client-java/blob/main/RELEASE_NOTES.md,
     https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md
 
 12. **Draft token management changes (issue #885, 2026-11-06, kw-cirf):** new `rev2` token endpoints

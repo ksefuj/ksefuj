@@ -6,6 +6,44 @@ validator, none).
 
 ---
 
+## 2026-12-17 → 2026-12-21 (partial run, GitHub only; `Last checked` not updated)
+
+Official Tier 1–2 hosts were unreachable from this session (proxy
+`CONNECT tunnel failed, response 403`): ksef.podatki.gov.pl, api.sejm.gov.pl, legislacja.rcl.gov.pl,
+dziennikustaw.gov.pl, isap.sejm.gov.pl, www.sejm.gov.pl, www.gov.pl, eureka.mf.gov.pl, crd.gov.pl.
+`pnpm update-schemas` could not download (`fetch failed`) and kept the bundled schemas. CIRFMF
+issues (API) were not readable; git history was.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-api commit `816b174` (2026-12-18, „tokens: clarify token validity rules”, OpenAPI only, no
+  new API version): token validity counted to the end of a calendar day. POST `/tokens/rev2`:
+  „`validFrom` może przypadać najpóźniej na koniec 60. dnia od dnia zainicjowania generowania
+  tokena”, „`validTo` może przypadać najpóźniej na koniec 365. dnia od dnia `validFrom`. Jeśli nie
+  zostanie podana, token jest ważny do końca 90. dnia od dnia `validFrom`”; deprecated POST
+  `/tokens`: „Token wygenerowany od 08.11.2026 jest ważny do końca 90. dnia od dnia wygenerowania”.
+  Commit `0899f8e` (same day) only changes example tokens (`internalid`).
+  https://github.com/CIRFMF/ksef-api/commit/816b17471f48e4c68f25cfb4bf8d8a6c3d42a28b. Impact: briefs
+  `rozporzadzenie-ksef-i-tokeny.md` (facts 4–5), `tokeny-ksef-po-2026.md` (fact 17(b)); posts:
+  `blog/tokeny-ksef-po-2026` (wording of the validity limits); validator: none.
+- ksef-client-java **3.0.31** (2026-12-16, API 2.10.0–2.11.0): `/tokens/rev2`, token approval,
+  `/auth/rev2`, context-restricted certificates, `Deprecation`/`Sunset` headers.
+  https://github.com/CIRFMF/ksef-client-java/blob/main/RELEASE_NOTES.md. Impact: brief
+  `api-ksef-zmiany-cirfmf.md` (fact 11); posts: none; validator: none.
+- ksef-pdf-generator **1.1.54** (release date 18.12.2026): clickable payment link, payment
+  description display fix, JSON translation files removed, vite/vitest updated.
+  https://github.com/CIRFMF/ksef-pdf-generator/blob/main/changelog.md. Impact: brief
+  `api-ksef-zmiany-cirfmf.md` (fact 11); posts: none; validator: none.
+- ksef-client-csharp (2.11.0), ksef-schematy (2026-05-11), ksef-latarnia (2026-01-23): no new
+  commits. Impact: none.
+
+### Not checked
+
+Law (Dz.U. after poz. 1745, RCL 12416152 token regulation), MF portal (news, FAQ, documentation, new
+AP DEMO date 2026-12-30), gov.pl releases, EUREKA, CRD schemas.
+
+---
+
 ## 2026-12-19 (targeted update: UD477 published in Dz.U. 2026 poz. 1745; `Last checked` not updated)
 
 Verified on 2026-12-19 from the published PDF (https://dziennikustaw.gov.pl/D2026000174501.pdf; the
