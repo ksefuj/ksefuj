@@ -6,6 +6,8 @@ Zaloguj się do KSeF
 Najważniejsze informacje o KSeF
 Co warto wiedzieć przed zalogowaniem do systemu
 Dowiedz się więcej
+Nowa Aplikacja Podatnika KSeF
+Przejdź
 Informacje o KSeF 2.0
 KSeF - News
 Pytania i odpowiedzi
@@ -71,4 +73,4 @@ Pobierz PDF
 podatki.gov.pl
 Serwis Ministerstwa Finansów
 Opublikowano: 10.07.2023
-Zmodyfikowano: 16.12.2026
+Zmodyfikowano: 21.12.2026

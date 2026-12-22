@@ -1,4 +1,8 @@
-334
+335
+Polska przystąpiła do porozumienia GIR MCAA w sprawie wymiany informacji o opodatkowaniu wyrównawczym
+1 grudnia 2026 r. Polska przystąpiła do porozumienia GIR MCAA. Wymiana informacji o opodatkowaniu wyrównawczym (GIR) z daną jurysdykcją będzie możliwa po aktywacji relacji wymiany. Obejmie lata podatkowe rozpoczynające się 1 stycznia 2025 r. lub później.
+21.12.2026
+Ogłoszenia i wiadomości
 Zmiana godzin pracy Konsultantów Infolinii Krajowej Administracji Skarbowej.
 18.12.2026
 Ogłoszenia i wiadomości
@@ -14,10 +18,6 @@ Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna
 Informujemy, że testowa wersja Nowej Aplikacji Podatnika KSeF jest już dostępna
 16.12.2026
 Ogłoszenia i wiadomości
-Informacja o niedostępności serwisu eUrząd Skarbowy
-Informujemy o pracach technicznych w serwisie eUrząd Skarbowy
-16.12.2026
-Komunikaty techniczne
 1
 2
 3
