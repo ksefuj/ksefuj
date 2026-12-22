@@ -1,0 +1,101 @@
+---
+title: "Nowa Aplikacja Podatnika KSeF działa obok starej"
+description: "Nowa Aplikacja Podatnika KSeF ma ruszyć produkcyjnie 1 stycznia 2027 r. Dotychczasowa działa dalej i MF nie podaje daty jej wyłączenia."
+date: 2026-12-22
+section: blog
+locale: pl
+slug: "nowa-aplikacja-podatnika-ksef"
+topic: "invoicing"
+tags: ["KSeF", "JDG", "Faktura"]
+status:
+  date: 2026-12-22
+  change: "Wersja testowa działa od 16 grudnia 2026 r., wersja demo jest planowana na 30 grudnia 2026 r."
+sources:
+  - label: "MF: Nowa Aplikacja Podatnika KSeF"
+    url: "https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/"
+  - label: "MF: Nowa Aplikacja Podatnika KSeF – wersja testowa"
+    url: "https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-testowa/"
+  - label: "MF: Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna (16.12.2026)"
+    url: "https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna"
+  - label: "MF: Instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF, wersja 1.1 (16.12.2026)"
+    url: "https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
+  - label: "MF: Aplikacja Podatnika KSeF (dotychczasowa wersja)"
+    url: "https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/"
+  - label: "MF: Podręcznik KSeF 2.0, cz. II (06.08.2026), pkt 1.6.3"
+    url: "https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf"
+  - label: "Ustawa o VAT, tekst jednolity Dz.U. 2026 poz. 1263 (art. 145m)"
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf"
+  - label: "Rozporządzenie w sprawie korzystania z KSeF, Dz.U. 2025 poz. 1815 (§ 13)"
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2025/1815/text.pdf"
+related:
+  - "guides/aplikacja-podatnika-ksef-pierwsza-faktura"
+  - "guides/srodowisko-testowe-ksef"
+  - "blog/kalendarz-jdg-2027"
+translations:
+  pl: "nowa-aplikacja-podatnika-ksef"
+---
+
+Nowa Aplikacja Podatnika KSeF to kolejna wersja bezpłatnej aplikacji Ministerstwa Finansów do wystawiania, odbierania i przeglądania faktur w KSeF. Wersja testowa działa od 16 grudnia 2026 r., demo MF planuje na 30 grudnia 2026 r., a wersja produkcyjna ma być dostępna od 1 stycznia 2027 r. Nie musisz na nią przechodzić od razu, bo dotychczasowa aplikacja działa dalej, MF nie podało daty jej wyłączenia, a przejście na nowe rozwiązanie ma być stopniowe.
+
+<Source
+  href="https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/"
+  label="MF: Nowa Aplikacja Podatnika KSeF, terminy udostępnienia"
+/>
+
+Stan na 22 grudnia 2026 r.
+
+MF pisze w komunikacie z 16 grudnia 2026 r., że udostępnienie nowej aplikacji „nie oznacza jednoczesnego zakończenia funkcjonowania dotychczasowej aplikacji”. Jeśli wystawiasz kilka faktur miesięcznie w Aplikacji Podatnika pod adresem ap.ksef.mf.gov.pl, według tej zapowiedzi możesz to robić dalej także po 1 stycznia 2027 r.
+
+<Source
+  href="https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna"
+  label="MF: Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna (16.12.2026)"
+/>
+
+To nie jest nowy KSeF. Obie aplikacje działają w tym samym systemie KSeF 2.0. Zmienia się tylko narzędzie, w którym go obsługujesz.
+
+## Co nowa aplikacja robi inaczej?
+
+Tego MF nie wyjaśnia. Ministerstwo pisze, że nowa aplikacja zapewnia funkcje dostępne w dotychczasowej wersji, „a dodatkowo oferuje nowe rozwiązania funkcjonalne i wizualne” i „częściowo uwzględnia postulaty zgłaszane przez przedsiębiorców”. **Listy różnic MF nie publikuje.** Strona nowej aplikacji wymienia faktury FA(3), faktury VAT RR, pobieranie UPO, uprawnienia, tokeny i kody QR, ale strony starej aplikacji, zaktualizowane 16 grudnia 2026 r., wymieniają te same funkcje w tym samym brzmieniu. Z tych list nie da się więc wyczytać, co jest nowe.
+
+Jeden punkt łatwo odczytać błędnie. Na liście jest „dostęp do faktur wystawionych w trybie offline, przesyłanych następnie do KSeF”, czyli podgląd takich faktur, a nie ich wystawianie. MF nie podało, czy nowa aplikacja pozwoli wystawić fakturę offline.
+
+## Do czego służy wersja testowa?
+
+Pozwala sprawdzić, jak aplikacja wygląda i działa, zanim wejdzie do użytku. Wersja testowa działa pod adresem nowa-ap-test.ksef.mf.gov.pl. Wpisujesz w niej fikcyjne dane, a według MF „żadna z czynności nie niesie za sobą skutków prawnych”. MF okresowo usuwa dane z wersji testowej. Dokument wystawiony tam nie jest więc fakturą i nie zostanie w systemie na stałe.
+
+<Source
+  href="https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-testowa/"
+  label="MF: Nowa Aplikacja Podatnika KSeF – wersja testowa"
+/>
+
+Logowanie opisuje instrukcja MF w wersji 1.1 z 16 grudnia 2026 r. Na ekranie są dwie opcje: „Logowanie testowe” i „Certyfikat kwalifikowany”. Przy logowaniu testowym potwierdzasz, że używasz fikcyjnych danych, wybierasz typ identyfikatora, wpisujesz jego wartość, wskazujesz sposób podpisu (np. „Podpis NIP”) i klikasz „Zaloguj się”. Podpis powstaje po stronie serwera, więc nie potrzebujesz własnego. W wersji demo i produkcyjnej logowania testowego nie będzie. Instrukcja nie opisuje, jak będziesz się logować do nowej aplikacji od 1 stycznia 2027 r.
+
+<Source
+  href="https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf"
+  label="MF: Instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF, v1.1, s. 5–8"
+/>
+
+Ekran logowania wersji testowej ma też przycisk „Przejdź do poprzedniej wersji aplikacji”. Jak w ogóle działa środowisko testowe KSeF, opisaliśmy w [przewodniku po środowisku testowym](/guides/srodowisko-testowe-ksef).
+
+## Czego MF jeszcze nie opublikowało?
+
+- **Adresów wersji demo i produkcyjnej.** Żadna strona MF ich nie podaje. Nie wpisuj adresu zgadniętego przez analogię do wersji testowej, tylko wejdź do aplikacji ze strony MF o nowej aplikacji, gdy pojawi się tam link.
+- **Podręcznika użytkownika.** Obecny podręcznik opisuje dotychczasową aplikację, więc nazwy menu i ekrany w nowej mogą się różnić.
+- **Daty wyłączenia starej aplikacji.** Nie wiadomo, czy taka data w ogóle będzie.
+
+## Czy faktury i uprawnienia przejdą do nowej aplikacji?
+
+MF tego nie napisało. Wiemy tyle, że obie aplikacje korzystają z KSeF 2.0, a faktury przechowuje przez 10 lat od końca roku wystawienia sam KSeF, nie aplikacja (Podręcznik KSeF 2.0, cz. II, pkt 1.6.3). Z tego wnioskujemy, że faktury wystawione w starej aplikacji powinny być widoczne także w nowej, ale to nasza interpretacja, nie deklaracja MF. To samo dotyczy uprawnień nadanych na przykład księgowej.
+
+Z tokenami jest więcej niewiadomych. Jeśli logujesz się do Aplikacji Podatnika tokenem, sprawdź jego ważność. Rozporządzenie (Dz.U. 2025 poz. 1815, § 13) nadal kończy tokeny 31 grudnia 2026 r., a projekt zmiany, który zostawiłby tokeny wygenerowane przed 1 stycznia 2027 r. do 30 listopada 2027 r., nie jest jeszcze prawem. Strony MF obu aplikacji wymieniają „generowanie i obsługę tokenów z określoną datą obowiązywania tokena”, ale żadne źródło nie wiąże ważności tokenu z tym, w której aplikacji go wygenerujesz. Szczegóły zbieramy w [poście o tokenach KSeF po 2026 r.](/blog/tokeny-ksef-po-2026)
+
+## Co naprawdę zmienia się dla ciebie 1 stycznia 2027 r.?
+
+Kończy się limit 10 000 zł z art. 145m ustawy o VAT. Do 31 grudnia 2026 r. możesz wystawiać faktury poza KSeF, dopóki sprzedaż na nich w miesiącu nie przekroczy 10 000 zł brutto. Od 2027 r. fakturę dla firmy co do zasady wystawiasz w KSeF, w dowolnym narzędziu: starej aplikacji, nowej albo programie do faktur. Wybór aplikacji tego obowiązku nie zmienia.
+
+<Source
+  href="https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf"
+  label="Ustawa o VAT, art. 145m (Dz.U. 2026 poz. 1263)"
+/>
+
+Co przygotować przed tym dniem, piszemy w [poście o końcu limitu 10 000 zł](/blog/koniec-limitu-10000-zl). Pierwszą fakturę w KSeF wystawisz w dotychczasowej aplikacji według [przewodnika krok po kroku](/guides/aplikacja-podatnika-ksef-pierwsza-faktura).
