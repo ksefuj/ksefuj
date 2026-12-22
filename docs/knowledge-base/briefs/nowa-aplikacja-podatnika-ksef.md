@@ -138,7 +138,9 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
 13. **Regulation in force still ends tokens on 31.12.2026** (Dz.U. 2025 poz. 1815 § 13 ust. 1 pkt 1,
     https://api.sejm.gov.pl/eli/acts/DU/2025/1815); amending regulation (RCL 12416152, draft of
     7.12.2026) not published as of 2026-12-21. — `rozporzadzenie-ksef-i-tokeny.md` facts 1–2, 7,
-    „Re-checked live 2026-12-21”. Tier 1. HIGH.
+    „Re-checked live 2026-12-21”. Tier 1. HIGH. Re-checked live 2026-12-22: § 13 ust. 1 pkt 1
+    unamended (only amending act Dz.U. 2026 poz. 169 changed pkt 2); RCL 12416152 at stage 9
+    „Komisja Prawnicza” (16.12.2026), not signed or published.
 14. **API: `rev2` token endpoints on PROD from 1.01.2027;** default validity „do końca 90. dnia od
     dnia `validFrom`”, max „koniec 365. dnia od dnia `validFrom`” (OpenAPI after commit `816b174`,
     2026-12-18); old token endpoints withdrawn 30.09.2027. —
@@ -221,7 +223,9 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
 - **„Nowa aplikacja = nowy KSeF (3.0).”** MF: „kolejna odsłona Aplikacji Podatnika KSeF” for KSeF
   2.0 (fact 1).
 - **„Adres to nowa-ap.ksef.mf.gov.pl.”** Not published; a 2026-12-17 probe of that host gave no
-  connection. Only https://nowa-ap-test.ksef.mf.gov.pl is official (facts 4–5).
+  connection; on 2026-12-22 it answered HTTP 200 with a maintenance placeholder („Trwają prace
+  serwisowe Aplikacji Podatnika KSeF”), still not linked by MF. Only
+  https://nowa-ap-test.ksef.mf.gov.pl is official (facts 4–5).
 - **„Faktury z wersji testowej są ważne / zostaną.”** No legal effect; data „okresowo usuwane” (fact
   16).
 - **„Nowa aplikacja ma tryb offline.”** The list says „dostęp do faktur wystawionych w trybie
