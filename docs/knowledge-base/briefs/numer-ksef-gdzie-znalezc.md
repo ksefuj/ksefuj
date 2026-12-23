@@ -90,7 +90,11 @@ return 403 from this environment); the KB brief named in the fact holds the orig
    `.../invoices/ksef/{ksefNumber}/upo`; UPO sesji (max 10 000 pozycji) przez `upo.pages[]` po
    zamknięciu sesji. Wyszukiwanie i pobieranie: `POST /invoices/query/metadata`
    (`InvoiceMetadata. ksefNumber`), `GET /invoices/ksef/{ksefNumber}` (zwraca fakturę); w paczce
-   eksportu `_metadata.json` z tablicą `InvoiceMetadata`. —
+   eksportu `_metadata.json` z tablicą `InvoiceMetadata`. Note 2026-12-23: API 2.11.1
+   (TEST/DEMO/PROD 22.12.2026) fixed a bug „występujący od 17 grudnia 2026 r.”: `issueDate` in
+   `_metadata.json` followed the search `dateType` „zamiast zawsze odpowiadać dacie wystawienia
+   faktury (`P_1`)”; the changelog does not say whether packages exported 17–22.12.2026 are
+   regenerated (https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md). —
    https://github.com/CIRFMF/ksef-api/blob/main/faktury/sesje/sesja-sprawdzenie-stanu-i-pobranie-upo.md
    ; https://github.com/CIRFMF/ksef-api/blob/main/pobieranie-faktur/pobieranie-faktur.md ;
    https://github.com/CIRFMF/ksef-api/blob/main/open-api.json [API] Confidence: HIGH Ania: no

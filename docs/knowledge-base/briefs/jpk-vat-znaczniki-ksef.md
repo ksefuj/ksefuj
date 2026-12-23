@@ -1,9 +1,10 @@
 # Research Brief: Znaczniki NrKSeF, OFF, BFK i DI w JPK_VAT z deklaracją
 
 **Requested by:** Orchestrator (source refresh 2026-12-14) **Date:** 2026-12-14 **Freshness:**
-2026-12-14 (all sources below fetched live on this date) **For content:** reference for posts that
-mention JPK markers (`awaria-ksef-offline`, backlog item `di-bfk-jpk-v7`, posts on invoices outside
-KSeF) **Target personas:** Pani Krystyna (biuro rachunkowe), JDG owners who file their own JPK_V7
+2026-12-14 (all sources below fetched live on this date; section „Government bill” added 2026-12-23)
+**For content:** reference for posts that mention JPK markers (`awaria-ksef-offline`, backlog item
+`di-bfk-jpk-v7`, posts on invoices outside KSeF) **Target personas:** Pani Krystyna (biuro
+rachunkowe), JDG owners who file their own JPK_V7
 
 **Target query:** „JPK_V7 BFK DI OFF" / „jaki znacznik w JPK faktura offline"
 
@@ -205,11 +206,46 @@ inny niż przy użyciu Krajowego Systemu e-Faktur”; faktur OFF korygować nie 
 - „Napis OFFLINE pod kodem QR = znacznik OFF”: the QR label marks an unsent invoice; the JPK marker
   OFF means emergency mode (art. 106nf).
 
+## Government bill: abolishing the art. 109 ust. 3h penalty (added 2026-12-23)
+
+NOT LAW. Legislative stage: adopted by the Council of Ministers (government bill), per the MF
+announcement of 23.12.2026; the announcement gives no RCL or Sejm print number, and none was located
+in this run (RCL search rejected the automated request).
+
+- **Source (Tier 3, MF announcement):** „Rząd przyjął projekt znoszący kary za nieumyślne błędy w
+  JPK VAT”, podatki.gov.pl, „Data publikacji: 23.12.2026”,
+  https://www.podatki.gov.pl/aktualnosci/rzad-przyjal-projekt-znoszacy-kary-za-nieumyslne-bledy-w-jpk-vat
+- **What it announces:** „Zlikwidowana zostanie administracyjna kara pieniężna, o której mowa w art.
+  109 ust. 3h ustawy o VAT. Kara ta wynosi 500 zł za każdy błąd w ewidencji VAT.” The duty to
+  correct the VAT records within 14 days (art. 109 ust. 3e) „zostanie zastąpiony uprawnieniem do jej
+  przesłania”. „Jeżeli podatnik sam stwierdzi błąd w przesłanym JPK, będzie mógł przesłać jego
+  korektę bez żadnych konsekwencji za popełniony błąd”, except during tax procedures other than
+  czynności sprawdzające. Also announced: uniform JPK correction rules „we wszystkich podatkach” and
+  self-service download of tax-situation data from e-Urząd Skarbowy. „Nowe przepisy mają wejść w
+  życie 1 kwietnia 2027 r.” Confidence: HIGH that MF announced this; content of the bill not read.
+- **Law in force (Tier 1, VAT Act, Dz.U. 2026 poz. 1263, art. 109, p. 143):** art. 109 ust. 3e: „W
+  terminie 14 dni od dnia: 1) stwierdzenia przez podatnika, że przesłana ewidencja zawiera błędy lub
+  dane niezgodne ze stanem faktycznym, lub 2) zmiany danych zawartych w przesłanej ewidencji –
+  podatnik jest obowiązany przesłać korektę ewidencji”. Art. 109 ust. 3h: the penalty applies when
+  the taxpayer, after a summons under ust. 3f, does not send the corrected records or explanations
+  (or does so late) or does not show that the records are free of the errors – „naczelnik urzędu
+  skarbowego może nałożyć, w drodze decyzji, na tego podatnika karę pieniężną w wysokości 500 zł za
+  każdy błąd, o którym mowa w ust. 3f.” Ust. 3i: not applied to a natural person running a business
+  who „za ten sam czyn ponosi odpowiedzialność za wykroczenie skarbowe lub przestępstwo skarbowe”.
+- **Ambiguity:** the announcement says the penalty is „za nieumyślne błędy” and „500 zł za każdy
+  błąd w ewidencji VAT”; under ust. 3h in force it is discretionary („może nałożyć”) and conditional
+  on not reacting to a summons, not imposed for the error itself. Quote the statute, not the
+  headline, when describing current law.
+- **Re-check:** RCL / Sejm print number and Sejm stage; until enacted and published in Dz.U., art.
+  109 ust. 3e–3h apply unchanged.
+
 ## Freshness Markers
 
 - [ZN] v1.1 (2026-07-30): check the MF downloads page for v1.2.
 - [NP] pyt. 9 still on v1.0 wording (C1): re-check after the next FAQ update.
 - BFK cases „w lutym lub marcu 2026”, „w 2026 r.”, cash-register invoices and § 11c FP: expire with
   2026; review after 2027-01-01.
+- Government bill abolishing art. 109 ust. 3h (MF announcement 23.12.2026, planned in force
+  1.04.2027): track RCL/Sejm; not law.
 - Draft or new JPK_VAT regulation amendments: check Dz.U. (title „szczegółowego zakresu danych
   zawartych w deklaracjach podatkowych i w ewidencji”).

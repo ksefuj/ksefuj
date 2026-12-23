@@ -6,6 +6,68 @@ validator, none).
 
 ---
 
+## 2026-12-23 (targeted run: sources flagged by `pnpm check:sources`)
+
+Only the sources reported as changed were processed, all read live on 2026-12-23 from a local
+machine. Not a full weekly run.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-api **2.11.1** (compare `c525636...ac7de0f`; TEST, DEMO, PROD 22.12.2026): „Poprawiono błąd
+  występujący od 17 grudnia 2026 r., w wyniku którego wartość właściwości `issueDate` w pliku
+  `_metadata.json` była ustalana na podstawie daty, według której wyszukiwano faktury (`dateType`),
+  zamiast zawsze odpowiadać dacie wystawienia faktury (`P_1`).” (POST `/invoices/exports`). No
+  change to tokens, certificates or XML validation; 2.10.1/2.11.0 deployment tables unchanged.
+  https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md. Impact: briefs
+  `api-ksef-zmiany-cirfmf.md` (fact 12), `rozporzadzenie-ksef-i-tokeny.md` (fact 3: newest release
+  now 2.11.1), `tokeny-ksef-po-2026.md` („Verified on 2026-12-23”), `numer-ksef-gdzie-znalezc.md`
+  (fact 8); posts: those naming „2.11.0” as the newest version (source labels of
+  `blog/tokeny-ksef-po-2026`, `blog/ksef-scisla-walidacja-xml` and translations) are not wrong but
+  no longer list the latest version; validator: none.
+- ksef-api `816b174` (2026-12-18, token validity „do końca 90. dnia”, `rev2` „na koniec 60./365.
+  dnia”) and `0899f8e` (example tokens): already recorded in the 2026-12-17 → 2026-12-21 entry;
+  re-read in `open-api.json` on main, wording unchanged. Impact: none new.
+- ksef-api `5e35900` (2026-12-07, OpenAPI only, POST `/certificates/enrollments`): new rule „atrybut
+  `OU` jest zarezerwowany wyłącznie dla identyfikatora kontekstu – CSR zawierający `OU` o innej
+  treści (np. nazwę działu) zostanie odrzucony”; „Details” texts for error codes 25004 and 25016
+  removed. Impact: brief `api-ksef-zmiany-cirfmf.md` (fact 12); posts: none found citing
+  25004/25016; validator: none.
+
+### Government bills (not law)
+
+- **JPK VAT penalty, art. 109 ust. 3h VAT:** MF announcement „Rząd przyjął projekt znoszący kary za
+  nieumyślne błędy w JPK VAT” (23.12.2026): abolishes the 500 zł per-error penalty of art. 109 ust.
+  3h, turns the 14-day correction duty of art. 109 ust. 3e into a right, uniform JPK correction
+  rules; planned entry into force 1 April 2027. Stage: adopted by the Council of Ministers; no RCL
+  or Sejm print number in the announcement, none located (RCL search rejected the request).
+  https://www.podatki.gov.pl/aktualnosci/rzad-przyjal-projekt-znoszacy-kary-za-nieumyslne-bledy-w-jpk-vat.
+  Law in force checked: VAT Act Dz.U. 2026 poz. 1263, art. 109 ust. 3e–3l (p. 143). Impact: brief
+  `jpk-vat-znaczniki-ksef.md` (new section „Government bill”); posts: none found citing art. 109
+  ust. 3h; validator: none.
+
+### Reviewed, out of scope
+
+- podatki.gov.pl/aktualnosci, other items of 23.12.2026: new GLB-Z1/Z2/Z3 notification forms
+  (opodatkowanie wyrównawcze, GloBE), government review of PPK, bill on tax-arrears liability of
+  capital companies, bill amending the administrative enforcement act. No direct JDG/KSeF link
+  found. Impact: none.
+- zus.pl „ZUS oddaje do budżetu kolejne pieniądze” (22.12.2026): ZUS board blocked a further 2 mld
+  zł of state-budget subsidy to FUS; no change to contributions or rules. Impact: none.
+- Dz.U. 2026 poz. 1760: Rozporządzenie MFiG z 17.12.2026 on the TAX FREE sign, customs stamp and TAX
+  FREE e-document data (in force 2027-01-01). Not relevant to JDG/KSeF content. Note: ELI metadata
+  gives `announcementDate` 2027-12-17 and `promulgation` 2027-12-22, inconsistent with the title
+  date (17 grudnia 2026) and the in-force date 2027-01-01; probably a metadata error, not verified
+  against the PDF. Impact: none.
+- Dz.U. 2026 poz. 1762: Ustawa z 19.11.2026 amending the CIT Act and the act on sea ports (in force
+  2027-01-01). CIT only. Impact: none.
+
+### Not checked
+
+Everything not flagged by `pnpm check:sources` (MF portal FAQ/documentation, RCL 12416152, issue
+885, EUREKA, CRD schemas).
+
+---
+
 ## 2026-12-17 → 2026-12-21 (partial run, GitHub only; `Last checked` not updated)
 
 Official Tier 1–2 hosts were unreachable from this session (proxy

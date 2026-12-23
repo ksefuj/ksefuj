@@ -1,22 +1,19 @@
-335
-Polska przystąpiła do porozumienia GIR MCAA w sprawie wymiany informacji o opodatkowaniu wyrównawczym
-1 grudnia 2026 r. Polska przystąpiła do porozumienia GIR MCAA. Wymiana informacji o opodatkowaniu wyrównawczym (GIR) z daną jurysdykcją będzie możliwa po aktywacji relacji wymiany. Obejmie lata podatkowe rozpoczynające się 1 stycznia 2025 r. lub później.
-21.12.2026
+342
+Nowe wzory zawiadomień GLB-Z1, GLB-Z2 i GLB-Z3 w zakresie opodatkowania wyrównawczego
+21 i 22 grudnia 2026 r. w Centralnym Repozytorium Wzorów Dokumentów Elektronicznych (CRWDE) opublikowano zaktualizowane wzory zawiadomień GLB-Z1, GLB-Z2 i GLB-Z3. Odpowiadające im formularze interaktywne zostaną udostępnione wkrótce.
+23.12.2026
 Ogłoszenia i wiadomości
-Zmiana godzin pracy Konsultantów Infolinii Krajowej Administracji Skarbowej.
-18.12.2026
+Rząd przyjął przegląd Pracowniczych Planów Kapitałowych (PPK)
+23.12.2026
 Ogłoszenia i wiadomości
-Uwaga na fałszywe strony podszywające się pod serwis podatki.gov.pl
-Ostrzegamy przed fałszywymi stronami internetowymi, które podszywają się pod oficjalny serwis podatki.gov.pl.
-17.12.2026
+Rząd przyjął projekt ustawy kompleksowo zmieniającej zasady odpowiedzialności za zaległości podatkowe spółek kapitałowych
+23.12.2026
 Ogłoszenia i wiadomości
-Okno serwisowe w systemach COI
-Informujemy o pracach serwisowych prowadzonych przez Centralny Ośrodek Informatyki (COI)
-17.12.2026
-Komunikaty techniczne
-Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna
-Informujemy, że testowa wersja Nowej Aplikacji Podatnika KSeF jest już dostępna
-16.12.2026
+Rząd przyjął projekt ustawy o zmianie ustawy o postępowaniu egzekucyjnym w administracji
+23.12.2026
+Ogłoszenia i wiadomości
+Rząd przyjął projekt znoszący kary za nieumyślne błędy w JPK VAT
+23.12.2026
 Ogłoszenia i wiadomości
 1
 2

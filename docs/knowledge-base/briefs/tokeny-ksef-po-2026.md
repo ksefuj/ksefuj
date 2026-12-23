@@ -1,9 +1,10 @@
 # Research Brief: Tokeny KSeF po 31 grudnia 2026
 
 **Requested by:** human (content backlog item `tokeny-ksef-po-2026`) **Date:** 2026-10-07, updated
-2026-10-25, 2026-11-09, 2026-11-21 and 2026-11-23 **Freshness:** 2026-12-21 (fact 16(b)–(c) token
-validity wording and RCL draft of 7.12.2026, checked live) **For content:** blog post "Tokeny KSeF
-po 31 grudnia 2026" (PL) and "KSeF tokens after 2026" (EN)
+2026-10-25, 2026-11-09, 2026-11-21 and 2026-11-23 **Freshness:** 2026-12-23 (ksef-api changelog
+2.11.1 and OpenAPI token wording re-read via `gh api`; see „Verified on 2026-12-23”). Previous:
+2026-12-21 (fact 16(b)–(c) token validity wording and RCL draft of 7.12.2026, checked live) **For
+content:** blog post "Tokeny KSeF po 31 grudnia 2026" (PL) and "KSeF tokens after 2026" (EN)
 
 **Target query:** „token KSeF 2027"
 
@@ -371,6 +372,21 @@ status stay as of 2026-11-23). Previous: 2026-11-23 (fact 17), 2026-11-21 (fact 
 (fact 15); facts 1-3 and 5-10 remain at the 2026-10-07 baseline. Re-check when the changelog moves
 the `rev2` DEMO/PROD dates (30.12.2026, 01.01.2027), when Dz.U. publishes an amendment to poz. 1815,
 when the RCL draft moves past consultation, or before 2026-12-31.
+
+## Verified on 2026-12-23 (`gh api`, ksef-api main = `ac7de0f`, 2026-12-22)
+
+- `api-changelog.md`: newest entry **2.11.1** (TEST, DEMO, PROD 22.12.2026), only a fix of
+  `issueDate` in `_metadata.json` of invoice exports (POST `/invoices/exports`); nothing on tokens.
+  The 2.10.1 table (`rev2` on DEMO 30.12.2026, PROD 01.01.2027) and the 2.10.0 withdrawal date of
+  the old token endpoints (30.09.2027) are unchanged; facts 16, 18
+- `open-api.json`: token wording as recorded in fact 16(b) (commit `816b174`, 2026-12-18):
+  deprecated POST `/tokens` „Token wygenerowany od 08.11.2026 jest ważny do końca 90. dnia od dnia
+  wygenerowania, o ile nie zostanie wcześniej unieważniony.”; POST `/tokens/rev2` `validFrom`
+  „najpóźniej na koniec 60. dnia od dnia zainicjowania generowania tokena”, `validTo` „najpóźniej na
+  koniec 365. dnia od dnia `validFrom`. Jeśli nie zostanie podana, token jest ważny do końca 90.
+  dnia od dnia `validFrom`.” Still no mention of 30.11.2027
+- Not re-checked in this run: ELI `DU/2025/1815`, RCL 12416152, issue 885 (last checked 2026-12-21,
+  see brief `rozporzadzenie-ksef-i-tokeny.md`)
 
 ## Verified live on 2026-12-12
 
