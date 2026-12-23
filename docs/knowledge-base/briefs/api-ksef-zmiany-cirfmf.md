@@ -1,8 +1,8 @@
 # Research Brief: Zmiany w API KSeF 2.x (CIRFMF) istotne dla integratorów, kwiecień–wrzesień 2026
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-21 (CIRFMF
-GitHub git history only; issues not readable) **For content:** developer-facing posts; validator
-context. INTERNAL reference.
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-23 (ksef-api
+`api-changelog.md` and `open-api.json` via `gh api`, compare c525636...ac7de0f; fact 12) **For
+content:** developer-facing posts; validator context. INTERNAL reference.
 
 **Target query:** "KSeF API zmiany 2026", "limity API KSeF", "KSeF walidacja XML 19 października"
 
@@ -127,6 +127,20 @@ dates below are PROD unless stated.
       `internalid`, …). No other CIRFMF repo has commits after 2026-12-03. Open issues of note
       (community, not MF answers): #910 IZ generation fails for hours after sending on DEMO (71001),
       #909 `rev2` token pattern vs example.
+    - **Checked 2026-12-23 (`gh api`, compare c525636...ac7de0f):** new version **2.11.1** (TEST,
+      DEMO and PROD all 22.12.2026), one item: „**Eksport paczki faktur (POST `/invoices/exports`)**
+      Poprawiono błąd występujący od 17 grudnia 2026 r., w wyniku którego wartość właściwości
+      `issueDate` w pliku `_metadata.json` była ustalana na podstawie daty, według której
+      wyszukiwano faktury (`dateType`), zamiast zawsze odpowiadać dacie wystawienia faktury
+      (`P_1`).” The changelog does not say whether packages exported 17–22.12.2026 are regenerated.
+      No change to XML validation, tokens or certificates. Other commits in the range: `816b174`
+      (2026-12-18, OpenAPI token validity counted to the end of a calendar day; see
+      `rozporzadzenie-ksef-i-tokeny.md` facts 4–5), `0899f8e` (example tokens `internalId-` →
+      `internalid-`), `5e35900` (2026-12-07, OpenAPI only, POST `/certificates/enrollments`: new
+      rule „atrybut `OU` jest zarezerwowany wyłącznie dla identyfikatora kontekstu – CSR zawierający
+      `OU` o innej treści (np. nazwę działu) zostanie odrzucony”; the „Details” texts for error
+      codes 25004 and 25016 removed). The 2.11.0 and 2.10.1 deployment tables are unchanged.
+      https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md Confidence: HIGH.
 
 ## Unsettled Questions
 

@@ -1,8 +1,9 @@
 # Research Brief: Rozporządzenie w sprawie KSeF (Dz.U. 2025 poz. 1815) i przyszłość tokenów
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-21 (OpenAPI
-token-validity wording, facts 4–5; ELI, Dz.U., RCL draft and issue #885 re-read live 2026-12-21, see
-"Re-checked live 2026-12-21") **For content:** updates of posts and briefs on tokens vs certificates
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-23 (changelog
+2.11.1, fact 3; OpenAPI token-validity wording unchanged since 2026-12-18, facts 4–5; ELI, Dz.U.,
+RCL draft and issue #885 re-read live 2026-12-21, see "Re-checked live 2026-12-21") **For content:**
+updates of posts and briefs on tokens vs certificates
 
 **Target query:** "tokeny KSeF po 2026", "czy tokeny KSeF będą działać w 2027"
 
@@ -135,17 +136,19 @@ changelog entry moving the DEMO/PROD dates.
    i zostanie wycofana 30.09.2027." DELETE `/tokens/{referenceNumber}` and POST `/auth/ksef-token`
    are not marked deprecated. Sources: changelog (above);
    https://raw.githubusercontent.com/CIRFMF/ksef-api/main/open-api.json. Confidence: HIGH.
-3. **Newest release is 2.11.0; no newer entry changes token dates.** There is no 2.10.2. Version
-   2.11.0 (TEST 02.12.2026, DEMO 08.12.2026, PROD 10.12.2026) adds GET `/tokens/limits` („zwracającą
-   limit w bieżącym kontekście oraz liczbę tokenów, które można jeszcze wygenerować") and a
-   `pattern` for the token returned by POST `/tokens/rev2`; it does not change token validity or the
-   30.12.2026 / 01.01.2027 / 30.09.2027 dates. It also schedules restricting a KSeF certificate to
-   one context for DEMO 30.12.2026 and PROD 01.01.2027: „Ze względu na obowiązujące rozporządzenie
-   możliwość ograniczenia użycia certyfikatu KSeF do jednego kontekstu zostanie udostępniona na
-   środowiskach DEMO i PROD od **1 stycznia 2027 r.**" That feature corresponds to draft § 6 ust. 2c
-   (fact 7), which has entry into force 2027-01-01 in the draft. Confidence: HIGH for the changelog
-   text; LOW for any conclusion about the regulation's status (the changelog does not say whether
-   the amendment was published).
+3. **Newest release is 2.11.1 (2026-12-23); no entry after 2.10.1 changes token dates.** There is no
+   2.10.2. Version 2.11.1 (TEST, DEMO and PROD 22.12.2026) only fixes `issueDate` in the
+   `_metadata.json` of invoice exports (POST `/invoices/exports`); nothing on tokens. Version 2.11.0
+   (TEST 02.12.2026, DEMO 08.12.2026, PROD 10.12.2026) adds GET `/tokens/limits` („zwracającą limit
+   w bieżącym kontekście oraz liczbę tokenów, które można jeszcze wygenerować") and a `pattern` for
+   the token returned by POST `/tokens/rev2`; it does not change token validity or the 30.12.2026 /
+   01.01.2027 / 30.09.2027 dates. It also schedules restricting a KSeF certificate to one context
+   for DEMO 30.12.2026 and PROD 01.01.2027: „Ze względu na obowiązujące rozporządzenie możliwość
+   ograniczenia użycia certyfikatu KSeF do jednego kontekstu zostanie udostępniona na środowiskach
+   DEMO i PROD od **1 stycznia 2027 r.**" That feature corresponds to draft § 6 ust. 2c (fact 7),
+   which has entry into force 2027-01-01 in the draft. Confidence: HIGH for the changelog text; LOW
+   for any conclusion about the regulation's status (the changelog does not say whether the
+   amendment was published).
 4. **`rev2` validity (OpenAPI; wording changed 2026-12-18, commit `816b174` „tokens: clarify token
    validity rules”).** POST `/tokens/rev2` now: „`validFrom` może przypadać najpóźniej na koniec 60.
    dnia od dnia zainicjowania generowania tokena."; „`validTo` może przypadać najpóźniej na
