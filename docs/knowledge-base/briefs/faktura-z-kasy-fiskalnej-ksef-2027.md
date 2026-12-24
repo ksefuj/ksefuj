@@ -121,5 +121,120 @@ sprzedaży z kasy musi być wystawiona w KSeF (Podręcznik KSeF 2.0 cz. I, s. 14
 
 ## Freshness
 
-2026-10-07; UD477 outcome added 2026-12-19 (Dz.U. 2026 poz. 1745; art. 145n not amended). Review
-after publication of any further act amending art. 106ni / 145n, and after 1.01.2027.
+2026-10-07; UD477 outcome added 2026-12-19 (Dz.U. 2026 poz. 1745; art. 145n not amended); addendum
+2026-12-24 on the cash-register regulation Dz.U. 2026 poz. 1659 (secondary sources only, official
+text not fetched; see the addendum below). Review after publication of any further act amending art.
+106ni / 145n, after the official text of Dz.U. 2026 poz. 1659 is read, and after 1.01.2027.
+
+## Addendum 2026-12-24: rozporządzenie o kasach, Dz.U. 2026 poz. 1659
+
+**Status of this addendum: NOT FETCHED LIVE (secondary only).** The official text was not read.
+Every official host (api.sejm.gov.pl, dziennikustaw.gov.pl, gov.pl) returned proxy 403 in this
+environment. Everything about the regulation below comes from secondary reports (ifirma.pl,
+bezprawnik.pl, a web search summary). Those are not sources under the KB rules: they only tell us
+what to verify. Nothing here may be cited in content as fact until the "To verify locally" list is
+done.
+
+**Reader question:** „Czy od 2027 kasa fiskalna nadal może drukować faktury? Co zmienia nowe
+rozporządzenie o kasach?"
+
+**Answer in two sentences:** Od 1 stycznia 2027 kasa rejestrująca wystawia tylko paragony fiskalne:
+wynika to już z ustawy o VAT (art. 111 ust. 3a pkt 1 w brzmieniu od 1.01.2027, paragon „z każdej
+sprzedaży", oraz art. 145n, który pozwala na faktury z kasy tylko do 31.12.2026). Rozporządzenie
+zmieniające rozporządzenie w sprawie kas rejestrujących (podobno Dz.U. 2026 poz. 1659) ma wdrażać to
+po stronie technicznej kasy, usuwając „fakturę" i „fakturę anulowaną" oraz pola o liczbie i wartości
+faktur z raportów fiskalnych (secondary only, not verified).
+
+### Claims and their status
+
+The statute (verified in the KB, not re-fetched today):
+
+1. **Art. 111 ust. 3a pkt 1 in the wording from 1.01.2027: kasa users „wystawić i wydać nabywcy
+   paragon fiskalny z każdej sprzedaży" (no „lub fakturę").** KB sources: this brief, fact 3
+   (paraphrase of the t.j. Dz.U. 2026 poz. 1263, footnote 27);
+   `docs/knowledge-base/briefs/sankcje-ksef-ud477.md`, the Art. 2 pkt 2 entry (verbatim of the
+   wording introduced by art. 1 pkt 30 of the act of 16.06.2023; Dz.U. 2026 poz. 1745 keeps its
+   entry into force at 1.01.2027); `docs/knowledge-base/briefs/korekta-faktury-spoza-ksef-2027.md`,
+   fact 10 (paraphrase, refers back to this brief). Tier 1. Confidence: HIGH. Status: verified
+   earlier in the KB from Dz.U. 2026 poz. 1263 and poz. 1745; not re-fetched 2026-12-24. Note: no KB
+   file holds the full verbatim text of art. 111 ust. 3a pkt 1 as of 2027 with pkt 2 and the
+   remainder; only the opening phrase is quoted.
+2. **Art. 145n ust. 1: faktury przy zastosowaniu kas rejestrujących and paragony uznane za faktury
+   only 1.02.2026-31.12.2026.** KB source: this brief, fact 1 (verbatim, Dz.U. 2026 poz. 1263).
+   Tier 1. HIGH. Dz.U. 2026 poz. 1745 does not amend art. 145n (this brief, fact 15). Status:
+   verified earlier in the KB.
+3. **Podręcznik KSeF 2.0 cz. I, s. 14: „Od 1 stycznia 2027 r. Brak możliwości wystawiania faktur
+   przy użyciu kas rejestrujących…".** This brief, fact 3. Tier 2. HIGH. Status: verified earlier in
+   the KB.
+4. **MF legal-basis page (`docs/knowledge-base/sources-text/ksef-legal-basis.txt`, section „Faktury
+   z kas rejestrujących"):** „Do końca 2026 r. podatnicy obowiązani do wystawiania faktur
+   ustrukturyzowanych mogą wystawiać faktury elektroniczne lub faktury w postaci papierowej przy
+   zastosowaniu kas rejestrujących oraz paragony fiskalne uznane za faktury." Tier 3. HIGH. Status:
+   local snapshot of the MF page; it does not mention the cash-register regulation.
+
+The regulation (all secondary, none verified):
+
+5. **A regulation of the Minister of Finance of 7.12.2026 amending the regulation w sprawie kas
+   rejestrujących was published as Dz.U. 2026 poz. 1659 on 10.12.2026.** Confidence: LOW. Status:
+   NOT FETCHED LIVE (secondary only). The reported official text URL
+   https://api.sejm.gov.pl/eli/acts/DU/2026/1659/text.pdf comes from a search result and was not
+   opened.
+6. **In force 1.01.2027.** LOW. NOT FETCHED LIVE (secondary only).
+7. **Legal basis: art. 111 ust. 7a ustawy o VAT; reportedly also art. 145a ust. 15.** LOW (the art.
+   145a ust. 15 part is reported less consistently). NOT FETCHED LIVE (secondary only).
+8. **It deletes the terms „faktura" and „faktura anulowana" from the regulation.** LOW. NOT FETCHED
+   LIVE (secondary only).
+9. **It deletes the fields for the number and value of invoices from the fiscal reports (raport
+   fiskalny dobowy / okresowy).** LOW. NOT FETCHED LIVE (secondary only). Which reports and which
+   paragraphs is not known.
+10. **Transitional rule: the old fiscal-report format stays for periods before 2027.** LOW. NOT
+    FETCHED LIVE (secondary only). The wording (e.g. whether it covers a periodic or monthly report
+    for December 2026 drawn up in January 2027) is not known.
+11. **The exemption limit of 20 000 zł (zwolnienie z obowiązku ewidencji na kasie) is not reported
+    as changed.** LOW, and this is only the absence of a report. NOT FETCHED LIVE (secondary only).
+    The limit itself is not extracted anywhere in the KB.
+
+### What changes the answer
+
+- If the official text has a different number, date, title or in-force date: replace claims 5-7.
+- If the transitional rule is not the one reported (claim 10): the description of December 2026 /
+  January 2027 reports changes.
+- If the regulation keeps any document named „faktura" on the cash register after 2027: that would
+  conflict with art. 111 ust. 3a pkt 1 (as of 2027) and art. 145n. Log it in `contradictions.md`
+  rather than resolving it.
+- A further act amending art. 145n or the 2027 entry into force of art. 1 pkt 30 of the act of
+  16.06.2023 would change the statutory part of the answer (claims 1-2). None is known as of
+  2026-12-24.
+- Unchanged by this regulation, whatever its text: the buyer-side rules in facts 4-8 of this brief
+  (KSeF for a taxpayer buyer, art. 106b ust. 5 NIP on the paragon, art. 106h ust. 1 documentation).
+
+### Unsettled (added 2026-12-24)
+
+- Whether the regulation says anything about a faktura z kasy issued in 2026 and corrected in 2027
+  (see `korekta-faktury-spoza-ksef-2027.md`, open item 6). Unknown until the text is read.
+- Whether it gives an equivalent of art. 145n ust. 4 for 2027 (no double-counting of a KSeF invoice
+  for a sale already in the daily report). A cash-register regulation is not expected to cover VAT
+  records, but this has not been checked.
+
+### To verify locally
+
+Open https://api.sejm.gov.pl/eli/acts/DU/2026/1659/text.pdf (or
+https://dziennikustaw.gov.pl/DU/2026/1659) from a network without the proxy block, and record
+verbatim with paragraph numbers:
+
+1. Act number: Dz.U. 2026 poz. 1659 (and that it is this regulation, not another act).
+2. Date of the regulation (reported 7.12.2026) and date of publication (reported 10.12.2026).
+3. Exact title, including which regulation w sprawie kas rejestrujących it amends (date and Dz.U.
+   position of the base regulation).
+4. Legal basis: art. 111 ust. 7a, and whether art. 145a ust. 15 is cited.
+5. In-force date (reported 1.01.2027) and any provisions with a different date.
+6. The deletion of „faktura" and „faktura anulowana": which definitions and paragraphs, verbatim.
+7. The deletion of the invoice-count and invoice-value fields: which reports (dobowy, okresowy,
+   miesięczny, rozliczeniowy), verbatim.
+8. The transitional rule for reports covering periods before 2027, verbatim, including how it
+   applies to reports for December 2026 made in January 2027.
+9. Whether anything about the 20 000 zł limit or other exemptions is changed (that limit sits in a
+   separate exemptions regulation; check that too if it is cited).
+10. Then add the act to `docs/knowledge-base/sources.json`, change the status of claims 5-11 here
+    from LOW / secondary to verified (or correct them), and add the review date to
+    `freshness-tracker.md`.
