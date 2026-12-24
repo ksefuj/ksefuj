@@ -121,5 +121,117 @@ sprzedaży z kasy musi być wystawiona w KSeF (Podręcznik KSeF 2.0 cz. I, s. 14
 
 ## Freshness
 
-2026-10-07; UD477 outcome added 2026-12-19 (Dz.U. 2026 poz. 1745; art. 145n not amended). Review
-after publication of any further act amending art. 106ni / 145n, and after 1.01.2027.
+2026-10-07; UD477 outcome added 2026-12-19 (Dz.U. 2026 poz. 1745; art. 145n not amended); addendum
+2026-12-24 on the cash-register regulation Dz.U. 2026 poz. 1659, official text read live the same
+day. Review after publication of any further act amending art. 106ni / 145n or the regulation w
+sprawie kas rejestrujących, and after 1.01.2027.
+
+## Addendum 2026-12-24: rozporządzenie o kasach, Dz.U. 2026 poz. 1659
+
+**Status of this addendum: verified live on 2026-12-24** against the official text
+https://api.sejm.gov.pl/eli/acts/DU/2026/1659/text.pdf and the ELI metadata
+https://api.sejm.gov.pl/eli/acts/DU/2026/1659. The statute was re-read the same day in
+https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf and
+https://api.sejm.gov.pl/eli/acts/DU/2026/1745/text.pdf.
+
+**Reader question:** „Czy od 2027 kasa fiskalna nadal może drukować faktury? Co zmienia nowe
+rozporządzenie o kasach?"
+
+**Answer in two sentences:** Od 1 stycznia 2027 kasa rejestrująca wystawia tylko paragony fiskalne:
+wynika to z ustawy o VAT (art. 111 ust. 3a pkt 1 w brzmieniu od 1.01.2027, paragon „z każdej
+sprzedaży", oraz art. 145n, który pozwala na faktury z kasy tylko do 31.12.2026). Rozporządzenie
+Ministra Finansów i Gospodarki z 7.12.2026 (Dz.U. 2026 poz. 1659) wdraża to w rozporządzeniu w
+sprawie kas rejestrujących: od 1.01.2027 skreśla z niego „fakturę" i „fakturę anulowaną" oraz pola
+liczby i wartości faktur z protokołu odczytu pamięci fiskalnej.
+
+### Claims and their status
+
+The statute (re-read live 2026-12-24):
+
+1. **Art. 111 ust. 3a pkt 1 in the wording from 1.01.2027: kasa users „wystawić i wydać nabywcy
+   paragon fiskalny z każdej sprzedaży" (no „lub fakturę").** Dz.U. 2026 poz. 1263, art. 111 ust. 3a
+   pkt 1 with footnotes 26-27 (old wording „paragon fiskalny lub fakturę" applies until art. 1 pkt
+   30 of the act of 16.06.2023 enters into force). Dz.U. 2026 poz. 1745, art. 2 pkt 2 lit. a: „art.
+   1 pkt 30, który wchodzi w życie z dniem 1 stycznia 2027 r.". Tier 1. HIGH. Verified.
+2. **Art. 145n ust. 1: faktury przy zastosowaniu kas rejestrujących and paragony uznane za faktury
+   only 1.02.2026-31.12.2026.** Dz.U. 2026 poz. 1263, art. 145n ust. 1: „W okresie od dnia 1 lutego
+   2026 r. do dnia 31 grudnia 2026 r. podatnicy obowiązani do wystawiania faktur ustrukturyzowanych
+   mogą wystawiać: 1) faktury elektroniczne lub faktury w postaci papierowej przy zastosowaniu kas
+   rejestrujących; 2) paragony fiskalne uznane za faktury…". Dz.U. 2026 poz. 1745 does not amend
+   art. 145n (it amends art. 106nd, 106nh, 145e of the VAT Act and art. 1 pkt 24 / art. 23 of the
+   act of 16.06.2023). No later act in the DU 2026 ELI list (checked to poz. 1769) amends it.
+   Tier 1. HIGH. Verified.
+3. **Art. 106ni penalty from 1.01.2028.** Dz.U. 2026 poz. 1745 (ustawa z 6.11.2026, ogłoszona
+   18.12.2026, wchodzi w życie 31.12.2026), art. 2 pkt 2 lit. b: „art. 1 pkt 24 w zakresie art.
+   106ni ust. 1–3 i 5–7, który wchodzi w życie z dniem 1 stycznia 2028 r.". ELI metadata links it to
+   Sejm druk 3245. Tier 1. HIGH. Verified.
+4. **Podręcznik KSeF 2.0 cz. I, s. 14: „Od 1 stycznia 2027 r. Brak możliwości wystawiania faktur
+   przy użyciu kas rejestrujących…".** This brief, fact 3. Tier 2. HIGH. Verified earlier in the KB;
+   the 06082026 edition is still the current listing entry (`pnpm check:sources --offline`,
+   2026-12-24: no stale citations).
+5. **MF legal-basis page (`docs/knowledge-base/sources-text/ksef-legal-basis.txt`, section „Faktury
+   z kas rejestrujących"):** „Do końca 2026 r. podatnicy obowiązani do wystawiania faktur
+   ustrukturyzowanych mogą wystawiać faktury elektroniczne lub faktury w postaci papierowej przy
+   zastosowaniu kas rejestrujących oraz paragony fiskalne uznane za faktury." Tier 3. HIGH. Local
+   snapshot of the MF page; it does not mention the cash-register regulation.
+
+The regulation (all verified live 2026-12-24 in Dz.U. 2026 poz. 1659):
+
+6. **Identity.** „Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 grudnia 2026 r. zmieniające
+   rozporządzenie w sprawie kas rejestrujących", Dz.U. 2026 poz. 1659, published („Warszawa, dnia 10
+   grudnia 2026 r.") on 10.12.2026; signed „wz. J. Neneman". It amends „rozporządzeniu Ministra
+   Finansów z dnia 25 czerwca 2025 r. w sprawie kas rejestrujących (Dz. U. poz. 845)" (§ 1). Issuer
+   is the Minister Finansów i Gospodarki, not „Minister Finansów". Tier 1. HIGH.
+7. **Legal basis.** „Na podstawie art. 111 ust. 7a oraz art. 145a ust. 15 ustawy z dnia 11 marca
+   2004 r. o podatku od towarów i usług". Both are cited. Tier 1. HIGH.
+8. **In force.** § 6: „Rozporządzenie wchodzi w życie z dniem 1 stycznia 2027 r." No provision has a
+   different date. ELI: entryIntoForce 2027-01-01. Tier 1. HIGH.
+9. **Deletion of „faktura" / „faktura anulowana".** § 1 pkt 1 lit. a: in § 2 pkt 1 lit. a and lit. b
+   „skreśla się wyrazy „ , fakturę, fakturę anulowaną""; lit. b-c: in § 2 pkt 17 „albo fakturze", in
+   pkt 18 „albo fakturze anulowanej". Further: § 6 ust. 1 pkt 1 deletes „zamiast paragonu fiskalnego
+   podatnicy mogą wystawić fakturę przy użyciu kasy i wydać ją nabywcy;" and pkt 10 „lub faktury"; §
+   12 ust. 2 and § 30 drop „faktury i faktury anulowanej" / „faktur i faktur anulowanych"; § 29 ust.
+   1 pkt 9 drops „osobno dla paragonów i faktur", pkt 17 is repealed; załącznik nr 1 drops
+   „(faktura)". Tier 1. HIGH.
+10. **Invoice fields removed.** § 1 pkt 14: in załącznik nr 4 (wzór protokołu z odczytu zawartości
+    pamięci fiskalnej), pkt VII część B, the fields „Liczba faktur:", „Liczba faktur anulowanych:",
+    „Wartość faktur anulowanych:" are deleted. Correction of the earlier secondary report: the
+    regulation amends the read-out protocol template, not the definitions of raport fiskalny dobowy
+    / okresowy themselves. Tier 1. HIGH.
+11. **Transitional rules.** § 2: returns and complaints for sales documented by a faktura z kasy
+    issued before 1.01.2027 follow the old rules („stosuje się przepisy dotychczasowe"). § 3: old
+    declarations (oświadczenia) stay valid. § 4: for kasy with electronic or paper copy, „raporty
+    fiskalne dobowe obejmujące dobę przypadającą przed dniem wejścia w życie niniejszego
+    rozporządzenia wystawia się według przepisów dotychczasowych". § 5: read-out protocols covering
+    kasa work before 1.01.2027 use the old template. Correction: the transitional rule covers daily
+    reports and read-out protocols, not a „periodic/monthly report for December 2026"; the
+    regulation says nothing about periodic reports. Tier 1. HIGH.
+12. **Other changes.** New § 20a (on-line kasy may issue an electronic paragon fiskalny with the
+    buyer's consent; paragon fiskalny anulowany paper or electronic); § 21 ust. 3 pkt 2 (proof of
+    kasa purchase: KSeF number when the purchase invoice is in KSeF). Tier 1. HIGH.
+13. **The 20 000 zł exemption limit.** Not touched by poz. 1659 (the text has no provision on
+    exemptions). The limit sits in a separate exemptions regulation, not extracted in the KB.
+    Status: absence verified in poz. 1659 only.
+
+### What changes the answer
+
+- A further act amending art. 145n, art. 111 ust. 3a, or the regulation w sprawie kas rejestrujących
+  (Dz.U. 2025 poz. 845) after poz. 1659. None in the DU 2026 ELI list up to poz. 1769 as of
+  2026-12-24.
+- Unchanged by this regulation: the buyer-side rules in facts 4-8 of this brief (KSeF for a taxpayer
+  buyer, art. 106b ust. 5 NIP on the paragon, art. 106h ust. 1 documentation).
+
+### Unsettled
+
+- A faktura z kasy issued in 2026 and corrected in 2027 (see `korekta-faktury-spoza-ksef-2027.md`,
+  open item 6): poz. 1659 § 2 keeps the old rules only for the separate record of returns and
+  complaints („odrębna ewidencja zwrotów towarów i uznanych reklamacji"); it says nothing about the
+  form of the corrective invoice itself.
+- An equivalent of art. 145n ust. 4 for 2027 (no double-counting of a KSeF invoice for a sale
+  already in the daily report): poz. 1659 does not address VAT records.
+
+### Not added to sources.json
+
+`docs/knowledge-base/sources.json` is the freshness monitor state (MF listings, pages, GitHub files,
+the XSD hash, and one `sejm-eli-du` entry tracking the max Dz.U. position). It has no per-act
+entries, so poz. 1659 was not added there.
