@@ -2,10 +2,11 @@
 
 **Requested by:** Orchestrator (content planning) **Date:** 2026-12-25 **Freshness:** written from
 the repo KB only. Official hosts were blocked from this environment on 2026-12-25 (one test fetch:
-`www.zus.pl` → proxy 403). **No fact below was fetched live in this run.** Each fact gives the KB
-brief it comes from and that brief's own live-fetch date. **For content:** blog post (PL) „Składki
-ZUS 2027: ile zapłaci JDG co miesiąc”. **Persona:** Ania, JDG, no employees, pays ZUS only for
-herself.
+`www.zus.pl` → proxy 403). Each fact gives the KB brief it comes from and that brief's own
+live-fetch date. **All cited URLs were then fetched live locally on 2026-12-25; see „Live
+verification 2026-12-25” at the end, which overrides the NOT IN KB / OPEN labels it resolves.**
+**For content:** blog post (PL) „Składki ZUS 2027: ile zapłaci JDG co miesiąc”. **Persona:** Ania,
+JDG, no employees, pays ZUS only for herself.
 
 **Scope note:** outside the KSeF/MF corpus. Tier 1 = statutes and acts (ustawa o systemie
 ubezpieczeń społecznych „sus”, t.j. Dz.U. 2026 poz. 1474; ustawa wypadkowa, t.j. Dz.U. 2025 poz.
@@ -40,8 +41,8 @@ estimated here.
 
 - **ZUS publishes its 2027 table** on [S6]: its amounts replace facts 14–17 (DERIVED) and any
   difference must be checked (rates, accident rate, rounding).
-- **Mały ZUS Plus:** individual base between 1 485,00 and 6 019,80 zł (DERIVED bounds); amount
-  depends on 2026 income (fact 8; `maly-zus-plus-2027.md`).
+- **Mały ZUS Plus:** individual base between 1 485,00 and 6 019,80 zł (DERIVED bounds; art. 18c ust.
+  2 confirmed live 2026-12-25); amount depends on 2026 income (fact 8; `maly-zus-plus-2027.md`).
 - **Preferential period (first 24 calendar months):** base 1 485,00 zł, no FP/FS (facts 6, 12).
 - **Ulga na start:** no social contributions, only the health contribution (fact 9; the 6-month
   length is NOT IN KB).
@@ -71,9 +72,9 @@ estimated here.
 2. **Minimum wage from 1 January 2027 = 4 950 zł.** Dz.U. 2026 poz. 1213 § 1 (Rozporządzenie Rady
    Ministrów z 14 września 2026 r.). — [S19] via `wakacje-skladkowe.md` fact 63; confirmed
    2026-12-18 (`maly-zus-plus-2027.md`) Tier 1 Confidence: HIGH OFFICIAL Ania-relevant: yes
-3. **ZUS 2027 amounts not published as of the last KB check (2026-12-18).** The ZUS page „Wysokość
-   składek za osoby prowadzące działalność gospodarczą” [S6] (dated 2 February 2026) „still shows
-   only 2026 (5 652 zł; 1441,80 zł)”. The ZUS news feed was re-checked on 2026-12-23 by
+3. **ZUS 2027 amounts not published as of 2026-12-25 (live check; see the end).** The ZUS page
+   „Wysokość składek za osoby prowadzące działalność gospodarczą” [S6] (dated 2 February 2026)
+   „still shows only 2026 (5 652 zł; 1441,80 zł)”. The ZUS news feed was re-checked on 2026-12-23 by
    `pnpm check:sources`; the only item recorded (22.12.2026, FUS subsidy) brought „no change to
    contributions or rules” (`CHANGELOG.md`, 2026-12-23). For 2026 the news item was titled
    „Informacja o wysokości składek na ubezpieczenia społeczne w 2026 r.”; the 2026 table carries the
@@ -269,14 +270,15 @@ that reproduces all 2026 ZUS figures (section C). Computed with Python `decimal`
 | [S18] | Obwieszczenie MRPiPS z 3 listopada 2026 r., M.P. 2026 poz. 1098                          | https://api.sejm.gov.pl/eli/acts/MP/2026/1098/text.pdf                                                        | 2026-12-18                 |
 | [S19] | Rozporządzenie RM z 14 września 2026 r. (płaca minimalna 2027), Dz.U. 2026 poz. 1213     | https://api.sejm.gov.pl/eli/acts/DU/2026/1213/text.pdf                                                        | 2026-12-18                 |
 | [S3]  | ZUS, „Zwolnienie z opłacenia składek ZUS – wakacje składkowe” (26.06.2026)               | https://www.zus.pl/-/zwolnienie-z-op%C5%82acania-sk%C5%82adek-zus-wakacje-sk%C5%82adkowe                      | 2026-11-20                 |
-| [M2]  | ZUS, „Mały ZUS plus”                                                                     | https://www.zus.pl/firmy/przedsiebiorco-przeczytaj-wazne/maly-zus-plus                                        | 2026-12-18                 |
+| [M2]  | ZUS, „Mały ZUS plus – zgłoszenie do ubezpieczeń” (29.12.2023, about 2024 registration)   | https://www.zus.pl/firmy/przedsiebiorco-przeczytaj-wazne/maly-zus-plus                                        | 2026-12-18                 |
 | [M8]  | biznes.gov.pl, „Mniejsze składki ZUS – ulga Mały ZUS Plus”                               | https://www.biznes.gov.pl/pl/portal/00284                                                                     | 2026-12-18                 |
 | [S14] | Ustawa wypadkowa, t.j. Dz.U. 2025 poz. 1644, art. 28                                     | https://api.sejm.gov.pl/eli/acts/DU/2025/1644/text.pdf                                                        | per `pkd-2025.md`          |
 | OP    | Ordynacja podatkowa, t.j. Dz.U. 2026 poz. 622, art. 12 § 5 (amended Dz.U. 2026 poz. 846) | https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf ; https://api.sejm.gov.pl/eli/acts/DU/2026/846/text.pdf | 2026-12-19                 |
 | UZ    | Ustawa o świadczeniach opieki zdrowotnej, t.j. Dz.U. 2025 poz. 1461, art. 81             | https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text.pdf                                                        | 2026-12-19                 |
 | News  | ZUS, Aktualności (watch for the 2027 table)                                              | https://www.zus.pl/o-zus/aktualnosci                                                                          | 2026-12-23 (check:sources) |
 
-None of these URLs was fetched in this run (2026-12-25).
+All URLs except [M8] and UZ were fetched live on 2026-12-25 (HTTP 200); see the next-to-last
+section.
 
 ## Contradictions & Ambiguities
 
@@ -363,3 +365,54 @@ Internal links: `/blog/maly-zus-plus-2027`, `/blog/wakacje-skladkowe-zus`,
 - Accident rate for the next rok składkowy (fact 11).
 - Any act amending sus art. 18, 18a, 18c or the rates; druk 1940 (Mały ZUS Plus limit) not enacted
   as of 2026-12-18.
+
+## Live verification 2026-12-25 (local machine, all HTTP 200)
+
+- **[S6] ZUS table:** still „Informacja o wysokości składek na ubezpieczenia społeczne w 2026 r.”
+  (dated 2 lutego 2026), „Składki za styczeń – grudzień 2026 roku”; all 2026 amounts in section C
+  match. Footnote [2]: „Składkę na ubezpieczenie wypadkowe w wyliczeniu ustaliliśmy stosując stopę
+  procentową 1,67%”. Footnote [3] (FP i FS): „Nie opłacasz składki na te fundusze, gdy skończyłaś 55
+  lat (kobiety) albo skończyłeś 60 lat (mężczyźni).” Footnote [1]: „Roczna podstawa wymiaru na
+  ubezpieczenia emerytalne i rentowe w 2026 roku może wynosić maksymalnie 282 600 zł.” Health
+  minimum skala/liniowy 432,54 zł „za miesiące od lutego 2026 r. do stycznia 2027 r.” confirmed.
+- **ZUS Aktualności:** newest items 22.12.2026 („ZUS oddaje do budżetu kolejne pieniądze”) back to
+  1.12.2026; none on 2027 contribution amounts. Facts 14–17 stay DERIVED.
+- **M.P. 2026 poz. 1098** (obwieszczenie z 3 listopada 2026 r., ogłoszone 4 listopada): „kwota
+  ograniczenia rocznej podstawy wymiaru składek na ubezpieczenia emerytalne i rentowe w roku 2027
+  wynosi 300 990 zł, a przyjęta do jej ustalenia kwota prognozowanego przeciętnego wynagrodzenia
+  wynosi 10 033 zł”. The cap covers **emerytalne and rentowe only** (title and text).
+- **Dz.U. 2026 poz. 1213 § 1:** „Od dnia 1 stycznia 2027 r. ustala się minimalne wynagrodzenie za
+  pracę w wysokości 4950 zł.” Full title: „w sprawie wysokości minimalnego wynagrodzenia za pracę
+  oraz wysokości minimalnej stawki godzinowej w 2027 r.”
+- **Sus (Dz.U. 2026 poz. 1474):** art. 18 ust. 8: „zadeklarowana kwota, nieniższa jednak niż 60 %
+  prognozowanego przeciętnego wynagrodzenia miesięcznego […] Składka w nowej wysokości obowiązuje od
+  dnia 1 stycznia do dnia 31 grudnia danego roku” (resolves fact 18 for the standard base). Art. 18a
+  ust. 1: „w okresie pierwszych 24 miesięcy kalendarzowych od dnia rozpoczęcia wykonywania
+  działalności gospodarczej […] nieniższa jednak niż 30 % kwoty minimalnego wynagrodzenia”; ust. 2
+  exclusions: business in the last 60 months, work for a former employer. Art. 18aa ust. 1 and 3:
+  after ulga na start the 24 months count „od dnia objęcia ubezpieczeniami”. Art. 18c ust. 1–2:
+  revenue ≤ 120 000 zł; base not above 60% of the forecast wage, not below 30% of the minimum wage
+  „obowiązującego w styczniu danego roku”. Art. 19 ust. 1 and 3: annual cap for emerytalne and
+  rentowe; art. 20 ust. 2: the cap does not apply to the chorobowe and wypadkowe base. Art. 22 ust.
+  1: 19,52% / 8,00% / 2,45% / 0,40–8,12% (resolves V2 except FP/FS). Art. 31 refers to Ordynacja
+  art. 12. Art. 47 ust. 1 pkt 4: „do 20 dnia następnego miesiąca – dla pozostałych płatników
+  składek”; the DRA exemptions of ust. 2d–2fb do not cover a JDG. Art. 8 ust. 6a as quoted in
+  fact 9.
+- **Ustawa wypadkowa (Dz.U. 2025 poz. 1644):** art. 2 pkt 8: „rok składkowy” = period „od dnia 1
+  kwietnia danego roku do dnia 31 marca następnego roku”; art. 28 ust. 1 as in fact 11. The
+  regulation on differentiating the rate (t.j. Dz.U. 2025 poz. 1874, annex 1) tops out at 3,33% for
+  the groups → 50% = 1,665 → 1,67%. ELI lists no amendment of that regulation published in 2026
+  (last: Dz.U. 2025 poz. 1292). So 1,67% is certain for January–March 2027; from April 2027 only if
+  no amendment appears before then (OPEN; amendments historically come in March).
+- **Ordynacja (Dz.U. 2026 poz. 622) art. 12 § 5:** wording as in fact 19. 2027 calendar: the 20th
+  falls on Sat 20.02, Sat 20.03, Sun 20.06, Sat 20.11; no public holiday falls on a 20th in 2027
+  (Easter 28.03, Corpus Christi 27.05). Shifts to 22.02, 22.03, 21.06, 22.11 confirmed.
+- **[S3] wakacje składkowe (26.06.2026):** one month per year; emerytalne, rentowe, wypadkowe,
+  dobrowolne chorobowe and FP/FS „jeśli je opłacasz”; not health; application „w miesiącu
+  wcześniejszym niż ten, za który chcesz uzyskać zwolnienie”; ≤ 10 insured „wliczając siebie” in the
+  month before the application.
+- **[M2]** is a 29.12.2023 page on registering for 2024; it does not state the 120 000 zł condition
+  or the base bounds. The post now cites sus art. 18c for those.
+- **Arithmetic:** facts 14–17 and the 2026 table recomputed with Python `decimal`, half-up per
+  component: all match. The FP/FS split rates were not read in any source in this run (still NOT IN
+  KB).
