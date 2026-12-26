@@ -62,12 +62,21 @@ brief that recorded it) · **Ania-relevant**.
 2. **January 2027 is still at the 432,54 zł minimum.** Follows from the ZUS period „od lutego 2026
    r. do stycznia 2027 r.” · OFFICIAL (period) · [S6] via [ZUS27] fact 22 · Tier 2 · HIGH · Live:
    yes, 2026-12-25 · Ania: yes
-3. **Rate: 9% (skala); 4,9% (liniowy).** No KB brief quotes the rate provision of UZ (art. 79) or
-   any official source stating 9% or 4,9%. Consistency check only: 9% × 4 806 zł = 432,54 zł exactly
-   (Python `decimal`), matching the ZUS minimum. · **NOT IN KB** · verify in UZ art. 79 (and art. 81
-   for the base) · Tier 1 · — · Live: no · Ania: yes
-4. **Minimum-base rule (minimum wage in force on 1 January of the year, for the months February –
-   January) and the term „rok składkowy”.** Not quoted in any KB brief. The KB quotes UZ art. 81
+3. **Rate: 9% (skala); 4,9% (liniowy).** VERIFIED live 2026-12-26: UZ art. 79 ust. 1 („Składka na
+   ubezpieczenie zdrowotne wynosi 9 % podstawy wymiaru składki, z zastrzeżeniem art. 79a […]”);
+   liniowy in **art. 79a ust. 1** (not art. 79/81): „4,9 % podstawy wymiaru składki, jednak nie
+   mniej niż kwota odpowiadająca 9 %: 1) minimalnego wynagrodzenia obowiązującego w pierwszym dniu
+   roku składkowego […]”; art. 79a ust. 2 extends this to IP Box (art. 30ca). Earlier note:
+   Consistency check only: 9% × 4 806 zł = 432,54 zł exactly (Python `decimal`), matching the ZUS
+   minimum. · **NOT IN KB** · verify in UZ art. 79 (and art. 81 for the base) · Tier 1 · — · Live:
+   no · Ania: yes
+4. **Minimum-base rule (minimum wage in force on the first day of the contribution year, i.e. 1
+   February; the year runs February – January) and the term „rok składkowy”.** VERIFIED live
+   2026-12-26: UZ art. 81 ust. 2 zdanie drugie („obowiązuje od 1 lutego danego roku do 31 stycznia
+   roku następnego, zwanego dalej „rokiem składkowym””), ust. 2d (monthly base not lower than
+   „minimalnego wynagrodzenia obowiązującego w pierwszym dniu roku składkowego”), ust. 2b (annual).
+   ZUS [S6] uses the same wording („100% minimalnego wynagrodzenia obowiązującego w pierwszym dniu
+   roku składkowego – 4 806 zł”). Earlier note: not quoted in any KB brief. The KB quotes UZ art. 81
    only for ust. 2 / 2e (annual base, by reference to PIT art. 27, 30c, 30ca and to ryczałt), ust.
    2k, 2ka, 2l (reconciliation) and ust. 2m–2zf (changed by Dz.U. 2026 poz. 1713) ([K] fact 18). ·
    **NOT IN KB** · verify UZ art. 81 (ust. 2, 2a–2b or wherever the minimum is set) · Tier 1 · — ·
@@ -90,10 +99,15 @@ brief that recorded it) · **Ania-relevant**.
    bases (60% / 100% / 180% of the average monthly wage in the business sector in Q4 of the previous
    year incl. profit payouts, announced by the Prezes GUS).** No KB brief quotes UZ art. 81 ust. 2e
    wording, the thresholds or the percentages; the KB records only that ust. 2e sets the ryczałt
-   annual base ([K] fact 18). Consistency check only (DERIVED, do not publish): the 2026 amounts
-   divided by 9% and by 0,6 / 1,0 / 1,8 all give ≈ 9 228,64–9 228,70 zł, i.e. one common
-   average-wage figure; that GUS figure itself is NOT IN KB. · **NOT IN KB** · verify UZ art. 81
-   ust. 2e (and the related rate/base provisions) · Tier 1 · — · Live: no · Ania: yes
+   annual base ([K] fact 18). VERIFIED live 2026-12-26 in UZ art. 81 ust. 2e (annual, by
+   calendar-year revenue) and ust. 2f (monthly, by revenue „osiągnięte od początku roku
+   kalendarzowego”): 60% / 100% / 180%, thresholds 60 000 zł and 300 000 zł, „włącznie z wypłatami z
+   zysku, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w […] „Monitor Polski””; ZUS
+   [S6]: Q4 2025 figure 9 228,64 zł (M.P. 2026 poz. 117). Consistency check only (DERIVED, do not
+   publish): the 2026 amounts divided by 9% and by 0,6 / 1,0 / 1,8 all give ≈ 9 228,64–9 228,70 zł,
+   i.e. one common average-wage figure; that GUS figure itself is NOT IN KB. · **NOT IN KB** ·
+   verify UZ art. 81 ust. 2e (and the related rate/base provisions) · Tier 1 · — · Live: no · Ania:
+   yes
 8. **2027 ryczałt amounts: not published, do not estimate.** They depend on the GUS Q4 2026 figure
    (published in January 2027 per the commonly stated rule, NOT IN KB). The KB holds no 2027 input
    for them ([ZUS27] fact 21: „2027 health amounts: do not estimate”). Which months the 2027 ryczałt
@@ -157,16 +171,22 @@ brief that recorded it) · **Ania-relevant**.
     Dz.U. 2025 poz. 1537, 1739; 2026 poz. 203, 791, 972, 986, 1007, 1556, 1713. The KB records only
     that **none touches art. 81 ust. 2k–2l**, and that **poz. 1713** (published 16.12.2026) changes
     art. 81 ust. 2m–2zf (refund mechanics) with effect 9 months after publication (its art. 11 pkt
-    2; about mid-September 2027). **Whether any of them changes art. 79, art. 81 ust. 2, 2a–2e
-    (rates, minimum base, ryczałt bands) for 2027: not recorded in the KB → to verify locally.** ·
-    OFFICIAL (narrow), OPEN (broad) · Tier 1 · HIGH (narrow) · Live: yes, 2026-12-19 · Ania: yes
-16. **Change of the form of taxation for 2027 (pointer).** PIT art. 9a ust. 2, 2a; ryczałt act art.
-    9 ust. 1, 1a: statement by the 20th of the month after the month of the first 2027 revenue (by
-    year-end if first revenue in December); first revenue in January → 20.02.2027 (Sat) → Monday
-    22.02.2027 if Ordynacja art. 12 § 5 applies to the statement (MEDIUM). The KB has no brief on
-    how the health contribution changes when the form changes mid-reconciliation (NOT IN KB). ·
-    OFFICIAL (deadline) · [K] fact 10 · Tier 1 · HIGH (wording), MEDIUM (shift) · Live: yes,
-    2026-12-19 · Ania: yes (pointer only)
+    2; about mid-September 2027). **VERIFIED live 2026-12-26 via ELI (DU/2004/2135 „Akty
+    zmieniające”):** the full list after t.j. 1461 is 2025 poz. 1537, 1739; 2026 poz. 26, 203, 791,
+    972, 986, 1007, 1540, 1542, 1556, 1618, 1703, 1713, 1733. None changes art. 79, 79a or art. 81
+    ust. 2–2l (1542: art. 81 ust. 2zd pkt 2; 1556: art. 81 ust. 8; 1713: ust. 2m–2zf). Signed but
+    not yet in ELI: Sejm druk 3157 (medical staff pay, signed 2026-12-11), no health-contribution
+    changes. The government bill lowering the contribution (Sejm druk 838) was vetoed by the
+    President on 2025-05-07 and not re-passed. · OFFICIAL (narrow), OPEN (broad) · Tier 1 · HIGH
+    (narrow) · Live: yes, 2026-12-19 · Ania: yes
+16. **Change of the form of taxation for 2027 (pointer).** PIT art. 9a ust. 2–2b; ryczałt act art. 9
+    ust. 1–1b (ust. 2b / 1b cover resignation in later years; verified live 2026-12-26; t.j. 592 and
+    843 are still the latest consolidated texts per ELI): statement by the 20th of the month after
+    the month of the first 2027 revenue (by year-end if first revenue in December); first revenue in
+    January → 20.02.2027 (Sat) → Monday 22.02.2027 if Ordynacja art. 12 § 5 applies to the statement
+    (MEDIUM). The KB has no brief on how the health contribution changes when the form changes
+    mid-reconciliation (NOT IN KB). · OFFICIAL (deadline) · [K] fact 10 · Tier 1 · HIGH (wording),
+    MEDIUM (shift) · Live: yes, 2026-12-19 · Ania: yes (pointer only)
 17. **Deductibility (skala: none; liniowy: deduction up to an annual limit; ryczałt: 50% from
     revenue).** No KB brief records any of these rules or the liniowy limit amount. · **NOT IN KB**
     · omit or verify in PIT act (t.j. Dz.U. 2026 poz. 592) and ryczałt act (t.j. Dz.U. 2025
@@ -249,6 +269,25 @@ Internal links: `/blog/skladki-zus-2027`, `/blog/kalendarz-jdg-2027`, `/blog/mal
   ZUS poda w komunikacie, więc go nie szacujemy.” A post giving 445,50 zł must frame it as „nasze
   wyliczenie” (as `maly-zus-plus-2027.mdx` does for the bounds), or the other post becomes
   inconsistent in tone, not in substance.
+
+## Live verification 2026-12-26 (local, all hosts reachable)
+
+- UZ t.j. Dz.U. 2025 poz. 1461 (still the latest t.j. per ELI): art. 79, 79a, 81 ust. 2, 2b, 2d, 2e,
+  2f, 2k–2l, 87 ust. 1 read in full; facts 3, 4, 7, 13 confirmed (see notes in the facts).
+- Dz.U. 2026 poz. 1213 § 1: 4950 zł from 1 January 2027. 9% × 4 806 = 432,54; 9% × 4 950 = 445,50;
+  difference 12,96 (Python `decimal`).
+- ZUS [S6] (dated 2 lutego 2026): still the 2026 table; skala/liniowy minimum 432,54 zł „za miesiące
+  od lutego 2026 r. do stycznia 2027 r.”; ryczałt 498,35 / 830,58 / 1 495,04 zł (bases 5 537,18 / 9
+  228,64 / 16 611,55 zł). No 2027 health amounts on [S6] or in the ten latest ZUS Aktualności items.
+  ZUS site search is JavaScript-only and could not be queried.
+- GUS komunikaty list: latest wage obwieszczenie is for November 2026; no Q4 2026 figure.
+- biznes.gov.pl 00284: „Mały ZUS dotyczy tylko składek na ubezpieczenia społeczne. Nie obejmuje
+  składki zdrowotnej, którą trzeba płacić w pełnej wysokości.” ZUS [S3]: „Wakacje składkowe nie
+  obejmują Twoich składek na ubezpieczenie zdrowotne […]”.
+- Health contribution deadline: UZ art. 87 ust. 1 („w trybie i na zasadach oraz w terminie
+  przewidzianych dla składek na ubezpieczenie społeczne”) → sus art. 47 ust. 1 pkt 4; sus art. 31 →
+  OP art. 12 § 5. 20.02.2027 and 20.03.2027 are Saturdays → Monday 22.02 / 22.03; 20.05.2027 is a
+  Thursday.
 
 ## Freshness Markers
 
