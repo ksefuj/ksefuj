@@ -1,11 +1,30 @@
 # Research Brief: Ścisła walidacja XML w KSeF od 19.10.2026
 
 **Requested by:** human (content backlog item `ksef-scisla-walidacja-xml-19-10`) **Date:**
-2026-10-07 (updated 2026-11-08, 2026-11-22, 2026-12-13) **Freshness:** 2026-12-13 (stan repo
-CIRFMF/ksef-api: HEAD `5e35900`, 2026-12-07; issue #718 przez `gh api`; komunikaty techniczne MF
-odczytane na żywo 2026-12-13, zob. „Update 2026-12-13") **For content:** „KSeF od 19.10.2026 odrzuci
-XML z instrukcjami" (PL), „Strict XML validation in KSeF from 19 Oct 2026" (EN); aktualizacja
+2026-10-07 (updated 2026-11-08, 2026-11-22, 2026-12-13, 2026-12-27) **Freshness:** 2026-12-27 (stan
+repo CIRFMF/ksef-api: HEAD `ac7de0f`, 2026-12-22; issue #718 i komunikaty techniczne MF ostatnio
+odczytane 2026-12-13, zob. „Update 2026-12-27") **For content:** „KSeF od 19.10.2026 odrzuci XML z
+instrukcjami" (PL), „Strict XML validation in KSeF from 19 Oct 2026" (EN); aktualizacja
 opublikowanego posta `apps/web/content/pl/blog/ksef-scisla-walidacja-xml.mdx`
+
+## Update 2026-12-27
+
+Ponowne sprawdzenie warunku z backlogu (termin re-checku 2026-12-27). Stan na 2026-12-27:
+
+- **Jedna nowa wersja API bez zmian w walidacji XML.** Płytki klon CIRFMF/ksef-api: HEAD `ac7de0f`
+  (2026-12-22, „changelog: update deployment dates”). `api-changelog.md` ma na górze wersję 2.11.1
+  (TEST, DEMO i PROD 22.12.2026): poprawka `issueDate` w `_metadata.json` eksportu paczki faktur
+  (POST `/invoices/exports`). Wpis nie zawiera słów „XML”, „Unicode”, „BOM” ani „odrzuc”. Wpis 2.4.0
+  nadal podaje 16.07.2026.
+- **`faktury/weryfikacja-faktury.md` bez zmian.** Nadal data 09.04.2026 i ta sama lista wymagań, bez
+  daty dla PROD; plik nie zmienił się w oknie ostatnich 60 commitów (granica klonu `0829d4b`,
+  2026-08-26).
+- **`open-api.json`:** `SystemWarning` i `/sessions/{referenceNumber}/invoices/failed` nadal są.
+- **Issue #718 i komunikaty techniczne: nie sprawdzone na żywo.** W tym środowisku `gh api` nie ma
+  dostępu do CIRFMF/ksef-api, a github.com/issues i ksef.podatki.gov.pl zwracają 403 z proxy. Post
+  datuje oba zdania na 13.12. Do sprawdzenia lokalnie.
+- **Wniosek:** warunek z backlogu nadal **nie jest spełniony**. W poście zmieniono datę stanu (13.12
+  → 27.12) i odwołanie do najnowszych wersji changelogu (2.11.0, 2.11.1).
 
 ## Update 2026-12-13
 
