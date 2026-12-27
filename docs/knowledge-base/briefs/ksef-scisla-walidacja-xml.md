@@ -2,8 +2,8 @@
 
 **Requested by:** human (content backlog item `ksef-scisla-walidacja-xml-19-10`) **Date:**
 2026-10-07 (updated 2026-11-08, 2026-11-22, 2026-12-13, 2026-12-27) **Freshness:** 2026-12-27 (stan
-repo CIRFMF/ksef-api: HEAD `ac7de0f`, 2026-12-22; issue #718 i komunikaty techniczne MF ostatnio
-odczytane 2026-12-13, zob. „Update 2026-12-27") **For content:** „KSeF od 19.10.2026 odrzuci XML z
+repo CIRFMF/ksef-api: HEAD `ac7de0f`, 2026-12-22; issue #718 i komunikaty techniczne MF odczytane na
+żywo 2026-12-27, zob. „Update 2026-12-27") **For content:** „KSeF od 19.10.2026 odrzuci XML z
 instrukcjami" (PL), „Strict XML validation in KSeF from 19 Oct 2026" (EN); aktualizacja
 opublikowanego posta `apps/web/content/pl/blog/ksef-scisla-walidacja-xml.mdx`
 
@@ -20,11 +20,16 @@ Ponowne sprawdzenie warunku z backlogu (termin re-checku 2026-12-27). Stan na 20
   daty dla PROD; plik nie zmienił się w oknie ostatnich 60 commitów (granica klonu `0829d4b`,
   2026-08-26).
 - **`open-api.json`:** `SystemWarning` i `/sessions/{referenceNumber}/invoices/failed` nadal są.
-- **Issue #718 i komunikaty techniczne: nie sprawdzone na żywo.** W tym środowisku `gh api` nie ma
-  dostępu do CIRFMF/ksef-api, a github.com/issues i ksef.podatki.gov.pl zwracają 403 z proxy. Post
-  datuje oba zdania na 13.12. Do sprawdzenia lokalnie.
+- **Issue #718 bez nowych wpisów (sprawdzone lokalnie 2026-12-27).** `gh api`: issue otwarte, 28
+  komentarzy, ostatni (i `updated_at`) 2026-06-24T13:15:51Z od `kw-cirf` (przesunięcie na
+  19.10.2026). Brak ogłoszenia egzekwowania na PROD.
+- **Komunikaty techniczne MF (odczytane na żywo 2026-12-27).** Od 18.11.2026 jeden nowy komunikat:
+  17.12.2026 „Informujemy o zaplanowanych pracach serwisowych w usługach profilu zaufanego i węzła
+  krajowego”; nic o walidacji XML.
+- **`faktury/weryfikacja-faktury.md`:** ostatni commit dotykający pliku to `f1f68ba` (2026-04-21).
 - **Wniosek:** warunek z backlogu nadal **nie jest spełniony**. W poście zmieniono datę stanu (13.12
-  → 27.12) i odwołanie do najnowszych wersji changelogu (2.11.0, 2.11.1).
+  → 27.12), odwołanie do najnowszych wersji changelogu (2.11.0, 2.11.1) oraz datę sprawdzenia issue
+  #718 i komunikatów (13.12 → 27.12).
 
 ## Update 2026-12-13
 
