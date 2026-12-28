@@ -2,7 +2,7 @@
 title: "Lista kontrolna KSeF przed 1 stycznia 2027 r."
 description: "Od 2027 r. znika limit 10 000 zł i wyjątek dla kas, więc kwota nie zwalnia faktur dla firm z KSeF. Kary z art. 106ni zaczną obowiązywać dopiero w 2028 r."
 date: 2026-03-31
-updated: 2026-12-19
+updated: 2026-12-28
 section: blog
 locale: pl
 slug: "ksef-checklist-przygotowanie"
@@ -25,8 +25,8 @@ sources:
     url: "https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r"
   - label: "Ustawa z 6 listopada 2026 r. o zmianie ustawy o VAT (Dz.U. 2026 poz. 1745)"
     url: "https://dziennikustaw.gov.pl/DU/2026/1745"
-  - label: "Zespół API KSeF: tokeny po 2026 r. (CIRFMF/ksef-api#834)"
-    url: "https://github.com/CIRFMF/ksef-api/issues/834"
+  - label: "Nowelizacja rozporządzenia w sprawie KSeF (tokeny), Dz.U. 2026 poz. 1771"
+    url: "https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
   - label: "FAQ MF, KSeF 2.0"
     url: "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20"
   - label: "FAQ MF, Najczęstsze pytania"
@@ -71,13 +71,13 @@ Fakturę do paragonu dla firmy wystawisz tylko wtedy, gdy paragon zawiera NIP na
 
 ### 3. Czym twój program loguje się do KSeF?
 
-Rozporządzenie w sprawie KSeF pozwala używać tokenów „do dnia 31 grudnia 2026 r.” (§ 13 ust. 1 pkt 1 Dz.U. 2025 poz. 1815). MF w Podręczniku KSeF 2.0 napisało, że „zdecydowało o zachowaniu tej metody uwierzytelniania na czas nieokreślony” i że rozporządzenie „zostanie odpowiednio znowelizowane”. Nowelizacji jeszcze nie ogłoszono.
+Tokeny zostają. Nowelizacja rozporządzenia w sprawie KSeF, ogłoszona 23 grudnia 2026 r., pozwala logować się tokenem dotychczasowego typu do 29 grudnia 2027 r., a token wygenerowany przed 1 stycznia 2027 r. jest ważny do 30 listopada 2027 r. (§ 13 rozporządzenia, Dz.U. 2025 poz. 1815, w nowym brzmieniu). Od 1 stycznia 2027 r. stałym sposobem logowania jest nowy token KSeF, ważny najwyżej 365 dni.
 
-Zespół API KSeF podał we wrześniu 2026 r., że tokeny wydane do 31 grudnia 2026 r. będą działać, ale ich ważność skończy się 30 listopada 2027 r. Od 1 stycznia 2027 r. tokeny mają być wydawane na nowych zasadach: MF doda nową wersję endpointu, a obecny ma działać w trybie zgodności. To informacja techniczna, nie przepis. Jeśli twój program wysyła faktury do KSeF tokenem, zapytaj dostawcę, czy przejdzie na nowe tokeny. Więcej w artykule o [tokenach KSeF po 2026 r.](/blog/tokeny-ksef-po-2026)
+Jeśli twój program wysyła faktury do KSeF tokenem, zapytaj dostawcę, kiedy przejdzie na nowy token KSeF albo certyfikat KSeF. Więcej w artykule o [tokenach KSeF po 2026 r.](/blog/tokeny-ksef-po-2026)
 
 <Source
-  href="https://github.com/CIRFMF/ksef-api/issues/834"
-  label="Zespół API KSeF, CIRFMF/ksef-api#834"
+  href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+  label="Dz.U. 2026 poz. 1771"
 />
 
 ### 4. Czy wiesz, od kiedy grożą kary?

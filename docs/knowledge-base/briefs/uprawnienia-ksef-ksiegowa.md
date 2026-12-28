@@ -50,7 +50,10 @@ jest osobą fizyczną i nie ma pieczęci kwalifikowanej albo gdy trzeba zgłosi�
 
 - Token po 31.12.2026: rozporządzenie § 13 dopuszcza tokeny do końca 2026 r., MF zapowiada ich
   utrzymanie. Nie znaleziono rozporządzenia zmieniającego (Dz.U. 2026 poz. 169 zmienia tylko § 13
-  ust. 1 pkt 2 i § 15 pkt 2, daty lutowe). Post nie opiera się na tokenach.
+  ust. 1 pkt 2 i § 15 pkt 2, daty lutowe). Post nie opiera się na tokenach. Update 2026-12-28:
+  rozporządzenie zmieniające opublikowane, Dz.U. 2026 poz. 1771 (tokeny starego typu do 29.12.2027;
+  stały „token KSeF” od 1.01.2027; nowe uprawnienie „obsługi identyfikatorów zbiorczych”, § 3 ust. 1
+  pkt 5). `rozporzadzenie-ksef-i-tokeny.md` E1–E10.
 - AP nie pokazuje „zarządzania uprawnieniami" na liście zakresu dla osoby fizycznej; nadaje się je
   przez „Dodaj administratora". Dokładne nazwy menu mogą się zmienić z kolejną edycją podręcznika.
 - Czy konkretny program księgowy nadaje uprawnienia przez własny interfejs: zależy od dostawcy (poza

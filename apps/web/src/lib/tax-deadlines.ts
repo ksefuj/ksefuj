@@ -47,7 +47,7 @@ export const DEFAULT_PROFILE: Profile = {
 };
 
 /** Bump when any date or rule below changes. Used as DTSTAMP so the calendar feed is deterministic. */
-export const DEADLINES_DATA_VERSION = "2026-12-19T18:00:00Z";
+export const DEADLINES_DATA_VERSION = "2026-12-28T12:00:00Z";
 /** Day the dates were last checked against the sources (`YYYY-MM-DD`). */
 export const DEADLINES_CHECKED_ON = "2026-12-19";
 /** Polish slug of the post with legal bases and sources. */
@@ -502,10 +502,7 @@ export function buildEvents(profile: Profile): DeadlineEvent[] {
         "ksefTokens",
         "ksefTokens",
         { month: 11, year: 2027 },
-        {
-          badges: ["uncertain"],
-          appliesTo: ["ksefTokens"],
-        },
+        { appliesTo: ["ksefTokens"] },
       ),
     );
   }

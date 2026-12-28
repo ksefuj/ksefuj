@@ -194,7 +194,11 @@ wystawiania faktur lub uprawnienie do obsługi identyfikatorów zbiorczych”, f
 permission comes from the draft amendment RCL 12416152, „Proces legislacyjny w toku”. [NK]:
 „wystawca, jak i np. odbiorca faktur czy podmiot trzeci związany z fakturą”. Extends fact 6
 („wystawca albo odbiorca”). Same seller (Podmiot1) on all invoices; buyers may differ ([CZ3] s. 74;
-[IZ] pyt. 3–4). Confidence: HIGH (the third permission: draft law, MEDIUM).
+[IZ] pyt. 3–4). Confidence: HIGH (the third permission: draft law, MEDIUM). Update 2026-12-28: the
+permission „obsługi identyfikatorów zbiorczych” is now in the regulation (Dz.U. 2026 poz. 1771, § 3
+ust. 1 pkt 5, ust. 6–7 of Dz.U. 2025 poz. 1815, in force 1.01.2027): held by entities entitled to
+issue or access invoices; covers initiating, decoding, searching and browsing collective
+identifiers. HIGH.
 
 N4. **Optional data and immutability.** Optional amount, currency code and invoice description
 „maks. 512 znaków” when generating ([CZ3] s. 78; [NK]; [IZ] pyt. 20); no edit or deletion after

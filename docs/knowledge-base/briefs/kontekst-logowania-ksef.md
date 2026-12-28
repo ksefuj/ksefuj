@@ -38,6 +38,9 @@ co najmniej jednego aktywnego uprawnienia w wybranym kontekście KSeF nie wpuśc
   26; in the new AP TEST since 16.12.2026 the tile is „Logowanie testowe”, fact 26, sub-item „Update
   2026-12-17”).
 - **Tokeny po 31.12.2026:** projekt reguł (100 tokenów na kontekst) nie jest prawem (fact 17).
+  Update 2026-12-28: tokens after 2026 are now regulated (Dz.U. 2026 poz. 1771); the act does not
+  contain the 100-per-context limit. It allows limiting a certificate or token to one NIP or one
+  branch identifier (§ 6 ust. 2c). `rozporzadzenie-ksef-i-tokeny.md` E8.
 
 ## Key Facts
 

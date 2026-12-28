@@ -2,7 +2,7 @@
 title: "Kalendarz podatkowy i ZUS dla JDG na 2027 r."
 description: "Zaliczkę na PIT lub ryczałt i ZUS płacisz do 20., JPK_V7 i VAT do 25. dnia miesiąca. PIT-36, PIT-36L i PIT-28 za 2026 r. składasz do 30 kwietnia 2027 r."
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-28
 section: blog
 locale: pl
 slug: "kalendarz-jdg-2027"
@@ -48,8 +48,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/"
   - label: "podatki.gov.pl: Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna"
     url: "https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna"
-  - label: "CIRFMF/ksef-api#834: ważność tokenów KSeF po 2026 r."
-    url: "https://github.com/CIRFMF/ksef-api/issues/834"
+  - label: "Nowelizacja rozporządzenia w sprawie KSeF (tokeny), Dz.U. 2026 poz. 1771"
+    url: "https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
   - label: "ZUS: Prof. Uścińska: do 1 lutego przedsiębiorcy mogą się zgłaszać do Małego ZUS-u plus (2021)"
     url: "https://www.zus.pl/-/prof-uscinska-do-1-lutego-przedsiebiorcy-moga-sie-zglaszac-do-malego-zus-u-plus"
   - label: "ZUS: Zwolnienie z opłacania składek ZUS – wakacje składkowe"
@@ -119,9 +119,10 @@ Zaczynamy od grudnia 2026 r., bo część terminów z końca roku jeszcze przed 
 | nd 31.10  | wniosek o wakacje składkowe na listopad, bez przesunięcia                                                                       | chcących zwolnienia w listopadzie    |
 | pn 22.11  | ZUS i zaliczka za październik                                                                                                   | wszystkich                           |
 | czw 25.11 | JPK_V7M i VAT za październik, ewidencja JPK_V7K, VAT-UE                                                                         | czynnych podatników VAT              |
-| wt 30.11  | koniec działania tokenów KSeF wydanych do 31.12.2026 (według zespołu API)                                                       | wystawiających faktury tokenem       |
+| wt 30.11  | koniec ważności tokenów KSeF wygenerowanych przed 1.01.2027 (§ 13 ust. 3 rozporządzenia w sprawie KSeF)                         | wystawiających faktury tokenem       |
 | pn 20.12  | ZUS i zaliczka za listopad                                                                                                      | wszystkich                           |
 | pn 27.12  | JPK_V7M i VAT za listopad, ewidencja JPK_V7K, VAT-UE (25.12 to sobota i święto, 26.12 niedziela)                                | czynnych podatników VAT              |
+| śr 29.12  | ostatni dzień logowania do KSeF tokenem dotychczasowego typu (§ 13 ust. 1 pkt 1)                                                | wystawiających faktury tokenem       |
 | pt 31.12  | ostatni dzień wpłat na IKZE za 2027 r.; wpłać kilka dni wcześniej                                                               | oszczędzających na IKZE              |
 
 Za grudzień 2027 r. ZUS i zaliczkę rozliczasz do czwartku 20 stycznia 2028 r., a JPK_V7 i VAT do wtorku 25 stycznia 2028 r.
@@ -134,7 +135,7 @@ Tego samego dnia kasa fiskalna przestaje wystawiać faktury, a paragon z NIP nie
 
 Kary z art. 106ni (do 100% podatku z faktury, a bez wykazanego podatku 18,7% kwoty brutto) nie zaczną obowiązywać 1 stycznia 2027 r. Ustawa z 6 listopada 2026 r. (projekt UD477) przesuwa art. 106ni ust. 1–3 i 5–7 na 1 stycznia 2028 r. Ogłoszono ją 18 grudnia 2026 r. w Dz.U. 2026 poz. 1745, a w życie wchodzi 31 grudnia 2026 r. MF zapowiedziało odroczenie kar do końca 2027 r. już 16 września 2026 r. <Source href="https://dziennikustaw.gov.pl/DU/2026/1745" label="Dz.U. 2026 poz. 1745, art. 2" /> <Source href="https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r" label="MF, odroczenie kar KSeF do końca 2027 r." />
 
-Według rozporządzenia w sprawie KSeF tokeny wciąż tracą ważność 31 grudnia 2026 r., a projekt zmiany z 27 października 2026 r. nie stał się jeszcze prawem. Zespół API KSeF zapowiedział, że tokeny wydane do końca 2026 r. zadziałają do 30 listopada 2027 r. <Source href="https://github.com/CIRFMF/ksef-api/issues/834" label="CIRFMF/ksef-api#834" /> Od 1 stycznia 2027 r. ma też działać produkcyjna wersja Nowej Aplikacji Podatnika KSeF. Obecna aplikacja zostaje, a MF nie podało daty jej wyłączenia. <Source href="https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/" label="MF, Nowa Aplikacja Podatnika KSeF" /> <Source href="https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna" label="podatki.gov.pl, okres przejściowy aplikacji" />
+Tokeny KSeF zostają. Według nowelizacji rozporządzenia w sprawie KSeF, ogłoszonej 23 grudnia 2026 r., token wygenerowany przed 1 stycznia 2027 r. jest ważny do 30 listopada 2027 r. Od 1 stycznia 2027 r. dochodzi nowy token KSeF, ważny najwyżej 365 dni. <Source href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf" label="Dz.U. 2026 poz. 1771" /> Od 1 stycznia 2027 r. ma też działać produkcyjna wersja Nowej Aplikacji Podatnika KSeF. Obecna aplikacja zostaje, a MF nie podało daty jej wyłączenia. <Source href="https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/" label="MF, Nowa Aplikacja Podatnika KSeF" /> <Source href="https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna" label="podatki.gov.pl, okres przejściowy aplikacji" />
 
 ## Co jeszcze załatwiasz na początku roku?
 

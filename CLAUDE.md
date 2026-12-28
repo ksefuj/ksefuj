@@ -282,11 +282,14 @@ Follow official FA(3) specification (§2.6) decimal precision limits:
   announced. MF portal pages moved from `/aplikacja-podatnika-ksef-20/...` (404) to
   `/aplikacja-podatnika-ksef/...`.
 - Official API spec and changelog: https://github.com/CIRFMF/ksef-api (docs merged from ksef-docs)
-- KSeF tokens: the regulation (Dz.U. 2025 poz. 1815 §13) ends them 2026-12-31, but MF decided to
-  keep them; a draft amendment (RCL 12416152, 27 Oct 2026, not law) would keep pre-2027 tokens until
-  2027-11-30. API 2.10.0 put `rev2` tokens on TEST from 2026-11-16 (old token endpoints withdrawn
-  2027-09-30); API 2.10.1 (PROD 2026-12-01) schedules `rev2` token endpoints on DEMO 2026-12-30 and
-  PROD 2027-01-01; see `docs/knowledge-base/briefs/rozporzadzenie-ksef-i-tokeny.md`
+- KSeF tokens: Dz.U. 2026 poz. 1771 (published 2026-12-23) amends Dz.U. 2025 poz. 1815. From
+  2026-12-31 (§13): old-type tokens authenticate until 2027-12-29; generated before 2027-01-01 valid
+  until 2027-11-30; still generatable 2027-01-01 to 2027-09-30, valid 90 days. From 2027-01-01 the
+  "token KSeF" is a permanent method (§6 ust. 1 pkt 5), validity chosen by its creator, max 365
+  days, 90 by default (§6 ust. 2d); KSeF certificate valid 2 years (§6 ust. 2). The 24 h approval
+  and 100-tokens-per-context limit are API rules only. API: `rev2` token endpoints on DEMO
+  2026-12-30, PROD 2027-01-01; old token endpoints withdrawn 2027-09-30. See
+  `docs/knowledge-base/briefs/rozporzadzenie-ksef-i-tokeny.md`
 - Documentation portal: https://ksef.podatki.gov.pl/
 - Schema namespace: `http://crd.gov.pl/wzor/2025/06/25/13775/`
 - XSD URL: `https://crd.gov.pl/wzor/2025/06/25/13775/schemat.xsd`

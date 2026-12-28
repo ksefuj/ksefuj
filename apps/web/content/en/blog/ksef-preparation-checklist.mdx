@@ -2,7 +2,7 @@
 title: "KSeF checklist for 1 January 2027"
 description: "From 2027 the 10,000 PLN limit and cash-register exception end, so the amount no longer keeps B2B invoices out of KSeF. Art. 106ni fines only apply from 2028."
 date: 2026-03-31
-updated: 2026-12-19
+updated: 2026-12-28
 section: blog
 locale: en
 slug: "ksef-preparation-checklist"
@@ -25,8 +25,8 @@ sources:
     url: "https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r"
   - label: "Act of 6 November 2026 amending the VAT Act (Dz.U. 2026 poz. 1745)"
     url: "https://dziennikustaw.gov.pl/DU/2026/1745"
-  - label: "KSeF API team: tokens after 2026 (CIRFMF/ksef-api#834)"
-    url: "https://github.com/CIRFMF/ksef-api/issues/834"
+  - label: "Amendment to the KSeF regulation (tokens), Journal of Laws 2026, item 1771 (Polish)"
+    url: "https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
   - label: "FAQ MF, KSeF 2.0"
     url: "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20"
   - label: "FAQ MF, most common questions"
@@ -67,13 +67,13 @@ You can issue an invoice to a business for a receipt only if the receipt shows t
 
 ### 3. How does your software log in to KSeF?
 
-The KSeF regulation allows tokens until 31 December 2026 (§13(1)(1), Journal of Laws 2025, item 1815). In the KSeF 2.0 Handbook, the Ministry of Finance (MF) wrote that it has decided to keep this authentication method indefinitely and that the regulation will be amended accordingly. The amendment has not been published yet.
+Tokens stay. The amendment to the KSeF regulation, published on 23 December 2026, lets you log in with an old-type token until 29 December 2027, and a token generated before 1 January 2027 is valid until 30 November 2027 (§13 of Journal of Laws 2025, item 1815, as amended). From 1 January 2027 the new KSeF token is a permanent login method, valid for at most 365 days.
 
-In September 2026 the KSeF API team said that tokens issued by 31 December 2026 will keep working, but they expire on 30 November 2027, and from 1 January 2027 tokens are to be issued on new terms: MF will add a new version of the endpoint, and the existing one is to keep working in compatibility mode. This is technical guidance, not law. If your software sends invoices to KSeF with a token, ask your provider whether it will move to the new tokens. More in our article on [KSeF tokens after 2026](/en/blog/ksef-tokens-after-2026).
+If your software sends invoices to KSeF with a token, ask your provider when it will move to the new KSeF token or a KSeF certificate. More in our article on [KSeF tokens after 2026](/en/blog/ksef-tokens-after-2026).
 
 <Source
-  href="https://github.com/CIRFMF/ksef-api/issues/834"
-  label="KSeF API team, CIRFMF/ksef-api#834"
+  href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+  label="Journal of Laws 2026, item 1771"
 />
 
 ### 4. Do you know when penalties start?

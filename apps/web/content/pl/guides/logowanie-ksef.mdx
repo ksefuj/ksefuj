@@ -2,7 +2,7 @@
 title: "Logowanie do KSeF Profilem Zaufanym lub podpisem"
 description: "Do KSeF logujesz się przez login.gov.pl: Profilem Zaufanym, mObywatelem, bankiem lub e-dowodem, albo podpisem kwalifikowanym. Token jest dla programów."
 date: 2026-10-07
-updated: 2026-12-14
+updated: 2026-12-28
 section: guides
 locale: pl
 slug: "logowanie-ksef"
@@ -25,8 +25,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/komunikaty-techniczne/"
   - label: "CIRFMF ksef-api: uwierzytelnianie"
     url: "https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"
-  - label: "CIRFMF ksef-api: zgłoszenie 834 (tokeny po 2026)"
-    url: "https://github.com/CIRFMF/ksef-api/issues/834"
+  - label: "Nowelizacja rozporządzenia w sprawie KSeF, Dz.U. 2026 poz. 1771"
+    url: "https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
   - label: "CIRFMF ksef-api: certyfikaty KSeF (wniosek po tokenie niemożliwy)"
     url: "https://github.com/CIRFMF/ksef-api/blob/main/certyfikaty-KSeF.md"
 translations:
@@ -155,7 +155,7 @@ może założyć Profil Zaufany lub mObywatel, dokumenty KSeF nie rozstrzygają.
 Tokenem ani certyfikatem KSeF nie zalogujesz się do Aplikacji Podatnika. Służą programom do
 fakturowania, które łączą się z KSeF przez API. Program uwierzytelnia się podpisanym żądaniem (XAdES)
 albo tokenem KSeF. Certyfikat KSeF wygenerujesz po uwierzytelnieniu przez
-login.gov.pl, podpisem albo pieczęcią kwalifikowaną. Jest ważny najwyżej 2 lata. Po
+login.gov.pl, podpisem albo pieczęcią kwalifikowaną. Jest ważny 2 lata. Po
 uwierzytelnieniu tokenem certyfikatu KSeF nie wygenerujesz.
 
 <Source
@@ -171,27 +171,21 @@ uwierzytelnieniu tokenem certyfikatu KSeF nie wygenerujesz.
   label="CIRFMF ksef-api: certyfikaty KSeF"
 />
 
-### Co z tokenami po 31 grudnia 2026 r.
+### Co z tokenami w 2027 r.?
 
-Rozporządzenie pozwala używać tokenów do 31 grudnia 2026 r. (§ 13 ust. 1 pkt 1). Ministerstwo
-zdecydowało jednak, że je zachowa: w podręczniku z 6 sierpnia 2026 r. pisze o zachowaniu tej metody
-„na czas nieokreślony” i zapowiada, że rozporządzenie „zostanie odpowiednio znowelizowane”. Do 26
-października 2026 r. nowelizacja się nie ukazała, więc w przepisie nadal jest data 31 grudnia 2026 r.
-Zespół API CIRF MF napisał 10 września 2026 r. na GitHubie, że tokeny wydane do 31 grudnia 2026 r.
-będą działać, ale najdłużej do 30 listopada 2027 r. To zapowiedź, nie przepis.
+Tokeny zostają. Nowelizacja rozporządzenia ogłoszona 23 grudnia 2026 r. pozwala logować się tokenem
+dotychczasowego typu do 29 grudnia 2027 r., a token wygenerowany przed 1 stycznia 2027 r. jest ważny
+do 30 listopada 2027 r. (§ 13 ust. 1 pkt 1 i ust. 3). Od 1 stycznia 2027 r. stałym sposobem
+logowania jest nowy token KSeF, ważny najwyżej 365 dni, a gdy nie wskażesz okresu, 90 dni (§ 6 ust. 1
+pkt 5 i ust. 2d).
+
+Jeśli twój program łączy się z KSeF tokenem wygenerowanym w 2026 r., według przepisów token zadziała
+do 30 listopada 2027 r. Zapytaj dostawcę programu, kiedy przejdzie na nowy token KSeF albo
+certyfikat KSeF.
 
 <Source
-  href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
-  label="Podręcznik KSeF 2.0, cz. I, s. 26"
-/>
-
-Jeśli twój program łączy się z KSeF tokenem, dziś nic nie musisz robić. Zapytaj dostawcę programu,
-jak przygotowuje się na koniec 2026 r.
-
-<Source href="https://api.sejm.gov.pl/eli/acts/DU/2025/1815" label="Dz.U. 2025 poz. 1815, § 13" />
-<Source
-  href="https://github.com/CIRFMF/ksef-api/issues/834"
-  label="CIRFMF ksef-api, zgłoszenie 834"
+  href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+  label="Dz.U. 2026 poz. 1771"
 />
 
 ## Czy Profil Zaufany nadal działa w KSeF?

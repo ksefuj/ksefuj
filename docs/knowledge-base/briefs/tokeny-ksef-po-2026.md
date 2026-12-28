@@ -1,24 +1,56 @@
 # Research Brief: Tokeny KSeF po 31 grudnia 2026
 
 **Requested by:** human (content backlog item `tokeny-ksef-po-2026`) **Date:** 2026-10-07, updated
-2026-10-25, 2026-11-09, 2026-11-21 and 2026-11-23 **Freshness:** 2026-12-23 (ksef-api changelog
-2.11.1 and OpenAPI token wording re-read via `gh api`; see „Verified on 2026-12-23”). Previous:
-2026-12-21 (fact 16(b)–(c) token validity wording and RCL draft of 7.12.2026, checked live) **For
-content:** blog post "Tokeny KSeF po 31 grudnia 2026" (PL) and "KSeF tokens after 2026" (EN)
+2026-10-25, 2026-11-09, 2026-11-21, 2026-11-23 and 2026-12-28 **Freshness:** 2026-12-28 (amending
+regulation Dz.U. 2026 poz. 1771 read in full, see „Enacted 2026-12-23”). Before that: 2026-12-23
+(ksef-api changelog 2.11.1 and OpenAPI token wording re-read via `gh api`; see „Verified on
+2026-12-23”). Previous: 2026-12-21 (fact 16(b)–(c) token validity wording and RCL draft of
+7.12.2026, checked live) **For content:** blog post "Tokeny KSeF po 31 grudnia 2026" (PL) and "KSeF
+tokens after 2026" (EN)
 
 **Target query:** „token KSeF 2027"
 
-**Answer in two sentences:** The regulation in force allows authentication with a token only until
-31 December 2026 (Dz.U. 2025 poz. 1815, § 13 ust. 1 pkt 1; § 6 ust. 1, the list of permanent
-methods, does not include tokens). MF has said it will keep tokens (Podręcznik KSeF 2.0 cz. I, p.
-26: „na czas nieokreślony"; KSeF API team, 2026-09-23: „tokeny zostają ale na nowych zasadach"), but
-no amending regulation had been published as of the last ELI check (2026-11-23; only a draft on RCL
-since 2026-10-27, still at consultation). On 2026-11-06 the KSeF API team published a draft of the
-new token rules (fact 15: default 90 days, maximum 365, approval step, 100 tokens per context, from
-2027-01-01), and on 2026-11-16 API 2.10.0 put the `rev2` token endpoints on the TEST environment
-only, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16). On 2026-11-26 the API
-2.10.1 changelog scheduled the `rev2` token endpoints for DEMO on 30.12.2026 and PROD on 01.01.2027,
-„ze względu na obowiązujące rozporządzenie” (fact 18); these are technical documentation, not law.
+**Answer in two sentences (as of 2026-12-28):** The amending regulation Dz.U. 2026 poz. 1771 (MFiG,
+21.12.2026, published 23.12.2026) keeps old-type tokens in transition: usable for authentication
+until 29.12.2027, valid until 30.11.2027 if generated before 1.01.2027, and still generatable
+1.01–30.09.2027 with 90 days' validity (§ 1 pkt 4: § 13 ust. 1 pkt 1, ust. 1a, ust. 3 of Dz.U. 2025
+poz. 1815; in force 31.12.2026). From 1.01.2027 the „token KSeF” is a permanent authentication
+method (§ 6 ust. 1 pkt 5), valid for the period chosen by its creator, max 365 days, 90 days by
+default (§ 6 ust. 2d); the 24 h approval step and 100-per-context limit are API rules only, not in
+the act.
+
+## Enacted 2026-12-23 (Dz.U. 2026 poz. 1771, read 2026-12-28)
+
+Full extract with verbatim quotes, draft-vs-final comparison and contradictions: brief
+`rozporzadzenie-ksef-i-tokeny.md`, section „Enacted 2026-12-23: Dz.U. 2026 poz. 1771” (E1–E12).
+Source: https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf; ELI
+https://api.sejm.gov.pl/eli/acts/DU/2026/1771. Tier 1. Confidence: HIGH.
+
+- Facts 1 and 3 below describe § 13 and § 6 before the amendment. Fact 1 (31.12.2026) is SUPERSEDED
+  from 31.12.2026 (new date 29.12.2027, E1). Fact 3 (tokens not among permanent methods; certificate
+  „at most 2 years”) is SUPERSEDED from 1.01.2027 (§ 6 ust. 1 pkt 5, E5; certificate „2 lata”, E7).
+  Fact 2 (§ 13 ust. 2, no certificate after token login) is unchanged.
+- Fact 11 (API team: 30.11.2027) and fact 15 (issue 885: 365 days max, 90 default, pre-2027 tokens
+  to 30.11.2027, old endpoint tokens 90 days) now match § 13 ust. 3 and § 6 ust. 2d as to those
+  values. Approval within 24 h and 100 tokens per context: not in the act.
+- Fact 16(c) / OpenAPI („Token wygenerowany od 08.11.2026 jest ważny do końca 90. dnia”) conflicts
+  with § 13 ust. 3 pkt 1 for tokens generated 8.11–31.12.2026 (act: valid until 30.11.2027). Tier 1
+  prevails; PROD behaviour not documented.
+- Everything below stating „no amending regulation”, „draft”, „RCL 12416152 still open” is the
+  pre-publication state.
+
+**Answer as of 2026-12-23 (superseded):** The regulation in force allows authentication with a token
+only until 31 December 2026 (Dz.U. 2025 poz. 1815, § 13 ust. 1 pkt 1; § 6 ust. 1, the list of
+permanent methods, does not include tokens). MF has said it will keep tokens (Podręcznik KSeF 2.0
+cz. I, p. 26: „na czas nieokreślony"; KSeF API team, 2026-09-23: „tokeny zostają ale na nowych
+zasadach"), but no amending regulation had been published as of the last ELI check (2026-11-23; only
+a draft on RCL since 2026-10-27, still at consultation). On 2026-11-06 the KSeF API team published a
+draft of the new token rules (fact 15: default 90 days, maximum 365, approval step, 100 tokens per
+context, from 2027-01-01), and on 2026-11-16 API 2.10.0 put the `rev2` token endpoints on the TEST
+environment only, with the old token endpoints to be withdrawn on 30.09.2027 (fact 16). On
+2026-11-26 the API 2.10.1 changelog scheduled the `rev2` token endpoints for DEMO on 30.12.2026 and
+PROD on 01.01.2027, „ze względu na obowiązujące rozporządzenie” (fact 18); these are technical
+documentation, not law.
 
 **What changes the answer:**
 

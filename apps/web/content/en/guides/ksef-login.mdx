@@ -2,7 +2,7 @@
 title: "KSeF login with Profil Zaufany or e-signature"
 description: "Go to ap.ksef.mf.gov.pl and choose “Zaloguj przez login.gov.pl”: Profil Zaufany, mObywatel, bank or e-dowód. A qualified signature has its own button."
 date: 2026-10-07
-updated: 2026-12-14
+updated: 2026-12-28
 section: guides
 locale: en
 slug: "ksef-login"
@@ -25,8 +25,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/komunikaty-techniczne/"
   - label: "CIRFMF ksef-api: authentication"
     url: "https://github.com/CIRFMF/ksef-api/blob/main/uwierzytelnianie.md"
-  - label: "CIRFMF ksef-api: issue 834 (tokens after 2026)"
-    url: "https://github.com/CIRFMF/ksef-api/issues/834"
+  - label: "Amendment to the KSeF regulation, Dz.U. 2026 item 1771 (Polish)"
+    url: "https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
   - label: "CIRFMF ksef-api: KSeF certificates (no request after token authentication)"
     url: "https://github.com/CIRFMF/ksef-api/blob/main/certyfikaty-KSeF.md"
 translations:
@@ -156,7 +156,7 @@ mObywatel.
 You cannot log in to the Taxpayer Application with a KSeF token or a KSeF certificate. They are for
 invoicing software that connects to KSeF through the API. The software authenticates with a signed
 request (XAdES) or a KSeF token. A KSeF certificate is generated after authenticating via
-login.gov.pl or with a qualified signature or seal, and is valid for at most 2 years. A KSeF
+login.gov.pl or with a qualified signature or seal, and is valid for 2 years. A KSeF
 certificate cannot be generated after authenticating with a token.
 
 <Source
@@ -172,25 +172,21 @@ certificate cannot be generated after authenticating with a token.
   label="CIRFMF ksef-api: KSeF certificates"
 />
 
-### What happens to tokens after 31 December 2026
+### Tokens in 2027
 
-The regulation allows tokens to be used until 31 December 2026 (§ 13(1)(1)). The Ministry of
-Finance has decided to keep them, though: its manual of 6 August 2026 says this method stays
-"indefinitely" and that the regulation "will be amended accordingly". As of 26 October 2026 the
-amendment has not been published, so the regulation still says 31 December 2026. On 10 September 2026 the CIRF MF API team wrote on GitHub that tokens issued by 31
-December 2026 will keep working, but no later than 30 November 2027. That is an announcement, not
-law.
+Tokens stay. The amendment to the regulation published on 23 December 2026 lets you log in with an
+old-type token until 29 December 2027, and a token generated before 1 January 2027 is valid until 30
+November 2027 (§ 13(1)(1) and § 13(3)). From 1 January 2027 the new KSeF token is a permanent login
+method, valid for at most 365 days, or 90 days if you do not choose a period (§ 6(1)(5) and § 6(2d)).
+
+If your software connects to KSeF with a token generated in 2026, under the rules that token works
+until 30 November 2027. Ask your software vendor when they will move to the new KSeF token or a KSeF
+certificate.
 
 <Source
-  href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
-  label="KSeF 2.0 Manual, Part I, p. 26"
+  href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+  label="Dz.U. 2026 item 1771"
 />
-
-If your software connects to KSeF with a token, you don't need to do anything today. Ask your
-software vendor how they are preparing for the end of 2026.
-
-<Source href="https://api.sejm.gov.pl/eli/acts/DU/2025/1815" label="Dz.U. 2025 poz. 1815, § 13" />
-<Source href="https://github.com/CIRFMF/ksef-api/issues/834" label="CIRFMF ksef-api, issue 834" />
 
 ## Does Profil Zaufany still work in KSeF?
 

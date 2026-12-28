@@ -1,20 +1,140 @@
 # Research Brief: Rozporządzenie w sprawie KSeF (Dz.U. 2025 poz. 1815) i przyszłość tokenów
 
-**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-23 (changelog
-2.11.1, fact 3; OpenAPI token-validity wording unchanged since 2026-12-18, facts 4–5; ELI, Dz.U.,
-RCL draft and issue #885 re-read live 2026-12-21, see "Re-checked live 2026-12-21") **For content:**
-updates of posts and briefs on tokens vs certificates
+**Requested by:** weekly knowledge refresh **Date:** 2026-10-07 **Freshness:** 2026-12-28 (amending
+regulation Dz.U. 2026 poz. 1771 published 23.12.2026, read live in full from the Dz.U. PDF and ELI
+on 2026-12-28, see "Enacted 2026-12-23: Dz.U. 2026 poz. 1771"; changelog 2.11.1 and OpenAPI as of
+2026-12-23, facts 3–5 of the live check; RCL not re-read, request rejected 2026-12-28) **For
+content:** updates of posts and briefs on tokens vs certificates
 
 **Target query:** "tokeny KSeF po 2026", "czy tokeny KSeF będą działać w 2027"
 
-**Answer in two sentences:** The binding regulation (Dz.U. 2025 poz. 1815, amended by Dz.U. 2026
-poz. 169) still ends KSeF tokens on 31 December 2026, but MF has decided to keep them and put a
-draft amending regulation into the government legislative process on 2026-10-27 (fact 7; not law).
-According to the CIRFMF API team (issue #834, 2026-09-10), tokens issued by 31.12.2026 will remain
-usable until 30.11.2027 and a new token endpoint will follow.
+**Answer in two sentences:** The amending regulation of 21.12.2026 (Dz.U. 2026 poz. 1771, published
+23.12.2026) keeps the old-type tokens in a transition period: authentication with them is allowed
+until 29.12.2027, tokens generated before 1.01.2027 are valid until 30.11.2027, and tokens of this
+type can still be generated from 1.01.2027 to 30.09.2027 with 90 days' validity (§ 1 pkt 4, new § 13
+ust. 1 pkt 1, ust. 1a and ust. 3, in force 31.12.2026). From 1.01.2027 a permanent „token KSeF”
+becomes an authentication method (§ 6 ust. 1 pkt 5), generated after logging in with węzeł krajowy,
+a qualified signature/seal or a KSeF certificate, valid for the period chosen by its creator but no
+longer than 365 days, and 90 days when no period is chosen (§ 6 ust. 2d).
 
-**What changes the answer:** signature and publication of the amending regulation in Dziennik Ustaw;
-until then the regulation text in force governs.
+**What changes the answer:** a further amendment of Dz.U. 2025 poz. 1815; the API changelog dates
+for `rev2` endpoints (DEMO 30.12.2026, PROD 01.01.2027) and old-endpoint withdrawal (30.09.2027) are
+technical and can move independently of the regulation.
+
+## Enacted 2026-12-23: Dz.U. 2026 poz. 1771 (read 2026-12-28)
+
+Source: Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 grudnia 2026 r. zmieniające
+rozporządzenie w sprawie korzystania z Krajowego Systemu e-Faktur, Dz.U. 2026 poz. 1771 (ogłoszone
+23.12.2026; podpis „wz. J. Neneman”), legal basis art. 106r VAT Act. PDF (2 pp.):
+https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf; ELI:
+https://api.sejm.gov.pl/eli/acts/DU/2026/1771 (status „obowiązujący”, `entryIntoForce` 2027-01-01,
+comment „§ 1 pkt 4 wchodzi w życie z dniem 31 grudnia 2026 r.”, „Akty zmienione”: DU/2025/1815 as of
+2027-01-01). Tier 1 (binding law). All facts below: Confidence HIGH (read in the act text) unless
+stated. Page numbers: PDF p. 1–2.
+
+- E1. **Transitional old-type tokens, authentication until 29.12.2027** (§ 1 pkt 4 lit. a, p. 2): in
+  § 13 ust. 1 pkt 1 „wyrazy „31 grudnia 2026 r.” zastępuje się wyrazami „29 grudnia 2027 r.””. § 13
+  ust. 1 pkt 1 of Dz.U. 2025 poz. 1815 thus reads: „Do: 1) dnia 29 grudnia 2027 r. do
+  uwierzytelniania się podmiotów korzystających z Krajowego Systemu e-Faktur może służyć ciąg znaków
+  alfanumerycznych, o którym mowa w § 5 ust. 1 pkt 4 rozporządzenia Ministra Finansów z dnia 27
+  grudnia 2021 r. […]” (consolidated reading, not an official consolidated text). § 13 ust. 2 is not
+  amended: after authenticating this way no KSeF certificate can be generated. Ania-relevant: yes.
+- E2. **Old-type tokens can still be generated 1.01–30.09.2027** (§ 1 pkt 4 lit. b, new § 13 ust.
+  1a, p. 2): „W okresie od dnia 1 stycznia 2027 r. do dnia 30 września 2027 r. do uwierzytelniania
+  się podmiotów korzystających z Krajowego Systemu e-Faktur może być wytwarzany ciąg znaków
+  alfanumerycznych, o którym mowa w § 5 ust. 1 pkt 4 rozporządzenia Ministra Finansów z dnia 27
+  grudnia 2021 r. […]”. Ania-relevant: yes.
+- E3. **Validity of old-type tokens** (§ 1 pkt 4 lit. c, new § 13 ust. 3, p. 2): such a token
+  „wytworzony: 1) przed dniem 1 stycznia 2027 r. jest ważny do dnia 30 listopada 2027 r.; 2) od dnia
+  1 stycznia 2027 r. do dnia 30 września 2027 r. jest ważny 90 dni od dnia jego wytworzenia.”
+  Ania-relevant: yes. Arithmetic (not stated in the act): a token generated on 30.09.2027 + 90 days
+  ends on 29.12.2027, the end date of § 13 ust. 1 pkt 1 (E1).
+- E4. **Definition „token KSeF”** (§ 1 pkt 1, new § 2 pkt 5a, p. 1): „tokenie KSeF – rozumie się
+  przez to wytworzony przy użyciu Krajowego Systemu e-Faktur ciąg znaków służący jako narzędzie
+  uwierzytelniania się w Krajowym Systemie e-Faktur”.
+- E5. **Token KSeF as a permanent authentication method** (§ 1 pkt 3 lit. a, new § 6 ust. 1 pkt 5,
+  p. 1): „tokena KSeF wytworzonego po uwierzytelnieniu się w sposób, o którym mowa w pkt 1–4, przez
+  podatnika lub osoby fizyczne i inne podmioty uprawnione” (pkt 1–4: węzeł krajowy, qualified
+  signature, qualified seal, KSeF certificate). In force 2027-01-01. Ania-relevant: yes.
+- E6. **Validity of a token KSeF: max 365 days, default 90** (new § 6 ust. 2d, p. 2): „Token KSeF
+  jest ważny przez okres wskazany przez podmiot, który go wytworzył, jednak nie dłużej niż 365 dni
+  od dnia jego wytworzenia lub od wskazanej przez ten podmiot daty początkowej jego ważności. W
+  przypadku braku wskazania przez podmiot, który wytworzył token KSeF, okresu ważności tego tokena
+  jest on ważny przez 90 dni od dnia jego wytworzenia.” (The PDF prints „niedłużej” as one word.)
+  The act does not mention the 24 h approval step or the 100-tokens-per-context limit; those exist
+  only in the API specification (live check item 4 below; `tokeny-ksef-po-2026.md` fact 15).
+  Ania-relevant: yes.
+- E7. **KSeF certificate validity wording** (§ 1 pkt 3 lit. b, § 6 ust. 2, p. 2): „nie dłużej niż 2
+  lata od daty jego wytworzenia lub od wskazanej przez podatnika daty początkowej jego
+  obowiązywania” replaced with „2 lata od daty jego wytworzenia lub od wskazanej przez podmiot,
+  który go wytworzył, daty początkowej jego ważności”. The rest of ust. 2 („i może być odnowiony w
+  okresie jego ważności”) is unchanged. Ania-relevant: marginal.
+- E8. **Scope limits for certificates and tokens** (new § 6 ust. 2a–2c, p. 2): tools „mogą być
+  używane tylko w granicach posiadanych uprawnień” (2a); „Certyfikat KSeF może być wytworzony z
+  ograniczeniem używania przez podmiot upoważniony do wystawiania elektronicznych faktur
+  ustrukturyzowanych” (2b); certificate and token „mogą być wytworzone i pobrane z ograniczeniem ich
+  używania […] w ramach wskazanego: 1) numeru identyfikacji podatkowej (NIP) podmiotu lub 2)
+  unikalnego identyfikatora zakładu (oddziału) […], o którym mowa w § 4 ust. 8 pkt 2” (2c). The act
+  does not name Peppol in 2b. Ania-relevant: no.
+- E9. **Technical details left to the API specification** (new § 6 ust. 3, p. 2): „Szczegółowy opis
+  wymagań technicznych dla certyfikatu KSeF i tokena KSeF oraz opis sposobu poboru certyfikatu KSeF
+  z Krajowego Systemu e-Faktur i opis sposobu wytworzenia tokena KSeF zawiera specyfikacja
+  oprogramowania interfejsowego.”
+- E10. **New permission „obsługi identyfikatorów zbiorczych”** (§ 1 pkt 2, § 3 ust. 1 pkt 5, ust. 2,
+  3 and new ust. 6–7, p. 1): held by „podmioty uprawnione do wystawiania lub dostępu do faktur
+  ustrukturyzowanych i faktur, o których mowa w art. 106nda ust. 1, art. 106nf ust. 1 i art. 106nh
+  ust. 1 ustawy” (ust. 6); it serves to initiate assigning collective identifiers based on KSeF
+  numbers, decode them, search them by KSeF number and browse them (ust. 7 pkt 1–4). § 3 ust. 2 and
+  3 now list it among the permissions held under those paragraphs („ust. 1 pkt 1, 2 i 5”; „ust. 1
+  pkt 2 i 5”). Ania-relevant: marginal.
+- E11. **Entry into force** (§ 2, p. 2): „Rozporządzenie wchodzi w życie z dniem 1 stycznia 2027 r.,
+  z wyjątkiem § 1 pkt 4, który wchodzi w życie z dniem 31 grudnia 2026 r.” So the § 13 changes
+  (E1–E3) apply from 31.12.2026, before the old end date would have taken effect; everything else
+  (E4–E10) from 1.01.2027.
+- E12. **ELI of Dz.U. 2025 poz. 1815 not yet updated** (checked 2026-12-28): its „Akty zmieniające”
+  still lists only DU/2026/169 (changeDate 2026-02-16), while the ELI entry of poz. 1771 lists 1815
+  under „Akty zmienione”. Metadata lag only; the act is published. Confidence: HIGH.
+
+### Draft (RCL 12416152) vs enacted text
+
+Compared with the drafts recorded in this brief (26.10.2026, fact 7; 7.12.2026, "Re-checked live
+2026-12-21"). The 7.12 text itself was not re-read today (RCL rejected the request on 2026-12-28),
+so differences against it rest on the KB summary.
+
+- § 13 ust. 1 pkt 1: draft 26.10 „30 listopada 2027 r. … wytworzony przed dniem 1 stycznia 2027 r.”;
+  draft 7.12 and enacted: „29 grudnia 2027 r.”, without the "generated before 1.01.2027" limit in
+  pkt 1 (that limit moved to § 13 ust. 3 pkt 1).
+- § 13 ust. 1a (generation 1.01–30.09.2027): explicit in the enacted text. The KB summary of the
+  7.12 draft recorded only the 90-day rule of ust. 3 pkt 2; whether ust. 1a was in the 7.12 text is
+  not recorded.
+- § 13 ust. 3: draft 26.10 „ważny nie dłużej niż do 30 listopada 2027”; draft 7.12 and enacted: two
+  cases (30.11.2027 / 90 days). Same as the 7.12 summary.
+- § 6 ust. 2d: draft 26.10 „ważny nie dłużej niż 365 dni … wskazanej przez podatnika daty
+  początkowej jego obowiązywania”, no default; draft 7.12 „podmiot wytwarzający”, 90-day default
+  („okresu obowiązywania tokena KSeF jest on ważny przez okres 90 dni”); enacted: „ważny przez okres
+  wskazany przez podmiot, który go wytworzył, jednak nie dłużej niż 365 dni” and „okresu ważności
+  tego tokena jest on ważny przez 90 dni” (wording only, same rule as 7.12).
+- § 6 ust. 2 (certificate, E7): not recorded in the KB summary of either draft; difference unknown.
+- § 6 ust. 2b: the KB summary of the 26.10 draft described it as a Peppol-identified entity; the
+  enacted text says „podmiot upoważniony do wystawiania elektronicznych faktur ustrukturyzowanych”
+  and does not use the word Peppol. Whether the draft used that word is not verifiable today.
+- § 3: the KB summary of the 26.10 draft listed new ust. 6–8 (and „grantable on its own” per the
+  uzasadnienie); the enacted text adds only ust. 6 and 7. Not verifiable against the draft today.
+- § 2 (entry into force): unchanged in all versions (1.01.2027; § 1 pkt 4 on 31.12.2026).
+
+### Status of earlier facts
+
+- Facts 2, 5 and 7 below and the "Live check 2026-12-08" answer describe the state before
+  publication. Fact 2 („allowed until 2026-12-31”) is SUPERSEDED from 31.12.2026 by E1–E3. Fact 7
+  (the draft) is SUPERSEDED by E1–E11. Fact 4 (#834: 30.11.2027) and fact 6 (#885) now match the
+  regulation as to 30.11.2027, 365 days and the 90-day default; the 24 h approval step and the
+  100-token limit remain API rules only.
+- CONTRADICTION (Tier 1 vs Tier 2/3, recorded, not resolved): the OpenAPI text of deprecated POST
+  `/tokens` (live check item 5) says a token „wygenerowany od 08.11.2026” is valid to the end of the
+  90th day; § 13 ust. 3 pkt 1 says a token generated before 1.01.2027 is valid until 30.11.2027.
+  Tier 1 takes precedence; whether PROD behaves per the OpenAPI text is not stated anywhere.
+- Podręcznik cz. I p. 26 („na czas nieokreślony”, fact 3) refers to the token method; the regulation
+  keeps the method (§ 6 ust. 1 pkt 5) with a 365-day maximum per token.
 
 ## Key Facts (ready to use)
 
@@ -26,9 +146,9 @@ until then the regulation text in force governs.
    „1 kwietnia 2026 r." to „14 lutego 2026 r.". Tier 1 Confidence: HIGH (read in the act text).
    NOTE: MF FAQ KSeF 2.0 still lists Podpis Zaufany among login methods in the Aplikacja Podatnika;
    how that squares with §13 ust. 1 pkt 2 is not resolved here. Do not claim PZ stopped working.
-2. **Tokens in the regulation:** allowed until 2026-12-31 (§13 ust. 1 pkt 1; no KSeF certificate can
-   be generated when authenticating this way, §13 ust. 2). — Dz.U. 2025 poz. 1815 §13 Tier 1
-   Confidence: HIGH Ania-relevant: yes
+2. **[SUPERSEDED from 2026-12-31 by Dz.U. 2026 poz. 1771, E1–E3] Tokens in the regulation:** allowed
+   until 2026-12-31 (§13 ust. 1 pkt 1; no KSeF certificate can be generated when authenticating this
+   way, §13 ust. 2). — Dz.U. 2025 poz. 1815 §13 Tier 1 Confidence: HIGH Ania-relevant: yes
 3. **MF decision to keep tokens:** consultation summary of 2026-06-11: MF proposed keeping tokens
    (https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie).
    Podręcznik KSeF 2.0 cz. I (edition 06.08.2026), p. 26: MF „zdecydowało o zachowaniu tej metody
@@ -51,12 +171,13 @@ until then the regulation text in force governs.
    https://github.com/CIRFMF/ksef-api/issues/885 Tier 3 (a proposal, not law) Confidence: HIGH that
    it was published. Details: brief `tokeny-ksef-po-2026.md` fact 15.
 
-7. **Draft amending regulation, October 2026 (primary text read on RCL, 2026-11-11):**
-   „Rozporządzenie Ministra Finansów i Gospodarki zmieniające rozporządzenie w sprawie korzystania z
-   Krajowego Systemu e-Faktur", draft dated 2026-10-26, RCL project 12416152 created 2026-10-27,
-   wykaz prac MF no. 138/2026, status „otwarty" (https://legislacja.gov.pl/projekt/12416152). MF
-   letter of 2026-10-27 (znak PT7.8100.10.2026): comments within 14 days of publication on BIP RCL.
-   Provisions (draft § 1):
+7. **[SUPERSEDED: enacted as Dz.U. 2026 poz. 1771, see E1–E11 and "Draft vs enacted text"] Draft
+   amending regulation, October 2026 (primary text read on RCL, 2026-11-11):** „Rozporządzenie
+   Ministra Finansów i Gospodarki zmieniające rozporządzenie w sprawie korzystania z Krajowego
+   Systemu e-Faktur", draft dated 2026-10-26, RCL project 12416152 created 2026-10-27, wykaz prac MF
+   no. 138/2026, status „otwarty" (https://legislacja.gov.pl/projekt/12416152). MF letter of
+   2026-10-27 (znak PT7.8100.10.2026): comments within 14 days of publication on BIP RCL. Provisions
+   (draft § 1):
    - pkt 4: § 13 ust. 1 pkt 1 amended so that until 2027-11-30 authentication may use the 2021 „ciąg
      znaków alfanumerycznych" generated before 2027-01-01; new § 13 ust. 3: such a token is valid no
      longer than until 2027-11-30;
@@ -80,14 +201,19 @@ until then the regulation text in force governs.
 
 ## Unsettled Questions
 
-- Final form of the draft in fact 7 after consultation; when it will be signed and published.
-- Whether the amending regulation takes over the issue 885 draft (90/365 days, approval step). The
-  365-day maximum (fact 7) matches; the draft is silent on the 90-day default and approval step.
-- Final date of the amending regulation and whether 30.11.2027 is an MF decision or only a plan.
-- Whether "na czas nieokreślony" (cz. I) conflicts with the limited validity of old tokens.
+- Whether PROD follows the OpenAPI rule that old-endpoint tokens generated from 08.11.2026 get 90
+  days, or § 13 ust. 3 pkt 1 (valid until 30.11.2027); see "Status of earlier facts".
+- Whether the „podmiot upoważniony do wystawiania elektronicznych faktur ustrukturyzowanych” of § 6
+  ust. 2b is the Peppol provider (API `PeppolId` context); the act does not say.
+- Whether the 24 h approval step and the 100-token limit of the API (issue 885, OpenAPI) will
+  remain; the regulation leaves technical details to the API specification (§ 6 ust. 3).
+- Days counting: the 7.12 draft uzasadnienie said calendar days, Ordynacja deadline rules do not
+  apply; the act text does not say how days are counted.
 
 ## Suggested Sources Section
 
+- Rozporządzenie MFiG z 21.12.2026 zmieniające rozporządzenie w sprawie korzystania z KSeF, Dz.U.
+  2026 poz. 1771: https://dziennikustaw.gov.pl/DU/2026/1771 (§ 1 pkt 3–4, § 2)
 - Rozporządzenie Dz.U. 2025 poz. 1815: https://api.sejm.gov.pl/eli/acts/DU/2025/1815
 - Dz.U. 2026 poz. 169: https://api.sejm.gov.pl/eli/acts/DU/2026/169
 - Podsumowanie konsultacji MF 2026-06-11 (link above)
@@ -95,16 +221,21 @@ until then the regulation text in force governs.
   https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf
 - CIRFMF/ksef-api issue #834: https://github.com/CIRFMF/ksef-api/issues/834
 - CIRFMF/ksef-api issue #885 (draft token rules): https://github.com/CIRFMF/ksef-api/issues/885
-- Draft amending regulation (fact 7): https://legislacja.gov.pl/projekt/12416152 (cite as a draft,
-  „projekt, nie prawo")
+- Legislative history only: https://legislacja.gov.pl/projekt/12416152 (the draft; cite the Dz.U.
+  act for the rule)
 
 ## Warning: Common Misconceptions
 
-- „Tokeny przestają działać 1 stycznia 2027": the text of the regulation says so, but MF has decided
-  to keep them and the API team states existing tokens will not be invalidated on that date.
-- „Można już zakładać, że tokeny zostają na zawsze": no; the regulation has not been amended yet.
-- „Od 2027 tokeny działają do 30.11.2027, tak mówi rozporządzenie": no; that is the draft, not the
-  regulation in force.
+- „Tokeny przestają działać 1 stycznia 2027": wrong since Dz.U. 2026 poz. 1771 (§ 13 ust. 1 pkt 1 as
+  amended, in force 31.12.2026): old-type tokens may be used until 29.12.2027.
+- „Tokeny zostają bez zmian / działają do unieważnienia": wrong. Tokens generated before 1.01.2027
+  are valid until 30.11.2027; those generated 1.01–30.09.2027 for 90 days (§ 13 ust. 3); new tokens
+  KSeF max 365 days, 90 by default (§ 6 ust. 2d).
+- „30.11.2027 to tylko projekt / zapowiedź zespołu API": stale since 23.12.2026; it is in § 13 ust.
+  3 pkt 1 of the regulation.
+- „Po 30.11.2027 nie da się zalogować tokenem": incomplete. A token KSeF (§ 6 ust. 1 pkt 5) is a
+  permanent method from 1.01.2027; only the old-type tokens end.
+- „Projekt o tym milczy” (90-day default): stale; § 6 ust. 2d sets 90 days.
 
 ## Live check 2026-12-08
 
@@ -217,6 +348,10 @@ changelog entry moving the DEMO/PROD dates.
   unchanged (1.01.2027; § 1 pkt 4 on 31.12.2026). Still a draft, not law.
 
 ### Stale claims to fix in content
+
+Update 2026-12-28: the items below were written while the amendment was a draft. Since Dz.U. 2026
+poz. 1771 (published 23.12.2026) any wording „projekt”, „nie jest prawem”, „rozporządzenie jeszcze
+nie zmieniono”, „tokeny do 31.12.2026” is stale; use E1–E11.
 
 - "Działa do unieważnienia" (about tokens): stale on the API side. `rev2` tokens have `validTo`
   (default 90 days, max 365); the OpenAPI also gives newly generated old-endpoint tokens 90 days

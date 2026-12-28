@@ -260,7 +260,7 @@ describe("buildEvents", () => {
     });
     expect(events.find((e) => e.type === "ksefTokens")).toMatchObject({
       date: "2027-11-30",
-      badges: ["uncertain"],
+      badges: [],
     });
     const ikze = events.filter((e) => e.type === "ikze");
     expect(ikze.map((e) => [e.date, e.params.year])).toEqual([
