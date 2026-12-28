@@ -19,7 +19,8 @@ z 6.11.2026 (UD477, druk 3245), ogłoszona 18.12.2026 w Dz.U. 2026 poz. 1745, w 
 
 - Resolved 2026-12-19: UD477 ogłoszony 18.12.2026 (Dz.U. 2026 poz. 1745), w życie 31.12.2026; art.
   106ni ust. 1–3 i 5–7 od 1.01.2028 (`sankcje-ksef-ud477.md` fakty 6, 6a).
-- Nowelizacja rozporządzenia Dz.U. 2025 poz. 1815 w sprawie tokenów (brak w KB na 2026-10-19).
+- Resolved 2026-12-28: nowelizacja rozporządzenia Dz.U. 2025 poz. 1815 w sprawie tokenów
+  opublikowana jako Dz.U. 2026 poz. 1771 (fakty 11–14, update).
 - Nabywca konsument (art. 106ga ust. 2 pkt 4) i art. 113a (pkt 6): poza obowiązkiem na stałe.
 - Data wystawienia faktury, nie data sprzedaży (FAQ MF; `koniec-limitu-10000-zl.md` fakt 7).
 - Płatność od 1.01.2027 (nie data faktury) dla numeru KSeF w przelewie (art. 108g).
@@ -80,7 +81,11 @@ z 6.11.2026 (UD477, druk 3245), ogłoszona 18.12.2026 w Dz.U. 2026 poz. 1745, w 
 11. **Rozporządzenie: token „do dnia 31 grudnia 2026 r." (§ 13 ust. 1 pkt 1); § 6 ust. 1 (metody
     stałe) tokenów nie wymienia.** — Dz.U. 2025 poz. 1815
     (https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001815), zm. Dz.U. 2026 poz. 169
-    (zmiana dat PZ i § 15, nic o tokenach). Tier 1. HIGH (2026-10-07).
+    (zmiana dat PZ i § 15, nic o tokenach). Tier 1. HIGH (2026-10-07). **SUPERSEDED 2026-12-28:**
+    Dz.U. 2026 poz. 1771: § 13 ust. 1 pkt 1 „29 grudnia 2027 r.” (w życie 31.12.2026); tokeny
+    starego typu wytworzone przed 1.01.2027 ważne do 30.11.2027, wytwarzane 1.01–30.09.2027 ważne 90
+    dni (§ 13 ust. 1a, ust. 3); od 1.01.2027 § 6 ust. 1 pkt 5: „token KSeF”, maks. 365 dni,
+    domyślnie 90 (§ 6 ust. 2d). `rozporzadzenie-ksef-i-tokeny.md` E1–E6.
 12. **MF „zdecydowało o zachowaniu tej metody uwierzytelniania na czas nieokreślony"; rozporządzenie
     „zostanie odpowiednio znowelizowane".** — Podręcznik cz. I (06.08.2026), s. 26. Tier 2,
     zapowiedź. HIGH. Nowelizacji brak w KB (ostatni stan 2026-10-19). Nie pisać, że tokeny „zostają
@@ -88,12 +93,15 @@ z 6.11.2026 (UD477, druk 3245), ogłoszona 18.12.2026 w Dz.U. 2026 poz. 1745, w 
 13. **Zespół API (CIRFMF/ksef-api#834, 2026-09-10): „Tokeny wydane do 31 grudnia 2026 r. nadal będą
     mogły być wykorzystywane do uwierzytelniania w KSeF, jednak ich ważność zostanie ograniczona do
     30 listopada 2027 r."; nowa wersja endpointu od 1.01.2027, stara „w trybie zgodności".** —
-    https://github.com/CIRFMF/ksef-api/issues/834 Tier 3 (opiekun repo, nie prawo). MEDIUM.
-    Checklista: zapytaj dostawcę programu, czym loguje się do KSeF i czy przejdzie na nowe tokeny.
+    https://github.com/CIRFMF/ksef-api/issues/834 Tier 3 (opiekun repo, nie prawo). MEDIUM. Update
+    2026-12-28: 30.11.2027 jest teraz w rozporządzeniu (Dz.U. 2026 poz. 1771, § 13 ust. 3 pkt 1).
+    HIGH. Checklista: zapytaj dostawcę programu, czym loguje się do KSeF i czy przejdzie na nowe
+    tokeny.
 14. **Ważność 1–365 dni i uprawnienie do automatycznego odnawiania tokenu za zgodą właściciela:
     tylko propozycja MF z konsultacji 9.06.2026, UNVERIFIED jako stan prawny lub techniczny. Nie
     używać.** (`tokeny-ksef-po-2026.md` fakt 5). Obecny Podręcznik: token bez okresu ważności (fakt
-    8 tam).
+    8 tam). Update 2026-12-28: maksimum 365 dni (domyślnie 90) jest w rozporządzeniu (Dz.U. 2026
+    poz. 1771, § 6 ust. 2d); automatycznego odnawiania akt nie przewiduje (brak w tekście).
 
 **D. Kary (art. 106ni)**
 
@@ -193,7 +201,7 @@ Limit i kasa (1, 3, 8), tokeny u dostawcy (13), przelewy z numerem KSeF (20), ka
 ## Unsettled Questions
 
 - Resolved 2026-12-19: UD477 ogłoszony 18.12.2026 (Dz.U. 2026 poz. 1745), w życie 31.12.2026.
-- Nowelizacja § 13 rozporządzenia 1815; co KSeF zrobi 1.01.2027, jeśli jej nie będzie.
+- Resolved 2026-12-28: § 13 znowelizowany (Dz.U. 2026 poz. 1771, w życie 31.12.2026).
 - Faktury z art. 145m z 2026 a KSeF w 2027 (fakt 4); offline24 na przełomie roku (fakt 5).
 - Odliczenie z faktur poza KSeF wystawionych w 2027 (fakt 6); JPK dla faktur do paragonów (fakt 10).
 

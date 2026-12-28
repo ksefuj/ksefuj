@@ -155,7 +155,10 @@ II pkt 3.1, 5.2, 6.2; cz. I s. 20).
 12. **Program księgowy: dostęp przez API (podpis XAdES lub token KSeF / certyfikat KSeF); token i
     certyfikat KSeF nie służą do logowania w AP.** Tokeny: rozporządzenie pozwala do 31.12.2026 (§
     13 Dz.U. 2025 poz. 1815), MF zapowiedziało ich utrzymanie (cz. I s. 26), akt zmieniający
-    nieopublikowany.
+    nieopublikowany. Update 2026-12-28 (SUPERSEDED): akt zmieniający opublikowany, Dz.U. 2026 poz.
+    1771: tokeny starego typu do uwierzytelniania do 29.12.2027 (wytworzone przed 1.01.2027 ważne do
+    30.11.2027; wytworzone 1.01–30.09.2027 ważne 90 dni), od 1.01.2027 stały „token KSeF” (§ 6 ust.
+    1 pkt 5, maks. 365 dni, domyślnie 90). `rozporzadzenie-ksef-i-tokeny.md` E1–E6.
     - Source: `logowanie-ksef.md` fakty 3, 4, 16–18; `rozporzadzenie-ksef-i-tokeny.md`. Confidence:
       HIGH (mechanism), freshness-sensitive (tokens). Ania-relevant: low (program does it).
 

@@ -102,7 +102,8 @@ screen is not documented yet, so login.gov.pl in the new AP PROD is NOT FOUND. D
   regulation not read here) and whether KSeF still technically accepts standalone podpis zaufany
   after 13.02.2026. **Do not claim Profil Zaufany stopped working**: login.gov.pl with Profil
   Zaufany is the Węzeł krajowy path (fact 7). Safe wording: log in „przez login.gov.pl".
-- Token status after 31.12.2026: depends on an unpublished amending regulation.
+- Resolved 2026-12-28: Dz.U. 2026 poz. 1771 (published 23.12.2026) amends § 13 and § 6; facts 5, 16,
+  17 are superseded as to dates and permanent methods. See `rozporzadzenie-ksef-i-tokeny.md` E1–E7.
 - Mobile app login method: not in corpus.
 - AP test-environment URL: not verified.
 - Whether a Ukrainian citizen's Profil Zaufany / mObywatel works: outside corpus.

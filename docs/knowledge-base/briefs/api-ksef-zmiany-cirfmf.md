@@ -63,7 +63,9 @@ dates below are PROD unless stated.
    GET `/auth/rev2/{referenceNumber}` and GET `/auth/sessions/rev2` use `authenticationMethodInfo`
    (api-changelog.md above).
 9. **Tokens (issue #834):** see `rozporzadzenie-ksef-i-tokeny.md` (tokens issued until 31.12.2026
-   valid until 30.11.2027, new token endpoint). Confidence: MEDIUM
+   valid until 30.11.2027, new token endpoint). Confidence: MEDIUM. Update 2026-12-28: 30.11.2027
+   for tokens generated before 1.01.2027 is now law (Dz.U. 2026 poz. 1771, § 13 ust. 3 pkt 1 of
+   Dz.U. 2025 poz. 1815); see `rozporzadzenie-ksef-i-tokeny.md` E1–E3.
 10. **Environments (all return HTTP 200 on 2026-10-07):** AP prod https://ap.ksef.mf.gov.pl/, AP
     test https://ap-test.ksef.mf.gov.pl/web/, AP demo https://ap-demo.ksef.mf.gov.pl/, API docs
     https://api.ksef.mf.gov.pl/docs/v2, https://api-test.ksef.mf.gov.pl/docs/v2,

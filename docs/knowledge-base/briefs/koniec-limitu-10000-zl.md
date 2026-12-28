@@ -71,7 +71,9 @@ faktur, a paragon z NIP przestaje być fakturą uproszczoną (Podręcznik KSeF 2
 11. **Tokeny:** rozporządzenie Dz.U. 2025 poz. 1815 § 13 ust. 1: token do 31.12.2026. MF zdecydowało
     o zachowaniu tej metody „na czas nieokreślony"; rozporządzenie „zostanie odpowiednio
     znowelizowane" (Podręcznik cz. I s. 26); nowelizacji nie znaleziono w Dz.U. na 2026-10-07.
-    Confidence: HIGH (stan), MEDIUM (przyszłość).
+    Confidence: HIGH (stan), MEDIUM (przyszłość). Update 2026-12-28 (SUPERSEDED): nowelizacja
+    opublikowana, Dz.U. 2026 poz. 1771: § 13 ust. 1 pkt 1 „29 grudnia 2027 r.”, tokeny sprzed
+    1.01.2027 ważne do 30.11.2027 (§ 13 ust. 3), stały „token KSeF” od 1.01.2027 (§ 6 ust. 1 pkt 5).
 12. **Uprawnienia nadawane elektronicznie** w Aplikacji Podatnika (osoba fizyczna może nadać
     uprawnienia np. pracownikowi); zakres: wystawianie faktur, przeglądanie faktur, przeglądanie
     uprawnień itd.; podmiotowi (np. biuro rachunkowe) „wystawianie i przeglądanie faktur". ZAW-FA
@@ -109,8 +111,7 @@ faktur, a paragon z NIP przestaje być fakturą uproszczoną (Podręcznik KSeF 2
 
 - Resolved 2026-12-19: odroczenie kar ogłoszone w Dz.U. 2026 poz. 1745 (fakt 18). FAQ MF (stan KB)
   nadal podaje starą datę „kary odroczone do 1 stycznia 2027", co jest nieaktualne.
-- Czy rozporządzenie zostanie znowelizowane tak, by tokeny działały po 31.12.2026? Zapowiedź MF
-  jest, tekstu zmiany nie ma.
+- Resolved 2026-12-28: tak, Dz.U. 2026 poz. 1771 (fakt 11, update).
 - Brak osobnego wyjaśnienia MF o fakturze za grudzień 2026 wystawionej w styczniu 2027 (wniosek z
   art. 145m).
 - Format i zakres obowiązku numeru KSeF w przelewie nie został tu zbadany.

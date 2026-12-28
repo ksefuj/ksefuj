@@ -2,7 +2,7 @@
 title: Dostęp i uprawnienia
 description: Jak zalogować się do KSeF, jak upoważnić księgowego i czym różni się certyfikat KSeF od tokenu.
 date: 2026-03-21
-updated: 2026-12-04
+updated: 2026-12-28
 section: faq
 locale: pl
 slug: dostep-i-uprawnienia
@@ -59,7 +59,8 @@ translations:
   Token uwierzytelniający to ciąg znaków, który generujesz w Aplikacji Podatnika KSeF i którego
   używasz zamiast certyfikatu do uwierzytelniania w API. Tokeny są wygodniejsze dla integratorów i
   mniejszych systemów, bo nie wymagają zarządzania certyfikatami PKI. Token ma zakres uprawnień
-  nadany przy generowaniu i według Podręcznika KSeF 2.0 (cz. I) działa, dopóki go nie unieważnisz w
-  Aplikacji Podatnika. Rozporządzenie przewiduje tokeny do 31 grudnia 2026 r., ale MF zdecydowało je
-  zachować. Szczegóły opisujemy w artykule o [tokenach KSeF po 2026 r.](/blog/tokeny-ksef-po-2026)
+  nadany przy generowaniu i ograniczoną ważność. Według nowelizacji rozporządzenia (Dz.U. 2026 poz.
+  1771) token wygenerowany przed 1 stycznia 2027 r. jest ważny do 30 listopada 2027 r., a nowy token
+  KSeF, wydawany od 1 stycznia 2027 r., najwyżej 365 dni. Szczegóły opisujemy w artykule o [tokenach
+  KSeF po 2026 r.](/blog/tokeny-ksef-po-2026)
 </Question>

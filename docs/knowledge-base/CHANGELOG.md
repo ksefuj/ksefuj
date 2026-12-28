@@ -6,6 +6,67 @@ validator, none).
 
 ---
 
+## 2026-12-28 (targeted run: sources flagged by `pnpm check:sources`)
+
+Only the new Dz.U. act reported by `pnpm check:sources` was processed, read live on 2026-12-28 from
+a local machine (Dz.U. PDF and ELI). Not a full weekly run.
+
+### Law (enacted)
+
+- **Dz.U. 2026 poz. 1771:** Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 grudnia 2026 r.
+  zmieniające rozporządzenie w sprawie korzystania z Krajowego Systemu e-Faktur (ogłoszone
+  23.12.2026; amends Dz.U. 2025 poz. 1815). This is the final version of RCL draft 12416152.
+  - § 1 pkt 4 (in force **31.12.2026**): § 13 ust. 1 pkt 1 „wyrazy „31 grudnia 2026 r.” zastępuje
+    się wyrazami „29 grudnia 2027 r.””; new § 13 ust. 1a: old-type tokens (ciąg znaków
+    alfanumerycznych, § 5 ust. 1 pkt 4 of the 2021 regulation) may be generated „od dnia 1 stycznia
+    2027 r. do dnia 30 września 2027 r.”; new § 13 ust. 3: generated „przed dniem 1 stycznia 2027 r.
+    jest ważny do dnia 30 listopada 2027 r.”, generated 1.01–30.09.2027 „jest ważny 90 dni od dnia
+    jego wytworzenia”.
+  - In force **1.01.2027**: definition „token KSeF” (§ 2 pkt 5a); token KSeF as a permanent
+    authentication method after logging in with § 6 ust. 1 pkt 1–4 (§ 6 ust. 1 pkt 5); validity
+    „przez okres wskazany przez podmiot, który go wytworzył, jednak nie dłużej niż 365 dni”, 90 days
+    when none is given (§ 6 ust. 2d); certificate validity „2 lata” (§ 6 ust. 2, was „nie dłużej niż
+    2 lata”); certificate/token usable within held permissions, limitable to one NIP or one branch
+    identifier (§ 6 ust. 2a–2c); technical details in the API specification (§ 6 ust. 3); new
+    permission „obsługi identyfikatorów zbiorczych” (§ 3 ust. 1 pkt 5, ust. 6–7).
+  - Differences vs drafts: vs 26.10.2026: end date 29.12.2027 instead of 30.11.2027 in § 13 ust. 1
+    pkt 1, two-case validity in § 13 ust. 3, 90-day default in § 6 ust. 2d. Vs 7.12.2026 (per the KB
+    summary; RCL not re-read, request rejected 2026-12-28): wording only in § 6 ust. 2d; explicit §
+    13 ust. 1a not recorded in the 7.12 summary; § 3 has ust. 6–7 (26.10 summary listed 6–8); § 6
+    ust. 2b does not name Peppol. Not resolved by inference.
+  - Not in the act: the 24 h approval step and the 100-tokens-per-context limit (API rules only).
+  - Contradiction recorded: OpenAPI (deprecated POST `/tokens`) „Token wygenerowany od 08.11.2026
+    jest ważny do końca 90. dnia” vs § 13 ust. 3 pkt 1 (generated before 1.01.2027: valid to
+    30.11.2027).
+  - ELI https://api.sejm.gov.pl/eli/acts/DU/2026/1771: „obowiązujący”, entryIntoForce 2027-01-01,
+    comment „§ 1 pkt 4 wchodzi w życie z dniem 31 grudnia 2026 r.”. The ELI record of DU/2025/1815
+    still lists only DU/2026/169 under „Akty zmieniające” (metadata lag).
+  - https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf. Impact: briefs
+    `rozporzadzenie-ksef-i-tokeny.md` (new section „Enacted 2026-12-23”, E1–E12, draft-vs-final,
+    facts 2 and 7 superseded), `tokeny-ksef-po-2026.md` (new answer and „Enacted” section),
+    `certyfikaty-tokeny.md`, `checklist-przygotowanie.md`, `ksef-dla-jdg.md` (freshness note),
+    `certyfikaty-tokeny.md` fact 5.3, `api-ksef-zmiany-cirfmf.md` (fact 9),
+    `jak-odebrac-fakture-ksef.md` (fact 12), `kalendarz-jdg-2027.md` (fact 24, November row, review
+    list), `kary-ksef-2027-2028.md`, `koniec-limitu-10000-zl.md` (fact 11),
+    `kontekst-logowania-ksef.md`, `logowanie-ksef.md`, `nowa-aplikacja-podatnika-ksef.md` (facts 13,
+    15), `numer-ksef-w-przelewie.md` (N3), `uprawnienia-ksef-ksiegowa.md`,
+    `ksef-checklist-przygotowanie.md` (facts 11–14); posts: any claim that tokens end on 31.12.2026,
+    that the amendment is a draft („projekt”, „RCL 12416152”, „nie jest prawem”), or that 30.11.2027
+    is only an API-team statement (e.g. `blog/tokeny-ksef-po-2026` and translations); root CLAUDE.md
+    token paragraph (other agents); validator: none.
+- Lead, not processed: poz. 1771 cites the VAT Act as „Dz. U. z 2026 r. poz. 1263, 1270, 1446, 1509,
+  1556 i 1745”; poz. 1556 (ustawa z 22.10.2026 o asystencji osobistej osób z niepełnosprawnościami,
+  ogłoszona 2026-11-25) is not in WATCHLIST as a VAT amendment. Impact: to check.
+
+### Not checked
+
+Everything not flagged by `pnpm check:sources` (MF portal FAQ/documentation, RCL 12416152 page,
+issue 885, ksef-api changelog after 2026-12-23, EUREKA, CRD schemas). `sources.json` accepted with
+`pnpm check:sources --update`; posts, FAQ, guides, the tax calendar and root CLAUDE.md updated in
+the same PR.
+
+---
+
 ## 2026-12-23 → 2026-12-28 (partial run, GitHub only; `Last checked` not updated)
 
 The cloud proxy refused every Tier 1–2 host (`CONNECT tunnel failed, response 403`):

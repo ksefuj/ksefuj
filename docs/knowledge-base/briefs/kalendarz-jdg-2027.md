@@ -287,14 +287,19 @@ was fetched live, and when) · **KB** (yes = stated in an existing brief or post
     · Confidence: HIGH · Live: yes, 2026-12-19 (dziennikustaw.gov.pl; the Sejm ELI API listed Dz.U.
     2026 only up to poz. 1728 and the Sejm process API still showed no ELI) · KB: yes. Art. 106ni
     ust. 4 is not in the deferred list; its effect is not covered here.
-24. **KSeF tokens and apps in 2027.** (a) The regulation in force still ends tokens on 31.12.2026
-    (Dz.U. 2025 poz. 1815 § 13 ust. 1 pkt 1); a draft amendment (RCL 12416152, 27.10.2026) is not
-    law. (b) CIRFMF (#834, Tier 3): tokens issued by 31.12.2026 usable until **30.11.2027**. (c) API
-    2.10.1: `rev2` token endpoints on PROD **1.01.2027**; old token endpoints withdrawn
-    **30.09.2027** (API 2.10.0). (d) API 2.11.0: KSeF certificates restricted to one context on PROD
-    from **1.01.2027**. (e) Nowa Aplikacja Podatnika KSeF: PROD from **1.01.2027**; the current app
-    keeps running, no end date announced. — `rozporzadzenie-ksef-i-tokeny.md` facts 1–4;
-    `tokeny-ksef-po-2026.md` (answer, facts 15–18); `api-ksef-zmiany-cirfmf.md` facts 9, 12;
+24. **KSeF tokens and apps in 2027.** (a) [SUPERSEDED 2026-12-28] The regulation in force still ends
+    tokens on 31.12.2026 (Dz.U. 2025 poz. 1815 § 13 ust. 1 pkt 1); a draft amendment (RCL 12416152,
+    27.10.2026) is not law. Update 2026-12-28: enacted as Dz.U. 2026 poz. 1771 (published
+    23.12.2026): old-type tokens authenticate until **29.12.2027**; generated before 1.01.2027 valid
+    until **30.11.2027**; generated 1.01–**30.09.2027** valid 90 days (§ 13 ust. 1 pkt 1, ust. 1a,
+    ust. 3; in force 31.12.2026); permanent „token KSeF” from 1.01.2027, max 365 days, default 90 (§
+    6 ust. 1 pkt 5, ust. 2d). (b) is therefore now law as to 30.11.2027. (b) CIRFMF (#834, Tier 3):
+    tokens issued by 31.12.2026 usable until **30.11.2027**. (c) API 2.10.1: `rev2` token endpoints
+    on PROD **1.01.2027**; old token endpoints withdrawn **30.09.2027** (API 2.10.0). (d) API
+    2.11.0: KSeF certificates restricted to one context on PROD from **1.01.2027**. (e) Nowa
+    Aplikacja Podatnika KSeF: PROD from **1.01.2027**; the current app keeps running, no end date
+    announced. — `rozporzadzenie-ksef-i-tokeny.md` facts 1–4; `tokeny-ksef-po-2026.md` (answer,
+    facts 15–18); `api-ksef-zmiany-cirfmf.md` facts 9, 12;
     https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md ;
     https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ ; root CLAUDE.md · Confidence: HIGH
     for (a), (c), (d), (e) as documentation; MEDIUM for (b) (API team statement, regulation not
@@ -385,7 +390,7 @@ the art. 9a / art. 9 shift (fact 10) and the Mały ZUS Plus date (fact 20).
 | Oct      | 31.10 (Sun)                        | Last day to file RWS for November                                                                                                                                                                                                                                  | **no shift**                                  | sus art. 36d                                                             | yes                              |
 | Nov      | 20.11 (Sat)                        | ZUS for October; advance for October                                                                                                                                                                                                                               | Mon 22.11                                     | as above                                                                 | ZUS yes / PIT no                 |
 | Nov      | 25.11 (Thu)                        | JPK_V7M October + VAT; VAT-UE                                                                                                                                                                                                                                      | 25.11 (Thu)                                   | VAT                                                                      | yes / no (103)                   |
-| Nov      | 30.11 (Tue)                        | Tokens issued by 31.12.2026 stop working (API team statement; regulation not amended)                                                                                                                                                                              | n/a                                           | CIRFMF #834; draft RCL 12416152                                          | yes (MEDIUM)                     |
+| Nov      | 30.11 (Tue)                        | Tokens generated before 1.01.2027 expire (Dz.U. 2026 poz. 1771, § 13 ust. 3 pkt 1; updated 2026-12-28)                                                                                                                                                             | n/a                                           | CIRFMF #834; draft RCL 12416152                                          | yes (MEDIUM)                     |
 | Dec      | 20.12 (Mon)                        | ZUS for November; advance for November                                                                                                                                                                                                                             | 20.12 (Mon)                                   | as above                                                                 | ZUS yes / PIT no                 |
 | Dec      | 25.12 (Sat, holiday)               | JPK_V7M November + VAT; VAT-UE                                                                                                                                                                                                                                     | Mon 27.12 (26.12 Sun is a holiday too)        | VAT                                                                      | yes / no (103)                   |
 | Dec      | 31.12 (Fri)                        | IKZE payments for 2027 (limit 18 059,40 zł for JDG); change of form if first 2027 revenue in December; end of the MF-announced penalty deferral (UD477: 1.01.2028)                                                                                                 | 31.12 (Fri)                                   | PIT art. 26 ust. 1 pkt 2b; M.P. 2026 poz. 1062; PIT art. 9a ust. 2       | IKZE yes / form no               |
@@ -502,6 +507,7 @@ Internal links for the post: `/blog/maly-zus-plus-2027`, `/blog/wakacje-skladkow
 - UD477: published 18.12.2026 (Dz.U. 2026 poz. 1745), in force 31.12.2026; nothing left to track for
   the post (fact 23).
 - ZUS 2027 contribution amounts and any Mały ZUS Plus notice: January 2027 (facts 17, 20).
-- Token regulation amendment (RCL 12416152): check Dz.U. (fact 24).
+- Token regulation amendment: published 23.12.2026 as Dz.U. 2026 poz. 1771 (fact 24). Further dates
+  in 2027: 30.09 last day to generate old-type tokens, 29.12 end of old-type token authentication.
 - Veto override (druk 3293): Sejm processes (fact 11).
 - 2028 calendar: this brief is valid for 2027 only; review in December 2027.

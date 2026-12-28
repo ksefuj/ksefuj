@@ -670,8 +670,8 @@
           "description": "W deklaracji ZUS DRA za kwiecień wykazujesz też roczne rozliczenie składki zdrowotnej za poprzedni rok."
         },
         "ksefTokens": {
-          "title": "Tokeny KSeF przestają działać",
-          "description": "Zespół techniczny KSeF zapowiedział, że tokeny wydane do końca 2026 r. zadziałają do tego dnia, choć rozporządzenie wciąż podaje 31 grudnia 2026 r. Jeśli Twój program do faktur łączy się z KSeF tokenem, ustal z jego dostawcą, jak będzie się łączył później."
+          "title": "Tokeny KSeF sprzed 2027 r. tracą ważność",
+          "description": "Według rozporządzenia w sprawie KSeF (Dz.U. 2026 poz. 1771) tokeny wygenerowane przed 1 stycznia 2027 r. są ważne do tego dnia. Jeśli Twój program do faktur łączy się z KSeF takim tokenem, ustal z jego dostawcą, kiedy przejdzie na nowy token KSeF albo certyfikat KSeF."
         },
         "ikze": {
           "title": "IKZE: ostatni dzień wpłat za {year} r.",

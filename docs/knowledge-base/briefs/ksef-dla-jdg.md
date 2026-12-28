@@ -13,9 +13,12 @@ validator
 >   from 2028-01-01 (act of 6.11.2026, UD477, published 18.12.2026 as Dz.U. 2026 poz. 1745, in force
 >   2026-12-31; the consolidated text Dz.U. 2026 poz. 1263 still shows 2027-01-01). MF announced the
 >   deferral on 2026-09-16. See `sankcje-ksef-ud477.md`.
-> - Tokens: regulation text ends them 2026-12-31, but MF decided to keep them (cz. I of the manual,
->   ed. 2026-08-06) and the API team says tokens issued by 31.12.2026 stay valid to 2027-11-30
->   (issue #834). See `rozporzadzenie-ksef-i-tokeny.md`.
+> - Tokens (updated 2026-12-28): the amending regulation Dz.U. 2026 poz. 1771 (published 23.12.2026)
+>   lets old-type tokens authenticate until 29.12.2027; those generated before 1.01.2027 are valid
+>   until 30.11.2027, those generated 1.01–30.09.2027 for 90 days (§ 13 ust. 1 pkt 1, ust. 1a, ust.
+>   3 of Dz.U. 2025 poz. 1815, in force 31.12.2026). From 1.01.2027 a „token KSeF” is a permanent
+>   method (§ 6 ust. 1 pkt 5), max 365 days, 90 by default (§ 6 ust. 2d). The earlier "regulation
+>   ends them 2026-12-31" statement is superseded. See `rozporzadzenie-ksef-i-tokeny.md` (E1–E12).
 > - Test environment: https://ap-test.ksef.mf.gov.pl/web/ (AP) and
 >   https://api-test.ksef.mf.gov.pl/docs/v2 (API) return 200 on 2026-10-07; `web2te-ksef.mf.gov.pl`
 >   does not resolve and must not be cited.

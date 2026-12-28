@@ -1,15 +1,15 @@
 ---
 title: "Do kiedy działają tokeny KSeF?"
-description: "Rozporządzenie dopuszcza tokeny KSeF do 31 grudnia 2026 r. Projekt nowelizacji z października 2026 r. przedłuża ważność obecnych do 30 listopada 2027 r."
+description: "Tokeny KSeF zostają. Wygenerowane przed 2027 r. są ważne do 30 listopada 2027 r., a nowy token KSeF najwyżej 365 dni (Dz.U. 2026 poz. 1771)."
 date: 2026-10-07
-updated: 2026-12-21
+updated: 2026-12-28
 section: blog
 locale: pl
 slug: "tokeny-ksef-po-2026"
 topic: "access"
 status:
-  date: 2026-12-21
-  change: "Od 18 grudnia 2026 r. ważność tokena liczy się w pełnych dniach kalendarzowych. Projekt nowelizacji z 7 grudnia daje tokenom starego typu z 2027 r. 90 dni ważności."
+  date: 2026-12-28
+  change: "23 grudnia 2026 r. ogłoszono nowelizację rozporządzenia (Dz.U. 2026 poz. 1771). Tokeny zostają na stałe, a logowanie tokenem dotychczasowego typu działa do 29 grudnia 2027 r."
 tags: ["KSeF", "Faktura"]
 sources:
   - label: "Rozporządzenie MF w sprawie korzystania z KSeF, Dz.U. 2025 poz. 1815, § 6 i § 13"
@@ -34,38 +34,54 @@ sources:
     url: "https://github.com/CIRFMF/ksef-api/blob/main/open-api.json"
   - label: "FAQ MF: KSeF 2.0"
     url: "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20"
-  - label: "Projekt rozporządzenia zmieniającego rozporządzenie w sprawie korzystania z KSeF, nr 138/2026 (RCL, projekt z 26.10.2026)"
-    url: "https://legislacja.gov.pl/projekt/12416152"
+  - label: "Rozporządzenie MFiG z 21.12.2026 zmieniające rozporządzenie w sprawie korzystania z KSeF, Dz.U. 2026 poz. 1771"
+    url: "https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
 translations:
   pl: "tokeny-ksef-po-2026"
   en: "ksef-tokens-after-2026"
   uk: "tokeny-ksef-pislia-2026"
 ---
 
-Obowiązujące rozporządzenie pozwala logować się do KSeF tokenem do 31 grudnia 2026 r. 27 października 2026 r. Ministerstwo Finansów skierowało do konsultacji projekt nowelizacji, który ma przedłużyć ważność tokenów wygenerowanych przed 2027 r. do 30 listopada 2027 r. Projekt nie jest jeszcze prawem.
+Tokeny KSeF zostają. Nowelizacja rozporządzenia z 21 grudnia 2026 r. pozwala logować się tokenem dotychczasowego typu do 29 grudnia 2027 r., a token wygenerowany przed 1 stycznia 2027 r. jest ważny do 30 listopada 2027 r. Od 1 stycznia 2027 r. stałym sposobem logowania jest token KSeF, ważny najwyżej 365 dni.
 
 <Info>
-  Stan na 21 grudnia 2026 r. Tego dnia jedyną nowelizacją rozporządzenia w wykazie zmian była Dz.U.
-  2026 poz. 169, która tokenów nie dotyczy. Na stronie RCL projekt nowelizacji doszedł do etapu
-  komisji prawniczej: 15 grudnia RCL odstąpiło od rozpatrzenia go przez komisję, a 16 grudnia
-  opublikowało wersję z 7 grudnia. Etapy skierowania do podpisu i do ogłoszenia są jeszcze puste.{" "}
-  <Source href="https://api.sejm.gov.pl/eli/acts/DU/2025/1815" label="wykaz zmian, ELI" />{" "}
-  <Source href="https://legislacja.gov.pl/projekt/12416152" label="projekt na stronie RCL" />
+  Stan prawny na 28 grudnia 2026 r. Nowelizację (Dz.U. 2026 poz. 1771) ogłoszono 23 grudnia 2026 r.
+  Zmiany w § 13, czyli terminy dla tokenów dotychczasowego typu, obowiązują od 31 grudnia 2026 r.,
+  pozostałe od 1 stycznia 2027 r.{" "}
+  <Source
+    href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+    label="Dz.U. 2026 poz. 1771"
+  />
 </Info>
 
-## Co dokładnie wygasa 31 grudnia
+## Tokenem dotychczasowego typu zalogujesz się do 29 grudnia 2027 r.
 
-Rozporządzenie w sprawie korzystania z KSeF w § 13 ust. 1 pkt 1 dopuszcza do końca 2026 r. uwierzytelnianie „ciągiem znaków alfanumerycznych”, czyli tokenem. Stałe sposoby wymienia § 6 ust. 1: węzeł krajowy identyfikacji elektronicznej, kwalifikowany podpis, kwalifikowana pieczęć i certyfikat KSeF. Tokenu na tej liście nie ma. <Source href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001815" label="Dz.U. 2025 poz. 1815" />
+Rozporządzenie w sprawie korzystania z KSeF (Dz.U. 2025 poz. 1815) w § 13 ust. 1 pkt 1 dopuszczało uwierzytelnianie „ciągiem znaków alfanumerycznych”, czyli tokenem, tylko do 31 grudnia 2026 r. Od 31 grudnia 2026 r. § 13 brzmi inaczej:
 
-Tokeny z dawnego KSeF 1.0 nie są zgodne z KSeF 2.0, więc termin dotyczy tokenów generowanych na potrzeby KSeF 2.0, w Aplikacji Podatnika albo przez API. <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20" label="FAQ MF, pytanie 35" /> Przepis odsyła do definicji z rozporządzenia z 2021 r. i nie mówi wprost „token KSeF 2.0”. Podręcznik KSeF 2.0 opisuje jednak te same tokeny jako objęte datą 31 grudnia 2026 r.
+- takim tokenem można się logować do 29 grudnia 2027 r. (§ 13 ust. 1 pkt 1),
+- token wygenerowany przed 1 stycznia 2027 r. jest ważny do 30 listopada 2027 r. (§ 13 ust. 3 pkt 1),
+- od 1 stycznia do 30 września 2027 r. można jeszcze generować tokeny tego typu, ale każdy jest ważny 90 dni od dnia wygenerowania (§ 13 ust. 1a i ust. 3 pkt 2).
 
-## Co zapowiedziano, a czego jeszcze nie ma
+<Source
+  href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+  label="Dz.U. 2026 poz. 1771"
+/>
 
-Na konsultacjach 9 czerwca 2026 r. MF zaproponowało, by tokeny działały także po 31 grudnia, z terminem ważności od 1 do 365 dni i nowym uprawnieniem do automatycznego odnowienia tokena za zgodą właściciela. <Source href="https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie/" label="podsumowanie konsultacji" />
+Tokeny z dawnego KSeF 1.0 nie są zgodne z KSeF 2.0, więc te terminy dotyczą tokenów generowanych na potrzeby KSeF 2.0, w Aplikacji Podatnika albo przez API. <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20" label="FAQ MF, pytanie 35" /> Przepis odsyła do definicji z rozporządzenia z 2021 r. i nie mówi wprost „token KSeF 2.0”.
 
-W sierpniowym Podręczniku KSeF 2.0 cz. I (s. 26) MF poszło dalej: „zdecydowało o zachowaniu tej metody uwierzytelniania na czas nieokreślony” i napisało, że rozporządzenie „zostanie odpowiednio znowelizowane”. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. I" />
+## Nowy token KSeF od 1 stycznia 2027 r.
 
-Zespół odpowiedzialny za specyfikację API KSeF napisał 10 września 2026 r. w oficjalnym repozytorium API, że technicznie przygotowuje wydawanie tokenów na nowych zasadach od 1 stycznia 2027 r. Tokeny wydane do 31 grudnia 2026 r. nadal będą działać, ale ich ważność zostanie ograniczona do 30 listopada 2027 r. Obecny endpoint tworzenia tokenów ma działać „w trybie zgodności” i wydawać tokeny o ograniczonej ważności. Obok powstanie jego nowa wersja, a format tokena się nie zmieni. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888" label="CIRFMF/ksef-api, issue 834" /> Ten sam autor zastrzegł, że decyzja o wycofaniu tokenów jest zapisana w rozporządzeniu, więc jej zmiana wymaga zmiany przepisów, a formalny komunikat należy do MF. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5003022923" label="komentarz z 17 lipca" />
+Od 1 stycznia 2027 r. token KSeF jest na liście stałych sposobów logowania w § 6 ust. 1, obok węzła krajowego identyfikacji elektronicznej, kwalifikowanego podpisu, kwalifikowanej pieczęci i certyfikatu KSeF. Wygenerujesz go dopiero po zalogowaniu się jednym z tych czterech sposobów (§ 6 ust. 1 pkt 5). Okres ważności wybiera ten, kto token wygenerował, ale najwyżej 365 dni od dnia wygenerowania albo od wskazanej daty początkowej. Jeśli okresu nie wskaże, token jest ważny 90 dni od dnia wygenerowania (§ 6 ust. 2d). Token, tak jak certyfikat KSeF, działa tylko w granicach posiadanych uprawnień i można go ograniczyć do jednego NIP-u albo identyfikatora oddziału (§ 6 ust. 2a i 2c). <Source href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf" label="Dz.U. 2026 poz. 1771" />
+
+Nowelizacja dodaje też uprawnienie do obsługi identyfikatorów zbiorczych, czyli oznaczeń jednej płatności za kilka faktur (§ 3 ust. 1 pkt 5). Mają je wszyscy uprawnieni do wystawiania faktur lub dostępu do nich (§ 3 ust. 6).
+
+## Co wcześniej zapowiadały MF i zespół API
+
+Na konsultacjach 9 czerwca 2026 r. MF zaproponowało, by tokeny działały także po 31 grudnia 2026 r., z terminem ważności od 1 do 365 dni i nowym uprawnieniem do automatycznego odnowienia tokena za zgodą właściciela. <Source href="https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie/" label="podsumowanie konsultacji" />
+
+W sierpniowym Podręczniku KSeF 2.0 cz. I (s. 26) MF poszło dalej: „zdecydowało o zachowaniu tej metody uwierzytelniania na czas nieokreślony” i napisało, że rozporządzenie „zostanie odpowiednio znowelizowane”. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. I" /> Nowelizacja zachowała tę metodę, ale pojedynczy token jest ważny najwyżej 365 dni.
+
+Zespół odpowiedzialny za specyfikację API KSeF napisał 10 września 2026 r. w oficjalnym repozytorium API, że technicznie przygotowuje wydawanie tokenów na nowych zasadach od 1 stycznia 2027 r. Tokeny wydane do 31 grudnia 2026 r. nadal będą działać, ale ich ważność zostanie ograniczona do 30 listopada 2027 r. Obecny endpoint tworzenia tokenów ma działać „w trybie zgodności” i wydawać tokeny o ograniczonej ważności. Obok powstanie jego nowa wersja, a format tokena się nie zmieni. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888" label="CIRFMF/ksef-api, issue 834" /> Ten sam autor zastrzegł wtedy, że decyzja o wycofaniu tokenów jest zapisana w rozporządzeniu, więc jej zmiana wymaga zmiany przepisów, a formalny komunikat należy do MF. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5003022923" label="komentarz z 17 lipca" />
 
 23 września 2026 r. ten sam autor zamknął inne zgłoszenie w repozytorium słowami: „tokeny zostają ale na nowych zasadach. Dopracowujemy propozycję.” Nie napisał, na czym te zasady polegają. <Source href="https://github.com/CIRFMF/ksef-api/issues/565" label="CIRFMF/ksef-api, issue 565" />
 
@@ -73,56 +89,45 @@ Szczegóły nowych zasad zespół API opublikował 6 listopada 2026 r. jako prop
 
 16 listopada 2026 r. zespół API wdrożył w środowisku testowym wersję API 2.10.0. Są w niej endpointy `rev2` i nowy endpoint do zatwierdzania tokenów. Dotychczasowe endpointy generowania tokena, listy tokenów i statusu tokena oznaczono jako przestarzałe i mają zostać wycofane 30 września 2027 r. <Source href="https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md" label="API changelog, wersja 2.10.0" /> Według wersji 2.10.1 endpointy `rev2` trafią do środowiska demo 30 grudnia 2026 r., a na produkcję 1 stycznia 2027 r., później niż reszta tej wersji (na produkcji od 1 grudnia). Zespół API tłumaczy to tak: „Ze względu na obowiązujące rozporządzenie nowe endpointy tokenów `rev2` zostaną udostępnione na środowiskach DEMO i PROD w późniejszych terminach niż pozostałe funkcjonalności wersji 2.10.1”. Z tego samego powodu wersja 2.11.0 udostępni na produkcji od 1 stycznia 2027 r. ograniczenie certyfikatu KSeF do jednego kontekstu (termin dla demo changelog podaje niespójnie: 30 grudnia 2026 r. albo 1 stycznia 2027 r.). <Source href="https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md" label="API changelog, wersje 2.10.1 i 2.11.0" />
 
-Na 21 grudnia specyfikacja API (opublikowana dla środowiska testowego) ma te same limity ważności, liczby tokenów i czasu na zatwierdzenie co propozycja. 18 grudnia zespół API zmienił i doprecyzował sposób liczenia dni: liczą się pełne dni kalendarzowe, do końca ostatniego dnia, niezależnie od godziny wygenerowania tokena. <Source href="https://github.com/CIRFMF/ksef-api/issues/885#issuecomment-7844841163" label="CIRFMF/ksef-api, issue 885, komentarz z 18 grudnia" /> Token `rev2` bez podanej daty końcowej jest teraz ważny „do końca 90. dnia od dnia `validFrom`”, czyli od dnia początku ważności. Datę końcową można ustawić najpóźniej „na koniec 365. dnia” od tego dnia, a początkową najpóźniej na koniec 60. dnia od dnia, w którym zlecono wygenerowanie tokena. Wcześniej specyfikacja mówiła po prostu o 90, 365 i 60 dniach od danej daty. <Source href="https://github.com/CIRFMF/ksef-api/commit/816b17471f48e4c68f25cfb4bf8d8a6c3d42a28b" label="CIRFMF/ksef-api, zmiana z 18 grudnia" /> Daty 30 listopada 2027 r. specyfikacja nie wymienia. Jedna różnica: według specyfikacji token wygenerowany starym endpointem od 8 listopada 2026 r. jest ważny do końca 90. dnia od dnia wygenerowania, a propozycja mówiła o tokenach od 1 stycznia 2027 r. Zespół API nie wyjaśnił, czy dotyczy to tylko środowiska testowego. <Source href="https://github.com/CIRFMF/ksef-api/blob/main/open-api.json" label="specyfikacja OpenAPI" /> Użytkownicy prosili w dyskusji o wydłużenie 24 godzin na zatwierdzenie tokena, ale widocznej odpowiedzi nie dostali. <Source href="https://github.com/CIRFMF/ksef-api/issues/885" label="CIRFMF/ksef-api, issue 885" />
+Na 23 grudnia specyfikacja API (opublikowana dla środowiska testowego) ma te same limity ważności, liczby tokenów i czasu na zatwierdzenie co propozycja. 18 grudnia zespół API zmienił i doprecyzował sposób liczenia dni: liczą się pełne dni kalendarzowe, do końca ostatniego dnia, niezależnie od godziny wygenerowania tokena. <Source href="https://github.com/CIRFMF/ksef-api/issues/885#issuecomment-7844841163" label="CIRFMF/ksef-api, issue 885, komentarz z 18 grudnia" /> Token `rev2` bez podanej daty końcowej jest teraz ważny „do końca 90. dnia od dnia `validFrom`”, czyli od dnia początku ważności. Datę końcową można ustawić najpóźniej „na koniec 365. dnia” od tego dnia, a początkową najpóźniej na koniec 60. dnia od dnia, w którym zlecono wygenerowanie tokena. Wcześniej specyfikacja mówiła po prostu o 90, 365 i 60 dniach od danej daty. <Source href="https://github.com/CIRFMF/ksef-api/commit/816b17471f48e4c68f25cfb4bf8d8a6c3d42a28b" label="CIRFMF/ksef-api, zmiana z 18 grudnia" /> Użytkownicy prosili w dyskusji o wydłużenie 24 godzin na zatwierdzenie tokena, ale widocznej odpowiedzi nie dostali. <Source href="https://github.com/CIRFMF/ksef-api/issues/885" label="CIRFMF/ksef-api, issue 885" />
 
-### Co przewiduje projekt nowelizacji rozporządzenia?
+## Czego rozporządzenie nie mówi
 
-27 października 2026 r. MF opublikowało na portalu Rządowego Centrum Legislacji projekt zmiany rozporządzenia o KSeF (nr 138/2026 w wykazie prac legislacyjnych) i wyznaczyło 14 dni na uwagi. Poprawioną wersję z 7 grudnia RCL opublikowało 16 grudnia. <Source href="https://legislacja.gov.pl/projekt/12416152" label="projekt na stronie RCL" /> Projekt w tej wersji:
-
-- przedłuża ważność tokenów wygenerowanych przed 1 stycznia 2027 r. do 30 listopada 2027 r. Tokeny dotychczasowego typu wygenerowane od 1 stycznia do 30 września 2027 r. mają być ważne 90 dni od dnia wygenerowania, a logować się nimi będzie można najpóźniej do 29 grudnia 2027 r. (zmiana § 13 ma wejść w życie 31 grudnia 2026 r., pozostałe zmiany 1 stycznia 2027 r.),
-- wpisuje token KSeF na stałe do § 6 ust. 1, ale tylko token wygenerowany po zalogowaniu się jednym z czterech pozostałych sposobów. Taki token będzie ważny najwyżej 365 dni od wygenerowania albo od daty początkowej, którą wskaże ten, kto go wygenerował. Jeśli okres ważności nie zostanie wskazany, token będzie ważny 90 dni od wygenerowania (§ 6 ust. 2d),
-- pozwala pobrać certyfikat KSeF działający tylko w ramach jednego NIP-u albo identyfikatora oddziału (§ 6 ust. 2c),
-- dodaje uprawnienie do obsługi identyfikatorów zbiorczych, czyli oznaczeń jednej płatności za kilka faktur (§ 3 ust. 1 pkt 5). Mają je automatycznie wszyscy uprawnieni do wystawiania faktur lub dostępu do nich, ale można je też nadać osobno.
-
-Data 30 listopada 2027 r. zgadza się z wpisami zespołu API z września i listopada, a limit 365 dni z propozycją z 6 listopada i z czerwcowymi konsultacjami MF. Wersja z 7 grudnia przejęła z tej propozycji także domyślną ważność 90 dni i taką samą ważność tokenów wygenerowanych po staremu w 2027 r. Data 30 września 2027 r. pokrywa się z terminem wycofania starych endpointów.
-
-**Projekt to jeszcze nie prawo.** Dopóki zmiana nie zostanie opublikowana w Dzienniku Ustaw i nie wejdzie w życie, obowiązuje § 13 ust. 1 pkt 1 w obecnym brzmieniu, czyli tokeny tylko do 31 grudnia 2026 r. Nie wiemy:
-
-- czy podpisane rozporządzenie zachowa daty z projektu i kiedy zostanie opublikowane. W piśmie z 15 grudnia RCL zaleciło jeszcze poprawki, także w § 13,
-- czy przepisy przejmą zatwierdzanie tokena w ciągu 24 godzin. Projekt o tym milczy, a szczegóły techniczne tokena zostawia specyfikacji API (§ 6 ust. 3). Domyślne 90 dni projekt liczy od dnia wygenerowania tokena, a specyfikacja API od dnia `validFrom`,
-- co zrobi system 1 stycznia 2027 r., jeśli zmiana się spóźni. Według changelogu produkcja od tej daty ma wydawać tokeny `rev2`, a przy obecnym brzmieniu § 13 token nie jest już w rozporządzeniu dopuszczony.
+- Rozporządzenie nie przewiduje zatwierdzania tokena w ciągu 24 godzin ani limitu 100 tokenów w jednym kontekście. Te zasady są tylko w specyfikacji API, której rozporządzenie zostawia szczegóły techniczne tokena (§ 6 ust. 3).
+- Domyślne 90 dni rozporządzenie liczy od dnia wygenerowania tokena, a specyfikacja API od dnia `validFrom`.
+- Według specyfikacji token wygenerowany starym endpointem od 8 listopada 2026 r. jest ważny do końca 90. dnia od dnia wygenerowania. Według rozporządzenia każdy token dotychczasowego typu wygenerowany przed 1 stycznia 2027 r. jest ważny do 30 listopada 2027 r. (§ 13 ust. 3 pkt 1). Zespół API nie wyjaśnił, czy zapis w specyfikacji dotyczy tylko środowiska testowego. <Source href="https://github.com/CIRFMF/ksef-api/blob/main/open-api.json" label="specyfikacja OpenAPI" />
 
 ## Co zrobić już teraz
 
-Nie ma powodu do paniki: na podstawie obecnych przepisów token działa do 31 grudnia 2026 r. Sprawę przesądzi dopiero rozporządzenie podpisane i opublikowane w Dzienniku Ustaw. Jeśli twój program loguje się do KSeF tokenem, przygotuj jeszcze przed 31 grudnia certyfikat KSeF jako zapasowy sposób logowania i zaplanuj odnawianie tokenów, bo ani propozycja zespołu API, ani projekt nie przewidują już tokenów bezterminowych.
+Nie ma powodu do paniki: według przepisów token wygenerowany w 2026 r. jest ważny do 30 listopada 2027 r. Przed tą datą przejdź na nowy token KSeF albo certyfikat KSeF i zaplanuj odnawianie tokenów, bo przepisy nie przewidują już tokenów bezterminowych.
 
-**Biuro rachunkowe.** Pani Krystyna powinna sprawdzić, które programy klientów logują się do KSeF tokenem i kiedy te tokeny wygenerowano. Aplikacja Podatnika pokazuje wygenerowane tokeny w menu „Lista tokenów”. <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Podręcznik Aplikacji Podatnika, rozdz. 5.6" /> Powinna też zapytać dostawcę, czy obsługuje certyfikat KSeF i co zakłada po 31 grudnia. Tokenem wygenerowanym przez osobę fizyczną (np. właściciela JDG) może się posługiwać tylko ona sama, więc biuro nie użyje tokena wygenerowanego przez klienta. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. I, s. 38" />
+**Biuro rachunkowe.** Pani Krystyna powinna sprawdzić, które programy klientów logują się do KSeF tokenem i kiedy te tokeny wygenerowano. Aplikacja Podatnika pokazuje wygenerowane tokeny w menu „Lista tokenów”. <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Podręcznik Aplikacji Podatnika, rozdz. 5.6" /> Powinna też zapytać dostawcę, czy obsługuje certyfikat KSeF albo nowy token KSeF i kiedy przejdzie na któryś z nich. Tokenem wygenerowanym przez osobę fizyczną (np. właściciela JDG) może się posługiwać tylko ona sama, więc biuro nie użyje tokena wygenerowanego przez klienta. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. I, s. 38" />
 
 ### Dla integratorów
 
-Marek, który ma integrację opartą na tokenie, nie powinien czekać na nowelizację. Proponujemy dodać uwierzytelnianie certyfikatem KSeF typu 1 obok tokena i schować oba za jednym interfejsem. Dzięki temu termin 1 stycznia nie wymusi przepisywania integracji. Zespół API stawia sobie za cel przejście przez 2026/2027 „bez dotykania kodu po stronie integratora”. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888" label="CIRFMF/ksef-api, issue 834" /> Według propozycji z 6 listopada token wygenerowany od 1 stycznia 2027 r. starym endpointem będzie jednak ważny tylko 90 dni, a specyfikacja API stosuje tę zasadę już do tokenów od 8 listopada 2026 r. (nie wiadomo, czy także na produkcji). Przygotuj więc odnawianie tokenów, przejście na `rev2` i obsługę nowych statusów (`NotYetActive`, `AwaitingApproval`, `ApprovalExpired`, `Expired`). <Source href="https://github.com/CIRFMF/ksef-api/issues/885" label="CIRFMF/ksef-api, issue 885" /> Endpointy `rev2`, a z nimi zatwierdzanie tokenów i nowe statusy, możesz już sprawdzić w środowisku testowym. W demo będą dostępne od 30 grudnia 2026 r., a na produkcji od 1 stycznia 2027 r.
+Marek, który ma integrację opartą na tokenie, nie powinien czekać do listopada 2027 r. Proponujemy dodać uwierzytelnianie certyfikatem KSeF typu 1 obok tokena i schować oba za jednym interfejsem. Dzięki temu koniec ważności starych tokenów nie wymusi przepisywania integracji. Zespół API stawia sobie za cel przejście przez 2026/2027 „bez dotykania kodu po stronie integratora”. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888" label="CIRFMF/ksef-api, issue 834" /> Token wygenerowany po staremu od 1 stycznia 2027 r. jest jednak ważny tylko 90 dni (§ 13 ust. 3 pkt 2), a stare endpointy mają zostać wycofane 30 września 2027 r. Przygotuj więc odnawianie tokenów, przejście na `rev2` i obsługę nowych statusów (`NotYetActive`, `AwaitingApproval`, `ApprovalExpired`, `Expired`). <Source href="https://github.com/CIRFMF/ksef-api/issues/885" label="CIRFMF/ksef-api, issue 885" /> Endpointy `rev2`, a z nimi zatwierdzanie tokenów i nowe statusy, możesz już sprawdzić w środowisku testowym. W demo będą dostępne od 30 grudnia 2026 r., a na produkcji od 1 stycznia 2027 r.
 
-| Cecha                        | Token                                                                                                                                                                                                              | Certyfikat KSeF (typ 1)     |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
-| Uprawnienia                  | zapisane w tokenie                                                                                                                                                                                                 | brak, bierze się je z konta |
-| Kontekst                     | jeden, w którym wydano                                                                                                                                                                                             | różne                       |
-| Ważność                      | według Podręcznika do unieważnienia (stary endpoint w specyfikacji API: do końca 90. dnia dla tokenów od 8.11.2026); w `rev2`, na produkcji od 1.01.2027: domyślnie do końca 90. dnia, najwyżej do końca 365. dnia | do 2 lat                    |
-| Sesja interaktywna i wsadowa | tak                                                                                                                                                                                                                | tak                         |
+| Cecha                        | Token                                                                                                                                                                       | Certyfikat KSeF (typ 1)     |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+| Uprawnienia                  | zapisane w tokenie                                                                                                                                                          | brak, bierze się je z konta |
+| Kontekst                     | jeden, w którym wydano                                                                                                                                                      | różne                       |
+| Ważność                      | dotychczasowy typ: wygenerowany przed 1.01.2027 do 30.11.2027, wygenerowany od 1.01 do 30.09.2027 ważny 90 dni; token KSeF od 1.01.2027: domyślnie 90 dni, najwyżej 365 dni | 2 lata                      |
+| Sesja interaktywna i wsadowa | tak                                                                                                                                                                         | tak                         |
 
 <Source
   href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
   label="Podręcznik KSeF 2.0, cz. I, tabela 3 i rozdz. 2.5"
 />
 <Source
-  href="https://github.com/CIRFMF/ksef-api/blob/main/open-api.json"
-  label="ważność w rev2: specyfikacja OpenAPI w środowisku testowym"
+  href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+  label="Dz.U. 2026 poz. 1771"
 />
 
-Certyfikat trzeba odnawiać przed końcem ważności, a liczba aktywnych certyfikatów na jeden PESEL lub NIP jest ograniczona. Wniosek składa się w API albo w Aplikacji Podatnika, po zalogowaniu węzłem krajowym, podpisem lub pieczęcią kwalifikowaną. Po zalogowaniu tokenem certyfikatu nie wygenerujesz (§ 13 ust. 2), więc potrzebujesz jednego z tych trzech sposobów.
+Certyfikat jest ważny 2 lata od wygenerowania albo od wskazanej daty początkowej (§ 6 ust. 2) i trzeba go odnawiać przed końcem ważności, a liczba aktywnych certyfikatów na jeden PESEL lub NIP jest ograniczona. Wniosek składa się w API albo w Aplikacji Podatnika, po zalogowaniu węzłem krajowym, podpisem lub pieczęcią kwalifikowaną. Po zalogowaniu tokenem dotychczasowego typu certyfikatu nie wygenerujesz (§ 13 ust. 2), więc potrzebujesz jednego z tych trzech sposobów.
 
 <Info>
   Certyfikat typu 2 służy do oznaczania kodem QR faktur wystawianych w trybie offline, nie do
   logowania. Do uwierzytelniania potrzebujesz typu 1, wydawanego osobno.
 </Info>
 
-Porównanie wszystkich sposobów logowania znajdziesz w artykule [Certyfikaty vs tokeny w KSeF](/blog/certyfikaty-vs-tokeny-ksef), a to, co trzeba zrobić przed 2027 r., w [liście przygotowań do KSeF](/blog/ksef-checklist-przygotowanie). Ten wpis zaktualizujemy, gdy w Dzienniku Ustaw pojawi się zmiana § 13.
+Porównanie wszystkich sposobów logowania znajdziesz w artykule [Certyfikaty vs tokeny w KSeF](/blog/certyfikaty-vs-tokeny-ksef), a to, co trzeba zrobić przed 2027 r., w [liście przygotowań do KSeF](/blog/ksef-checklist-przygotowanie).

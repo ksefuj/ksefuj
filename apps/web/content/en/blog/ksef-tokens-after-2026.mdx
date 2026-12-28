@@ -1,15 +1,15 @@
 ---
 title: "KSeF tokens: how long do they work?"
-description: "The KSeF regulation allows tokens until 31 Dec 2026. A draft amendment of October 2026 extends existing tokens to 30 Nov 2027."
+description: "KSeF tokens stay. Tokens generated before 2027 are valid until 30 Nov 2027; a new KSeF token lasts 365 days at most (Dz.U. 2026 item 1771)."
 date: 2026-10-07
-updated: 2026-12-21
+updated: 2026-12-28
 section: blog
 locale: en
 slug: "ksef-tokens-after-2026"
 topic: "access"
 status:
-  date: 2026-12-21
-  change: "Since 18 December 2026 token validity counts in full calendar days. The 7 December draft amendment gives old-type tokens generated in 2027 90 days of validity."
+  date: 2026-12-28
+  change: "On 23 December 2026 the amending regulation was published (Dz.U. 2026 item 1771). Tokens stay for good, and logging in with an old-type token works until 29 December 2027."
 tags: ["KSeF", "Faktura"]
 sources:
   - label: "MF regulation on using KSeF, Dz.U. 2025 item 1815, § 6 and § 13"
@@ -34,39 +34,54 @@ sources:
     url: "https://github.com/CIRFMF/ksef-api/blob/main/open-api.json"
   - label: "MF FAQ: KSeF 2.0"
     url: "https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20"
-  - label: "Draft regulation amending the regulation on using KSeF, no. 138/2026 (RCL, draft of 26.10.2026, Polish)"
-    url: "https://legislacja.gov.pl/projekt/12416152"
+  - label: "MFiG regulation of 21.12.2026 amending the regulation on using KSeF, Dz.U. 2026 item 1771 (Polish)"
+    url: "https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
 translations:
   pl: "tokeny-ksef-po-2026"
   en: "ksef-tokens-after-2026"
   uk: "tokeny-ksef-pislia-2026"
 ---
 
-The regulation in force lets you log in to KSeF (Krajowy System e-Faktur, Poland's national e-invoicing system) with a token until 31 December 2026. On 27 October 2026 the Ministry of Finance (MF) put out for consultation a draft amendment that would extend tokens generated before 2027 until 30 November 2027. The draft is not law yet.
+KSeF (Krajowy System e-Faktur, Poland's national e-invoicing system) tokens stay. The amending regulation of 21 December 2026 lets you log in with an old-type token until 29 December 2027, and a token generated before 1 January 2027 is valid until 30 November 2027. From 1 January 2027 the KSeF token is a permanent login method, valid for 365 days at most.
 
 <Info>
-  Status as of 21 December 2026. On that day the only amendment to the regulation in the list of
-  amendments was Dz.U. 2026 item 169, which does not concern tokens. On the RCL site the amending
-  draft has reached the legal committee stage: on 15 December RCL waived review by the committee,
-  and on 16 December it published the 7 December version. The stages for sending it for signature
-  and for publication are still empty.{" "}
-  <Source href="https://api.sejm.gov.pl/eli/acts/DU/2025/1815" label="list of amendments, ELI" />{" "}
-  <Source href="https://legislacja.gov.pl/projekt/12416152" label="draft on the RCL site" />
+  Legal status as of 28 December 2026. The amendment (Dz.U. 2026 item 1771) was published on 23
+  December 2026. The changes to § 13, the dates for old-type tokens, apply from 31 December 2026,
+  the rest from 1 January 2027.{" "}
+  <Source
+    href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+    label="Dz.U. 2026 item 1771"
+  />
 </Info>
 
-## What exactly expires on 31 December
+## Old-type tokens: how long they work
 
-§ 13 ust. 1 pkt 1 of the regulation on using KSeF allows authentication with an "alphanumeric string" (a token) until the end of 2026. The permanent methods are listed in § 6 ust. 1: the national node of electronic identification, a qualified signature, a qualified seal and a KSeF certificate. Tokens are not on that list. <Source href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001815" label="Dz.U. 2025 item 1815" />
+§ 13 ust. 1 pkt 1 of the regulation on using KSeF (Dz.U. 2025 item 1815) allowed authentication with an "alphanumeric string" (a token) only until 31 December 2026. From 31 December 2026 the provision reads differently:
 
-Tokens from the old KSeF 1.0 are not compatible with KSeF 2.0, so the deadline concerns tokens generated for KSeF 2.0, in the Taxpayer Application (Aplikacja Podatnika) or through the API. <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20" label="MF FAQ, question 35" /> The provision points to a definition in the 2021 regulation and never says "KSeF 2.0 token". The KSeF 2.0 Handbook, however, treats these same tokens as covered by the 31 December 2026 date.
+- you can log in with such a token until 29 December 2027 (§ 13 ust. 1 pkt 1),
+- a token generated before 1 January 2027 is valid until 30 November 2027 (§ 13 ust. 3 pkt 1),
+- from 1 January to 30 September 2027 tokens of this type can still be generated, but each is valid for 90 days from the day it was generated (§ 13 ust. 1a and ust. 3 pkt 2).
 
-## What has been announced, and what does not exist yet
+<Source
+  href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+  label="Dz.U. 2026 item 1771"
+/>
 
-At the consultations on 9 June 2026 MF proposed keeping tokens after 31 December, with a validity period of 1 to 365 days and a new permission to renew a token automatically with the owner's consent. <Source href="https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie/" label="consultation summary" />
+Tokens from the old KSeF 1.0 are not compatible with KSeF 2.0, so these dates concern tokens generated for KSeF 2.0, in the Taxpayer Application (Aplikacja Podatnika) or through the API. <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20" label="MF FAQ, question 35" /> The provision points to a definition in the 2021 regulation and never says "KSeF 2.0 token".
 
-In the August edition of the KSeF 2.0 Handbook, part I (p. 26), MF went further: it "decided to keep this method of authentication for an indefinite period" and wrote that the regulation "will be amended accordingly". <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="KSeF 2.0 Handbook, part I" />
+## The new KSeF token from 1 January 2027
 
-On 10 September 2026 the team responsible for the KSeF API specification wrote in the official API repository that it is technically preparing to issue tokens under new rules from 1 January 2027. Tokens issued up to 31 December 2026 will keep working, but their validity will be limited to 30 November 2027. The current token-creation endpoint is to run in "compatibility mode" and issue tokens with limited validity. A new version of it will appear alongside, and the token format stays the same. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888" label="CIRFMF/ksef-api, issue 834" /> The same author added that the decision to retire tokens is written into the regulation, so changing it requires a change of the rules, and that formal communication belongs to MF. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5003022923" label="comment of 17 July" />
+From 1 January 2027 the KSeF token is on the list of permanent login methods in § 6 ust. 1, next to the national node of electronic identification, a qualified signature, a qualified seal and a KSeF certificate. You can generate it only after logging in with one of those four methods (§ 6 ust. 1 pkt 5). Whoever generates the token chooses its validity, up to 365 days from the day it was generated or from a chosen start date. If no period is chosen, the token is valid for 90 days from the day it was generated (§ 6 ust. 2d). Like a KSeF certificate, a token works only within the permissions held and can be limited to a single NIP or branch identifier (§ 6 ust. 2a and 2c). <Source href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf" label="Dz.U. 2026 item 1771" />
+
+The amendment also adds a permission to handle collective identifiers, the references used to pay several invoices in one transfer (§ 3 ust. 1 pkt 5). Everyone entitled to issue or access invoices holds it (§ 3 ust. 6).
+
+## What MF and the API team announced earlier
+
+At the consultations on 9 June 2026 MF proposed keeping tokens after 31 December 2026, with a validity period of 1 to 365 days and a new permission to renew a token automatically with the owner's consent. <Source href="https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie/" label="consultation summary" />
+
+In the August edition of the KSeF 2.0 Handbook, part I (p. 26), MF went further: it "decided to keep this method of authentication for an indefinite period" and wrote that the regulation "will be amended accordingly". <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="KSeF 2.0 Handbook, part I" /> The amendment kept the method, but each token is valid for 365 days at most.
+
+On 10 September 2026 the team responsible for the KSeF API specification wrote in the official API repository that it is technically preparing to issue tokens under new rules from 1 January 2027. Tokens issued up to 31 December 2026 will keep working, but their validity will be limited to 30 November 2027. The current token-creation endpoint is to run in "compatibility mode" and issue tokens with limited validity. A new version of it will appear alongside, and the token format stays the same. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888" label="CIRFMF/ksef-api, issue 834" /> The same author added at the time that the decision to retire tokens is written into the regulation, so changing it requires a change of the rules, and that formal communication belongs to MF. <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5003022923" label="comment of 17 July" />
 
 On 23 September 2026 the same author closed another issue in the repository with: "tokens stay, but under new rules. We are refining the proposal." He did not say what those rules are. <Source href="https://github.com/CIRFMF/ksef-api/issues/565" label="CIRFMF/ksef-api, issue 565" />
 
@@ -74,56 +89,45 @@ The API team published the details of the new rules on 6 November 2026 as a prop
 
 On 16 November 2026 the API team deployed API version 2.10.0 to the test environment. It includes the `rev2` endpoints and a new endpoint for approving tokens. The existing endpoints for generating a token, listing tokens and checking a token's status are marked as deprecated and are to be removed on 30 September 2027. <Source href="https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md" label="API changelog, version 2.10.0" /> According to version 2.10.1, the `rev2` endpoints reach the demo environment on 30 December 2026 and production on 1 January 2027, later than the rest of that version (in production since 1 December). The changelog gives the reason in Polish: "Ze względu na obowiązujące rozporządzenie nowe endpointy tokenów `rev2` zostaną udostępnione na środowiskach DEMO i PROD w późniejszych terminach niż pozostałe funkcjonalności wersji 2.10.1" (because of the regulation in force, the new `rev2` token endpoints will be made available in DEMO and PROD later than the other features of version 2.10.1). For the same reason, version 2.11.0 brings the option to limit a KSeF certificate to a single context to production on 1 January 2027 (the changelog is inconsistent about demo: 30 December 2026 or 1 January 2027). <Source href="https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md" label="API changelog, versions 2.10.1 and 2.11.0" />
 
-As of 21 December the API specification (published for the test environment) has the same limits on validity, number of tokens and approval time as the proposal. On 18 December the API team changed and clarified how days are counted: full calendar days count, to the end of the last day, regardless of the time the token was generated. <Source href="https://github.com/CIRFMF/ksef-api/issues/885#issuecomment-7844841163" label="CIRFMF/ksef-api, issue 885, comment of 18 December" /> A `rev2` token with no end date is now valid "do końca 90. dnia od dnia `validFrom`" (until the end of the 90th day from the `validFrom` day, the day its validity starts). The end date can be set no later than "na koniec 365. dnia" (at the end of the 365th day) from that day, and the start date no later than the end of the 60th day from the day the token was requested. Previously the specification simply said 90, 365 and 60 days from the given date. <Source href="https://github.com/CIRFMF/ksef-api/commit/816b17471f48e4c68f25cfb4bf8d8a6c3d42a28b" label="CIRFMF/ksef-api, change of 18 December" /> The specification does not mention the 30 November 2027 date. One difference: according to the specification, a token generated with the old endpoint from 8 November 2026 is valid until the end of the 90th day from the day it was generated, while the proposal spoke of tokens from 1 January 2027. The API team has not said whether this applies only to the test environment. <Source href="https://github.com/CIRFMF/ksef-api/blob/main/open-api.json" label="OpenAPI specification" /> Users in the discussion asked for more than 24 hours to approve a token, but got no visible reply. <Source href="https://github.com/CIRFMF/ksef-api/issues/885" label="CIRFMF/ksef-api, issue 885" />
+As of 23 December the API specification (published for the test environment) has the same limits on validity, number of tokens and approval time as the proposal. On 18 December the API team changed and clarified how days are counted: full calendar days count, to the end of the last day, regardless of the time the token was generated. <Source href="https://github.com/CIRFMF/ksef-api/issues/885#issuecomment-7844841163" label="CIRFMF/ksef-api, issue 885, comment of 18 December" /> A `rev2` token with no end date is now valid "do końca 90. dnia od dnia `validFrom`" (until the end of the 90th day from the `validFrom` day, the day its validity starts). The end date can be set no later than "na koniec 365. dnia" (at the end of the 365th day) from that day, and the start date no later than the end of the 60th day from the day the token was requested. Previously the specification simply said 90, 365 and 60 days from the given date. <Source href="https://github.com/CIRFMF/ksef-api/commit/816b17471f48e4c68f25cfb4bf8d8a6c3d42a28b" label="CIRFMF/ksef-api, change of 18 December" /> Users in the discussion asked for more than 24 hours to approve a token, but got no visible reply. <Source href="https://github.com/CIRFMF/ksef-api/issues/885" label="CIRFMF/ksef-api, issue 885" />
 
-### What does the draft amendment to the regulation say?
+## What the regulation does not say
 
-On 27 October 2026 MF published a draft amendment to the KSeF regulation (no. 138/2026 in its list of legislative work) on the portal of the Government Legislation Centre (Rządowe Centrum Legislacji) and set 14 days for comments. RCL published a revised version of 7 December on 16 December. <Source href="https://legislacja.gov.pl/projekt/12416152" label="draft on the RCL portal" /> In that version the draft:
-
-- extends the validity of tokens generated before 1 January 2027 to 30 November 2027. Old-type tokens generated from 1 January to 30 September 2027 are to be valid for 90 days from the day they are generated, and can be used to log in until 29 December 2027 at the latest (the change to § 13 is to take effect on 31 December 2026, the other changes on 1 January 2027),
-- adds the KSeF token to the permanent methods in § 6 ust. 1, but only a token generated after logging in with one of the other four methods. Such a token will be valid for at most 365 days from generation or from a start date chosen by whoever generates it, and 90 days from generation if no validity period is given (§ 6 ust. 2d),
-- allows a KSeF certificate that works only within a single NIP (Polish tax ID) or branch identifier (§ 6 ust. 2c),
-- adds a permission to handle collective identifiers, which mark one payment covering several invoices (§ 3 ust. 1 pkt 5). Everyone authorised to issue or access invoices has it automatically, but it can also be granted on its own.
-
-The 30 November 2027 date matches the API team's posts from September and November, and the 365-day limit matches the 6 November proposal and MF's June consultations. The 7 December version also took from that proposal the 90-day default and the 90 days for tokens generated the old way in 2027. The 30 September 2027 date coincides with the withdrawal of the old endpoints.
-
-**The draft is not law yet.** Until the amendment is published in the Dziennik Ustaw (Journal of Laws) and takes effect, § 13 ust. 1 pkt 1 applies as it stands, which means tokens only until 31 December 2026. We do not know:
-
-- whether the signed regulation will keep the draft's dates, and when it will be published. In its letter of 15 December RCL still recommended corrections, including to § 13,
-- whether the rules will adopt approval of a token within 24 hours. The draft is silent on this and leaves the token's technical details to the API specification (§ 6 ust. 3). The draft counts the 90-day default from the day the token is generated, the API specification from the `validFrom` day,
-- what the system will do on 1 January 2027 if the amendment is late. According to the changelog, production is to issue `rev2` tokens from that date, while under § 13 as it stands the regulation no longer permits tokens.
+- The regulation does not provide for approving a token within 24 hours or for a limit of 100 tokens per context. These rules exist only in the API specification, to which the regulation leaves the technical details of the token (§ 6 ust. 3).
+- The regulation counts the default 90 days from the day the token was generated, the API specification from the `validFrom` day.
+- According to the specification, a token generated with the old endpoint from 8 November 2026 is valid until the end of the 90th day from the day it was generated. The regulation gives every old-type token generated before 1 January 2027 validity until 30 November 2027 (§ 13 ust. 3 pkt 1). The API team has not said whether the specification wording applies only to the test environment. <Source href="https://github.com/CIRFMF/ksef-api/blob/main/open-api.json" label="OpenAPI specification" />
 
 ## What to do now
 
-There is no reason to panic: under the current rules a token works until 31 December 2026. Only a regulation signed and published in the Dziennik Ustaw will settle the question. If your software logs in to KSeF with a token, set up a KSeF certificate as a fallback login method before 31 December and plan for token renewal, because neither the API team's proposal nor the draft provides for tokens without an expiry date any more.
+There is no reason to panic: under the rules a token generated in 2026 is valid until 30 November 2027. Before that date move to the new KSeF token or a KSeF certificate and plan for token renewal, because the rules no longer provide for tokens without an expiry date.
 
-**Accounting offices.** Pani Krystyna should check which of her clients' programs log in to KSeF with a token, and when those tokens were generated. The Taxpayer Application lists generated tokens under "Lista tokenów". <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Taxpayer Application manual, ch. 5.6" /> She should also ask the software vendor whether it supports KSeF certificates and what it plans after 31 December. A token generated by a natural person (for example a sole trader) may be used only by that person, so an office cannot use a token generated by a client. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="KSeF 2.0 Handbook, part I, p. 38" />
+**Accounting offices.** Pani Krystyna should check which of her clients' programs log in to KSeF with a token, and when those tokens were generated. The Taxpayer Application lists generated tokens under "Lista tokenów". <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Taxpayer Application manual, ch. 5.6" /> She should also ask the software vendor whether it supports KSeF certificates or the new KSeF token and when it will switch. A token generated by a natural person (for example a sole trader) may be used only by that person, so an office cannot use a token generated by a client. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="KSeF 2.0 Handbook, part I, p. 38" />
 
 ### For integrators
 
-Marek, whose integration authenticates with a token, should not wait for the amendment. We suggest adding authentication with a type 1 KSeF certificate next to the token and hiding both behind one interface. Then the 1 January date does not force a rewrite. The API team's stated goal is to get through 2026/2027 "without touching the integrator's code". <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888" label="CIRFMF/ksef-api, issue 834" /> Under the 6 November proposal, though, a token generated through the old endpoint from 1 January 2027 will be valid for only 90 days, and the API specification already applies this rule to tokens from 8 November 2026 (it is unclear whether in production too). So prepare token renewal, the move to `rev2` and handling of the new statuses (`NotYetActive`, `AwaitingApproval`, `ApprovalExpired`, `Expired`). <Source href="https://github.com/CIRFMF/ksef-api/issues/885" label="CIRFMF/ksef-api, issue 885" /> You can already try the `rev2` endpoints, and with them token approval and the new statuses, in the test environment. They reach demo on 30 December 2026 and production on 1 January 2027.
+Marek, whose integration authenticates with a token, should not wait until November 2027. We suggest adding authentication with a type 1 KSeF certificate next to the token and hiding both behind one interface. Then the expiry of old tokens does not force a rewrite. The API team's stated goal is to get through 2026/2027 "without touching the integrator's code". <Source href="https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888" label="CIRFMF/ksef-api, issue 834" /> A token generated the old way from 1 January 2027, though, is valid for only 90 days (§ 13 ust. 3 pkt 2), and the old endpoints are to be removed on 30 September 2027. So prepare token renewal, the move to `rev2` and handling of the new statuses (`NotYetActive`, `AwaitingApproval`, `ApprovalExpired`, `Expired`). <Source href="https://github.com/CIRFMF/ksef-api/issues/885" label="CIRFMF/ksef-api, issue 885" /> You can already try the `rev2` endpoints, and with them token approval and the new statuses, in the test environment. They reach demo on 30 December 2026 and production on 1 January 2027.
 
-| Feature                       | Token                                                                                                                                                                                                                                                 | KSeF certificate (type 1)    |
-| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
-| Permissions                   | stored in the token                                                                                                                                                                                                                                   | none, taken from the account |
-| Context                       | the one it was issued in                                                                                                                                                                                                                              | several                      |
-| Validity                      | per the Handbook, until revoked (old endpoint in the API specification: until the end of the 90th day for tokens from 8.11.2026); in `rev2`, in production from 1.01.2027: until the end of the 90th day by default, the end of the 365th day at most | up to 2 years                |
-| Interactive and batch session | yes                                                                                                                                                                                                                                                   | yes                          |
+| Feature                       | Token                                                                                                                                                            | KSeF certificate (type 1)    |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| Permissions                   | stored in the token                                                                                                                                              | none, taken from the account |
+| Context                       | the one it was issued in                                                                                                                                         | several                      |
+| Validity                      | old type: generated before 1.01.2027 until 30.11.2027, generated 1.01 to 30.09.2027 for 90 days; KSeF token from 1.01.2027: 90 days by default, 365 days at most | 2 years                      |
+| Interactive and batch session | yes                                                                                                                                                              | yes                          |
 
 <Source
   href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
   label="KSeF 2.0 Handbook, part I, table 3 and ch. 2.5"
 />
 <Source
-  href="https://github.com/CIRFMF/ksef-api/blob/main/open-api.json"
-  label="validity in rev2: OpenAPI specification in the test environment"
+  href="https://dziennikustaw.gov.pl/DU/2026/1771/D2026000177101.pdf"
+  label="Dz.U. 2026 item 1771"
 />
 
-Renew a certificate before it expires, and note that the number of active certificates per PESEL or NIP is limited. You request it in the API or the Taxpayer Application after logging in with the national node, a qualified signature or a qualified seal. A token login cannot generate a certificate (§ 13 ust. 2), so you need one of those three.
+A certificate is valid for 2 years from when it was generated or from a chosen start date (§ 6 ust. 2). Renew it before it expires, and note that the number of active certificates per PESEL or NIP is limited. You request it in the API or the Taxpayer Application after logging in with the national node, a qualified signature or a qualified seal. An old-type token login cannot generate a certificate (§ 13 ust. 2), so you need one of those three.
 
 <Info>
   A type 2 certificate marks invoices issued OFFLINE with a QR code and is not used for logging in.
   For authentication you need type 1, issued separately.
 </Info>
 
-For a comparison of all login methods see [KSeF certificates vs tokens](/en/blog/certificates-vs-tokens-ksef), and for what else to prepare before 2027 see the [KSeF preparation checklist](/en/blog/ksef-preparation-checklist). We will update this post when an amendment to § 13 appears in the Dziennik Ustaw.
+For a comparison of all login methods see [KSeF certificates vs tokens](/en/blog/certificates-vs-tokens-ksef), and for what else to prepare before 2027 see the [KSeF preparation checklist](/en/blog/ksef-preparation-checklist).

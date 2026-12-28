@@ -140,7 +140,9 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
     7.12.2026) not published as of 2026-12-21. — `rozporzadzenie-ksef-i-tokeny.md` facts 1–2, 7,
     „Re-checked live 2026-12-21”. Tier 1. HIGH. Re-checked live 2026-12-22: § 13 ust. 1 pkt 1
     unamended (only amending act Dz.U. 2026 poz. 169 changed pkt 2); RCL 12416152 at stage 9
-    „Komisja Prawnicza” (16.12.2026), not signed or published.
+    „Komisja Prawnicza” (16.12.2026), not signed or published. **SUPERSEDED 2026-12-28:** signed
+    21.12.2026, published 23.12.2026 as Dz.U. 2026 poz. 1771; § 13 ust. 1 pkt 1 now „29 grudnia 2027
+    r.” (in force 31.12.2026). `rozporzadzenie-ksef-i-tokeny.md` E1–E3.
 14. **API: `rev2` token endpoints on PROD from 1.01.2027;** default validity „do końca 90. dnia od
     dnia `validFrom`”, max „koniec 365. dnia od dnia `validFrom`” (OpenAPI after commit `816b174`,
     2026-12-18); old token endpoints withdrawn 30.09.2027. —
@@ -151,8 +153,9 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
     określoną datą obowiązywania tokena”, but the same wording now appears on the old-AP pages (fact
     11). No source says which app uses `rev2` or how long a token generated in either app is valid.
     Confidence: LOW for any link. Draft rule (RCL 7.12.2026, not law): tokens generated before
-    1.01.2027 valid until 30.11.2027. — `rozporzadzenie-ksef-i-tokeny.md`, `CHANGELOG.md`
-    2026-12-21.
+    1.01.2027 valid until 30.11.2027. Update 2026-12-28: that rule is now law (Dz.U. 2026 poz. 1771,
+    § 13 ust. 3 pkt 1); the app link is still not stated. — `rozporzadzenie-ksef-i-tokeny.md`,
+    `CHANGELOG.md` 2026-12-21.
 
 ### F. Test version and login
 
