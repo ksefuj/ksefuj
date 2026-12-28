@@ -6,6 +6,35 @@ validator, none).
 
 ---
 
+## 2026-12-23 → 2026-12-28 (partial run, GitHub only; `Last checked` not updated)
+
+The cloud proxy refused every Tier 1–2 host (`CONNECT tunnel failed, response 403`):
+ksef.podatki.gov.pl, api.sejm.gov.pl, legislacja.rcl.gov.pl, dziennikustaw.gov.pl, isap.sejm.gov.pl,
+www.sejm.gov.pl, www.gov.pl, eureka.mf.gov.pl, crd.gov.pl, ap.ksef.mf.gov.pl. Law, MF/KAS pages,
+FAQs and documentation were not checked. `pnpm update-schemas` failed every download
+(`fetch failed`) and kept the bundled schemas. The GitHub REST API refused CIRFMF repos (403), so
+CIRFMF/ksef-api issues #718 and #885 went unchecked; read-only git clones worked.
+
+### Technical (API/schemas/GitHub)
+
+- ksef-client-csharp **2.11.1** (commit `8134ea2`, 2026-12-22, tracks API 2.11.1): security only,
+  „Zaktualizowano zależności NuGet z `10.0.15` do `10.0.16` oraz z `11.0.0` do `11.0.1` w związku z
+  podatnościami CVE-2026-128145 i CVE-2026-136570” and a higher minimum `Microsoft.Bcl.Cryptography`
+  for .NET 10/11. No API behaviour change.
+  https://github.com/CIRFMF/ksef-client-csharp/blob/main/RELEASE_NOTES.md. Impact: none.
+- ksef-api / ksef-docs: main still `ac7de0f` (2026-12-22, 2.11.1), already recorded. Impact: none.
+- ksef-client-java (3.0.31, 2026-12-16), ksef-pdf-generator (1.1.54, 2026-12-18), ksef-schematy
+  (2026-05-11), ksef-latarnia (2026-01-23): no commits since the last entry. Impact: none.
+
+### Not verified this run
+
+- RCL 12416152 (KSeF token regulation amendment), Dz.U. 2026 positions after poz. 1745, the
+  government JPK VAT penalty bill (art. 109 ust. 3h), ksef.podatki.gov.pl news and FAQs, the DEMO
+  `rev2` token rollout planned for 2026-12-30 and the Nowa Aplikacja Podatnika demo planned for the
+  same day.
+
+---
+
 ## 2026-12-23 (targeted run: sources flagged by `pnpm check:sources`)
 
 Only the sources reported as changed were processed, all read live on 2026-12-23 from a local
