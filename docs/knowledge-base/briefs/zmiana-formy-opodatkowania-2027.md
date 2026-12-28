@@ -10,6 +10,46 @@ own live-fetch date. Source IDs: [K] = `kalendarz-jdg-2027.md`, [HZ] =
 `skladka-zdrowotna-2027-jdg.md`, [ZUS27] = `skladki-zus-2027.md`, [IKE] = `ike-ikze.md`, [WETO] =
 `podatki-2027-jdg-weto.md`.
 
+**Local verification (2026-12-28, all fetched live with curl + pdftotext):**
+
+- PIT t.j. Dz.U. 2026 poz. 592, art. 9a ust. 2 verbatim: podatnicy „są obowiązani do złożenia
+  właściwemu naczelnikowi urzędu skarbowego sporządzonego na piśmie oświadczenia o wyborze tego
+  sposobu opodatkowania do 20. dnia miesiąca następującego po miesiącu, w którym został osiągnięty
+  pierwszy przychód z tego tytułu w roku podatkowym, albo do końca roku podatkowego, jeżeli pierwszy
+  taki przychód został osiągnięty w grudniu tego roku podatkowego”. Ust. 2a: rezygnacja z liniowego
+  (or choosing ryczałt) „przed upływem terminu, o którym mowa w ust. 2”. Ust. 2b: the choice
+  continues in later years unless the taxpayer resigns in the ust. 2 deadline. **Ust. 2c** (not 2a):
+  „Oświadczenie oraz zawiadomienie, o których mowa w ust. 1–2b, podatnicy mogą złożyć na podstawie
+  przepisów ustawy o CEIDG.” This settles the KB inconsistency below.
+- Ryczałt t.j. Dz.U. 2025 poz. 843, art. 9 ust. 1: written statement to the naczelnik US „właściwemu
+  według miejsca zamieszkania podatnika”, deadline as in PIT art. 9a ust. 2; the quote ends „jeżeli
+  pierwszy taki przychód osiągnął w grudniu roku podatkowego”. Ust. 1a: rezygnacja before the ust. 1
+  deadline; ust. 1b: continuation in later years; **ust. 1c**: statements under ust. 1–1b may be
+  filed under the CEIDG act. Art. 6 ust. 1a = revenue from PIT art. 10 ust. 1 pkt 6 (najem,
+  dzierżawa outside business), i.e. private rental: confirmed. Art. 6 ust. 4 pkt 1 lit. a, b: 2 000
+  000 euro in the previous year: confirmed.
+- PIT art. 6 ust. 8 verbatim confirmed („w zakresie osiągniętych w roku podatkowym przychodów…”). MF
+  page (podatki.gov.pl, ryczałt, updated 9.12.2026) adds: joint filing lost „chyba że złożysz tzw.
+  „zerowy” PIT-28”.
+- No newer t.j. in ELI: PIT 2026/592, ryczałt 2025/843, Ordynacja 2026/622, CEIDG 2026/30. Amending
+  acts after the t.j. (PIT: 846, 779, 1541, 1585, 1586 and others; ryczałt: 779, 1098, 1541, 1585)
+  do not touch PIT art. 9a, art. 6 ust. 8 or ryczałt art. 6 ust. 4 / art. 9.
+- Ordynacja art. 12 § 5 (t.j. 622) and Dz.U. 2026 poz. 846 art. 1 pkt 1 (in force 1.10.2026,
+  art. 35) confirmed verbatim. No MF statement found on the shift for this statement; podatki.gov.pl
+  and biznes.gov.pl give only the statutory rule („najczęściej będzie to 20. lutego”, biznes.gov.pl
+  001420). Stays our reading.
+- Filing channel (Tier 3): podatki.gov.pl liniowy/ryczałt pages (updated 9.12.2026): „właściwemu
+  naczelnikowi urzędu skarbowego lub na podstawie przepisów ustawy o CEIDG”. biznes.gov.pl 001420
+  (updated 6.11.2026): statement in the „wniosek o zmianę danych firmy”, choose one of three forms,
+  the choice means resignation from the previous one, „data powstania zmiany” (pole 1) = 1 January
+  for a business active in the previous year; CEIDG forwards only a correctly accepted application.
+  biznes.gov.pl 00111 (updated 19.10.2026): online (profil zaufany / podpis kwalifikowany), in any
+  urząd gminy, or by post with a notarised signature.
+- Druk 3293: veto (print 3418) received 22.11.2026, referred to committee FPB 1.12.2026; no vote in
+  sittings 70–72 (last 2026 sitting 17–18.12.2026); next sitting 13.01.2027.
+- 2027 weekdays: 20.02 Sat, 20.03 Sat, 20.04 Tue, 20.06 Sun, 20.11 Sat, 31.12 Fri, 19.02 Fri, 22.02
+  Mon: confirmed.
+
 **Scope:** ONLY the deadline and procedure for switching between skala, liniowy and ryczałt
 for 2027. Not which form pays off. Tier 1 = PIT act (t.j. Dz.U. 2026 poz. 592), ryczałt act (t.j.
 Dz.U. 2025 poz. 843), Ordynacja podatkowa (t.j. Dz.U. 2026 poz. 622, amended by Dz.U. 2026 poz.
