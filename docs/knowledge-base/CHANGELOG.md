@@ -6,6 +6,32 @@ validator, none).
 
 ---
 
+## 2026-12-29 (targeted run: sources flagged by `pnpm check:sources`)
+
+Only the new ZUS news item reported by `pnpm check:sources` was processed, read live on 2026-12-29
+from a local machine (zus.pl and ELI). Not a full weekly run.
+
+### Official guidance (ZUS)
+
+- **ZUS Aktualności, 28.12.2026, „Od stycznia 2027 roku ważne zmiany w zasiłkach”**
+  (https://www.zus.pl/-/od-stycznia-2027-roku-wa%C5%BCne-zmiany-w-zasi%C5%82kach): from 1.01.2027 a
+  person insured under at least two social-insurance titles (ZUS: „również osoby łączące etat z
+  własną działalnością gospodarczą”, not umowa o dzieło) may work under one title during sick leave
+  from another without losing zasiłek chorobowy, if the doctor, on request, does not issue the leave
+  for that title and the work is of a different kind; one benefit period regardless of the number of
+  titles; base set separately per title; electronic zasiłek pogrzebowy filing by funeral homes
+  (eZUS, ZWP).
+  - Legal basis (not named in the article, identified via ELI): Dz.U. 2026 poz. 26 (ustawa z 18
+    grudnia 2025 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych
+    ustaw), art. 13 pkt 1 (art. 9 ust. 4 ustawy zasiłkowej) and pkt 2 lit. b in the scope of art. 17
+    ust. 1d–1e, in force 1.01.2027 under art. 43 pkt 3. The funeral e-filing provision was not found
+    in poz. 26; its act is not identified.
+  - Impact: brief `skladki-zus-2027.md` (new section „Live check 2026-12-29”, News row date); posts:
+    none (no post or brief states rules on working during sick leave, the benefit period or the
+    funeral allowance; `skladki-zus-2027`, `maly-zus-plus-2027`, `wakacje-skladkowe-zus` only cover
+    voluntary chorobowe contributions); validator: none. `sources.json` baseline not accepted in
+    this run (`pnpm check:sources --update` not run).
+
 ## 2026-12-28 (targeted run: sources flagged by `pnpm check:sources`)
 
 Only the new Dz.U. act reported by `pnpm check:sources` was processed, read live on 2026-12-28 from

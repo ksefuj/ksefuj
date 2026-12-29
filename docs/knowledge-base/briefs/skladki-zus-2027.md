@@ -275,7 +275,7 @@ that reproduces all 2026 ZUS figures (section C). Computed with Python `decimal`
 | [S14] | Ustawa wypadkowa, t.j. Dz.U. 2025 poz. 1644, art. 28                                     | https://api.sejm.gov.pl/eli/acts/DU/2025/1644/text.pdf                                                        | per `pkd-2025.md`          |
 | OP    | Ordynacja podatkowa, t.j. Dz.U. 2026 poz. 622, art. 12 § 5 (amended Dz.U. 2026 poz. 846) | https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf ; https://api.sejm.gov.pl/eli/acts/DU/2026/846/text.pdf | 2026-12-19                 |
 | UZ    | Ustawa o świadczeniach opieki zdrowotnej, t.j. Dz.U. 2025 poz. 1461, art. 81             | https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text.pdf                                                        | 2026-12-19                 |
-| News  | ZUS, Aktualności (watch for the 2027 table)                                              | https://www.zus.pl/o-zus/aktualnosci                                                                          | 2026-12-23 (check:sources) |
+| News  | ZUS, Aktualności (watch for the 2027 table)                                              | https://www.zus.pl/o-zus/aktualnosci                                                                          | 2026-12-29 (check:sources) |
 
 All URLs except [M8] and UZ were fetched live on 2026-12-25 (HTTP 200); see the next-to-last
 section.
@@ -416,3 +416,39 @@ Internal links: `/blog/maly-zus-plus-2027`, `/blog/wakacje-skladkowe-zus`,
 - **Arithmetic:** facts 14–17 and the 2026 table recomputed with Python `decimal`, half-up per
   component: all match. The FP/FS split rates were not read in any source in this run (still NOT IN
   KB).
+
+## Live check 2026-12-29: ZUS news on sickness benefits from 2027 (no impact on amounts)
+
+- **ZUS Aktualności, 28.12.2026, „Od stycznia 2027 roku ważne zmiany w zasiłkach”**
+  (https://www.zus.pl/-/od-stycznia-2027-roku-wa%C5%BCne-zmiany-w-zasi%C5%82kach). Tier 3. Not the
+  2027 contribution table; facts 14–17 stay DERIVED.
+- **Fact (ZUS):** from 1.01.2027 a person insured under at least two social-insurance titles may,
+  during sick leave for their own illness, keep working under another title without losing zasiłek
+  chorobowy, if the doctor, at the patient's request, does not issue the leave for that title.
+  Verbatim: „Zasada ta obejmie również osoby łączące etat z własną działalnością gospodarczą. Nie
+  będzie ona jednak dotyczyć prac, które nie stanowią tytułu do ubezpieczeń społecznych (np. umowy o
+  dzieło)”. ZUS example: a teacher who gives tutoring in his own JDG does „ten sam rodzaj pracy” and
+  cannot do both. Not for zasiłek opiekuńczy (care for a family member) or świadczenie
+  rehabilitacyjne. Confidence: HIGH (as ZUS guidance). Ania-relevant: only for etat + JDG.
+- **Fact (ZUS):** still „jeden okres zasiłkowy niezależnie od liczby tytułów ubezpieczenia
+  chorobowego”; „Podstawa wymiaru zasiłku nadal będzie ustalana osobno dla każdego tytułu
+  ubezpieczenia”; for an accident at work / on the way to or from work, 100% of the base from each
+  title. If working under a title with no leave, the insured informs the płatnik składek paying the
+  benefit; „Nie musi tego robić, jeśli zasiłek wypłaca ZUS” (ZUS pays the benefit of a JDG).
+- **Fact (ZUS):** from 1.01.2027 funeral homes may file zasiłek pogrzebowy applications (Z-12) to
+  ZUS electronically via eZUS (form ZWP).
+- **Legal basis (Tier 1, identified by us; the article cites no act):** Ustawa z dnia 18 grudnia
+  2025 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw, Dz.U.
+  2026 poz. 26 (https://api.sejm.gov.pl/eli/acts/DU/2026/26/text.pdf). Art. 13 pkt 1 adds art. 9
+  ust. 4 ustawy zasiłkowej: „Niezależnie od liczby tytułów ubezpieczenia chorobowego ustala się
+  jeden okres zasiłkowy. Dotyczy to również przypadku, o którym mowa w art. 17 ust. 1d.” Art. 13 pkt
+  2 lit. b adds art. 17 ust. 1d: „Jeżeli jednak praca zarobkowa w ramach określonego tytułu może być
+  wykonywana z uwagi na rodzaj tej pracy, na żądanie ubezpieczonego można nie wystawić zwolnienia od
+  pracy z tego tytułu.” Art. 43 pkt 3: these parts (art. 13 pkt 1, pkt 2 lit. b „w zakresie ust. 1d
+  i 1e”) „wchodzą w życie z dniem 1 stycznia 2027 r.”; the rest of art. 17 ust. 1–1c (loss of the
+  benefit for „pracę zarobkową” or „aktywność niezgodną z celem tego zwolnienia”) entered into force
+  3 months after publication on 12.01.2026 (ELI lists 2026-04-13 for the amendment of the ustawa
+  zasiłkowa). The funeral e-filing provision was NOT found in poz. 26; its act is not identified.
+- **Impact on this brief:** none. No fact here (rates, bases, amounts, voluntary chorobowe) changes.
+  The KB has no brief on zasiłek chorobowy for a JDG; any post on L4 rules must cite the ZUS item
+  and Dz.U. 2026 poz. 26 directly.
