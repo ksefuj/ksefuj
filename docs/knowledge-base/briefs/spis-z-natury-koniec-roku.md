@@ -16,6 +16,56 @@ Facts reused from the KB give the source brief and that brief's own live-fetch d
 = `kalendarz-jdg-2027.md`, [JST] = `jpk-st-zwolnienie-2026-2028.md`, [KR] =
 `ksiegi-rachunkowe-limit-2027.md`, [ZF] = `zmiana-formy-opodatkowania-2027.md`.
 
+## Local verification 2026-12-29 (supersedes the UNVERIFIED facts below)
+
+Live-fetched 2026-12-29 (curl + pdftotext). Where this section and the facts below disagree, this
+section wins.
+
+- **V0. The 2019 regulation is no longer in force.** ELI `DU/2019/2544`: status „uznany za
+  uchylony”, repealDate 2026-01-01 (from Dz.U. 2021 poz. 2105). The act in force is **Rozporządzenie
+  Ministra Finansów i Gospodarki z dnia 6 września 2025 r. w sprawie prowadzenia podatkowej księgi
+  przychodów i rozchodów, Dz.U. 2025 poz. 1299** (ELI `DU/2025/1299`, „obowiązujący”, in force
+  1.01.2026, no amendments, no t.j.): https://api.sejm.gov.pl/eli/acts/DU/2025/1299/text.pdf. Spis
+  rules are in **§ 19–22**, not § 27–29 (in the 2019 act they were § 24–26).
+- **V1/V2/V3 (facts 1–3, 7).** § 20 ust. 1: spis „na dzień 1 stycznia, na koniec każdego roku
+  podatkowego, na dzień rozpoczęcia działalności w ciągu roku podatkowego, a także w razie utraty w
+  ciągu roku podatkowego prawa do opłacania podatku na podstawie ustawy [o ryczałcie], zmiany
+  wspólnika, zmiany proporcji udziałów wspólników lub likwidacji działalności”. § 20 ust. 2: no 1
+  January spis for whoever drew up the year-end spis; the 31 December spis is entered instead. § 19:
+  the book is opened on 1 January or on the day business starts. A ryczałt → KPiR switch from
+  1.01.2027 therefore needs a spis on 1.01.2027 (§ 20 ust. 1); confirmed.
+- **V4 (facts 9–10).** § 21 ust. 1: spis „sporządzany w sposób staranny i trwały” (no form
+  prescribed). § 21 ust. 2 minimum content matches the list in fact 9 **except item 11: only „podpis
+  właściciela zakładu (wspólników)”**. The 2019 act (§ 25 ust. 2) also required „podpisy osób
+  sporządzających spis”; the 2025 act dropped it. § 21 ust. 3: own goods outside the business and
+  third-party goods inside it are included; third-party goods by quantity only, no valuation.
+- **V5 (fact 11).** § 22 ust. 1: materiały and towary handlowe at purchase price, or market price on
+  the day of the spis if lower; półwyroby, wyroby gotowe and **braki własnej produkcji** at koszt
+  wytworzenia; **odpady użytkowe** at an estimated value for further use (not „braki i odpadki po
+  cenie użytkowej”). § 22 ust. 3: produkcja niezakończona in services/construction at koszt
+  wytworzenia, not below direct materials. § 22 ust. 8: when valuing below purchase price, the unit
+  purchase price must be shown at the item.
+- **V6 (facts 12, 16).** § 22 ust. 7: „Podatnik jest obowiązany dokonać wyceny najpóźniej w terminie
+  14 dni od dnia zakończenia spisu z natury.” The 14 days run from the day the spis is finished and
+  cover **valuation only**; § 22 ust. 6 (entry of the value into the book) sets no deadline. Spis
+  finished 31.12.2026 → 14.01.2027 (Thursday).
+- **V7 (fact 13). No „other date with notification” rule** exists in the 2025 act (nor in the 2019
+  act; grep for „zawiadom”, „innym terminie” finds nothing). Do not state it.
+- **V8 (fact 15).** The regulation says nothing about a taxpayer with no goods.
+- **V9 (fact 14).** PIT art. 24 ust. 2 (t.j. Dz.U. 2026 poz. 592) confirmed: income = revenue minus
+  costs, increased/decreased by the difference between closing and opening remanent.
+- **V10 (fact 5).** Ryczałt act (t.j. Dz.U. 2025 poz. 843) contains no „spis z natury”; art. 15 ust.
+  1 ewidencja confirmed. Karta podatkowa: art. 24 ust. 1 (no duty to keep books).
+- **V11 (fact 8).** VAT art. 14 (t.j. Dz.U. 2026 poz. 1263): ust. 5 spis on the day of
+  dissolution/cessation; ust. 4 only goods with input-VAT deduction right; **ust. 2: does not apply
+  to taxpayers exempt under art. 113 ust. 1 and 9 or art. 113a ust. 1**; information on the spis
+  filed no later than the return for the period of cessation.
+- **V12 (fact 6).** UoR art. 26 ust. 1 (t.j. Dz.U. 2026 poz. 522) confirmed.
+- **Fact 18.** PIT art. 24a ust. 1e pkt 1 exists only in the wording of Dz.U. 2026 poz. 779 (in
+  force 1.07.2026); the t.j. poz. 592 has no pkt 1. MF JPK_PD page (updated 2.12.2026) confirms the
+  groups (monthly JPK_VAT filers for years after 31.12.2025, the rest incl. quarterly after
+  31.12.2026).
+
 **Scope:** ONLY the PIT spis z natury of a JDG on PKPIR (skala or liniowy): who, what, valuation,
 deadline, tax role. Pointers only (no detail): ryczałt, karta podatkowa, księgi rachunkowe
 (inwentaryzacja under UoR), VAT art. 14 liquidation spis. No tax-saving advice. Tier 1 =
@@ -259,8 +309,10 @@ rule and its starting point are not verified).
 
 For the „Źródła” footer (only after V0–V9 are confirmed; URLs below already appear in the KB):
 
-- Rozporządzenie Ministra Finansów z dnia 23 grudnia 2019 r. w sprawie prowadzenia podatkowej księgi
-  przychodów i rozchodów (Dz.U. 2019 poz. 2544, z późn. zm.), § 27 ff. — URL to be confirmed (V0)
+- Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 września 2025 r. w sprawie prowadzenia
+  podatkowej księgi przychodów i rozchodów (Dz.U. 2025 poz. 1299), § 19–22:
+  https://api.sejm.gov.pl/eli/acts/DU/2025/1299/text.pdf (the 2019 act, Dz.U. 2019 poz. 2544, is
+  repealed from 1.01.2026; see Local verification)
 - Ustawa o PIT, t.j. Dz.U. 2026 poz. 592, art. 24 ust. 2, art. 24a ust. 1e:
   https://api.sejm.gov.pl/eli/acts/DU/2026/592/text.pdf
 - Ustawa o zryczałtowanym podatku dochodowym, t.j. Dz.U. 2025 poz. 843:
