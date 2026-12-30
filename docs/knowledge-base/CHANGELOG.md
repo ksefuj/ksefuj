@@ -6,6 +6,35 @@ validator, none).
 
 ---
 
+## 2026-12-30 (targeted run: sources flagged by `pnpm check:sources`)
+
+Only the two new ZUS news items reported by `pnpm check:sources` were processed, read live on
+2026-12-30 from a local machine (zus.pl and ELI). Not a full weekly run.
+
+### Official guidance (ZUS)
+
+- **ZUS Aktualności, 30.12.2026, „31 grudnia placówki ZUS będą nieczynne”**
+  (https://www.zus.pl/-/31-grudnia-plac%C3%B3wki-zus-b%C4%99d%C4%85-nieczynne): ZUS offices,
+  infolinia and e-wizyty closed on 31.12.2026 (zarządzenie Prezesa ZUS, in exchange for 26.12
+  falling on a Saturday); eZUS and mobile apps available. No legal content.
+  - Impact: none (noted in brief `skladki-zus-2027.md`).
+- **ZUS Aktualności, 29.12.2026, „Nowe zasady wydawania orzeczeń od stycznia 2027 roku”**
+  (https://www.zus.pl/-/nowe-zasady-wydawania-orzecze%C5%84-od-stycznia-2027-roku): from 1.01.2027
+  orzeczenia lekarskie ZUS within 30 days of opening the proceedings (ponaglenie if late); komisje
+  lekarskie abolished, replaced by sprzeciw (14 days) or zarzut wadliwości and re-examination by
+  another lekarz orzecznik (or three jointly); electronic orzeczenia with an identifier, delivered
+  electronically or as a printout; applies among others to świadczenie rehabilitacyjne.
+  - Legal basis (the article names only the ustawa systemowa, identified via ELI): Dz.U. 2026 poz.
+    26, art. 1 pkt 9 (rozdział 9a, art. 85c–85j of the ustawa o systemie ubezpieczeń społecznych),
+    in force 1.01.2027 under art. 43 pkt 3. Art. 85f ust. 1 and 4 exclude orzeczenia in proceedings
+    under art. 59 ustawy zasiłkowej (control of sick-leave certificates) from sprzeciw and zarzut
+    wadliwości; the ZUS article does not mention this.
+  - Impact: brief `skladki-zus-2027.md` (new section „Live check 2026-12-30”, News row date); posts:
+    none (grep in `apps/web/content` pl/en/uk for orzecz, lekarz orzecznik, komisja lekarska,
+    świadczenie rehabilitacyjne, sprzeciw, zwolnienie lekarskie, L4, zasiłek chorobowy, kontrola
+    zwolnień: no hits other than the unrelated media id `l4wh2kel`); validator: none. `sources.json`
+    baseline accepted with `pnpm check:sources --update`.
+
 ## 2026-12-29 (targeted run: sources flagged by `pnpm check:sources`)
 
 Only the new ZUS news item reported by `pnpm check:sources` was processed, read live on 2026-12-29
