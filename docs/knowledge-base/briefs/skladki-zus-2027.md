@@ -275,7 +275,7 @@ that reproduces all 2026 ZUS figures (section C). Computed with Python `decimal`
 | [S14] | Ustawa wypadkowa, t.j. Dz.U. 2025 poz. 1644, art. 28                                     | https://api.sejm.gov.pl/eli/acts/DU/2025/1644/text.pdf                                                        | per `pkd-2025.md`          |
 | OP    | Ordynacja podatkowa, t.j. Dz.U. 2026 poz. 622, art. 12 § 5 (amended Dz.U. 2026 poz. 846) | https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf ; https://api.sejm.gov.pl/eli/acts/DU/2026/846/text.pdf | 2026-12-19                 |
 | UZ    | Ustawa o świadczeniach opieki zdrowotnej, t.j. Dz.U. 2025 poz. 1461, art. 81             | https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text.pdf                                                        | 2026-12-19                 |
-| News  | ZUS, Aktualności (watch for the 2027 table)                                              | https://www.zus.pl/o-zus/aktualnosci                                                                          | 2026-12-29 (check:sources) |
+| News  | ZUS, Aktualności (watch for the 2027 table)                                              | https://www.zus.pl/o-zus/aktualnosci                                                                          | 2026-12-30 (check:sources) |
 
 All URLs except [M8] and UZ were fetched live on 2026-12-25 (HTTP 200); see the next-to-last
 section.
@@ -452,3 +452,41 @@ Internal links: `/blog/maly-zus-plus-2027`, `/blog/wakacje-skladkowe-zus`,
 - **Impact on this brief:** none. No fact here (rates, bases, amounts, voluntary chorobowe) changes.
   The KB has no brief on zasiłek chorobowy for a JDG; any post on L4 rules must cite the ZUS item
   and Dz.U. 2026 poz. 26 directly.
+
+## Live check 2026-12-30: ZUS news on medical certification and office closure (no impact)
+
+- **ZUS Aktualności, 30.12.2026, „31 grudnia placówki ZUS będą nieczynne”**
+  (https://www.zus.pl/-/31-grudnia-plac%C3%B3wki-zus-b%C4%99d%C4%85-nieczynne). Tier 3. Office
+  closure only: „W czwartek 31 grudnia placówki Zakładu Ubezpieczeń Społecznych będą zamknięte”, no
+  infolinia or e-wizyty that day; eZUS and the mobile apps stay available. No legal content. Not the
+  2027 contribution table.
+- **ZUS Aktualności, 29.12.2026, „Nowe zasady wydawania orzeczeń od stycznia 2027 roku”**
+  (https://www.zus.pl/-/nowe-zasady-wydawania-orzecze%C5%84-od-stycznia-2027-roku). Tier 3. Not the
+  2027 contribution table; facts 14–17 stay DERIVED.
+- **Fact (ZUS):** from 1.01.2027 orzeczenia lekarskie ZUS „w sprawach świadczeń z ubezpieczeń
+  społecznych powinny zostać wydane w ciągu 30 dni od rozpoczęcia postępowania”, excluding the time
+  to complete medical records and for the examination; if late, the person may file a ponaglenie.
+  Komisje lekarskie ZUS are abolished („Od 1 stycznia nie będą już działały komisje lekarskie ZUS”);
+  instead a sprzeciw (14 days from delivery) or a zarzut wadliwości by the główny lekarz orzecznik
+  (14 days from issue) sends the case to another lekarz orzecznik (three jointly in „szczególnie
+  skomplikowanych przypadkach”); no further sprzeciw after re-examination. Orzeczenia are electronic
+  documents with a system identifier, delivered to the e-delivery address or eZUS profile, a
+  printout on request or when e-delivery is impossible. The article names świadczenie
+  rehabilitacyjne as an affected benefit. Confidence: HIGH (as ZUS guidance).
+- **Legal basis (Tier 1, identified by us; the article names only „ustawa o systemie ubezpieczeń
+  społecznych”):** the same act as the 2026-12-29 check, Dz.U. 2026 poz. 26
+  (https://api.sejm.gov.pl/eli/acts/DU/2026/26/text.pdf), art. 1 pkt 9 (new rozdział 9a of the
+  ustawa systemowa): art. 85e ust. 4 „W sprawach świadczeń z ubezpieczeń społecznych oraz innych
+  świadczeń należących do właściwości Zakładu orzeczenie wydaje się w terminie 30 dni od dnia
+  wszczęcia postępowania o wydanie orzeczenia”; art. 85e ust. 7 (ponaglenie, rozpatrywane w 7 dni,
+  ust. 9); art. 85f ust. 1, 4, 5, 8, 9 (sprzeciw, zarzut wadliwości, re-examination). Art. 43 pkt 3:
+  „art. 1 pkt … 9 w zakresie art. 85a ust. 1 i art. 85c–85j” „wchodzą w życie z dniem 1 stycznia
+  2027 r.” Read live 2026-12-30 (ELI status „obowiązujący”).
+- **Detail not in the ZUS article (Tier 1):** art. 85f ust. 1 and 4 exclude from sprzeciw and zarzut
+  wadliwości „orzeczeń wydawanych w postępowaniach, o których mowa w art. 59 ustawy z dnia 25
+  czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i
+  macierzyństwa” (ZUS control of sick-leave certificates). Confidence: HIGH (statute text);
+  practical effect for an insured person under control not described by ZUS.
+- **Impact on this brief:** none (no rate, base, amount or voluntary chorobowe fact changes). No
+  post or brief covers orzecznictwo lekarskie ZUS, komisje lekarskie, świadczenie rehabilitacyjne or
+  the control of sick-leave certificates.

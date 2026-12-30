@@ -5,21 +5,21 @@ routine updates `Last checked` and appends to `CHANGELOG.md` in every PR. Only T
 `.github/agents/researcher.md`) may change a fact in the knowledge base; everything else is a lead
 to verify.
 
-Last checked: 2026-12-29
+Last checked: 2026-12-30
 
 Catch-up run 2026-04-01 to 2026-10-07 done (see `CHANGELOG.md`). Verified baseline (2026-12-14,
-targeted updates 2026-12-17, 2026-12-23, 2026-12-28 and 2026-12-29; the 2026-12-23, 2026-12-28 and
-2026-12-29 runs covered only the sources flagged by `pnpm check:sources`, see `CHANGELOG.md`): VAT
-Act consolidated text Dz.U. 2026 poz. 1263; amending acts since then Dz.U. 2026 poz. 1270, 1446 and
-1509 (no KSeF changes); Dz.U. checked to poz. 1713 (2026-12-16; new for JDG: poz. 1695 and 1697,
-JPK_ST exemption for 2026–2028). Dz.U. 2026 poz. 1745 (UD477), 1760 and 1762 read 2026-12-19/23
-(1760, 1762 out of scope). KSeF regulation Dz.U. 2025 poz. 1815, amended by Dz.U. 2026 poz. 169 and
-Dz.U. 2026 poz. 1771 (MFiG 21.12.2026, published 23.12.2026; § 1 pkt 4 in force 31.12.2026, rest
-1.01.2027; read 2026-12-28). Poz. 1771 cites the VAT Act as „Dz. U. z 2026 r. poz. 1263, 1270, 1446,
-1509, 1556 i 1745”: poz. 1556 (ustawa o asystencji osobistej osób z niepełnosprawnościami,
-22.10.2026) is not yet reviewed for VAT changes. JPK_VAT markers: Dz.U. 2025 poz. 1800.
-Documentation editions: Podręcznik KSeF 2.0 cz. I, II, IV and the AP manual 2026-08-06; cz. III
-2026-11-06 (file; cover „październik 2026”); mobile app manual 2026-10-29 (v2.4.0); FA(3)
+targeted updates 2026-12-17, 2026-12-23, 2026-12-28, 2026-12-29 and 2026-12-30; the 2026-12-23,
+2026-12-28, 2026-12-29 and 2026-12-30 runs covered only the sources flagged by `pnpm check:sources`,
+see `CHANGELOG.md`): VAT Act consolidated text Dz.U. 2026 poz. 1263; amending acts since then Dz.U.
+2026 poz. 1270, 1446 and 1509 (no KSeF changes); Dz.U. checked to poz. 1713 (2026-12-16; new for
+JDG: poz. 1695 and 1697, JPK_ST exemption for 2026–2028). Dz.U. 2026 poz. 1745 (UD477), 1760 and
+1762 read 2026-12-19/23 (1760, 1762 out of scope). KSeF regulation Dz.U. 2025 poz. 1815, amended by
+Dz.U. 2026 poz. 169 and Dz.U. 2026 poz. 1771 (MFiG 21.12.2026, published 23.12.2026; § 1 pkt 4 in
+force 31.12.2026, rest 1.01.2027; read 2026-12-28). Poz. 1771 cites the VAT Act as „Dz. U. z 2026 r.
+poz. 1263, 1270, 1446, 1509, 1556 i 1745”: poz. 1556 (ustawa o asystencji osobistej osób z
+niepełnosprawnościami, 22.10.2026) is not yet reviewed for VAT changes. JPK_VAT markers: Dz.U. 2025
+poz. 1800. Documentation editions: Podręcznik KSeF 2.0 cz. I, II, IV and the AP manual 2026-08-06;
+cz. III 2026-11-06 (file; cover „październik 2026”); mobile app manual 2026-10-29 (v2.4.0); FA(3)
 information sheet PL 2026-08-26 (173 pp.) and EN 2026-08-26 (174 pp.); FA_RR(1) information sheet
 „listopad 2026” (2026-11-16, 60 pp.); JPK_VAT marker guide v1.1 (2026-07-30); collective identifier
 graphic file 2026-11-09; Tabela trybów 2026-02-24; UPO graphic v01/2026; AP test-login instruction
