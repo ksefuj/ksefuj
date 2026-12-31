@@ -210,12 +210,11 @@ Offices (and authors without an office) may add `column: { name, tagline }`, bot
 
 **Drafts.** A file with `draft: true` (post, author or office) does not exist for the site unless
 `draftsVisible()` (`src/lib/drafts.ts`) is true: local development or a Vercel preview deployment,
-never `VERCEL_ENV=production`. That is how an author approves a post on a preview URL. Visible
-drafts are `noindex`, show an amber notice at the top and are reachable only by their direct URL:
-they never appear on the homepage, in the blog or any other listing, in the sitemap or the RSS feed.
-The one exception is the author's and office's own profile page, so both can be approved together. A
-non-draft post pointing at a missing or draft author is an error in `pnpm validate:seo`, which also
-checks `basedOn` and the author-to-office references.
+never `VERCEL_ENV=production`. Visible drafts are `noindex`, show an amber notice at the top and are
+reachable only by their direct URL: they never appear on the homepage, in the blog or any other
+listing, in the sitemap or the RSS feed. The one exception is the author's and office's own profile
+page, so both can be approved together. A non-draft post pointing at a missing or draft author is an
+error in `pnpm validate:seo`, which also checks `basedOn` and the author-to-office references.
 
 **Columns.** An office whose profile has `column` set and at least three visible credited articles
 (`COLUMN_MIN_POSTS` in `src/lib/columns.ts`; expert comments do not count) is shown as a column, a
@@ -236,6 +235,13 @@ are visible (preview), never in production.
 `isPartnerContent` / `excludePartnerContent` in `src/lib/homepage-content.ts`, with a test. Authored
 posts stay on `/blog`, in the main RSS feed, in "read next", on topic pages and on profile pages.
 Removing the rule is the owner's decision; do not change it without being asked.
+
+**Approving a new guest text.** A guest draft never goes into this repo, not even in a branch or a
+draft PR, until its author approves it: the repo, its branches and PRs are public from the first
+push. Drafts are prepared privately, checked on a local unpushed branch, and sent to the author as
+PDFs (`pnpm export:draft-pdf` with `pnpm dev` running: one desktop and one mobile file with the
+post, both profiles and the translations). After written approval the final files come here in a
+single PR without `draft: true`.
 
 **Approval.** An authored post's substance (claims, numbers, recommendations) may not be changed
 without the author's approval. That includes automated routines and source-freshness updates: open
