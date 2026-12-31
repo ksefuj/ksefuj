@@ -71,7 +71,16 @@ existing KB briefs whose own fetch dates are given per fact.
    Adnotacje XSD przy kodach GTU odsyłają do § 10 ust. 3 rozporządzenia JPK_VAT, nie do załącznika
    nr 15 (`schemat.xsd` l. 2002+). Żadne źródło w repo nie mówi, że kod GTU wymusza `P_18A=1` ani
    `P_12_Zal_15`. Confidence: HIGH (dla treści broszury); powiązanie GTU↔MPP: not stated. K: yes, A:
-   no
+   no. **Update 2026-12-31 (STALE od 1.01.2027 dla numerów pozycji):** ustawa Dz.U. 2026 poz. 1270,
+   art. 1 pkt 38 nadaje załącznikowi nr 15 nowe brzmienie (87 pozycji, w tym usługi budowlane poz.
+   78–87; w mocy od 1.01.2027, art. 9; art. 6 utrzymuje stary załącznik dla dostaw „przed dniem 1
+   stycznia 2027 r., dla których faktura została wystawiona po dniu 31 grudnia 2026 r.” i
+   odwrotnie), a rozporządzenie Dz.U. 2026 poz. 1811, § 1 pkt 2 lit. c, przenumerowuje odesłania
+   GTU: GTU_05 „poz. 7, 9–11, 67 i 74”; GTU_06 „poz. 5, 6, 53–55, 60–63, 65 i 71 … a także folii
+   typu stretch określonej w poz. 8”; GTU_08 „poz. 12, 16–18, 21–35 i 48” (od 1.01.2027). Numery z
+   broszury §10.4 dotyczą starego załącznika. Szczegóły: `jpk-vat-znaczniki-ksef.md`, sekcja
+   „Amendment Dz.U. 2026 poz. 1811”. Treść nowego załącznika nr 15 nie została porównana pozycja po
+   pozycji ze starym (lead: czy zakres MPP się zmienia).
 7. **Co sprawdza walidator ksefuj:** brak `P_18A` w `Adnotacje` → błąd `ADNOTACJE_P18A_MISSING`
    („P_18A is mandatory in Adnotacje (§9.6)"), podpowiedź `<P_18A>2</P_18A>` —
    `packages/validator/src/semantic.ts` l. 502, `error-codes.ts` l. 553-570. Walidator nie łączy

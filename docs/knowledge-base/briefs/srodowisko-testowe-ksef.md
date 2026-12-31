@@ -95,7 +95,8 @@ re-read; their facts below come from existing KB briefs (dates given per fact).
    produkcyjna (od 1.02.2026)." — Podręcznik KSeF 2.0 cz. II §3.1 (edition 1.02.2026, per KB extract
    `podrecznik-ksef-20-czesc-ii.md` l. 788-789; paraphrased extract, not verbatim PDF). Tier 2.
    HIGH. **Update 2026-12-17:** a new AP follows the same sequence: TEST from 16.12.2026, DEMO
-   planned 30.12.2026, PROD from 1.01.2027 (fact N1).
+   planned 30.12.2026, PROD from 1.01.2027 (fact N1). **Update 2026-12-31:** DEMO now available
+   since 30.12.2026 at https://nowa-ap-demo.ksef.mf.gov.pl (fact N1, N11).
 8. **TEST (API) available since 30.09.2025, still after 1.02.2026; DEMO still after 1.02.2026; PROD
    from 1.02.2026** — cz. II §3.2.1–3.2.3 (per KB extract l. 797-812). Tier 2. HIGH.
 9. **QR verification hosts per environment:** TE https://qr-test.ksef.mf.gov.pl, DEMO
@@ -339,12 +340,16 @@ https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatni
   będzie dostępna od 1 stycznia 2027 r.” —
   https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (published 16.12.2026). Tier 3.
   Confidence: HIGH (TEST, stated as done), MEDIUM (DEMO „planujemy”), HIGH wording for PROD („będzie
-  dostępna”), but a future date. Ania-relevant: yes.
+  dostępna”), but a future date. Ania-relevant: yes. **SUPERSEDED for DEMO 2026-12-31:** the page
+  (modified 30.12.2026) now reads „Od 30 grudnia 2026 r. udostępniamy Nową Aplikację Podatnika KSeF
+  w wersji przedprodukcyjnej (Demo).”; PROD sentence unchanged (fact N11).
 - **N2. New AP TEST address: https://nowa-ap-test.ksef.mf.gov.pl** (link „Przejdź do Nowej Aplikacji
   Podatnika KSeF - wersja testowa”) — new AP test page. HTTP 200 on 2026-12-17 (Angular app „Krajowy
   System e-Faktur”). The production and DEMO addresses of the new AP are NOT stated anywhere (probe:
   `nowa-ap-demo.ksef.mf.gov.pl` → HTTP 403, `nowa-ap.ksef.mf.gov.pl` → no connection; do not infer
-  an address from this). Tier 3. HIGH (TEST URL). Ania-relevant: yes.
+  an address from this). Tier 3. HIGH (TEST URL). Ania-relevant: yes. **SUPERSEDED for DEMO
+  2026-12-31:** MF now links https://nowa-ap-demo.ksef.mf.gov.pl (HTTP 200); the PROD address is
+  still not published (fact N11).
 - **N3. The old AP is not switched off.** „Udostępnienie nowej Aplikacji Podatnika KSeF nie oznacza
   jednoczesnego zakończenia funkcjonowania dotychczasowej aplikacji. Proces przechodzenia na nowe
   rozwiązanie jest realizowany stopniowo.” — podatki.gov.pl news „Testowa wersja nowej Aplikacji
@@ -434,6 +439,18 @@ https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatni
     uruchomienia produkcyjnego 1 lutego 2026 r.”).
   - Hotline: „w dni robocze w godzinach 8:00–18:00” → „Infolinia KAS dedykowana Krajowemu Systemowi
     e-Faktur jest dostępna całodobowo”.
+- **N11. Update 2026-12-31 (read live): new AP DEMO available since 30.12.2026.** New-AP page
+  („Zmodyfikowano: 30.12.2026”): „Od 30 grudnia 2026 r. udostępniamy Nową Aplikację Podatnika KSeF w
+  wersji przedprodukcyjnej (Demo).” New subpage
+  https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-przedprodukcyjna-demo/
+  links **https://nowa-ap-demo.ksef.mf.gov.pl** (HTTP 200 on 2026-12-31). DEMO rules on that page:
+  „fikcyjnych danych na fakturach, ale już prawdziwych danych uwierzytelniających”; „należy użyć
+  prawdziwych danych uwierzytelniających i korzystać z nadanych uprawnień”; „wszystkie wystawione
+  faktury muszą zawierać fikcyjne dane”. Ambiguity: the same page says the DEMO app „jest
+  zintegrowana ze środowiskiem testowym (integracyjnym) interfejsu programistycznego API KSeF 2.0”,
+  the sentence the test subpage uses for TEST (fact N5); API docs treat TEST and DEMO as separate
+  environments (fact 1). Not resolved. PROD host still not published. Tier 3. HIGH (availability,
+  host), MEDIUM (API environment). Details: `nowa-aplikacja-podatnika-ksef.md` facts 23–27.
 
 ## Unsettled Questions
 
@@ -442,7 +459,8 @@ https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatni
   Answered: test login „by NIP/PESEL/fingerprint” with server-side signing; Profil Zaufany only
   DEMO/PROD (v1.0); new AP TEST shows test login and qualified certificate only (v1.1, fact N7).
 - What exactly is new in the new AP vs the old one (MF lists no differences, fact N4); the new AP's
-  DEMO and PROD addresses; when (if ever) the old AP and ap-test are switched off (fact N3).
+  PROD address (DEMO published 30.12.2026, fact N11); when (if ever) the old AP and ap-test are
+  switched off (fact N3); whether the new AP DEMO uses the API DEMO or API TEST environment (N11).
 - Whether data entered in the old AP TEST and the new AP TEST are the same (both say they are
   integrated with the API TEST environment, which suggests one data set; not stated).
 - Whether DEMO is open to every taxpayer or requires an application; whether PROD permissions appear
@@ -530,9 +548,10 @@ Fetched 2026-12-17:
 ## Freshness Markers
 
 - All URLs (AP, API, QR, Latarnia) → re-check before publication and monthly.
-- New AP: DEMO planned 2026-12-30, PROD 2027-01-01 → re-check
-  https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (source `ksef-new-ap`) after both
-  dates; watch for the new AP's PROD/DEMO hosts, a new AP manual and any end date for the old AP.
+- New AP: DEMO available since 2026-12-30 (https://nowa-ap-demo.ksef.mf.gov.pl, checked 2026-12-31),
+  PROD 2027-01-01 → re-check https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (source
+  `ksef-new-ap`) after 2027-01-01; watch for the new AP's PROD host, a new AP manual and any end
+  date for the old AP.
 - TEST rate-limit multiplier → re-check `limity-api.md` and GET `/rate-limits` after each API
   release.
 - Maintenance window 16:00–18:00 → re-check `srodowiska.md`.
