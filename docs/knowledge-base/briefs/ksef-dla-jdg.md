@@ -253,17 +253,24 @@ validator
 
 **Fact 3.2 — e-mikrofirma (MF official, free)**
 
-- **Fact:** MF also provides **e-mikrofirma** — a free web application aimed at the smallest
-  businesses, enabling invoice issuance and tax settlement with limited KSeF support. Suitable for
-  occasional invoice issuers.
-- **Source:** FAQ `wystawianie-faktur.mdx`
-- **Verbatim:** "e-mikrofirma to bezpłatna aplikacja webowa MF dla najmniejszych przedsiębiorców,
-  umożliwiająca wystawianie faktur i rozliczanie podatków. Obsługuje KSeF w ograniczonym zakresie i
-  jest alternatywą dla komercyjnych programów fakturowych. Sprawdza się u osób wystawiających
-  faktury okazjonalnie."
-- **Confidence:** MEDIUM (cited from internal output; "ograniczony zakres" KSeF support is noted but
-  not precisely defined)
-- **Ania-relevant:** ✅ Relevant for Ania but note the "limited KSeF support" caveat
+- **Fact:** MF also provides **e-mikrofirma**, a free web application for the smallest businesses.
+  It lets you issue invoices, use KSeF, keep VAT records and prepare JPK_VAT; since 31.12.2026 also
+  PKPiR, ewidencja przychodów (EWP) and preparing/sending JPK_PKPIR and JPK_EWP. MF does not
+  describe e-mikrofirma's KSeF support as limited; the earlier „obsługuje KSeF w ograniczonym
+  zakresie” came from our own FAQ and had no MF source (removed 2026-12-31). The only official scope
+  limits found are in Środy z KSeF moduł VIII (Dec 2025, „Materiały mają charakter podglądowy”): app
+  for natural persons running JDG; „krajowych faktur sprzedaży, w tym także za pośrednictwem KSeF (z
+  wyłączeniem procedur szczególnych)”; downloads purchase invoices with tax amount > 0.
+- **Source:** MF, „Prowadź PKPiR i ewidencję przychodów elektronicznie w e-mikrofirmie”, 31.12.2026,
+  https://www.gov.pl/web/finanse/prowadz-pkpir-i-ewidencje-przychodow-elektronicznie-w-e-mikrofirmie
+  (Tier 3); FAQ MF KSeF 2.0, q. 2 „Jak korzystać z KSeF?”,
+  https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/ (Tier 3). Details: `e-mikrofirma.md`.
+- **Verbatim:** „Dotychczas aplikacja umożliwiała m.in. wystawianie faktur, korzystanie z Krajowego
+  Systemu e-Faktur (KSeF), prowadzenie ewidencji VAT oraz przygotowywanie plików JPK_VAT.” (MF,
+  31.12.2026); „Z KSeF można też korzystać przez e-mikrofirmę dostępną w e-Urzędzie Skarbowym.” (FAQ
+  MF)
+- **Confidence:** HIGH (MF announcement, FAQ MF); MEDIUM for the moduł VIII limits (preview)
+- **Ania-relevant:** ✅ Relevant for Ania
 
 ---
 
@@ -658,9 +665,10 @@ validator
    set by art. 23 of the 2023 KSeF act; since Dz.U. 2026 poz. 1745 (in force 31.12.2026) it is 1
    January 2028 for art. 106ni ust. 1–3 i 5–7 (`sankcje-ksef-ud477.md`).
 
-4. **e-mikrofirma KSeF support scope** — The FAQ states e-mikrofirma "obsługuje KSeF w ograniczonym
-   zakresie" but does not specify what is limited. Avoid claiming it is a full substitute for
-   Aplikacja Podatnika or commercial software without clarification from MF source.
+4. **e-mikrofirma KSeF support scope**: MF does not state that KSeF support is limited (fact 3.2,
+   updated 2026-12-31). Exact KSeF scope (offline, attachments, special procedures in the 2.0
+   version) is not stated in a current MF source; do not claim it is a full substitute for Aplikacja
+   Podatnika or commercial software.
 
 5. **Offline mode: who can download QR codes and how** — The FAQ mentions pre-downloading a "pool of
    codes" but does not describe the mechanism (API call? Aplikacja Podatnika download?). Do not
@@ -740,7 +748,7 @@ For the article's "Źródła" footer:
 | Penalty grace period: 1 January 2028 (Dz.U. 2026 poz. 1745; was 1 January 2027)         | Review on 1 January 2028                                         | HIGH     |
 | Test environment URL: `https://web2te-ksef.mf.gov.pl/`                                  | Verify before publication and after any MF infrastructure change | MEDIUM   |
 | Commercial software list (Fakturownia, inFakt, wFirma, Comarch, Symfonia)               | Review if any major provider drops KSeF support                  | LOW      |
-| e-mikrofirma "limited KSeF support" claim                                               | Review after any MF update to the tool                           | MEDIUM   |
+| e-mikrofirma scope (fact 3.2; no MF "limited" wording)                                  | Review after any MF update to the tool                           | MEDIUM   |
 
 ---
 

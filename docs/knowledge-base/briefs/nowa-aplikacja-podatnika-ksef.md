@@ -11,7 +11,8 @@ Aplikacja Podatnika KSeF)
 
 **Answer in two sentences:** Nowa Aplikacja Podatnika KSeF to „kolejna odsłona” darmowej aplikacji
 MF do wystawiania, odbierania i przeglądania faktur w KSeF 2.0: wersja testowa działa od 16.12.2026,
-demo jest planowane na 30.12.2026, a wersja produkcyjna „będzie dostępna od 1 stycznia 2027 r.”
+wersja przedprodukcyjna (Demo) od 30.12.2026 (https://nowa-ap-demo.ksef.mf.gov.pl, update
+2026-12-31), a wersja produkcyjna „będzie dostępna od 1 stycznia 2027 r.”
 (https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/). Nie trzeba przechodzić od razu: MF
 pisze, że udostępnienie nowej aplikacji „nie oznacza jednoczesnego zakończenia funkcjonowania
 dotychczasowej aplikacji”, a przejście jest „realizowane stopniowo”; żadne źródło nie podaje daty
@@ -21,8 +22,9 @@ wyłączenia starej (podatki.gov.pl, 16.12.2026).
 
 - **An end date for the old AP.** None announced as of 2026-12-17 (fact 6). If MF publishes one,
   "nie musisz przechodzić" gets a deadline.
-- **Slippage of DEMO (30.12.2026, „planujemy”) or PROD (1.01.2027).** Both are announcements of
-  future dates (fact 3).
+- **Slippage of PROD (1.01.2027).** An announcement of a future date (fact 3). DEMO is no longer an
+  announcement: since the page update of 30.12.2026 MF writes „udostępniamy” and links the DEMO host
+  (facts 3, 5, 23–25; update 2026-12-31).
 - **1 January 2027 is a separate change.** From that day art. 145m (paper/PDF invoices up to 10 000
   zł a month) no longer applies, so Ania's B2B invoices must go through KSeF in some tool (fact 17).
   That obligation does not depend on which AP she uses.
@@ -65,7 +67,15 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
    Podatnika KSeF w wersji produkcyjnej będzie dostępna od 1 stycznia 2027 r.” —
    https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (snapshot l. 29–31; DEMO wording
    unchanged when re-checked live 2026-12-21, `CHANGELOG.md`). Tier 3. Confidence: HIGH (TEST,
-   done), MEDIUM (DEMO, „planujemy”), HIGH wording / future date (PROD). Ania: yes.
+   done), MEDIUM (DEMO, „planujemy”), HIGH wording / future date (PROD). Ania: yes. **SUPERSEDED for
+   DEMO 2026-12-31** (read live; page „Zmodyfikowano: 30.12.2026”): „Od 30 grudnia 2026 r.
+   udostępniamy Nową Aplikację Podatnika KSeF w wersji przedprodukcyjnej (Demo).” PROD sentence
+   unchanged: „Nowa Aplikacja Podatnika KSeF w wersji produkcyjnej będzie dostępna od 1 stycznia
+   2027 r.” New paragraph and link: „Jeśli chcesz przetestować Nową Aplikację Podatnika KSeF
+   udostępniamy wersję przedprodukcyjną (Demo), która pozwala sprawdzić poprawność integracji
+   systemów i przesyłania faktur przed uruchomieniem jej w środowisku produkcyjnym.” → „Przejdź do
+   Nowej Aplikacji Podatnika KSeF wersja przedprodukcyjna (Demo)” (links the DEMO subpage, fact 23).
+   Confidence: HIGH (DEMO, stated as available), HIGH wording / future date (PROD).
 4. **TEST address: https://nowa-ap-test.ksef.mf.gov.pl** (link „Przejdź do Nowej Aplikacji Podatnika
    KSeF - wersja testowa” on
    https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-testowa/;
@@ -75,6 +85,13 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
    (e.g. do not infer `nowa-ap.ksef.mf.gov.pl` or `nowa-ap-demo.ksef.mf.gov.pl`). —
    `srodowisko-testowe-ksef.md` N2; `WATCHLIST.md` row „KSeF portal: Nowa Aplikacja Podatnika”.
    Confidence: HIGH (absence as of 2026-12-21). Ania: yes (tell her to go via the MF page).
+   **SUPERSEDED for DEMO 2026-12-31:** the DEMO address is now published:
+   **https://nowa-ap-demo.ksef.mf.gov.pl** (link „Przejdź do Nowej Aplikacji Podatnika KSeF - wersja
+   przedprodukcyjna (Demo)” on
+   https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-przedprodukcyjna-demo/;
+   host answered HTTP 200 with the „Krajowy System e-Faktur” web-app shell on 2026-12-31). Tier 3.
+   HIGH. **PROD address of the new AP: still NOT PUBLISHED** (no MF page names it as of 2026-12-31;
+   do not infer `nowa-ap.ksef.mf.gov.pl`).
 
 ### C. Old app keeps running
 
@@ -200,6 +217,46 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
     penalties moved to 1.01.2028 (Dz.U. 2026 poz. 1745). — `kalendarz-jdg-2027.md` fact 24,
     `sankcje-ksef-ud477.md`. Tier 1/2. HIGH.
 
+### H. Pre-production (Demo) version (added 2026-12-31, read live)
+
+Source for facts 23–27: MF, „Nowa Aplikacja Podatnika KSeF - wersja przedprodukcyjna (Demo)”,
+https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-przedprodukcyjna-demo/
+(page footer „Opublikowano: 30.12.2025 Zmodyfikowano: 30.12.2026”, sic; the test subpage likewise
+reads „Opublikowano: 16.12.2025”). Tier 3.
+
+23. **DEMO is available, at https://nowa-ap-demo.ksef.mf.gov.pl.** Subheading „Udostępniamy wersję
+    przedprodukcyjną (Demo) Nowej Aplikacji Podatnika KSeF”; link „Przejdź do Nowej Aplikacji
+    Podatnika KSeF - wersja przedprodukcyjna (Demo)” → https://nowa-ap-demo.ksef.mf.gov.pl, with the
+    warning „Pamiętaj przechodzisz do środowiska przedprodukcyjnego (Demo) i wszystkie wystawione
+    faktury muszą zawierać fikcyjne dane.” Confidence: HIGH. Ania: yes.
+24. **DEMO = fictitious invoice data, real login data and real permissions.** „Jeśli chcesz
+    przetestować KSeF 2.0 korzystając jedynie z fikcyjnych danych na fakturach oraz fikcyjnych
+    danych uwierzytelniających – użyj środowiska testowego. Natomiast jeżeli chcesz przetestować
+    KSeF 2.0 korzystając z fikcyjnych danych na fakturach, ale już prawdziwych danych
+    uwierzytelniających – użyj środowiska przedprodukcyjnego (Demo).” „W praktyce oznacza to, że aby
+    zalogować się do środowiska przedprodukcyjnego należy użyć prawdziwych danych
+    uwierzytelniających i korzystać z nadanych uprawnień.” Confidence: HIGH. Ania: yes. Consistent
+    with the old-AP DEMO rules (`srodowisko-testowe-ksef.md` fact 13, cz. II §3.2.2 „Oparte o
+    faktyczne dane uwierzytelniające”).
+25. **What DEMO lets you do (verbatim purpose list).** „zapoznawać się z udostępnionym
+    oprogramowaniem, testować w nieograniczony sposób funkcjonalności aplikacji, zgłaszać
+    potencjalne błędy w aplikacji.” The DEMO „może różnić się od finalnego produktu, a jej działanie
+    będzie optymalizowane.” Errors and feedback via „formularza zgłoszeniowego KSeF”; KAS hotline
+    „dostępna całodobowo” 22 330 03 30 / 801 055 055. Feature list on the DEMO page matches fact 10
+    except that it does not list FA_RR(1) / VAT_RR invoices (DEMO page: „wystawianie, odbieranie i
+    przeglądanie faktur (oraz korekt) zgodnie ze strukturą logiczną FA(3)”). Confidence: HIGH
+    (wording); whether DEMO lacks VAT_RR: not stated, omission only.
+26. **Which API environment the DEMO app uses: AMBIGUOUS.** The DEMO page says: „Aplikacja Podatnika
+    KSeF udostępniona w wersji przedprodukcyjnej (Demo) jest zintegrowana ze środowiskiem testowym
+    (integracyjnym) interfejsu programistycznego API KSeF 2.0.” The test subpage uses the same
+    sentence for the test version (fact 16). The API documentation lists TEST and DEMO as separate
+    environments (`srodowisko-testowe-ksef.md` fact 1), and the DEMO page itself requires real login
+    data. Not resolved by inference. Confidence: MEDIUM.
+27. **No purge sentence on the DEMO page.** Unlike the test subpage („Dane w testowej wersji … będą
+    okresowo usuwane”, fact 16), the DEMO page says nothing about deleting data and nothing about
+    legal effect; the „fikcyjne dane” rule (fact 23) is the only data rule. Confidence: HIGH
+    (absence).
+
 ## Unsettled Questions (do not answer definitively)
 
 - **Do invoices, permissions and tokens carry over between the apps?** Not stated by MF. Documented
@@ -210,7 +267,8 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
   (Confidence: LOW). Same for old-AP TEST vs new-AP TEST data (`srodowisko-testowe-ksef.md`
   „Unsettled”).
 - Concrete differences between old and new AP (fact 9).
-- New AP DEMO/PROD hosts; whether DEMO starts on 30.12.2026 as planned (facts 3, 5).
+- New AP PROD host (fact 5). DEMO host and start resolved 2026-12-31 (facts 3, 5, 23).
+- Whether the new AP DEMO talks to the API DEMO or the API TEST environment (fact 26).
 - End date for the old AP, or whether there will be one (fact 6).
 - Login methods in the new AP PROD (login.gov.pl, token, KSeF certificate) (fact 19).
 - Whether the new AP issues invoices offline (fact 12).
@@ -227,8 +285,12 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
   2.0 (fact 1).
 - **„Adres to nowa-ap.ksef.mf.gov.pl.”** Not published; a 2026-12-17 probe of that host gave no
   connection; on 2026-12-22 it answered HTTP 200 with a maintenance placeholder („Trwają prace
-  serwisowe Aplikacji Podatnika KSeF”), still not linked by MF. Only
-  https://nowa-ap-test.ksef.mf.gov.pl is official (facts 4–5).
+  serwisowe Aplikacji Podatnika KSeF”), still not linked by MF. Official hosts: TEST
+  https://nowa-ap-test.ksef.mf.gov.pl and, since 30.12.2026, DEMO
+  https://nowa-ap-demo.ksef.mf.gov.pl (facts 4–5, 23); PROD not published.
+- **„Wersja demo jest dopiero planowana.”** Stale since 30.12.2026: MF „udostępniamy” DEMO (fact 3).
+- **„W Demo logujesz się fikcyjnymi danymi jak w teście.”** DEMO needs real login data and
+  permissions; only invoice data must be fictitious (fact 24).
 - **„Faktury z wersji testowej są ważne / zostaną.”** No legal effect; data „okresowo usuwane” (fact
   16).
 - **„Nowa aplikacja ma tryb offline.”** The list says „dostęp do faktur wystawionych w trybie
@@ -246,6 +308,8 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
 - MF: Nowa Aplikacja Podatnika KSeF — https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/
 - MF: Nowa Aplikacja Podatnika KSeF – wersja testowa —
   https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-testowa/
+- MF: Nowa Aplikacja Podatnika KSeF – wersja przedprodukcyjna (Demo) (zmodyfikowano 30.12.2026) —
+  https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-przedprodukcyjna-demo/
 - MF: Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna (16.12.2026) —
   https://www.podatki.gov.pl/aktualnosci/testowa-wersja-nowej-aplikacji-podatnika-ksef-juz-dostepna
 - MF: Instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF, wersja 1.1
@@ -255,13 +319,17 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
   https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/
 - Aplikacja Podatnika KSeF (produkcja) — https://ap.ksef.mf.gov.pl/
 - Nowa Aplikacja Podatnika KSeF (test) — https://nowa-ap-test.ksef.mf.gov.pl
+- Nowa Aplikacja Podatnika KSeF (Demo) — https://nowa-ap-demo.ksef.mf.gov.pl
 - Ustawa o VAT, art. 145m (Dz.U. 2026 poz. 1263) — via https://isap.sejm.gov.pl/
 - Optional (tokens): https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md
 
 ## To verify locally before publishing
 
-- https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ — DEMO still „30 grudnia 2026”, PROD „1
-  stycznia 2027”; any DEMO/PROD link; „Zmodyfikowano” date.
+- https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ — DEMO „udostępniamy” (since
+  30.12.2026), PROD still „1 stycznia 2027”; any PROD link; „Zmodyfikowano” date.
+- https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-przedprodukcyjna-demo/
+  — link to nowa-ap-demo, real-credentials wording (facts 23–26).
+- https://nowa-ap-demo.ksef.mf.gov.pl — HTTP 200.
 - https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-testowa/
   — purge sentence, link to nowa-ap-test.
 - https://nowa-ap-test.ksef.mf.gov.pl — HTTP 200; banner „Poprzednia wersja … jest nadal dostępna”.
@@ -279,9 +347,11 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
 
 | Claim                                           | Source                         | Recorded   | Review                                |
 | ----------------------------------------------- | ------------------------------ | ---------- | ------------------------------------- |
-| New AP DEMO planned 30.12.2026 (fact 3)         | new-AP page                    | 2026-12-21 | After 2026-12-30                      |
-| New AP PROD from 1.01.2027 (fact 3)             | new-AP page                    | 2026-12-17 | After 2027-01-01; watch PROD host     |
-| DEMO/PROD hosts not published (fact 5)          | new-AP page, WATCHLIST         | 2026-12-21 | Each run until published              |
+| New AP DEMO available since 30.12.2026 (fact 3) | new-AP page                    | 2026-12-31 | Done (was „planujemy” until 30.12)    |
+| New AP PROD from 1.01.2027 (fact 3)             | new-AP page                    | 2026-12-31 | After 2027-01-01; watch PROD host     |
+| DEMO host nowa-ap-demo (facts 5, 23)            | new-AP DEMO page               | 2026-12-31 | Each run (host change)                |
+| PROD host not published (fact 5)                | new-AP page, WATCHLIST         | 2026-12-31 | Each run until published              |
+| DEMO ↔ API TEST sentence (fact 26)              | new-AP DEMO page               | 2026-12-31 | Each run; wording fix by MF           |
 | Old AP no end date, gradual (fact 6)            | podatki.gov.pl news 16.12.2026 | 2026-12-17 | Monthly; any end-date announcement    |
 | No list of differences, no manual (facts 9, 19) | new-AP page, downloads page    | 2026-12-17 | After PROD launch; new AP manual      |
 | Test-login instruction v1.1 (facts 17–18)       | downloads page                 | 2026-12-17 | New version / PROD login description  |

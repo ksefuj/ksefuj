@@ -206,6 +206,13 @@ URLs used below (all already in the KB or a published post):
   report per invoice, KAS not informing, withdrawal and „przepisy nie regulują" are now backed by
   cz. III pkt 7.2–7.5 (06.11.2026) and may be stated with that citation.
 - That reporting or hiding removes the invoice or has any tax effect.
-- That MF issued a specific phishing warning, or what „oficjalne powiadomienia" look like.
+- That MF issued a specific phishing warning, or what „oficjalne powiadomienia" look like. **Update
+  2026-12-31:** a dated MF warning now exists, but about MF / KAS / e-Urząd Skarbowy, not KSeF:
+  podatki.gov.pl „Uwaga na fałszywe e-maile” (30.12.2026),
+  https://www.podatki.gov.pl/aktualnosci/uwaga-na-falszywe-e-maile-30122026 — „Ministerstwo Finansów
+  i Krajowa Administracja Skarbowa nie wysyłają wiadomości e-mail ani SMS nakłaniających do podania
+  poufnych danych, danych logowania do bankowości elektronicznej lub kodów autoryzacyjnych za
+  pośrednictwem linków zawartych w wiadomościach.” It may be cited with that scope; still do not
+  state an MF warning about KSeF-branded e-mails (`faktury-scamowe.md` Fact 5.3).
 - Dz.U. 2025 poz. 775 / the ISAP WDU20250000775 link as the VAT Act source; the KSeF homepage as the
   cz. III source.
