@@ -10,8 +10,8 @@ tags: ["KSeF", "JDG", "Freelancer"]
 sources:
   - label: "Podręcznik KSeF 2.0, cz. I (wyd. 6.08.2026): uprawnienia, ZAW-FA, model pośredni"
     url: "https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
-  - label: "Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (wyd. 6.08.2026)"
-    url: "https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf"
+  - label: "Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (wyd. 1.01.2027)"
+    url: "https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf"
   - label: "MF: Najczęstsze pytania o KSeF (pyt. 17-19)"
     url: "https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/"
   - label: "MF: Pytania i odpowiedzi KSeF 2.0"
@@ -52,11 +52,11 @@ Jeśli Ania wystawia faktury sama, w programie zintegrowanym z KSeF, biuru wysta
 
 To wariant dla firm, które współpracują z biurem. Nadajesz uprawnienie biuru jako podmiotowi (po NIP), a biuro samo decyduje, który pracownik obsługuje twoją firmę. Gdy pracownik odejdzie, nie musisz niczego zmieniać.
 
-1. Zaloguj się do Aplikacji Podatnika KSeF przez login.gov.pl (Profil Zaufany, aplikacja mObywatel, bankowość elektroniczna, e-Dowód) albo kwalifikowanym podpisem lub pieczęcią. Jako kontekst wskaż swój NIP. <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Podręcznik AP, s. 14-15" /> Tokenem ani certyfikatem KSeF do tej aplikacji się nie zalogujesz. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. I, s. 41 (token) i 42 (certyfikat)" />
+1. Zaloguj się do Aplikacji Podatnika KSeF przez login.gov.pl (Profil Zaufany, aplikacja mObywatel, bankowość elektroniczna, e-Dowód) albo kwalifikowanym podpisem lub pieczęcią. Jako kontekst wskaż swój NIP. <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Podręcznik AP, s. 15-16" /> Tokenem ani certyfikatem KSeF do tej aplikacji się nie zalogujesz. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. I, s. 41 (token) i 42 (certyfikat)" />
 2. Wejdź w **Uprawnienia**, **Nadaj uprawnienie**.
-3. W polu „Rodzaj uprawnienia" wybierz **„Podmiotowi do wystawiania i przeglądania faktur"**.
+3. W polu „Rodzaj uprawnienia" wybierz **„Podmiotowi do wystawiania i przeglądania faktur i do obsługi identyfikatorów zbiorczych"**.
 4. Wpisz NIP i pełną nazwę biura.
-5. Zaznacz zakres: „wystawianie faktur", „przeglądanie faktur" albo oba. Przy każdym możesz dodać **„z prawem do dalszego przekazywania uprawnienia"**. Bez tego zaznaczenia biuro samo nie przekaże dostępu pracownikom.
+5. Zaznacz zakres: „wystawianie faktur", „przeglądanie faktur", „obsługa identyfikatorów zbiorczych" (identyfikator jednego przelewu za kilka faktur) albo kilka z nich. Przy każdym możesz dodać **„z prawem do dalszego przekazywania uprawnienia"**. Bez tego zaznaczenia biuro samo nie przekaże dostępu pracownikom.
 6. Zatwierdź i sprawdź, czy uprawnienie widać na liście „Zarządzaj uprawnieniami".
 
 Tę ścieżkę MF potwierdza w odpowiedzi na pytanie, jak nadać uprawnienia biuru rachunkowemu. <Source href="https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/" label="FAQ MF, pyt. 17" />
@@ -67,7 +67,7 @@ Jeśli korzystasz z programu zintegrowanego z API KSeF 2.0, to samo nadasz w pro
 
 ## Dostęp dla konkretnej księgowej
 
-Pracujesz z jedną osobą, a nie z biurem? Wybierz **„Osobie fizycznej do pracy w KSeF"** i wskaż ją po NIP albo PESEL, z imieniem i nazwiskiem. Zakres wybierasz z listy: wystawianie faktur, przeglądanie faktur, przeglądanie uprawnień, przeglądanie historii sesji (generowanie UPO) i zarządzanie podmiotami podrzędnymi. <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Podręcznik AP, s. 137-138" />
+Pracujesz z jedną osobą, a nie z biurem? Wybierz **„Osobie fizycznej do pracy w KSeF"** i wskaż ją po NIP albo PESEL, z imieniem i nazwiskiem. Zakres wybierasz z listy: wystawianie faktur, przeglądanie faktur, przeglądanie uprawnień, przeglądanie historii sesji (generowanie UPO), zarządzanie podmiotami podrzędnymi i obsługa identyfikatorów zbiorczych. <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Podręcznik AP, s. 138-139" />
 
 Różnica wobec nadania biuru jest praktyczna. Uprawnienie należy do osoby, więc gdy ona zmieni pracę, dostęp trzeba odebrać i nadać nowej osobie. Przy nadaniu biuru zmianę robi biuro u siebie.
 
@@ -94,7 +94,7 @@ Pracownik biura dostaje wyłącznie wystawianie i dostęp do faktur i nie może 
 
 ## Jak odebrać dostęp
 
-W Aplikacji Podatnika wejdź w **Zarządzaj uprawnieniami**, zaznacz uprawnienie na liście (np. na liście nadanych uprawnień podmiotowych), kliknij **„Odbierz uprawnienie"**, potwierdź i odśwież ekran, żeby zobaczyć wynik. Odebrać może tylko osoba z uprawnieniem do zarządzania uprawnieniami. <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Podręcznik AP, s. 160-161" />
+W Aplikacji Podatnika wejdź w **Zarządzaj uprawnieniami**, zaznacz uprawnienie na liście (np. na liście nadanych uprawnień podmiotowych), kliknij **„Odbierz uprawnienie"**, potwierdź i odśwież ekran, żeby zobaczyć wynik. Odebrać może tylko osoba z uprawnieniem do zarządzania uprawnieniami. <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Podręcznik AP, s. 162-163" />
 
 Gdy odbierzesz uprawnienie biuru, wszyscy jego pracownicy tracą naraz dostęp do twojej firmy. Własnych uprawnień właścicielskich odebrać się nie da.
 
@@ -111,7 +111,7 @@ W ZAW-FA wskazujesz jedną osobę. Żeby ją zmienić, składasz najpierw zawiad
 
 ## Gdy podpis księgowej nie ma NIP ani PESEL
 
-Gdy księgowa używa podpisu kwalifikowanego, który nie zawiera NIP ani PESEL (np. wydanego za granicą), nie wystarczy wskazać jej po numerze. Uprawnienie nadajesz wtedy na „odcisk palca" certyfikatu: 64 znaki (cyfry i litery a-f), liczone algorytmem SHA-256. Aplikacja Podatnika ma na ekranie logowania przycisk „Pobierz odcisk palca": pobierasz plik, podpisujesz go certyfikatem i przekazujesz z powrotem. W formularzu nadania wybierasz wtedy osobę z certyfikatem bez NIP i PESEL, identyfikator „Brak", wpisujesz odcisk oraz imię, nazwisko, datę urodzenia i dane dokumentu tożsamości (rodzaj, numer, kraj). <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Podręcznik AP, s. 16-17 i 139" />
+Gdy księgowa używa podpisu kwalifikowanego, który nie zawiera NIP ani PESEL (np. wydanego za granicą), nie wystarczy wskazać jej po numerze. Uprawnienie nadajesz wtedy na „odcisk palca" certyfikatu: 64 znaki (cyfry i litery a-f), liczone algorytmem SHA-256. Aplikacja Podatnika ma na ekranie logowania przycisk „Pobierz odcisk palca": pobierasz plik, podpisujesz go certyfikatem i przekazujesz z powrotem. W formularzu nadania wybierasz wtedy osobę z certyfikatem bez NIP i PESEL, identyfikator „Brak", wpisujesz odcisk oraz imię, nazwisko, datę urodzenia i dane dokumentu tożsamości (rodzaj, numer, kraj). <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Podręcznik AP, s. 17-18 i 141" />
 
 Najczęstszy kłopot: księgowa przedłuża podpis albo kupuje nowy, a dostęp przestaje działać. Przy odcisku palca uprawnienia trzeba wtedy zgłosić ponownie. Jeśli nowy podpis nadal zawiera NIP lub PESEL, nic nie trzeba zmieniać. <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20" label="FAQ MF KSeF 2.0, pytanie o przedłużenie podpisu" />
 

@@ -11,8 +11,8 @@ przyjęciu (`NIP sprzedawcy-RRRRMMDD-12 znaków hex-2 znaki CRC-8`); nie ma go w
 powstaje dopiero w KSeF i jest zwracany w UPO (Podręcznik KSeF 2.0 cz. II pkt 4.1; CIRFMF/ksef-api
 `faktury/numer-ksef.md`). Wystawca widzi go po wysłaniu (Aplikacja Podatnika: komunikat z
 przyciskiem „Kopiuj", lista faktur, UPO; program: status faktury z API), a nabywca na liście faktur
-w KSeF, w nazwie pobranego pliku i pod kodem QR na wizualizacji faktury (AP manual s. 32–33,
-116–117; cz. II pkt 5.4.1).
+w KSeF, w nazwie pobranego pliku i pod kodem QR na wizualizacji faktury (AP manual s. 33–34,
+117–118; cz. II pkt 5.4.1).
 
 **What changes the answer:**
 
@@ -71,9 +71,9 @@ return 403 from this environment); the KB brief named in the fact holds the orig
 6. **Aplikacja Podatnika:** po „Wyślij do KSeF" system waliduje i pokazuje numer KSeF z przyciskiem
    „Kopiuj"; lista faktur → zaznacz → „Pobierz" → plik nazwany numerem KSeF (1–10 faktur, kilka =
    ZIP); UPO pojedynczej faktury z menu kontekstowego w „Szczegóły wysyłki” w „Historia sesji” (nie
-   z listy faktur), UPO zbiorcze w „Historia sesji" po „Zakończ sesję". — Podręcznik AP (06.08.2026)
-   s. 32–33, 116–117, 125–126 per `aplikacja-podatnika-ksef-pierwsza-faktura.md` fakty 8–10. URL:
-   https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+   z listy faktur), UPO zbiorcze w „Historia sesji" po „Zakończ sesję". — Podręcznik AP (01.01.2027)
+   s. 33–34, 117–118, 126–127 per `aplikacja-podatnika-ksef-pierwsza-faktura.md` fakty 8–10. URL:
+   https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
    [KB] Confidence: HIGH Ania-relevant: yes
 7. **UPO zawiera numer KSeF.** Elementy UPO wg MF: numer referencyjny sesji, kontekst, numer KSeF,
    P_2, NIP sprzedawcy, P_1, data przesłania, „Data nadania numeru KSeF = data otrzymania e-Faktury
@@ -169,8 +169,12 @@ return 403 from this environment); the KB brief named in the fact holds the orig
 18. **Identyfikator zbiorczy (IZ):** 35 znaków (NIP, „IZ", rok i miesiąc, 12 znaków, 2 znaki
     kontrolne), np. `9999999999-IZ202602-FFFFFFFFFFFF-FF`, dla co najmniej dwóch faktur tego samego
     sprzedawcy, generuje wystawca lub odbiorca przez API / program (w AP tylko zapowiedź MF: „będzie
-    także dostępna”; Podręcznik AP 06.08.2026 tej funkcji nie opisuje, sprawdzone 2026-11-11)
-    (`numer-ksef-w-przelewie.md` fakt 6;
+    także dostępna”; Podręcznik AP 06.08.2026 tej funkcji nie opisuje, sprawdzone 2026-11-11;
+    **SUPERSEDED 2027-01-01:** Podręcznik AP 01.01.2027 (v2.7) opisuje ją w pkt 5.8, s. 181–188:
+    menu „Generuj identyfikator zbiorczy”, „Wyszukaj identyfikator zbiorczy”, „Moje identyfikatory
+    zbiorcze”, także z listy faktur (przycisk „Generuj identyfikator”, aktywny „po zaznaczeniu
+    przynajmniej dwóch faktur od tego samego sprzedawcy”, pkt 5.8.1.1, s. 183); Nowa AP: pkt 5.9, s.
+    175–181) (`numer-ksef-w-przelewie.md` fakt 6;
     https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/
     [KB]). API: „Jedna faktura może zostać przypisana do maksymalnie 132 identyfikatorów zbiorczych
     w ramach jednego kontekstu" (`CollectiveIdentifierInvoice.ksefNumber`);
@@ -246,8 +250,9 @@ return 403 from this environment); the KB brief named in the fact holds the orig
 
 - Podręcznik KSeF 2.0 cz. II (06.08.2026), pkt 1.6.6, 4.1–4.2, 5.4–5.7:
   https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
-- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (06.08.2026), s. 32–33, 116–117, 125–126:
-  https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (01.01.2027, v2.7), s. 33–34, 117–118,
+  126–127, 181–188 (identyfikator zbiorczy, pkt 5.8):
+  https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
 - MF, „Numer KSeF i zbiorczy identyfikator":
   https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/
 - FAQ KSeF 2.0 (pytanie o wysyłanie numeru kontrahentowi; cytować po treści, numeracja się zmienia):

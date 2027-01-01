@@ -262,9 +262,9 @@ below.
     certyfikatem" (qualified signature/seal); then choose context identifier (NIP, internal
     identifier, VAT-UE). Owner permissions are assigned automatically to the taxpayer's NIP for a
     natural person with business (JDG), no ZAW-FA needed.
-    - Source: Podręcznik AP (06.08.2026) ch. 4.1, pp. 13–15; Podręcznik cz. I (06.08.2026) p. 57
-      (`logowanie-ksef.md` facts 1, 8, 10);
-      https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf,
+    - Source: Podręcznik AP (01.01.2027, v2.7) ch. 4.1, pp. 14–16; Podręcznik cz. I (06.08.2026) p.
+      57 (`logowanie-ksef.md` facts 1, 8, 10);
+      https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf,
       https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf.
       Tier 2. HIGH. Production: https://ap.ksef.mf.gov.pl.
     - **GAP / NOT IN KB:** whether a natural person **without JDG** but with NIP (najem prywatny)

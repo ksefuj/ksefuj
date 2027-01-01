@@ -19,8 +19,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf"
   - label: "MF: KSeF 2.0 Manual, Part III (6 November 2026), point 9: VAT RR invoices in KSeF"
     url: "https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf"
-  - label: "MF: Aplikacja Podatnika KSeF 2.0 user manual (6 August 2026), point 5.5.2.6"
-    url: "https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf"
+  - label: "MF: Aplikacja Podatnika KSeF 2.0 user manual (1 January 2027), point 5.5.2.6"
+    url: "https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf"
   - label: "FA_RR(1) 1-1E schema (MF, CIRFMF/ksef-api repository)"
     url: "https://github.com/CIRFMF/ksef-api/blob/main/faktury/schemy/RR/schemat_FA_RR(1)_v1-1E.xsd"
   - label: "KSeF 2.0 API documentation: Permissions (RRInvoicing)"
@@ -56,7 +56,7 @@ Tomasz runs a fruit purchasing business and buys from five farmers. Two have nam
 
 ## How does a farmer name a buyer in KSeF?
 
-The statement and naming the buyer are one step: the farmer files the statement at the moment they name the buyer in KSeF as authorised (Art. 116 ust. 3h). In Aplikacja Podatnika (the KSeF taxpayer app) this is the form "Nadaj uprawnienie – podmiotowi do wystawiania faktur VAT RR": the farmer enters the buyer's NIP and name and ticks the box with the statement text. A farmer without a NIP cannot name a buyer, as MF calls the NIP an "absolute condition" (warunek bezwzględny). <Source href="https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf" label="MF, KSeF 2.0 Manual, Part III, point 9.2.1" /> <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="MF, Aplikacja Podatnika KSeF 2.0 manual, point 5.5.2.6" />
+The statement and naming the buyer are one step: the farmer files the statement at the moment they name the buyer in KSeF as authorised (Art. 116 ust. 3h). In Aplikacja Podatnika (the KSeF taxpayer app) this is the form "Nadaj uprawnienie – podmiotowi do wystawiania faktur VAT RR": the farmer enters the buyer's NIP and name and ticks the box with the statement text. A farmer without a NIP cannot name a buyer, as MF calls the NIP an "absolute condition" (warunek bezwzględny). <Source href="https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf" label="MF, KSeF 2.0 Manual, Part III, point 9.2.1" /> <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="MF, Aplikacja Podatnika KSeF 2.0 manual, point 5.5.2.6" />
 
 In the API documentation the same permission is called `RRInvoicing` ("samofakturowanie RR", RR self-billing). It is granted by the owner or by an administrator holding the `CredentialsManage` permission, who identifies the buyer by its NIP. <Source href="https://github.com/CIRFMF/ksef-api/blob/main/uprawnienia.md" label="MF, API documentation: Permissions" />
 

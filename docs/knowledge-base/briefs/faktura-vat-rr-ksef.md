@@ -177,7 +177,7 @@ docs; Tier 2). Ania-relevant: **A** yes, **(A)** accountant-level.
 > **Resolved by live check 2026-11-23** (Ustawa o VAT Dz.U. 2026 poz. 1263 art. 116; Podręcznik KSeF
 > 2.0 cz. III, 06.11.2026,
 > https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf,
-> pkt 9; Podręcznik AP 06.08.2026 pkt 5.5.2.6). Takes precedence over the items below:
+> pkt 9; Podręcznik AP 01.01.2027 pkt 5.5.2.6). Takes precedence over the items below:
 >
 > - **Obligation once named.** Art. 116 ust. 3i: after the farmer names the buyer, „do czasu
 >   odwołania tego wskazania nabywca jest obowiązany do wystawiania faktur VAT RR i faktur VAT RR

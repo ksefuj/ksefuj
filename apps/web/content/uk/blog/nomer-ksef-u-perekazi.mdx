@@ -2,7 +2,7 @@
 title: "Номер KSeF у переказі: що вписати з 2027 року"
 description: "З 1 січня 2027 року активний платник ПДВ, який платить за рахунок із KSeF іншому активному платнику ПДВ, вписує в призначення платежу номер KSeF."
 date: 2026-10-07
-updated: 2026-12-19
+updated: 2027-01-01
 section: blog
 locale: uk
 slug: "nomer-ksef-u-perekazi"
@@ -15,6 +15,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/"
   - label: "MF: збірний ідентифікатор (10.12.2026)"
     url: "https://ksef.podatki.gov.pl/identyfikator-zbiorczy/"
+  - label: "Посібник користувача Aplikacja Podatnika KSeF 2.0 (01.01.2027), п. 5.8"
+    url: "https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf"
   - label: "Посібник KSeF 2.0, ч. III (06.11.2026), п. 6.3.1"
     url: "https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf"
   - label: "MF: правова основа та ключові терміни"
@@ -66,9 +68,9 @@ translations:
 
 ## Один переказ за кілька рахунків
 
-Збірний ідентифікатор (zbiorczy identyfikator) об'єднує щонайменше два структурованих рахунки одного продавця. Щоб його отримати, потрібно задекларувати список номерів KSeF. Це може зробити той, хто виставив рахунок, одержувач або, наприклад, третя особа, пов'язана з рахунком, у програмі, підключеній до API KSeF. MF анонсує цю функцію й у Застосунку платника. KSeF також дозволяє перевірити, які номери охоплює ідентифікатор. Він має 35 символів, а MF наводить зразок `9999999999-IZ202602-FFFFFFFFFFFF-FF`. <Source href="https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/" label="MF: номер KSeF і збірний ідентифікатор" />
+Збірний ідентифікатор (zbiorczy identyfikator) об'єднує щонайменше два структурованих рахунки одного продавця. Щоб його отримати, потрібно задекларувати список номерів KSeF. Це може зробити той, хто виставив рахунок, одержувач або, наприклад, третя особа, пов'язана з рахунком, у програмі, підключеній до API KSeF, або в Застосунку платника: у списку рахунків позначаєш щонайменше два рахунки одного продавця й натискаєш «Generuj identyfikator» (згенерувати ідентифікатор). <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Посібник Aplikacja Podatnika, п. 5.8, с. 181–184" /> KSeF також дозволяє перевірити, які номери охоплює ідентифікатор. Він має 35 символів, а MF наводить зразок `9999999999-IZ202602-FFFFFFFFFFFF-FF`. <Source href="https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/" label="MF: номер KSeF і збірний ідентифікатор" />
 
-Пані Кристина, бухгалтерка, у січні 2027 року платить за клієнта три рахунки одного постачальника. MF у такому разі передбачає збірний ідентифікатор: вона декларує в KSeF три номери, отримує ідентифікатор і вписує його в призначення одного переказу. Один ідентифікатор охоплює від 2 до 500 рахунків (ліміт можна збільшити за обґрунтованим запитом), а в Застосунку платника, коли функція там з'явиться, щонайбільше 50. Той самий рахунок може входити щонайбільше до 132 ідентифікаторів у межах одного контексту. <Source href="https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf" label="Посібник KSeF 2.0, ч. III (06.11.2026), п. 6.3.1, с. 74-75" /> Поле призначення платежу зазвичай має 140 символів, тож у ньому вміщаються три номери KSeF або ідентифікатори, розділені комами. <Source href="https://ksef.podatki.gov.pl/identyfikator-zbiorczy/" label="MF: збірний ідентифікатор, пит. 25" />
+Пані Кристина, бухгалтерка, у січні 2027 року платить за клієнта три рахунки одного постачальника. MF у такому разі передбачає збірний ідентифікатор: вона декларує в KSeF три номери, отримує ідентифікатор і вписує його в призначення одного переказу. Один ідентифікатор охоплює від 2 до 500 рахунків (ліміт можна збільшити за обґрунтованим запитом), а в Застосунку платника щонайбільше 50. Той самий рахунок може входити щонайбільше до 132 ідентифікаторів у межах одного контексту. <Source href="https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf" label="Посібник KSeF 2.0, ч. III (06.11.2026), п. 6.3.1, с. 74-75" /> Поле призначення платежу зазвичай має 140 символів, тож у ньому вміщаються три номери KSeF або ідентифікатори, розділені комами. <Source href="https://ksef.podatki.gov.pl/identyfikator-zbiorczy/" label="MF: збірний ідентифікатор, пит. 25" />
 
 ## Split payment: що змінює ст. 108a
 

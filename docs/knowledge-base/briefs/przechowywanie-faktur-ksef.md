@@ -20,7 +20,7 @@ Source keys used below:
 | ----- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ---- |
 | [CZ2] | Podręcznik KSeF 2.0 cz. II, wystawianie i otrzymywanie faktur (06.08.2026; KB extract of 01.02.2026 ed.) | https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf | 2    |
 | [CZ1] | Podręcznik KSeF 2.0 cz. I, rozpoczęcie korzystania (06.08.2026)                                          | https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf            | 2    |
-| [AP]  | Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (06.08.2026)                                         | https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf                | 2    |
+| [AP]  | Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (01.01.2027)                                         | https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf                | 2    |
 | [NP]  | MF „Najczęstsze pytania" (modified 2026-04-29)                                                           | https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/                                                                | 3    |
 | [PP]  | MF „Podstawy prawne oraz kluczowe terminy" (modified 2026-05-29)                                         | https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/podstawy-prawne-oraz-kluczowe-terminy/                              | 3    |
 | [VAT] | Ustawa o VAT, t.j. Dz.U. 2026 poz. 1263                                                                  | https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf                                                                    | 1    |
@@ -169,8 +169,8 @@ zwykłych zasadach (cz. II pkt 7; fakty 6, 9–12).
     jest późniejsze.** Fact 4 + 6. HIGH. Ways to download that the KB documents:
     - Nabywca (lub uprawniony) może pobierać fakturę wielokrotnie; sprzedawca nie wie, czy i ile
       razy ją pobrano ([CZ2] pkt 6.5, s. 98). HIGH.
-    - Aplikacja Podatnika: lista faktur → „Pobierz", 1–10 faktur naraz (kilka = ZIP) ([AP] s. 32–33,
-      116–117 per `numer-ksef-gdzie-znalezc.md` fakt 6). HIGH. Krystyna: yes (bulk archiving in AP
+    - Aplikacja Podatnika: lista faktur → „Pobierz", 1–10 faktur naraz (kilka = ZIP) ([AP] s. 33–34,
+      117–118 per `numer-ksef-gdzie-znalezc.md` fakt 6). HIGH. Krystyna: yes (bulk archiving in AP
       is slow; MF gives no bulk option in AP in KB).
     - API: `GET /invoices/ksef/{ksefNumber}`, eksport paczki; status eksportu zwraca 410 Gone po 7
       dniach retencji („eksport 7 dni"), a „Dla statusów sesji oraz wysyłki faktur retencja nie jest
@@ -290,7 +290,7 @@ api.sejm.gov.pl not tried per environment constraint). The human must check:
 - https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf — Ordynacja podatkowa **art. 70**
   (przedawnienie; not in KB)
 - [CZ1] 06.08.2026 PDF, s. 55 and 77–78 (access scope, revocation)
-- [AP] 06.08.2026 PDF, s. 32–33, 116–117 („Pobierz", 1–10 faktur)
+- [AP] 01.01.2027 PDF (v2.7), s. 33–34, 117–118 („Pobierz", 1–10 faktur; unchanged vs 06.08.2026)
 - https://github.com/CIRFMF/ksef-api/blob/main/api-changelog.md — 2.4.0 retention (export 7 days)
 - Any MF source on: KSeF 1.0 invoices in KSeF 2.0; access after closing JDG / liquidation / death;
   storage form after download (no URL in KB; do not invent one)

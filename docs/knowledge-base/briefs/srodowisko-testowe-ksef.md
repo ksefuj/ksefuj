@@ -193,8 +193,9 @@ re-read; their facts below come from existing KB briefs (dates given per fact).
     by the local verification below: the v1.0 test instruction said Profil Zaufany only on DEMO and
     PROD; the v1.1 instruction of 16.12.2026 shows only „Logowanie testowe” and „Certyfikat
     kwalifikowany” on the new AP TEST, fact N7). The general AP login options (login.gov.pl,
-    qualified certificate) are documented for the AP as such (Podręcznik AP 06.08.2026 ch. 4.1, per
-    `logowanie-ksef.md` fact 1), without an environment-specific statement.
+    qualified certificate) are documented for the AP as such (Podręcznik AP 01.01.2027 ch. 4.1,
+    unchanged vs 06.08.2026, per `logowanie-ksef.md` fact 1), without an environment-specific
+    statement.
 
 ### D. Developer info
 
@@ -451,6 +452,21 @@ https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatni
   the sentence the test subpage uses for TEST (fact N5); API docs treat TEST and DEMO as separate
   environments (fact 1). Not resolved. PROD host still not published. Tier 3. HIGH (availability,
   host), MEDIUM (API environment). Details: `nowa-aplikacja-podatnika-ksef.md` facts 23–27.
+- **N12. Update 2027-01-01 (read live): new AP PROD live at https://nowa-ap.ksef.mf.gov.pl.** New-AP
+  page („Zmodyfikowano: 31.12.2026”): „Od 1 stycznia 2027 r. udostępniamy Nową Aplikację Podatnika
+  KSeF w wersji produkcyjnej.”, button to https://nowa-ap.ksef.mf.gov.pl/ (HTTP 200), and „WAŻNE!!!
+  Środowisko produkcyjne wymaga użycia danych uwierzytelniających zgodnie z rejestrem informacji o
+  właścicielach firm. W celu zalogowania się do usługi konieczne jest posiadanie faktycznych
+  uprawnień.” „Pamiętaj, każda faktura przesłana do KSeF w środowisku produkcyjnym jest dokumentem
+  wprowadzonym do obiegu prawnego.” So the sequence TEST (fictitious data and login) → DEMO
+  (fictitious invoices, real login) → PROD (real login and permissions, legal effect) is now
+  complete for the new AP, as for the old AP (facts 13, N11). The new-AP manual v1.0 (01.01.2027,
+  https://ksef.podatki.gov.pl/media/bnwbx5di/podrecznik-uzytkownika-nowej-aplikacji-podatnika-ksef_01012027.pdf)
+  gives only the PROD host (pkt 4, s. 16) and says nothing about TEST or DEMO; its login screenshot
+  (s. 16) shows a „Logowanie testowe” tile, which instruction v1.1 says is not available on DEMO or
+  PROD (ambiguity, `nowa-aplikacja-podatnika-ksef.md` fact 32). The old-AP manual v2.7 (01.01.2027)
+  likewise names only https://ap.ksef.mf.gov.pl and has no TEST/DEMO statement. Old-AP TEST and DEMO
+  (ap-test, ap-demo) and new-AP TEST/DEMO all answered HTTP 200 on 2027-01-01. Tier 2/3. HIGH.
 
 ## Unsettled Questions
 
@@ -458,9 +474,11 @@ https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatni
 - ~~Whether login.gov.pl / Profil Zaufany works on AP TEST; what the AP TEST login screen offers~~
   Answered: test login „by NIP/PESEL/fingerprint” with server-side signing; Profil Zaufany only
   DEMO/PROD (v1.0); new AP TEST shows test login and qualified certificate only (v1.1, fact N7).
-- What exactly is new in the new AP vs the old one (MF lists no differences, fact N4); the new AP's
-  PROD address (DEMO published 30.12.2026, fact N11); when (if ever) the old AP and ap-test are
-  switched off (fact N3); whether the new AP DEMO uses the API DEMO or API TEST environment (N11).
+- What exactly is new in the new AP vs the old one (MF lists no differences, fact N4; the two
+  manuals of 1.01.2027 allow a screen comparison, `nowa-aplikacja-podatnika-ksef.md` section I);
+  ~~the new AP's PROD address~~ (published 1.01.2027, fact N12); when (if ever) the old AP and
+  ap-test are switched off (fact N3; no date as of 2027-01-01); whether the new AP DEMO uses the API
+  DEMO or API TEST environment (N11).
 - Whether data entered in the old AP TEST and the new AP TEST are the same (both say they are
   integrated with the API TEST environment, which suggests one data set; not stated).
 - Whether DEMO is open to every taxpayer or requires an application; whether PROD permissions appear
@@ -487,7 +505,8 @@ Proxy blocked all of these on 2026-11-12; verify from a normal network before pu
 - Exact Polish wording and PDF page numbers of cz. II §3.2.1–3.2.3 (06.08.2026 edition):
   https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
 - Podręcznik Aplikacji Podatnika KSeF 2.0 (06.08.2026) statements about the test/demo versions (not
-  in KB).
+  in KB). Update 2027-01-01: the 01.01.2027 edition (v2.7) has none (no occurrence of „testow”,
+  „Demo”, „przedprodukc”); it names only https://ap.ksef.mf.gov.pl (pkt 4, s. 14).
 - ~~MF page https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/ still lists the ap-test URL~~
   Page moved to https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ (2026-12-17); it links the
   test and DEMO subpages, which link ap-test and ap-demo.
@@ -549,9 +568,9 @@ Fetched 2026-12-17:
 
 - All URLs (AP, API, QR, Latarnia) → re-check before publication and monthly.
 - New AP: DEMO available since 2026-12-30 (https://nowa-ap-demo.ksef.mf.gov.pl, checked 2026-12-31),
-  PROD 2027-01-01 → re-check https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (source
-  `ksef-new-ap`) after 2027-01-01; watch for the new AP's PROD host, a new AP manual and any end
-  date for the old AP.
+  PROD since 2027-01-01 (https://nowa-ap.ksef.mf.gov.pl, manual v1.0, checked 2027-01-01) → keep
+  watching https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (source `ksef-new-ap`) for
+  host changes, a new manual version and any end date for the old AP.
 - TEST rate-limit multiplier → re-check `limity-api.md` and GET `/rate-limits` after each API
   release.
 - Maintenance window 16:00–18:00 → re-check `srodowiska.md`.

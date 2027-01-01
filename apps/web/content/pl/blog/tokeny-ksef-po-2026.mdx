@@ -2,7 +2,7 @@
 title: "Do kiedy działają tokeny KSeF?"
 description: "Tokeny KSeF zostają. Wygenerowane przed 2027 r. są ważne do 30 listopada 2027 r., a nowy token KSeF najwyżej 365 dni (Dz.U. 2026 poz. 1771)."
 date: 2026-10-07
-updated: 2026-12-28
+updated: 2027-01-01
 section: blog
 locale: pl
 slug: "tokeny-ksef-po-2026"
@@ -20,8 +20,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
   - label: "MF: Pierwsze konsultacje po częściowym wdrożeniu KSeF, podsumowanie"
     url: "https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie/"
-  - label: "Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (sierpień 2026)"
-    url: "https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf"
+  - label: "Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (01.01.2027)"
+    url: "https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf"
   - label: "Zespół API KSeF o tokenach po 2026 (CIRFMF/ksef-api, issue 834)"
     url: "https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888"
   - label: "Zespół API KSeF: tokeny zostają na nowych zasadach (CIRFMF/ksef-api, issue 565)"
@@ -94,14 +94,14 @@ Na 23 grudnia specyfikacja API (opublikowana dla środowiska testowego) ma te sa
 ## Czego rozporządzenie nie mówi
 
 - Rozporządzenie nie przewiduje zatwierdzania tokena w ciągu 24 godzin ani limitu 100 tokenów w jednym kontekście. Te zasady są tylko w specyfikacji API, której rozporządzenie zostawia szczegóły techniczne tokena (§ 6 ust. 3).
-- Domyślne 90 dni rozporządzenie liczy od dnia wygenerowania tokena, a specyfikacja API od dnia `validFrom`.
+- Domyślne 90 dni rozporządzenie liczy od dnia wygenerowania tokena, a specyfikacja API od dnia `validFrom`. Podręcznik Aplikacji Podatnika z 1 stycznia 2027 r. też liczy je od daty początkowej ważności, którą można przesunąć najwyżej o 60 dni naprzód. <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Podręcznik Aplikacji Podatnika, pkt 5.6.1, s. 169" />
 - Według specyfikacji token wygenerowany starym endpointem od 8 listopada 2026 r. jest ważny do końca 90. dnia od dnia wygenerowania. Według rozporządzenia każdy token dotychczasowego typu wygenerowany przed 1 stycznia 2027 r. jest ważny do 30 listopada 2027 r. (§ 13 ust. 3 pkt 1). Zespół API nie wyjaśnił, czy zapis w specyfikacji dotyczy tylko środowiska testowego. <Source href="https://github.com/CIRFMF/ksef-api/blob/main/open-api.json" label="specyfikacja OpenAPI" />
 
 ## Co zrobić już teraz
 
 Nie ma powodu do paniki: według przepisów token wygenerowany w 2026 r. jest ważny do 30 listopada 2027 r. Przed tą datą przejdź na nowy token KSeF albo certyfikat KSeF i zaplanuj odnawianie tokenów, bo przepisy nie przewidują już tokenów bezterminowych.
 
-**Biuro rachunkowe.** Pani Krystyna powinna sprawdzić, które programy klientów logują się do KSeF tokenem i kiedy te tokeny wygenerowano. Aplikacja Podatnika pokazuje wygenerowane tokeny w menu „Lista tokenów”. <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Podręcznik Aplikacji Podatnika, rozdz. 5.6" /> Powinna też zapytać dostawcę, czy obsługuje certyfikat KSeF albo nowy token KSeF i kiedy przejdzie na któryś z nich. Tokenem wygenerowanym przez osobę fizyczną (np. właściciela JDG) może się posługiwać tylko ona sama, więc biuro nie użyje tokena wygenerowanego przez klienta. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. I, s. 38" />
+**Biuro rachunkowe.** Pani Krystyna powinna sprawdzić, które programy klientów logują się do KSeF tokenem i kiedy te tokeny wygenerowano. Aplikacja Podatnika pokazuje wygenerowane tokeny w menu „Lista tokenów”, z datą wygenerowania oraz początku i końca ważności. Unieważniony token zostaje na liście ze statusem „Unieważniony”. <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Podręcznik Aplikacji Podatnika, rozdz. 5.6, s. 170–172" /> Powinna też zapytać dostawcę, czy obsługuje certyfikat KSeF albo nowy token KSeF i kiedy przejdzie na któryś z nich. Tokenem wygenerowanym przez osobę fizyczną (np. właściciela JDG) może się posługiwać tylko ona sama, więc biuro nie użyje tokena wygenerowanego przez klienta. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Podręcznik KSeF 2.0, cz. I, s. 38" />
 
 ### Dla integratorów
 

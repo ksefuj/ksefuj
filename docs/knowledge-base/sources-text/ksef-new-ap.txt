@@ -1,16 +1,21 @@
-<p>Terminy udostępnienia testowych wersji <strong>Nowej Aplikacji Podatnika KSeF</strong>:</p> <ul> <li>Od <strong>16 grudnia 2026 r.</strong> udostępniamy Nową Aplikację Podatnika KSeF<strong> w wersji testowej</strong>.</li> <li>Od <strong>30 grudnia 2026 r. </strong>udostępniamy Nową Aplikację Podatnika KSeF <strong>w wersji przedprodukcyjnej (Demo)</strong>.</li> </ul>
+<p>Terminy udostępnienia testowych wersji <strong>Nowej Aplikacji Podatnika KSeF</strong>:</p> <ul> <li>Od <strong>16 grudnia 2026 r.</strong> udostępniamy Nową Aplikację Podatnika KSeF<strong> w wersji testowej</strong>.</li> <li>Od <strong>30 grudnia 2026 r.&nbsp;</strong>udostępniamy Nową Aplikację Podatnika KSeF <strong>w wersji przedprodukcyjnej (Demo)</strong>.</li> <li>Od <strong>1 stycznia 2027 r.</strong> udostępniamy Nową Aplikację Podatnika KSeF <strong>w wersji produkcyjnej</strong>.</li> </ul>
 Nowa Aplikacja Podatnika KSeF
-Nowa Aplikacja Podatnika KSeF
-Nowa Aplikacja Podatnika KSeF to kolejna odsłona Aplikacji Podatnika KSeF. Nowa Aplikacja Podatnika KSeF jest udostępniana przez Ministerstwo Finansów jako bezpłatne narzędzie umożliwiające wystawianie, odbieranie oraz przeglądanie faktur zgodnych z wymogami Krajowego Systemu e-Faktur 2.0 (KSeF 2.0).
+Nowa Aplikacja Podatnika KSeF - wersja produkcyjna
+Nowa Aplikacja Podatnika KSeF to kolejna odsłona Aplikacji Podatnika KSeF. Nowa Aplikacja Podatnika KSeF jest udostępniana przez Ministerstwo Finansów jako bezpłatne narzędzie umożliwiające wystawianie, odbieranie oraz przeglądanie faktur zgodnych z wymogami Krajowego Systemu e-Faktur 2.0 (KSeF 2.0) .
 Może stanowić pełnoprawną alternatywę dla dowolnego komercyjnego programu do fakturowania, który integruje się z API KSeF 2.0.
 Aplikacja jest przeznaczona dla podatników, jednostek sektora finansów publicznych, członków grup VAT oraz wszystkich podmiotów korzystających z KSeF 2.0.
+Przejdź do Nowej Aplikacji Podatnika KSeF wersja produkcyjna
+Aplikacja jest przeznaczona dla podatników, jednostek sektora finansów publicznych, członków grup VAT oraz wszystkich podmiotów korzystających z KSeF 2.0.
+WAŻNE!!!
+Środowisko produkcyjne wymaga użycia danych uwierzytelniających zgodnie z rejestrem informacji o właścicielach firm. W celu zalogowania się do usługi konieczne jest posiadanie faktycznych uprawnień.
+Pamiętaj, każda faktura przesłana do KSeF w środowisku produkcyjnym jest dokumentem wprowadzonym do obiegu prawnego.
 Najważniejsze funkcje Nowej Aplikacji Podatnika KSeF
 Obsługa faktur
 wystawianie, odbieranie i przeglądanie faktur oraz faktur korygujących zgodnych ze strukturą FA(3),
 wystawianie, odbieranie i przeglądanie faktur VAT_RR oraz faktur VAT_RR korekta zgodnych z strukturą FA_RR(1),
 wyszukiwanie i pobieranie wystawionych dokumentów w formatach XML lub PDF,
 wizualizacja i pobieranie faktur PEF,
-dostęp do faktur wystawionych w trybie offline, przesyłanych następnie do KSeF
+dostęp do faktur wystawionych w trybie offline, przesyłanych następnie do KSeF,
 obsługa kodów QR, w tym dostęp do faktury za pomocą kodu QR.
 Uprawnienia i zarządzanie dostępem
 zarządzanie uprawnieniami użytkowników,
@@ -28,11 +33,17 @@ Nowa Aplikacja Podatnika KSeF zapewnia funkcjonalności dostępne w dotychczasow
 Terminy udostępnienia testowych wersji Nowej Aplikacji Podatnika KSeF :
 Od 16 grudnia 2026 r. udostępniamy Nową Aplikację Podatnika KSeF w wersji testowej .
 Od 30 grudnia 2026 r. udostępniamy Nową Aplikację Podatnika KSeF w wersji przedprodukcyjnej (Demo) .
-Nowa Aplikacja Podatnika KSeF w wersji produkcyjnej będzie dostępna od 1 stycznia 2027 r.
+Od 1 stycznia 2027 r. udostępniamy Nową Aplikację Podatnika KSeF w wersji produkcyjnej .
 Jeśli chcesz przetestować Nową Aplikację Podatnika KSeF udostępniamy wersję testową, która pozwala sprawdzić poprawność integracji systemów i przesyłania faktur przed uruchomieniem jej w środowisku produkcyjnym.
 Przejdź do Nowej Aplikacji Podatnika KSeF wersja testowa
 Jeśli chcesz przetestować Nową Aplikację Podatnika KSeF udostępniamy wersję przedprodukcyjną (Demo), która pozwala sprawdzić poprawność integracji systemów i przesyłania faktur przed uruchomieniem jej w środowisku produkcyjnym.
 Przejdź do Nowej Aplikacji Podatnika KSeF wersja przedprodukcyjna (Demo)
+Materiały do pobrania
+Zachęcamy do zapoznania się z Podręcznikiem użytkownika Nowej Aplikacji Podatnika KSeF oraz i nstrukcją logowania , które udostępniliśmy w zakładce Pliki do pobrania KSeF 2.0 w sekcji Nowa Aplikacja Podatnika KSeF.
+Przejdź do zakładki Pliki do pobrania KSeF 2.0 .
+Wsparcie dla użytkowników i integratorów
+Zapraszamy do korzystania z Nowej Aplikacji Podatnika KSeF w środowisku produkcyjnym. Wsparcie w obsłudze Nowej Aplikacji Podatnika KSeF jest możliwe za pośrednictwem formularza zgłoszeniowego KSeF lub poprzez kontakt z infolinią KAS.
+Infolinia KAS dedykowana Krajowemu Systemowi e-Faktur jest dostępna całodobowo pod numerem telefonu: 22 330 03 30 (numer dla telefonów komórkowych oraz z zagranicy), 801 055 055 (numer dla telefonów stacjonarnych).
 Podziel się
 X
 Facebook
@@ -40,4 +51,4 @@ Pobierz PDF
 podatki.gov.pl
 Serwis Ministerstwa Finansów
 Opublikowano: 16.12.2026
-Zmodyfikowano: 30.12.2026
+Zmodyfikowano: 31.12.2026

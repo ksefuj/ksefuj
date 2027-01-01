@@ -136,8 +136,23 @@ documentation, not law.
 10. **Token management in Aplikacja Podatnika:** Tokeny / Generuj token, Lista tokenów (with
     revoke); the token is shown only once. Source: Podręcznik Aplikacji Podatnika KSeF 2.0 (edition
     2026-08-06), ch. 5.6.
-    https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
-    Confidence: HIGH.
+    https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
+    Confidence: HIGH. **Update 2027-01-01 (AP manual 01.01.2027, v2.7, ch. 5.6, s. 168–172, read
+    live and diffed against 06.08.2026):** token generation gains „[3] Data początkowa ważności
+    tokena – data, od której token ma być ważny. Domyślnie ustawiona jest data bieżąca. Użytkownik
+    może wskazać datę przyszłą - maksymalnie 60 dni od daty bieżącej.” and „[4] Data końcowa
+    ważności tokena – … Domyślnie ustawiona jest data ważności 90 dni od daty początkowej ważności.
+    Użytkownik może wskazać datę przyszłą, maksymalnie 365 dni od daty wskazanej jako data
+    początkowa ważności.” (s. 169); scope adds „obsługa identyfikatorów zbiorczych”. Token list: new
+    filters „Status” and „Data ważności tokena”, new columns „Status”, „Data początkowa ważności
+    tokena”, „Data końcowa ważności tokena”. Revocation: old text „unieważniony token znika z listy
+    tokenów” → „unieważniony token pojawi się na liście w statusie „Unieważniony”” (s. 172).
+    Consistent with the API `rev2` defaults (90/365 days, fact on CIRFMF changelog in
+    `rozporzadzenie-ksef-i-tokeny.md`); the manual does not say the AP uses `rev2`. Tier 2. HIGH.
+    **Nowa AP manual (v1.0, 01.01.2027, pkt 5.7, s. 162–166)** differs: one field „[2] Data ważności
+    tokena –” with no description; list columns „Ważny od” / „Ważny do”; revocation text still
+    „unieważniony token znika z listy tokenów” (s. 166). Both MF manuals share one date, so which
+    revocation behaviour applies in which app is not resolved (MEDIUM).
 
 11. **KSeF API team statement (Tier 3, official repo, collaborator `kw-cirf`):** on 2026-09-10 in
     CIRFMF/ksef-api issue 834: „Technicznie przygotowujemy się do wydawania tokenów na nowych
@@ -346,7 +361,7 @@ documentation, not law.
   https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001815
 - Record of amendments (ELI): https://api.sejm.gov.pl/eli/acts/DU/2025/1815
 - Podręcznik KSeF 2.0 cz. I, pp. 26, 35-38, 42-46, 51-52 (see URL in fact 6)
-- Podręcznik Aplikacji Podatnika KSeF 2.0, ch. 5.6 (see URL in fact 10)
+- Podręcznik Aplikacji Podatnika KSeF 2.0 (01.01.2027), ch. 5.6 (see URL in fact 10)
 - MF, first consultations summary (9 June 2026): see fact 5
 - FAQ MF q. 35: https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20
 - CIRFMF/ksef-docs: https://github.com/CIRFMF/ksef-docs/blob/main/tokeny-ksef.md and

@@ -20,7 +20,8 @@ validator
 
 > **2026-12-14 update (Topic 3 superseded).** Podręcznik cz. III 06.11.2026 pkt 7–8
 > (https://ksef.podatki.gov.pl/media/pr2dfos2/podrecznik-ksef-20-cz-iii-dodatkowe-funkcjonalnosci-ksef-06112026.pdf),
-> the AP manual 06.08.2026 pkt 5.3.3 and MF FAQ KSeF 2.0 pyt. 26 were read live. Reporting
+> the AP manual 06.08.2026 pkt 5.3.3 and MF FAQ KSeF 2.0 pyt. 26 were read live (AP manual
+> 01.01.2027 ed.: pkt 5.3.3 text unchanged, s. 119–124; re-checked 2027-01-01). Reporting
 > („Zgłoszenie nadużycia") is live in Aplikacja Podatnika; hiding is announced only. Corrections:
 > fact 3.1 „from 1 April 2026" has no MF source (FAQ says only „jest dostępna"); fact 3.4 is wrong:
 > anyone with invoice access in the context may report (buyer, employee, Podmiot3), only the seller

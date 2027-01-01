@@ -63,11 +63,11 @@ faktur, a paragon z NIP przestaje być fakturą uproszczoną (Podręcznik KSeF 2
    96; FAQ „Poniżej 10 000 zł" pyt. 4. Confidence: HIGH.
 9. **Darmowe narzędzia MF:** Aplikacja Podatnika KSeF (online, https://ap.ksef.mf.gov.pl), Aplikacja
    Mobilna KSeF, e-mikrofirma; mogą być docelowym narzędziem do wystawiania od 2027. — Podręcznik
-   cz. I s. 21; cz. II s. 96; AP manual s. 13 (adres). Confidence: HIGH.
+   cz. I s. 21; cz. II s. 96; AP manual s. 14 (adres; 01.01.2027 ed.). Confidence: HIGH.
 10. **Uwierzytelnianie osoby fizycznej:** Węzeł krajowy (login.gov.pl: Profil Zaufany, aplikacja
     mObywatel, bankowość elektroniczna, e-dowód), podpis kwalifikowany, token, certyfikat KSeF.
     Węzeł krajowy bezpłatny, dostępny od 14.02.2026; kontekstem logowania jest NIP. — Podręcznik cz.
-    I s. 21, 26–27; AP manual s. 14. Confidence: HIGH.
+    I s. 21, 26–27; AP manual s. 15. Confidence: HIGH.
 11. **Tokeny:** rozporządzenie Dz.U. 2025 poz. 1815 § 13 ust. 1: token do 31.12.2026. MF zdecydowało
     o zachowaniu tej metody „na czas nieokreślony"; rozporządzenie „zostanie odpowiednio
     znowelizowane" (Podręcznik cz. I s. 26); nowelizacji nie znaleziono w Dz.U. na 2026-10-07.
@@ -78,7 +78,7 @@ faktur, a paragon z NIP przestaje być fakturą uproszczoną (Podręcznik KSeF 2
     uprawnienia np. pracownikowi); zakres: wystawianie faktur, przeglądanie faktur, przeglądanie
     uprawnień itd.; podmiotowi (np. biuro rachunkowe) „wystawianie i przeglądanie faktur". ZAW-FA
     dotyczy podmiotów niebędących osobą fizyczną bez pieczęci kwalifikowanej. — Podręcznik cz. I s.
-    22; AP manual s. 136–138, 144–145. Confidence: HIGH.
+    22; AP manual s. 137–139, 146–147 (01.01.2027 ed.). Confidence: HIGH.
 13. **Trzy modele współpracy z biurem rachunkowym:** biuro bez dostępu do KSeF; uprawnienie do
     dostępu do faktur; uprawnienie do wystawiania i dostępu. — Podręcznik cz. I s. 20. Confidence:
     HIGH.
@@ -126,7 +126,7 @@ faktur, a paragon z NIP przestaje być fakturą uproszczoną (Podręcznik KSeF 2
 - FAQ MF: https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/
 - FAQ „Poniżej 10 000 zł": https://ksef.podatki.gov.pl/ponizej-10-000-zl/
 - Podręcznik KSeF 2.0 cz. I (06.08.2026), cz. II (06.08.2026), Podręcznik Aplikacji Podatnika
-  (06.08.2026), adresy w specyfikacji zlecenia
+  (01.01.2027), adresy w specyfikacji zlecenia
 - Komunikat MF 2026-09-16 o odroczeniu kar:
   https://www.gov.pl/web/finanse/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r
 - Ustawa z 6.11.2026, Dz.U. 2026 poz. 1745: https://dziennikustaw.gov.pl/DU/2026/1745

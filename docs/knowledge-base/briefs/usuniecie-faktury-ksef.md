@@ -396,12 +396,13 @@ live text. The verbatim quotes above are taken from there.
     fałszywej.** Source: [CZ3] pkt 7 via published guide `/guides/jak-odebrac-fakture-ksef` („Błędna
     lub podejrzana faktura"); `falszywe-faktury-ksef.md` fakt 13. **Re-checked live 2026-12-14:**
     reporting is live, per [CZ3] 06.11.2026 pkt 7 (s. 78–80) and AP manual 06.08.2026 pkt 5.3.3 (s.
-    117–123), verified live 2026-12-14; MF FAQ KSeF 2.0 pyt. 26: „Usługa zgłaszania faktur scamowych
-    jest dostępna w Aplikacji Podatnika KSeF 2.0 i stale rozwijana. Usługa ukrywania faktur zostanie
-    udostępniona w kolejnych wersjach systemu." Note: the 06.08.2026 [CZ2] 6.3 **no longer
-    mentions** scam reporting (it did in 01.02.2026 ed.). Whether reporting removes the invoice:
-    **not stated** (`faktury-scamowe.md` misconception 3, „STATUS UNKNOWN"; cz. III pkt 7 does not
-    say so). Tier 2. HIGH. Ania: yes, but link `/blog/falszywe-faktury-ksef` instead of repeating.
+    117–123), verified live 2026-12-14 (text unchanged in the 01.01.2027 ed., s. 119–124); MF FAQ
+    KSeF 2.0 pyt. 26: „Usługa zgłaszania faktur scamowych jest dostępna w Aplikacji Podatnika KSeF
+    2.0 i stale rozwijana. Usługa ukrywania faktur zostanie udostępniona w kolejnych wersjach
+    systemu." Note: the 06.08.2026 [CZ2] 6.3 **no longer mentions** scam reporting (it did in
+    01.02.2026 ed.). Whether reporting removes the invoice: **not stated** (`faktury-scamowe.md`
+    misconception 3, „STATUS UNKNOWN"; cz. III pkt 7 does not say so). Tier 2. HIGH. Ania: yes, but
+    link `/blog/falszywe-faktury-ksef` instead of repeating.
 
 ### F. Faktury poza KSeF
 

@@ -25,9 +25,10 @@ Krystyna (księgowa, obsługuje klientów, którzy wystawiają lub dostają fakt
   `packages/validator/docs/fa3-information-sheet.md`.
 - **From the KB (baseline verified per `WATCHLIST.md`, 2026-10-07, or re-read live in the cited
   brief):** Podręcznik KSeF 2.0 cz. II (06.08.2026) via `nota-korygujaca-ksef.md` (live pass
-  2026-10-16); AP manual (06.08.2026) via `aplikacja-podatnika-ksef-pierwsza-faktura.md`; mobile app
-  manual (29.10.2026, live 2026-11-11) via `aplikacja-mobilna-ksef.md`; art. 145m via
-  `pusta-faktura-pdf-xml.md` H7 (live 2026-10-16).
+  2026-10-16); AP manual (06.08.2026; re-checked against 01.01.2027 ed., login context unchanged)
+  via `aplikacja-podatnika-ksef-pierwsza-faktura.md`; mobile app manual (29.10.2026, live
+  2026-11-11) via `aplikacja-mobilna-ksef.md`; art. 145m via `pusta-faktura-pdf-xml.md` H7 (live
+  2026-10-16).
 - **Blocked:** ksef.podatki.gov.pl, isap.sejm.gov.pl, api.sejm.gov.pl (probed 2026-11-12:
   `CONNECT tunnel failed, response 403`), api-test.ksef.mf.gov.pl (probed: proxy
   `connect_rejected`), gov.pl, crd.gov.pl, legislacja.rcl.gov.pl. **Nothing in this brief comes from

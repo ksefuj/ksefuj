@@ -152,7 +152,7 @@ zostają polskie, bo wyznacza je schemat ([FAQ] pyt. 32; [XSD]).
 11. **Buyer without KSeF access can download the XML/PDF by QR code without logging in.** KB extract
     text [CZ2] pkt 5.3.2: „sprzedawca wydaje kod QR + dane dostępowe. (…) pobiera fakturę bez
     uwierzytelnienia." Aplikacja Podatnika anonymous search: „umożliwia pobranie faktury w wybranym
-    formacie XML lub PDF" (AP manual s. 21, `pusta-faktura-pdf-xml.md` H12).
+    formacie XML lub PDF" (AP manual 01.01.2027 s. 22, `pusta-faktura-pdf-xml.md` H12).
     - Tier 2. Confidence: HIGH. Live: no. Ania-relevant: medium.
     - Not found in corpus: the language of the PDF produced by the Aplikacja Podatnika or by
       `CIRFMF/ksef-pdf-generator` (KB records the generator only as a watched repo; content not
@@ -216,6 +216,7 @@ zostają polskie, bo wyznacza je schemat ([FAQ] pyt. 32; [XSD]).
 All of: [CZ2] PDF (pkt 1.6.5, 1.6.6, 5.3.1, 5.3.2, 5.4.1, 6.2), [FAQ] page („Wystawianie i
 otrzymywanie faktur" pyt. 32, 50; „KSeF w JST" pyt. 40), [VAT] PDF and ISAP page (art. 2 pkt 32a,
 106ga ust. 1–2, 4, 106gb ust. 4–5, 106j ust. 1, 145m), [FA3] PDF (§6.2), AP manual
-(https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf,
-s. 21), [XSD] at crd.gov.pl (bundled local copy read instead). Reason: proxy 403 on
-ksef.podatki.gov.pl (attempted 2026-11-14); other official hosts not attempted per environment note.
+(https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf,
+s. 22 in the 01.01.2027 edition; s. 21 in 06.08.2026), [XSD] at crd.gov.pl (bundled local copy read
+instead). Reason: proxy 403 on ksef.podatki.gov.pl (attempted 2026-11-14); other official hosts not
+attempted per environment note.

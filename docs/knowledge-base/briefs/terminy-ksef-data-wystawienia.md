@@ -263,10 +263,11 @@ facts joined, no single source sentence states it (do not attribute to MF).
     - `DataWytworzeniaFa` (§4.1 NOTE): "`DataWytworzeniaFa` MAY differ from the date in field `P_1`
       and MAY differ from the date of actual delivery to KSeF."
     - Aplikacja Podatnika: in „Tryb skrócony" the issue date is auto-filled with the current date
-      and cannot be changed (AP manual 06.08.2026, s. 25: „w polu automatycznie uzupełniona jest
-      data bieżąca. Nie ma możliwości zmiany w tym zakresie"); in „Tryb rozszerzony" the date is
-      picked from a calendar, „z zastrzeżeniem art. 106na ust. 1 ustawy", and „aplikacja waliduje
-      wprowadzenie daty bieżącej" (s. 38; verified 2026-12-14). AP issues online only (FAQ MF,
+      and cannot be changed (AP manual 06.08.2026, s. 25; 01.01.2027 ed. s. 26, unchanged: „w polu
+      automatycznie uzupełniona jest data bieżąca. Nie ma możliwości zmiany w tym zakresie"); in
+      „Tryb rozszerzony" the date is picked from a calendar, „z zastrzeżeniem art. 106na ust. 1
+      ustawy", and „aplikacja waliduje wprowadzenie daty bieżącej" (s. 38; 01.01.2027 ed. s. 39;
+      verified 2026-12-14). AP issues online only (FAQ MF,
       `aplikacja-podatnika-ksef-pierwsza-faktura.md` fakt 2). So in AP P_1 = day of sending. Last
       sentence COMBINATION, MEDIUM.
     - Tier 2. HIGH. Ania: yes.

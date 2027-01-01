@@ -11,7 +11,7 @@ invoicing software **Tool context:** ksefuj.to — free KSeF XML validator
 
 | Source                                                                      | Tier | URL / file                                                                                    | Status                                          |
 | --------------------------------------------------------------------------- | ---- | --------------------------------------------------------------------------------------------- | ----------------------------------------------- |
-| Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (edition 06.08.2026)    | 2    | https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/                                        | CURRENT, PDF text read                          |
+| Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (edition 01.01.2027)    | 2    | https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/                                        | CURRENT, PDF text read                          |
 | Podręcznik Aplikacji Mobilnej KSeF                                          | 2    | https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/                                        | CURRENT, PDF text read                          |
 | Podręcznik KSeF 2.0 cz. I — Rozpoczęcie korzystania (06.08.2026)            | 2    | https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/                                        | CURRENT, p. 42 on KSeF certificate login        |
 | Podręcznik KSeF 2.0 cz. II — Wystawianie i otrzymywanie faktur (06.08.2026) | 2    | https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/                                        | CURRENT, quotes art. 145m, 106gb, 106b          |
@@ -34,9 +34,9 @@ invoicing software **Tool context:** ksefuj.to — free KSeF XML validator
    Q11).
 3. **Login methods in the AP.** Only two buttons: "Zaloguj przez login.gov.pl" (Profil Zaufany,
    mObywatel, bankowość elektroniczna, e-dowód; via Węzeł krajowy) and "Zaloguj certyfikatem"
-   (qualified certificate) (AP manual 4.1, p. 14). KSeF token and KSeF certificate are NOT accepted
+   (qualified certificate) (AP manual 4.1, p. 15). KSeF token and KSeF certificate are NOT accepted
    for logging in to the AP: Podręcznik cz. I (06.08.2026) p. 42 says authenticating with a KSeF
-   certificate in free MF tools such as the AP is not possible. The AP manual glossary (p. 8) lists
+   certificate in free MF tools such as the AP is not possible. The AP manual glossary (p. 9) lists
    token/KSeF certificate only as general KSeF authentication means. Standalone "podpis zaufany"
    login ended 13.02.2026 (Dz.U. 2026 poz. 169; Podręcznik cz. I fn. 20 in the 06.08.2026 edition).
 4. **JDG access.** For a JDG access works immediately via Profil Zaufany or a qualified signature
@@ -45,24 +45,24 @@ invoicing software **Tool context:** ksefuj.to — free KSeF XML validator
    identifier, or compound identifier (self-billing VAT-UE); enter the number and "Przejdź dalej"
    (AP manual 4.1; FAQ Q22 defines context).
 6. **Issuing.** Menu: "Wystaw fakturę VAT" -> choose "Tryb skrócony" (domestic standard invoice) or
-   "Tryb rozszerzony" (full FA(3)) (AP manual 5.2.1, p. 23-24).
-7. **Short-mode fields** (p. 24-31): seller role auto-filled; invoice number; issue date auto-filled
+   "Tryb rozszerzony" (full FA(3)) (AP manual 5.2.1, p. 25-26).
+7. **Short-mode fields** (p. 26-33): seller role auto-filled; invoice number; issue date auto-filled
    (cannot be changed); delivery/service date; payment due date and method (optional: gotówka,
    karta, przelew; account number for transfer); net or gross prices; currency (default PLN); seller
    and buyer data (typed or "Pobierz dane" by tax ID; buyer identifier NIP or "Brak
-   identyfikatora"); line items (name, quantity, unit, unit price, VAT rate 23% or 8% in the
-   dropdown); annotations incl. exemption (art. 43 ust. 1, art. 113 ust. 1 i 9) with a mandatory
-   legal-basis field.
+   identyfikatora"); line items (name, quantity, unit, unit price, VAT rate in the dropdown: 23%,
+   8%, 5%, 4%, „zwolnione z opodatkowania”, „0% - krajowe”, Tabela 3, p. 28-29); annotations incl.
+   exemption (art. 43 ust. 1, art. 113 ust. 1 i 9) with a mandatory legal-basis field.
 8. **Sending.** Button "Wyślij do KSeF"; system validates, then shows the KSeF number with "Kopiuj"
-   (p. 32-33). "Pozostałe akcje": Pobierz XML, Podgląd, Zrezygnuj. "Podgląd faktury" exists before
+   (p. 33-34). "Pozostałe akcje": Pobierz XML, Podgląd, Zrezygnuj. "Podgląd faktury" exists before
    sending.
 9. **UPO.** "Historia sesji" -> session details -> "Pobierz UPO zbiorcze" (XML or PDF), only for
-   closed sessions; UPO for a single invoice from the invoice context menu (p. 125-126). Session
+   closed sessions; UPO for a single invoice from the invoice context menu (p. 126-127). Session
    must be ended ("Zakończ sesję") first.
 10. **Invoice list.** Select invoice(s) -> "Pobierz" -> format; file named after the KSeF number;
-    1-10 invoices per operation, ZIP when several (p. 116-117). Anonymous preview offers XML or PDF
-    (p. 21).
-11. **"Wystaw podobną fakturę"** copies an existing invoice into an editable form (p. 117).
+    1-10 invoices per operation, ZIP when several (p. 117-118). Anonymous preview offers XML or PDF
+    (p. 22).
+11. **"Wystaw podobną fakturę"** copies an existing invoice into an editable form (p. 118).
 12. **Cannot edit/delete.** Errors are fixed only by a corrective invoice (FAQ Q6). Retention in
     KSeF 10 years from end of the issue year (FAQ Q21).
 13. **Delivering to buyer.** Art. 106gb ust. 4 (invoice made available in a way agreed with the
@@ -96,7 +96,16 @@ invoicing software **Tool context:** ksefuj.to — free KSeF XML validator
     the old AP and may not match the new one. The MF page about the AP moved from
     `/aplikacja-podatnika-ksef-20/` (404) to https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/;
     „2.0” is dropped from the app's name on MF pages. Details: `srodowisko-testowe-ksef.md` facts
-    N1–N10. Confidence: HIGH (dates as announced), MEDIUM (PROD is a future date).
+    N1–N10. Confidence: HIGH (dates as announced), MEDIUM (PROD is a future date). **Update
+    2027-01-01 (read live):** PROD is live: „Od 1 stycznia 2027 r. udostępniamy Nową Aplikację
+    Podatnika KSeF w wersji produkcyjnej.” at **https://nowa-ap.ksef.mf.gov.pl** (MF page,
+    „Zmodyfikowano: 31.12.2026”; Nowa AP manual v1.0, 01.01.2027, pkt 4, s. 16). The new AP has its
+    own manual (`media/bnwbx5di`); the old AP (https://ap.ksef.mf.gov.pl) stays linked and has a new
+    manual edition 01.01.2027 (v2.7, `media/tbtlt1yw`), which this brief now cites. Facts 1–11 of
+    this brief are unchanged in the v2.7 text (pages +1 to +2, updated above). Short-mode
+    differences in the new AP (button „Wystaw fakturę” instead of „Wyślij do KSeF”, „GUS” instead of
+    „Pobierz dane”, „Podgląd faktury” panel with „Pobierz PDF” / „Pobierz XML”, bulk download 1–50
+    invoices): `nowa-aplikacja-podatnika-ksef.md` section I. No end date for the old AP.
 
 ---
 
@@ -137,11 +146,11 @@ invoicing software **Tool context:** ksefuj.to — free KSeF XML validator
 | Claim                                | Verified   | Re-check when                 |
 | ------------------------------------ | ---------- | ----------------------------- |
 | Online only in AP (Q11)              | 2026-10-07 | FAQ edit after 29.04.2026     |
-| Menu names in AP manual (06.08.2026) | 2026-10-07 | New manual edition            |
+| Menu names in AP manual (01.01.2027) | 2027-01-01 | New manual edition            |
 | 10 000 zł rule ends 31.12.2026       | 2026-10-07 | VAT Act change (WATCHLIST)    |
 | Outage notice 25.09.2026             | 2026-10-07 | Notices page update           |
 | Mobile app capabilities              | 2026-10-07 | Mobile manual / release notes |
-| New AP PROD from 1.01.2027 (fact 19) | 2026-12-17 | After 2027-01-01; new manual  |
+| New AP PROD from 1.01.2027 (fact 19) | 2027-01-01 | Old-AP end date; manual v1.1  |
 
 ---
 
