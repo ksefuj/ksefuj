@@ -239,8 +239,72 @@ in this run (RCL search rejected the automated request).
 - **Re-check:** RCL / Sejm print number and Sejm stage; until enacted and published in Dz.U., art.
   109 ust. 3e–3h apply unchanged.
 
+## Amendment Dz.U. 2026 poz. 1811 (added 2026-12-31, read live)
+
+LAW (Tier 1). **[R1811]** Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 grudnia 2026 r.
+zmieniające rozporządzenie w sprawie szczegółowego zakresu danych zawartych w deklaracjach
+podatkowych i w ewidencji w zakresie podatku od towarów i usług, Dz.U. 2026 poz. 1811 (ogłoszone
+30.12.2026; 2 pp.): https://dziennikustaw.gov.pl/D2026000181101.pdf (ELI
+https://api.sejm.gov.pl/eli/acts/DU/2026/1811, „Akty zmienione: DU/2019/1988”). Legal basis art. 99
+ust. 13b and art. 109 ust. 14 VAT Act. It amends the base regulation Dz.U. 2019 poz. 1988 directly
+(footnote 2 lists earlier amendments up to „z 2025 r. poz. 245 i 1800”).
+
+**KSeF markers: not touched.** [R1811] does not amend § 10 ust. 5, § 11 ust. 8, § 11c or załącznik
+cz. II pkt 14–15 (facts 1–5). NrKSeF / OFF / BFK / DI stay as above; § 11c FP for cash-register
+invoices still ends 31.12.2026 (fact 5), and [R1811] does not extend it. Confidence: HIGH (full text
+read, 2 pp.).
+
+What it changes (all § 1 of [R1811]):
+
+- **§ 4 pkt 5 repealed; § 4 pkt 7 reworded** (§ 1 pkt 1): the declaration no longer has a separate
+  item for „podatku należnego od wewnątrzwspólnotowego nabycia środków transportu … podlegającą
+  wpłacie w terminie, o którym mowa w art. 103 ust. 3, w związku z ust. 4 ustawy” (base text, § 4
+  pkt 5); new pkt 7: „łączną wysokość podatku należnego stanowiącą sumę wysokości podatku należnego
+  i wysokości zwrotu określonych w pkt 1 lit. d–f oraz i–m, pkt 3 i 4, pomniejszoną o wysokość
+  podatku określoną w pkt 6 i 6a.” Same item removed from the ewidencja: § 10 ust. 1 pkt 12 repealed
+  (§ 1 pkt 2 lit. a tiret 2); załącznik cz. I pkt 4.2 reference „w § 4 pkt 1 i 3–6” → „w § 4 pkt 1,
+  3, 4 i 6” (§ 1 pkt 5). Context (not in [R1811]): the VAT amendment Dz.U. 2026 poz. 1270, art. 1
+  pkt 21 lit. d, „uchyla się ust. 4 i 5” of art. 103 from 1.01.2027 and adds art. 99 ust. 10a–10c (a
+  separate „informację o nabywanych środkach transportu”). Note: the new pkt 7 refers to „pkt 6 i
+  6a”; no § 4 pkt 6a was found in the base text or in the amending acts read via ELI (Dz.U. 2020
+  poz. 576, 1127, 2326; 2021 poz. 1179, 2382; 2022 poz. 2810; 2023 poz. 794; 2024 poz. 13, 947; 2025
+  poz. 245); no consolidated text was available (ISAP blocked the automated request). Confidence:
+  HIGH (wording), MEDIUM (what pkt 6a is). Ania-relevant: no.
+- **Import documents** (§ 1 pkt 2 lit. a tiret 1, lit. b; pkt 3): § 10 ust. 1 pkt 6 and ust. 2 pkt
+  2, § 11 ust. 6 pkt 1–3 add „zgłoszenie uzupełniające” and „rozliczenie zamknięcia” next to
+  „zgłoszenie celne”; ust. 2 pkt 2 lit. c now also names the „eksportera”. Ania-relevant: no.
+- **GTU codes 05, 06, 08 re-pointed to the new załącznik nr 15** (§ 1 pkt 2 lit. c, § 10 ust. 3 pkt
+  1):
+  - lit. e (GTU_05 odpady): „określonych w poz. 79–91” → „określonych w poz. 7, 9–11, 67 i 74”;
+  - lit. f (GTU_06 elektronika): „określonych w poz. 7, 8, 59–63, 65, 66, 69 i 94–96 załącznika nr
+    15 do ustawy, a także folii typu stretch określonej w poz. 9” → „określonych w poz. 5, 6, 53–55,
+    60–63, 65 i 71 załącznika nr 15 do ustawy, a także folii typu stretch określonej w poz. 8”;
+  - lit. h (GTU_08 metale): „oraz w poz. 12–25, 33–40, 45, 46, 56 i 78” → „oraz w poz. 12, 16–18,
+    21–35 i 48” (the załącznik nr 12 part is unchanged).
+  - Reason (context, not in [R1811]): Dz.U. 2026 poz. 1270, art. 1 pkt 38: „załącznik nr 15 do
+    ustawy otrzymuje brzmienie określone w załączniku nr 1 do niniejszej ustawy” (87 positions, in
+    force 1.01.2027 under art. 9); art. 6 keeps the old annex for supplies straddling 31.12.2026 /
+    1.01.2027 by invoice date. The FA(3) XSD annotations for GTU point to § 10 ust. 3 of this
+    regulation (`mpp-split-payment-ksef.md` fact 6), so the XSD itself needs no change; the FA(3)
+    information sheet §10.4 (and our conversion `packages/validator/docs/fa3-information-sheet.md`
+    l. 714–718) still cites the old positions. Confidence: HIGH. Ania-relevant: no (GTU optional on
+    invoices, Broszura §10.4).
+- **§ 11b (domestic reverse charge, art. 145e) extended** (§ 1 pkt 4): „do dnia 31 grudnia 2026 r.”
+  → „do dnia 30 czerwca 2030 r.” (in force **31.12.2026**), and „w systemie elektroenergetycznym”
+  deleted in ust. 1 and 2 (in force 1.01.2027). Mirrors the VAT Act: art. 145e ust. 1 „do dnia 30
+  czerwca 2030 r.” (Dz.U. 2026 poz. 1745, art. 1 pkt 3) and the deletion of „w systemie
+  elektroenergetycznym” (Dz.U. 2026 poz. 1270, art. 1 pkt 2). Ania-relevant: no.
+- **Entry into force and transition:** „§ 3. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2027
+  r., z wyjątkiem § 1 pkt 4 lit. a tiret pierwsze, który wchodzi w życie z dniem 31 grudnia 2026 r.”
+  „§ 2. Do rozliczeń za okresy rozliczeniowe przypadające przed dniem wejścia w życie niniejszego
+  rozporządzenia stosuje się przepisy dotychczasowe.”
+- **Not stated:** whether a new JPK_V7M/V7K schema version follows from the § 4 change; no MF JPK
+  page was read in this run.
+
 ## Freshness Markers
 
+- [R1811] (Dz.U. 2026 poz. 1811): in force 1.01.2027 (§ 11b date from 31.12.2026); watch for a new
+  JPK_V7 schema / broszura JPK reflecting § 4 pkt 5 repeal and new GTU positions.
 - [ZN] v1.1 (2026-07-30): check the MF downloads page for v1.2.
 - [NP] pyt. 9 still on v1.0 wording (C1): re-check after the next FAQ update.
 - BFK cases „w lutym lub marcu 2026”, „w 2026 r.”, cash-register invoices and § 11c FP: expire with

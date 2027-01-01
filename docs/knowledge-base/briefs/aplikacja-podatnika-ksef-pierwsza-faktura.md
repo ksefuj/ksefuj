@@ -83,11 +83,13 @@ invoicing software **Tool context:** ksefuj.to — free KSeF XML validator
     (Q24).
 19. **Update 2026-12-17: a new AP is coming; production from 1.01.2027.** MF publishes a „Nowa
     Aplikacja Podatnika KSeF”: TEST since 16.12.2026 (https://nowa-ap-test.ksef.mf.gov.pl), DEMO
-    planned 30.12.2026, „Nowa Aplikacja Podatnika KSeF w wersji produkcyjnej będzie dostępna od 1
-    stycznia 2027 r.” — https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (Tier 3). It
-    „zapewnia funkcjonalności dostępne w dotychczasowej wersji ... a dodatkowo oferuje nowe
-    rozwiązania funkcjonalne i wizualne”; no list of changes and no new manual published. The old AP
-    is not switched off: „Udostępnienie nowej Aplikacji Podatnika KSeF nie oznacza jednoczesnego
+    planned 30.12.2026 (update 2026-12-31: available since 30.12.2026 at
+    https://nowa-ap-demo.ksef.mf.gov.pl, `nowa-aplikacja-podatnika-ksef.md` facts 3, 23), „Nowa
+    Aplikacja Podatnika KSeF w wersji produkcyjnej będzie dostępna od 1 stycznia 2027 r.” —
+    https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ (Tier 3). It „zapewnia
+    funkcjonalności dostępne w dotychczasowej wersji ... a dodatkowo oferuje nowe rozwiązania
+    funkcjonalne i wizualne”; no list of changes and no new manual published. The old AP is not
+    switched off: „Udostępnienie nowej Aplikacji Podatnika KSeF nie oznacza jednoczesnego
     zakończenia funkcjonowania dotychczasowej aplikacji. Proces przechodzenia na nowe rozwiązanie
     jest realizowany stopniowo.” (podatki.gov.pl news, 16.12.2026). The production address of the
     new AP is not published. Menu names and screens in this brief (AP manual 06.08.2026) describe

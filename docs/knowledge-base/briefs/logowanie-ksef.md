@@ -72,7 +72,8 @@ api.sejm.gov.pl (briefs: `rozporzadzenie-ksef-i-tokeny.md`, `mf-faq-podreczniki-
 16.12.2026 to
 https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/aplikacja-podatnika-ksef-20-wersja-testowa/)
 links https://ap-test.ksef.mf.gov.pl (HTTP 200). A second, new AP exists: TEST
-https://nowa-ap-test.ksef.mf.gov.pl since 16.12.2026, DEMO planned 30.12.2026, production „od 1
+https://nowa-ap-test.ksef.mf.gov.pl since 16.12.2026, DEMO since 30.12.2026
+(https://nowa-ap-demo.ksef.mf.gov.pl, real login data required; update 2026-12-31), production „od 1
 stycznia 2027 r.” (https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/); the old AP
 (https://ap.ksef.mf.gov.pl) stays available, „Proces przechodzenia na nowe rozwiązanie jest
 realizowany stopniowo” (podatki.gov.pl, 16.12.2026). The new AP's TEST login screen shows „Logowanie

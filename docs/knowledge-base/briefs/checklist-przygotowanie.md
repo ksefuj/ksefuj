@@ -118,12 +118,15 @@ context:** ksefuj.to — free KSeF XML validator
 
 - **Fact:** MF provides free tools: (a) **Aplikacja Podatnika KSeF** at `https://ap.ksef.mf.gov.pl/`
   — web-based, no installation, full manual invoice creation, receiving, and permissions management;
-  (b) **e-mikrofirma** — basic invoicing and tax settlement with limited KSeF support.
-- **Source:** FAQ `wystawianie-faktur.mdx`; Blog `ksef-dla-jdg.mdx`, §"A co jeśli nie mam programu"
+  (b) **e-mikrofirma**: invoices, KSeF, VAT records and JPK_VAT; since 31.12.2026 also PKPiR, EWP
+  and JPK_PKPIR/JPK_EWP (MF, 31.12.2026). MF does not describe its KSeF support as limited; see
+  `e-mikrofirma.md` and `ksef-dla-jdg.md` fact 3.2.
+- **Source:** FAQ `wystawianie-faktur.mdx`; Blog `ksef-dla-jdg.mdx`, §"A co jeśli nie mam programu";
+  MF, 31.12.2026,
+  https://www.gov.pl/web/finanse/prowadz-pkpir-i-ewidencje-przychodow-elektronicznie-w-e-mikrofirmie
 - **Verbatim:** "Aplikacja Podatnika KSeF — oficjalna aplikacja MF dostępna pod adresem
   ap.ksef.mf.gov.pl. Działa w przeglądarce, nie wymaga instalacji."
-- **Confidence:** HIGH (Aplikacja Podatnika); MEDIUM (e-mikrofirma scope — "ograniczony zakres"
-  unspecified)
+- **Confidence:** HIGH (Aplikacja Podatnika; e-mikrofirma functions per MF announcement)
 - **Ania-relevant:** ✅ Fallback if her current program doesn't support KSeF
 
 ---
@@ -772,4 +775,4 @@ For the article's "Źródła" footer:
 | FA(3) schema URL: `https://crd.gov.pl/wzor/...`                  | Verify before publication; stable since June 2025                | LOW      |
 | MF helpdesk contact details                                      | Must be sourced fresh before publication — NOT in corpus         | HIGH     |
 | Commercial software KSeF support status                          | Changes frequently; avoid naming specific vendors without caveat | MEDIUM   |
-| e-mikrofirma "limited KSeF support"                              | Review after any MF update to the tool                           | MEDIUM   |
+| e-mikrofirma scope (no MF "limited" wording)                     | Review after any MF update to the tool                           | MEDIUM   |

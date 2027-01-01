@@ -397,14 +397,22 @@ tokeny w KSeF — co wybrać w 2026" **Target personas:**
 **Fact 7.1 — e-mikrofirma is a free MF application for the smallest businesses**
 
 - **Fact:** e-mikrofirma is a free, web-based application provided by the Ministry of Finance for
-  the smallest businesses (najmniejsze przedsiębiorstwa). It supports invoice issuance and basic tax
-  settlement. It supports KSeF in a limited scope.
-- **Source:** FAQ `wystawianie-faktur.mdx`; Blog `ksef-dla-jdg.mdx`
-- **Verbatim:** "e-mikrofirma to bezpłatna aplikacja webowa MF dla najmniejszych przedsiębiorców,
-  umożliwiająca wystawianie faktur i rozliczanie podatków. Obsługuje KSeF w ograniczonym zakresie i
-  jest alternatywą dla komercyjnych programów fakturowych. Sprawdza się u osób wystawiających
-  faktury okazjonalnie."
-- **Confidence:** MEDIUM (internal output only; "ograniczony zakres" is unspecified)
+  the smallest businesses. It lets you issue invoices, use KSeF, keep VAT records and prepare
+  JPK_VAT; since 31.12.2026 also PKPiR, EWP and JPK_PKPIR/JPK_EWP. MF does not describe
+  e-mikrofirma's KSeF support as limited; the earlier „obsługuje KSeF w ograniczonym zakresie” came
+  from our own FAQ and had no MF source (removed 2026-12-31). The only official scope limits found
+  are in Środy z KSeF moduł VIII (Dec 2025, „Materiały mają charakter podglądowy”): app for natural
+  persons running JDG; „krajowych faktur sprzedaży, w tym także za pośrednictwem KSeF (z wyłączeniem
+  procedur szczególnych)”; downloads purchase invoices with tax amount > 0.
+- **Source:** MF, „Prowadź PKPiR i ewidencję przychodów elektronicznie w e-mikrofirmie”, 31.12.2026,
+  https://www.gov.pl/web/finanse/prowadz-pkpir-i-ewidencje-przychodow-elektronicznie-w-e-mikrofirmie
+  (Tier 3); FAQ MF KSeF 2.0, q. 2 „Jak korzystać z KSeF?”,
+  https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/ (Tier 3). Details: `e-mikrofirma.md`.
+- **Verbatim:** „Dotychczas aplikacja umożliwiała m.in. wystawianie faktur, korzystanie z Krajowego
+  Systemu e-Faktur (KSeF), prowadzenie ewidencji VAT oraz przygotowywanie plików JPK_VAT.” (MF,
+  31.12.2026); „Z KSeF można też korzystać przez e-mikrofirmę dostępną w e-Urzędzie Skarbowym.” (FAQ
+  MF)
+- **Confidence:** HIGH (MF announcement, FAQ MF); MEDIUM for the moduł VIII limits (preview)
 - **Ania-relevant:** ✅ Potential option for very low-volume JDG
 
 ---

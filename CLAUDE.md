@@ -277,8 +277,9 @@ Follow official FA(3) specification (§2.6) decimal precision limits:
 - Test environment (fake data, no legal effect): https://ap-test.ksef.mf.gov.pl/web/ (API docs:
   https://api-test.ksef.mf.gov.pl/docs/v2; demo: https://ap-demo.ksef.mf.gov.pl/). The old
   `web2te-ksef.mf.gov.pl` does not resolve. MF's second app, "Nowa Aplikacja Podatnika KSeF", has a
-  test version at https://nowa-ap-test.ksef.mf.gov.pl since 2026-12-16 (demo planned 2026-12-30,
-  production from 2027-01-01; hosts not published); the current app keeps running, no end date
+  test version at https://nowa-ap-test.ksef.mf.gov.pl since 2026-12-16 (demo since 2026-12-30 at
+  https://nowa-ap-demo.ksef.mf.gov.pl, fictitious invoice data but real login data and permissions;
+  production from 2027-01-01, host not published); the current app keeps running, no end date
   announced. MF portal pages moved from `/aplikacja-podatnika-ksef-20/...` (404) to
   `/aplikacja-podatnika-ksef/...`.
 - Official API spec and changelog: https://github.com/CIRFMF/ksef-api (docs merged from ksef-docs)

@@ -6,6 +6,141 @@ validator, none).
 
 ---
 
+## 2026-12-31 (targeted run: sources flagged by `pnpm check:sources`)
+
+Only the sources reported by `pnpm check:sources` were processed, read live on 2026-12-31 from a
+local machine (ksef.podatki.gov.pl, podatki.gov.pl, dziennikustaw.gov.pl, ELI). Not a full weekly
+run.
+
+### Law (enacted)
+
+- **Dz.U. 2026 poz. 1811:** Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 grudnia 2026 r.
+  zmieniające rozporządzenie w sprawie szczegółowego zakresu danych zawartych w deklaracjach
+  podatkowych i w ewidencji w zakresie podatku od towarów i usług (ogłoszone 30.12.2026; amends
+  Dz.U. 2019 poz. 1988; https://dziennikustaw.gov.pl/D2026000181101.pdf).
+  - KSeF markers (§ 10 ust. 5, § 11 ust. 8, załącznik cz. II pkt 14–15) and § 11c FP: **not
+    touched**; FP for cash-register invoices still ends 31.12.2026.
+  - § 4 pkt 5 and § 10 ust. 1 pkt 12 (VAT on WNT of means of transport payable under art. 103 ust.
+    3–4) repealed; § 4 pkt 7 reworded („pomniejszoną o wysokość podatku określoną w pkt 6 i 6a”);
+    załącznik cz. I pkt 4.2 reference updated. Follows Dz.U. 2026 poz. 1270 art. 1 pkt 21 lit. d
+    (art. 103 ust. 4–5 repealed from 1.01.2027).
+  - Import: „zgłoszenie uzupełniające” and „rozliczenie zamknięcia” added to § 10 ust. 1 pkt 6, ust.
+    2 pkt 2 and § 11 ust. 6.
+  - GTU_05, GTU_06, GTU_08 (§ 10 ust. 3 pkt 1 lit. e, f, h) re-pointed to the new załącznik nr 15
+    (poz. 7, 9–11, 67, 74 / poz. 5, 6, 53–55, 60–63, 65, 71 + stretch poz. 8 / poz. 12, 16–18,
+    21–35, 48). The new annex comes from Dz.U. 2026 poz. 1270 art. 1 pkt 38 (from 1.01.2027).
+  - § 11b (art. 145e reverse charge for gas, electricity, emission allowances) „do dnia 30 czerwca
+    2030 r.” (in force 31.12.2026; mirrors art. 145e as amended by Dz.U. 2026 poz. 1745 art. 1 pkt
+    3); „w systemie elektroenergetycznym” deleted.
+  - In force 1.01.2027 (§ 1 pkt 4 lit. a tiret 1 on 31.12.2026); old rules for periods before.
+  - Impact: brief `jpk-vat-znaczniki-ksef.md` (new section „Amendment Dz.U. 2026 poz. 1811”);
+    `mpp-split-payment-ksef.md` fact 6 (GTU position numbers stale from 1.01.2027); validator
+    reference doc `packages/validator/docs/fa3-information-sheet.md` l. 714–718 (GTU_05/06/08 cite
+    old annex positions, as in the MF broszura §10.4; not edited, MF source); validator rules: none
+    (no code checks GTU positions; XSD GTU annotations point to § 10 ust. 3); posts: none state the
+    old position numbers.
+  - KB correction: the catch-up entry „2026-04-01 → 2026-10-07” below records Dz.U. 2026 poz. 1270
+    as „not KSeF … Impact: none”; poz. 1270 also replaces załącznik nr 15 (MPP list, `P_18A` /
+    `P_12_Zal_15`) from 1.01.2027 and adds załącznik nr 16 (art. 105a services) and nr 17. Old vs
+    new annex not compared item by item (lead).
+- **Dz.U. 2026 poz. 1803:** Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 grudnia 2026 r.
+  zmieniające rozporządzenie w sprawie obniżonych stawek podatku od towarów i usług (ogłoszone i w
+  mocy 29.12.2026; https://dziennikustaw.gov.pl/D2026000180301.pdf): in § 11c (8% VAT on benzyny
+  silnikowe, oleje napędowe, biokomponenty; added by Dz.U. 2026 poz. 1288) „31 grudnia 2026 r.” →
+  „31 stycznia 2027 r.”.
+  - Impact: new brief `obnizona-stawka-vat-paliwa.md`; posts: none (no post or brief mentioned the
+    fuel rate; grep paliw, benzyn, olej napędowy, 2670, 1288); validator: none.
+
+### Official guidance (MF)
+
+- **Nowa Aplikacja Podatnika KSeF, page modified 30.12.2026**
+  (https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/): DEMO „planujemy udostępnienie” → „Od
+  30 grudnia 2026 r. udostępniamy Nową Aplikację Podatnika KSeF w wersji przedprodukcyjnej (Demo).”;
+  new link to the DEMO subpage
+  (`/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-przedprodukcyjna-demo/`),
+  which links **https://nowa-ap-demo.ksef.mf.gov.pl** (HTTP 200). DEMO: fictitious invoice data,
+  real login data and permissions. PROD still „od 1 stycznia 2027 r.”, PROD host not published.
+  Ambiguity: the DEMO page says the app is integrated with the API „środowiskiem testowym
+  (integracyjnym)”, same sentence as the test page.
+  - Impact: briefs `nowa-aplikacja-podatnika-ksef.md` (facts 3, 5 superseded; new facts 23–27),
+    `srodowisko-testowe-ksef.md` (N1, N2, new N11, fact 7, freshness),
+    `aplikacja-podatnika-ksef-pierwsza-faktura.md` fact 19, `logowanie-ksef.md`; posts now outdated:
+    `pl/blog/nowa-aplikacja-podatnika-ksef.mdx` (status, intro, „Adresów wersji demo”),
+    `pl/guides/srodowisko-testowe-ksef.mdx`, `en/guides/ksef-test-environment.mdx`,
+    `uk/guides/testove-seredovyshche-ksef.mdx` („planuje” DEMO); root `CLAUDE.md` („demo planned
+    2026-12-30 … hosts not published”). Not edited in this run.
+- **podatki.gov.pl Aktualności, 30.12.2026:**
+  - „Uwaga na fałszywe e-maile”
+    (https://www.podatki.gov.pl/aktualnosci/uwaga-na-falszywe-e-maile-30122026): e-mails/SMS
+    impersonating MF, KAS and e-Urząd Skarbowy; MF/KAS do not send links asking for confidential
+    data; type the address yourself, official sites use gov.pl; report to CERT Polska. No mention of
+    KSeF. Impact: briefs `faktury-scamowe.md` (Fact 5.3), `falszywe-faktury-ksef.md` („Do not state”
+    note); posts: none outdated (`falszywe-faktury-ksef` gives general advice only).
+  - „Nowe zasady poboru opłaty miejscowej i uzdrowiskowej”
+    (https://www.podatki.gov.pl/aktualnosci/nowe-zasady-poboru-oplaty-miejscowej-i-uzdrowiskowej):
+    from 1.01.2027 inkasent replaced by płatnik (providers of accommodation, incl. short-term rental
+    flats and agroturystyka) with ≥ 10% remuneration, a register per object and an IMU information
+    by the 15th of the following month. Legal basis not named in the article; identified via ELI as
+    Dz.U. 2026 poz. 1354 (ustawa z 18.09.2026, art. 17 ust. 9 of the ustawa o podatkach i opłatach
+    lokalnych: „Pobór opłaty miejscowej i opłaty uzdrowiskowej następuje przez płatnika, którym jest
+    podmiot świadczący usługi zakwaterowania.”; in force 1.01.2027, art. 11). Relevant only to firms
+    offering accommodation. Impact: none (no brief or post covers opłata miejscowa).
+  - „Mniej obowiązków związanych z raportowaniem ESG”
+    (https://www.podatki.gov.pl/aktualnosci/mniej-obowiazkow-zwiazanych-z-raportowaniem-esg): ESG
+    reporting limited to groups with > 1000 employees and > 1,9 mld zł net revenue (ustawa o zmianie
+    ustawy o rachunkowości, Dz.U. 2026 poz. 1790, from 1.01.2027). Out of scope (not JDG/small
+    firms). Impact: none.
+
+- **KSeF home page, modified 31.12.2026** (https://ksef.podatki.gov.pl/): teaser „Nowa e-mikrofirma
+  już dostępna — VAT, KSeF, PKPiR i EWP w jednym miejscu” linking the MF announcement „Prowadź PKPiR
+  i ewidencję przychodów elektronicznie w e-mikrofirmie” (31.12.2026,
+  https://www.gov.pl/web/finanse/prowadz-pkpir-i-ewidencje-przychodow-elektronicznie-w-e-mikrofirmie):
+  e-mikrofirma now also keeps PKPiR and EWP and prepares and sends JPK_PKPIR and JPK_EWP (before:
+  invoices, KSeF, VAT records, JPK_VAT); free; JPK_PD from 2026 for PIT payers filing JPK_VAT
+  monthly, from 2027 further groups; helpdesk emikroPD.helpdesk@mf.gov.pl. No podatki.gov.pl
+  Aktualności item on it (checked 2026-12-31).
+  - Impact: new brief `e-mikrofirma.md`; the KB phrase „obsługuje KSeF w ograniczonym zakresie”
+    (`ksef-dla-jdg.md` 3.2, `certyfikaty-tokeny.md` 7.1, `checklist-przygotowanie.md` 1.5) has no MF
+    source and MF's announcement does not say it; posts: no statement that e-mikrofirma lacks
+    PKPiR/EWP or that no free MF tool covers them; e-mikrofirma descriptions omit the new functions
+    (see brief). Validator: none.
+
+### Official guidance (ZUS)
+
+- **„31 grudnia placówki ZUS będą nieczynne” (30.12.2026):** already processed in the 2026-12-30 run
+  (PR #314). Impact: none.
+
+`sources.json` baseline not accepted in this run (`pnpm check:sources --update` not run).
+
+## 2026-12-30 (targeted run: sources flagged by `pnpm check:sources`)
+
+Only the two new ZUS news items reported by `pnpm check:sources` were processed, read live on
+2026-12-30 from a local machine (zus.pl and ELI). Not a full weekly run.
+
+### Official guidance (ZUS)
+
+- **ZUS Aktualności, 30.12.2026, „31 grudnia placówki ZUS będą nieczynne”**
+  (https://www.zus.pl/-/31-grudnia-plac%C3%B3wki-zus-b%C4%99d%C4%85-nieczynne): ZUS offices,
+  infolinia and e-wizyty closed on 31.12.2026 (zarządzenie Prezesa ZUS, in exchange for 26.12
+  falling on a Saturday); eZUS and mobile apps available. No legal content.
+  - Impact: none (noted in brief `skladki-zus-2027.md`).
+- **ZUS Aktualności, 29.12.2026, „Nowe zasady wydawania orzeczeń od stycznia 2027 roku”**
+  (https://www.zus.pl/-/nowe-zasady-wydawania-orzecze%C5%84-od-stycznia-2027-roku): from 1.01.2027
+  orzeczenia lekarskie ZUS within 30 days of opening the proceedings (ponaglenie if late); komisje
+  lekarskie abolished, replaced by sprzeciw (14 days) or zarzut wadliwości and re-examination by
+  another lekarz orzecznik (or three jointly); electronic orzeczenia with an identifier, delivered
+  electronically or as a printout; applies among others to świadczenie rehabilitacyjne.
+  - Legal basis (the article names only the ustawa systemowa, identified via ELI): Dz.U. 2026 poz.
+    26, art. 1 pkt 9 (rozdział 9a, art. 85c–85j of the ustawa o systemie ubezpieczeń społecznych),
+    in force 1.01.2027 under art. 43 pkt 3. Art. 85f ust. 1 and 4 exclude orzeczenia in proceedings
+    under art. 59 ustawy zasiłkowej (control of sick-leave certificates) from sprzeciw and zarzut
+    wadliwości; the ZUS article does not mention this.
+  - Impact: brief `skladki-zus-2027.md` (new section „Live check 2026-12-30”, News row date); posts:
+    none (grep in `apps/web/content` pl/en/uk for orzecz, lekarz orzecznik, komisja lekarska,
+    świadczenie rehabilitacyjne, sprzeciw, zwolnienie lekarskie, L4, zasiłek chorobowy, kontrola
+    zwolnień: no hits other than the unrelated media id `l4wh2kel`); validator: none. `sources.json`
+    baseline accepted with `pnpm check:sources --update`.
+
 ## 2026-12-29 (targeted run: sources flagged by `pnpm check:sources`)
 
 Only the new ZUS news item reported by `pnpm check:sources` was processed, read live on 2026-12-29

@@ -414,6 +414,34 @@ validator
 
 ---
 
+**Fact 5.3 — MF warning of 30.12.2026 about fake e-mails and SMS (added 2026-12-31, read live)**
+
+- **Fact:** MF published a dated warning about e-mails and SMS impersonating MF, KAS and e-Urząd
+  Skarbowy. It does not mention KSeF.
+- **Source:** podatki.gov.pl, „Uwaga na fałszywe e-maile. Ostrzegamy przed fałszywymi wiadomościami
+  e-mail”, „Data publikacji: 30.12.2026”,
+  https://www.podatki.gov.pl/aktualnosci/uwaga-na-falszywe-e-maile-30122026 (Tier 3; tags include
+  „Jednoosobowa działaność gospodarcza” (sic), „Mały i średni przedsiębiorca”, VAT, JPK).
+- **Verbatim (PL):** „Otrzymujemy zgłoszenia dotyczące fałszywych wiadomości e-mail i SMS, których
+  nadawcy podszywają się pod Ministerstwo Finansów, Krajową Administrację Skarbową (KAS) oraz
+  e-Urząd Skarbowy.” „Ministerstwo Finansów i Krajowa Administracja Skarbowa nie wysyłają wiadomości
+  e-mail ani SMS nakłaniających do podania poufnych danych, danych logowania do bankowości
+  elektronicznej lub kodów autoryzacyjnych za pośrednictwem linków zawartych w wiadomościach.”
+  „Adres serwisu należy wpisać samodzielnie w przeglądarce. Oficjalne strony internetowe
+  administracji rządowej korzystają z domeny gov.pl.” Reporting: CERT Polska
+  (https://incydent.cert.pl/domena#!/lang=pl); if bank data were given „niezwłocznie skontaktuj się
+  ze swoim bankiem”.
+- **Topics named:** „zwrotu lub nadpłaty podatku, konieczności potwierdzenia danych
+  identyfikacyjnych, aktualizacji informacji, weryfikacji rachunku bankowego”.
+- **Confidence:** HIGH (dated MF page). Partly answers Unsettled Question 8 (a specific MF warning
+  now exists), but not for KSeF-branded phishing: Fact 5.1 stays MEDIUM.
+- **Note on Fact 5.2:** the warning gives „gov.pl” as the official domain; KSeF hosts are
+  `ksef.podatki.gov.pl` and `*.ksef.mf.gov.pl` (`ap.ksef.mf.gov.pl`, `nowa-ap-*.ksef.mf.gov.pl`), so
+  „only ksef.podatki.gov.pl” in Fact 5.2 is too narrow.
+- **Ania-relevant:** ✅
+
+---
+
 ### Topic 6 — Practical recommendations
 
 ---
