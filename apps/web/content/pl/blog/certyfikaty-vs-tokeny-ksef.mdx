@@ -2,7 +2,7 @@
 title: "Token i certyfikat KSeF są dla programów, nie dla ciebie"
 description: "Do ręcznego logowania wystarczy Profil Zaufany. Program do fakturowania łączy się z KSeF przez token lub certyfikat KSeF."
 date: 2026-03-29
-updated: 2026-12-31
+updated: 2027-01-01
 section: blog
 locale: pl
 slug: "certyfikaty-vs-tokeny-ksef"
@@ -16,7 +16,7 @@ sources:
   - label: "Podręcznik KSeF 2.0, cz. I"
     url: "https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
   - label: "Podręcznik Aplikacji Podatnika KSeF 2.0"
-    url: "https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf"
+    url: "https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf"
   - label: "CIRF — certyfikaty KSeF (ksef-api)"
     url: "https://github.com/CIRFMF/ksef-api/blob/main/certyfikaty-KSeF.md"
   - label: "Rozporządzenie MF, Dz. U. 2025 poz. 1815"
@@ -88,11 +88,15 @@ Certyfikat to trwalsze poświadczenie dostępu przez API, które pobierasz z sys
 - **Typ 1** (w API `Authentication`) służy do uwierzytelnienia w KSeF.
 - **Typ 2** (w API `Offline`) służy do wystawiania faktur w trybie offline.
 
-Biuro rachunkowe czy integrator nie ma więc osobnego typu certyfikatu. Kto i w czyim imieniu może działać, wynika z uprawnień nadanych w KSeF.
+Biuro rachunkowe czy integrator nie ma więc osobnego typu certyfikatu. Kto i w czyim imieniu może działać, wynika z uprawnień nadanych w KSeF. We wniosku o certyfikat w Aplikacji Podatnika możesz też ograniczyć certyfikat do jednego identyfikatora (NIP albo identyfikatora wewnętrznego) zamiast wszystkich, do których masz uprawnienia.
 
 <Source
   href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
   label="Podręcznik KSeF 2.0, cz. I, s. 14"
+/>
+<Source
+  href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf"
+  label="Podręcznik Aplikacji Podatnika KSeF 2.0, pkt 5.7.1, s. 174"
 />
 <Source
   href="https://github.com/CIRFMF/ksef-api/blob/main/certyfikaty-KSeF.md"
@@ -108,7 +112,7 @@ Biuro rachunkowe czy integrator nie ma więc osobnego typu certyfikatu. Kto i w 
 
 Uprawnienia, także dla biura rachunkowego, nadajesz elektronicznie w Aplikacji Podatnika KSeF 2.0 albo przez API. To podstawowa droga. [Zawiadomienie ZAW-FA](/blog/zaw-fa-ksef) w urzędzie skarbowym składa zwykle podatnik, który nie jest osobą fizyczną i nie ma pieczęci kwalifikowanej. Przez ZAW-FA zgłasza się też odcisk palca certyfikatu, gdy podpis kwalifikowany podatnika lub osoby wskazanej w ZAW-FA nie zawiera ani NIP, ani PESEL albo gdy pieczęć kwalifikowana nie zawiera NIP podatnika. Jeśli nadajesz uprawnienie bezpośrednio księgowej, a jej podpis kwalifikowany nie zawiera ani NIP, ani PESEL, odcisk palca tego podpisu wpisujesz bez ZAW-FA, w formularzu „Osobie fizycznej do pracy w KSeF” w Aplikacji Podatnika.
 
-Zakres ustawiasz sam. Biuru nadajesz uprawnienie do wystawiania faktur, do przeglądania faktur albo oba, każde z prawem do dalszego przekazywania uprawnienia lub bez niego. Bez tego prawa biuro nie przekaże dostępu swoim pracownikom. Ustal zakres z księgowym i nie dawaj więcej, niż trzeba. Jak to zrobić krok po kroku, opisaliśmy w [poradniku o uprawnieniach dla księgowej](/guides/uprawnienia-ksef-ksiegowa). Biuro rachunkowe zwykle samo poprosi o uprawnienia i przeprowadzi cię przez całą procedurę.
+Zakres ustawiasz sam. Biuru nadajesz uprawnienie do wystawiania faktur, do przeglądania faktur, do obsługi identyfikatorów zbiorczych albo kilka z nich, każde z prawem do dalszego przekazywania uprawnienia lub bez niego. Bez tego prawa biuro nie przekaże dostępu swoim pracownikom. Ustal zakres z księgowym i nie dawaj więcej, niż trzeba. Jak to zrobić krok po kroku, opisaliśmy w [poradniku o uprawnieniach dla księgowej](/guides/uprawnienia-ksef-ksiegowa). Biuro rachunkowe zwykle samo poprosi o uprawnienia i przeprowadzi cię przez całą procedurę.
 
 <Source
   href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001815"
@@ -119,8 +123,8 @@ Zakres ustawiasz sam. Biuru nadajesz uprawnienie do wystawiania faktur, do przeg
   label="Podręcznik KSeF 2.0, cz. I, s. 32–34, 56–60"
 />
 <Source
-  href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf"
-  label="Podręcznik Aplikacji Podatnika KSeF 2.0, s. 136–145"
+  href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf"
+  label="Podręcznik Aplikacji Podatnika KSeF 2.0, s. 137–148"
 />
 
 <Source

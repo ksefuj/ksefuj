@@ -10,8 +10,8 @@ tags: ["KSeF", "JDG", "Freelancer"]
 sources:
   - label: "KSeF 2.0 Manual, part I (ed. 6 Aug 2026): permissions, ZAW-FA, indirect model (PL)"
     url: "https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
-  - label: "KSeF 2.0 Taxpayer Application user manual (ed. 6 Aug 2026) (PL)"
-    url: "https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf"
+  - label: "KSeF 2.0 Taxpayer Application user manual (ed. 1 Jan 2027) (PL)"
+    url: "https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf"
   - label: "Ministry of Finance: KSeF FAQ (Q17-19) (PL)"
     url: "https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/"
   - label: "Ministry of Finance: KSeF 2.0 questions and answers (PL)"
@@ -52,11 +52,11 @@ If Ania issues invoices herself in software connected to KSeF, the office only n
 
 This is the variant for firms that work with an office. You grant the permission to the office as an entity (by NIP), and the office decides which employee serves your firm. When an employee leaves, you change nothing.
 
-1. Log in to the Taxpayer Application through login.gov.pl (Profil Zaufany, the mObywatel app, online banking, e-Dowód) or with a qualified signature or seal. Enter your own NIP as the context. <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Taxpayer Application manual, pp. 14-15" /> A token or a KSeF certificate will not log you in to this application. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="KSeF 2.0 Manual, part I, p. 41 (token) and p. 42 (certificate)" />
+1. Log in to the Taxpayer Application through login.gov.pl (Profil Zaufany, the mObywatel app, online banking, e-Dowód) or with a qualified signature or seal. Enter your own NIP as the context. <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Taxpayer Application manual, pp. 15-16" /> A token or a KSeF certificate will not log you in to this application. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="KSeF 2.0 Manual, part I, p. 41 (token) and p. 42 (certificate)" />
 2. Go to **Uprawnienia**, **Nadaj uprawnienie**.
-3. In the "Rodzaj uprawnienia" (type of permission) field choose **"Podmiotowi do wystawiania i przeglądania faktur"** (to an entity, for issuing and viewing invoices).
+3. In the "Rodzaj uprawnienia" (type of permission) field choose **"Podmiotowi do wystawiania i przeglądania faktur i do obsługi identyfikatorów zbiorczych"** (to an entity, for issuing and viewing invoices and handling collective identifiers).
 4. Enter the office's NIP and full name.
-5. Tick the scope: "wystawianie faktur" and/or "przeglądanie faktur". Next to each you can add **"z prawem do dalszego przekazywania uprawnienia"** (with the right to pass the permission on). Without it the office cannot pass access to its staff.
+5. Tick the scope: "wystawianie faktur", "przeglądanie faktur", "obsługa identyfikatorów zbiorczych" (handling collective identifiers, the reference for paying several invoices in one transfer), or several of them. Next to each you can add **"z prawem do dalszego przekazywania uprawnienia"** (with the right to pass the permission on). Without it the office cannot pass access to its staff.
 6. Confirm, then check in the "Zarządzaj uprawnieniami" list that the permission appears.
 
 The Ministry confirms this path in its answer on how to grant permissions to an accounting office. <Source href="https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/" label="MF FAQ, Q17" />
@@ -67,7 +67,7 @@ If you use software integrated with the KSeF 2.0 API, you can grant the same per
 
 ## Access for a specific accountant
 
-Working with one person rather than an office? Choose **"Osobie fizycznej do pracy w KSeF"** (to a natural person, to work in KSeF) and identify her by NIP or PESEL, with first and last name. You pick the scope from a list: issuing invoices, viewing invoices, viewing permissions, viewing session history (generating UPO), and managing subordinate entities. <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Taxpayer Application manual, pp. 137-138" />
+Working with one person rather than an office? Choose **"Osobie fizycznej do pracy w KSeF"** (to a natural person, to work in KSeF) and identify her by NIP or PESEL, with first and last name. You pick the scope from a list: issuing invoices, viewing invoices, viewing permissions, viewing session history (generating UPO), managing subordinate entities, and handling collective identifiers. <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Taxpayer Application manual, pp. 138-139" />
 
 The practical difference from granting to the office: the permission is tied to the person, so if she changes jobs you have to revoke it and grant it to her replacement. When you grant to the office, the office makes that change on its side.
 
@@ -94,7 +94,7 @@ An office employee receives only issuing and viewing of invoices and cannot pass
 
 ## How to revoke access
 
-In the Taxpayer Application go to **Zarządzaj uprawnieniami**, tick the permission in the list (for example in the list of granted entity permissions), click **"Odbierz uprawnienie"** (revoke permission), confirm, and refresh the screen to see the result. Only a person with the permission to manage permissions can revoke. <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Taxpayer Application manual, pp. 160-161" />
+In the Taxpayer Application go to **Zarządzaj uprawnieniami**, tick the permission in the list (for example in the list of granted entity permissions), click **"Odbierz uprawnienie"** (revoke permission), confirm, and refresh the screen to see the result. Only a person with the permission to manage permissions can revoke. <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Taxpayer Application manual, pp. 162-163" />
 
 Revoking the office switches off all its employees for your firm at once. Owner permissions cannot be revoked.
 
@@ -111,7 +111,7 @@ ZAW-FA names one person. To change her, you first file a notification revoking t
 
 ## A signature without NIP or PESEL: the fingerprint
 
-When an accountant uses a qualified signature that contains neither NIP nor PESEL (for example one issued abroad), you cannot identify her by number. The permission is granted to the certificate's "fingerprint" instead: 64 characters (digits and letters a-f), calculated with SHA-256. The Taxpayer Application has a "Pobierz odcisk palca" (download fingerprint) button on the login screen: you download a file, sign it with the certificate and upload it back. In the grant form you choose the person with a certificate without NIP and PESEL, the identifier "Brak" (none), and enter the fingerprint plus first name, last name, date of birth and identity document details (type, number, country). <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Taxpayer Application manual, pp. 16-17 and 139" />
+When an accountant uses a qualified signature that contains neither NIP nor PESEL (for example one issued abroad), you cannot identify her by number. The permission is granted to the certificate's "fingerprint" instead: 64 characters (digits and letters a-f), calculated with SHA-256. The Taxpayer Application has a "Pobierz odcisk palca" (download fingerprint) button on the login screen: you download a file, sign it with the certificate and upload it back. In the grant form you choose the person with a certificate without NIP and PESEL, the identifier "Brak" (none), and enter the fingerprint plus first name, last name, date of birth and identity document details (type, number, country). <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Taxpayer Application manual, pp. 17-18 and 141" />
 
 The most common problem: the accountant renews her signature or buys a new one, and access stops working. With a fingerprint the permissions then have to be reported again. If the new signature still contains NIP or PESEL, nothing needs to change. <Source href="https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20" label="KSeF 2.0 FAQ, question on extending a signature" />
 

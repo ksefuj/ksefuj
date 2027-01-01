@@ -2,7 +2,7 @@
 title: "Токени KSeF: до коли вони діють?"
 description: "Токени KSeF залишаються. Згенеровані до 2027 р. діють до 30.11.2027, а новий токен KSeF щонайбільше 365 днів (Dz.U. 2026 poz. 1771)."
 date: 2026-11-10
-updated: 2026-12-28
+updated: 2027-01-01
 section: blog
 locale: uk
 slug: "tokeny-ksef-pislia-2026"
@@ -20,8 +20,8 @@ sources:
     url: "https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf"
   - label: "МФ: підсумок перших консультацій після часткового впровадження KSeF (польською)"
     url: "https://ksef.podatki.gov.pl/wyjasnienia/pierwsze-konsultacje-po-czesciowym-wdrozeniu-ksef-podsumowanie/"
-  - label: "Посібник користувача Aplikacja Podatnika KSeF 2.0 (серпень 2026, польською)"
-    url: "https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf"
+  - label: "Посібник користувача Aplikacja Podatnika KSeF 2.0 (січень 2027, польською)"
+    url: "https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf"
   - label: "Команда API KSeF про токени після 2026 р. (CIRFMF/ksef-api, issue 834, польською)"
     url: "https://github.com/CIRFMF/ksef-api/issues/834#issuecomment-5619765888"
   - label: "Команда API KSeF: токени залишаються на нових умовах (CIRFMF/ksef-api, issue 565, польською)"
@@ -94,14 +94,14 @@ translations:
 ## Чого розпорядження не каже
 
 - Розпорядження не передбачає підтвердження токена протягом 24 годин чи ліміту 100 токенів в одному контексті. Ці правила є лише в специфікації API, якій розпорядження залишає технічні деталі токена (§ 6 ust. 3).
-- Типові 90 днів розпорядження рахує від дня генерування токена, а специфікація API від дня `validFrom`.
+- Типові 90 днів розпорядження рахує від дня генерування токена, а специфікація API від дня `validFrom`. Посібник Aplikacja Podatnika від 1 січня 2027 р. теж рахує їх від початкової дати чинності, яку можна перенести щонайбільше на 60 днів уперед. <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Посібник Aplikacja Podatnika, п. 5.6.1, с. 169" />
 - За специфікацією токен, згенерований старим ендпойнтом від 8 листопада 2026 р., діє до кінця 90-го дня від дня генерування. Розпорядження дає кожному токену старого типу, згенерованому до 1 січня 2027 р., чинність до 30 листопада 2027 р. (§ 13 ust. 3 pkt 1). Команда API не пояснила, чи запис у специфікації стосується лише тестового середовища. <Source href="https://github.com/CIRFMF/ksef-api/blob/main/open-api.json" label="специфікація OpenAPI" />
 
 ## Що зробити вже зараз
 
 Панікувати немає причин: за нормами токен, згенерований у 2026 р., діє до 30 листопада 2027 р. До цієї дати перейди на новий токен KSeF або сертифікат KSeF і заплануй продовження токенів, бо норми вже не передбачають безстрокових токенів.
 
-**Бухгалтерська контора.** Пані Кристина має перевірити, які програми її клієнтів входять до KSeF токеном і коли ці токени згенерували. Aplikacja Podatnika показує згенеровані токени в меню «Lista tokenów» (список токенів). <Source href="https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf" label="Посібник Aplikacja Podatnika, розд. 5.6" /> Вона також має запитати постачальника програми, чи та підтримує сертифікат KSeF або новий токен KSeF і коли постачальник на нього перейде. Токеном, який згенерувала фізична особа (наприклад, власник JDG, jednoosobowa działalność gospodarcza, тобто польського ФОП), може користуватися лише вона сама, тож контора не використає токен, згенерований клієнтом. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Підручник KSeF 2.0, ч. I, с. 38" />
+**Бухгалтерська контора.** Пані Кристина має перевірити, які програми її клієнтів входять до KSeF токеном і коли ці токени згенерували. Aplikacja Podatnika показує згенеровані токени в меню «Lista tokenów» (список токенів), з датою генерування, початком і кінцем чинності. Скасований токен лишається в списку зі статусом «Unieważniony» (скасований). <Source href="https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf" label="Посібник Aplikacja Podatnika, розд. 5.6, с. 170–172" /> Вона також має запитати постачальника програми, чи та підтримує сертифікат KSeF або новий токен KSeF і коли постачальник на нього перейде. Токеном, який згенерувала фізична особа (наприклад, власник JDG, jednoosobowa działalność gospodarcza, тобто польського ФОП), може користуватися лише вона сама, тож контора не використає токен, згенерований клієнтом. <Source href="https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf" label="Підручник KSeF 2.0, ч. I, с. 38" />
 
 ### Для інтеграторів
 

@@ -11,20 +11,22 @@ Aplikacja Podatnika KSeF)
 
 **Answer in two sentences:** Nowa Aplikacja Podatnika KSeF to „kolejna odsłona” darmowej aplikacji
 MF do wystawiania, odbierania i przeglądania faktur w KSeF 2.0: wersja testowa działa od 16.12.2026,
-wersja przedprodukcyjna (Demo) od 30.12.2026 (https://nowa-ap-demo.ksef.mf.gov.pl, update
-2026-12-31), a wersja produkcyjna „będzie dostępna od 1 stycznia 2027 r.”
-(https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/). Nie trzeba przechodzić od razu: MF
-pisze, że udostępnienie nowej aplikacji „nie oznacza jednoczesnego zakończenia funkcjonowania
-dotychczasowej aplikacji”, a przejście jest „realizowane stopniowo”; żadne źródło nie podaje daty
-wyłączenia starej (podatki.gov.pl, 16.12.2026).
+wersja przedprodukcyjna (Demo) od 30.12.2026 (https://nowa-ap-demo.ksef.mf.gov.pl), a wersja
+produkcyjna od 1.01.2027 pod adresem **https://nowa-ap.ksef.mf.gov.pl** („Od 1 stycznia 2027 r.
+udostępniamy Nową Aplikację Podatnika KSeF w wersji produkcyjnej.”,
+https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/, zmodyfikowano 31.12.2026; Podręcznik
+użytkownika Nowej Aplikacji Podatnika KSeF v1.0, pkt 4, s. 16; update 2027-01-01). Nie trzeba
+przechodzić od razu: MF pisze, że udostępnienie nowej aplikacji „nie oznacza jednoczesnego
+zakończenia funkcjonowania dotychczasowej aplikacji”, a przejście jest „realizowane stopniowo”
+(podatki.gov.pl, 16.12.2026); stara aplikacja (https://ap.ksef.mf.gov.pl) działa i dostała nową
+edycję podręcznika 1.01.2027, a żadne źródło nie podaje daty jej wyłączenia (sprawdzone 2027-01-01).
 
 **What changes the answer:**
 
-- **An end date for the old AP.** None announced as of 2026-12-17 (fact 6). If MF publishes one,
-  "nie musisz przechodzić" gets a deadline.
-- **Slippage of PROD (1.01.2027).** An announcement of a future date (fact 3). DEMO is no longer an
-  announcement: since the page update of 30.12.2026 MF writes „udostępniamy” and links the DEMO host
-  (facts 3, 5, 23–25; update 2026-12-31).
+- **An end date for the old AP.** None announced as of 2027-01-01 (facts 6, 38). If MF publishes
+  one, "nie musisz przechodzić" gets a deadline.
+- ~~**Slippage of PROD (1.01.2027).**~~ Resolved 2027-01-01: MF writes „udostępniamy” for PROD and
+  links https://nowa-ap.ksef.mf.gov.pl (facts 28–30). DEMO likewise since 30.12.2026 (facts 23–25).
 - **1 January 2027 is a separate change.** From that day art. 145m (paper/PDF invoices up to 10 000
   zł a month) no longer applies, so Ania's B2B invoices must go through KSeF in some tool (fact 17).
   That obligation does not depend on which AP she uses.
@@ -36,7 +38,10 @@ on 2026-12-22 (one attempt: ksef.podatki.gov.pl → proxy 403). Underlying facts
 2026-12-17 (MF pages, news, instruction PDF) and the new-AP DEMO date re-checked live on 2026-12-21
 (`CHANGELOG.md`). Main KB sources: `sources-text/ksef-new-ap.txt` (text snapshot of the new-AP page,
 published and modified 16.12.2026), `briefs/srodowisko-testowe-ksef.md` („Update 2026-12-17”, facts
-N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.md`.
+N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.md`. **Update
+2027-01-01:** read live from a local machine: the new-AP page, the downloads page, both AP manuals
+of 1.01.2027 (PDF text via `pdftotext -layout`, screenshots spot-checked), the old-AP pages, the six
+AP hosts (HTTP status), komunikaty techniczne and podatki.gov.pl Aktualności (section I).
 
 ## Key Facts (ready to use)
 
@@ -75,7 +80,10 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
    udostępniamy wersję przedprodukcyjną (Demo), która pozwala sprawdzić poprawność integracji
    systemów i przesyłania faktur przed uruchomieniem jej w środowisku produkcyjnym.” → „Przejdź do
    Nowej Aplikacji Podatnika KSeF wersja przedprodukcyjna (Demo)” (links the DEMO subpage, fact 23).
-   Confidence: HIGH (DEMO, stated as available), HIGH wording / future date (PROD).
+   Confidence: HIGH (DEMO, stated as available), HIGH wording / future date (PROD). **SUPERSEDED for
+   PROD 2027-01-01** (read live; page „Zmodyfikowano: 31.12.2026”): „Od 1 stycznia 2027 r.
+   udostępniamy Nową Aplikację Podatnika KSeF w wersji produkcyjnej.” (list at the top and the dates
+   paragraph). Confidence: HIGH. Fact 28.
 4. **TEST address: https://nowa-ap-test.ksef.mf.gov.pl** (link „Przejdź do Nowej Aplikacji Podatnika
    KSeF - wersja testowa” on
    https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-testowa/;
@@ -91,7 +99,12 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
    https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-przedprodukcyjna-demo/;
    host answered HTTP 200 with the „Krajowy System e-Faktur” web-app shell on 2026-12-31). Tier 3.
    HIGH. **PROD address of the new AP: still NOT PUBLISHED** (no MF page names it as of 2026-12-31;
-   do not infer `nowa-ap.ksef.mf.gov.pl`).
+   do not infer `nowa-ap.ksef.mf.gov.pl`). **SUPERSEDED 2027-01-01:** PROD address published:
+   **https://nowa-ap.ksef.mf.gov.pl** (button „Przejdź do Nowej Aplikacji Podatnika KSeF wersja
+   produkcyjna” on https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/; the new-AP manual
+   v1.0, pkt 4, s. 16: „należy w pasku adresu przeglądarki internetowej wprowadzić adres:
+   https://nowa-ap.ksef.mf.gov.pl”). HTTP 200 with the „Krajowy System e-Faktur” web-app shell on
+   2027-01-01 (no maintenance placeholder). Tier 2/3. HIGH. Fact 28.
 
 ### C. Old app keeps running
 
@@ -109,6 +122,8 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
    answered HTTP 200 on 2026-12-17: PROD https://ap.ksef.mf.gov.pl/, TEST
    https://ap-test.ksef.mf.gov.pl/web/, DEMO https://ap-demo.ksef.mf.gov.pl/. Tier 2 (instruction) /
    Tier 3 (pages). HIGH. Ania: yes. Whether the banner also appears in the new AP PROD: NOT FOUND.
+   Update 2027-01-01: all six hosts (old and new AP, PROD/TEST/DEMO) answered HTTP 200; the new-AP
+   manual v1.0 neither mentions the banner nor the old app (fact 38).
 8. **MF page about the old AP moved.** `https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/`
    returns 404 since 16.12.2026; now https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ („2.0”
    dropped from names). — `srodowisko-testowe-ksef.md` „Update 2026-12-17” table. Tier 3. HIGH.
@@ -122,7 +137,9 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
    zgłaszane przez przedsiębiorców. W kolejnych etapach Nowa Aplikacja Podatnika KSeF będzie
    systematycznie rozwijana.” — new-AP page (snapshot l. 27). Tier 3. HIGH (wording). **MF publishes
    no list of differences**; the feature bullets match those on the old-AP pages as updated on
-   16.12.2026 (N4, N10). Ania: yes.
+   16.12.2026 (N4, N10). Ania: yes. Update 2027-01-01: still no MF list of differences, but the two
+   manuals of 1.01.2027 can now be compared screen by screen (facts 34–37; Confidence HIGH for each
+   documented difference, not for „what is new” overall).
 10. **Feature list (verbatim, new-AP page, snapshot l. 7–26).** Tier 3. HIGH.
     - Obsługa faktur: „wystawianie, odbieranie i przeglądanie faktur oraz faktur korygujących
       zgodnych ze strukturą FA(3)”; „wystawianie, odbieranie i przeglądanie faktur VAT_RR oraz
@@ -148,7 +165,9 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
     KSeF 2.0 wystawiamy jedynie faktury w trybie online.”
     (https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/, modified 2026-04-29, per
     `aplikacja-mobilna-ksef.md` fact 7). Whether the new AP can issue offline: NOT FOUND.
-    Confidence: HIGH (wording), issuing offline unsettled.
+    Confidence: HIGH (wording), issuing offline unsettled. Update 2027-01-01: the new-AP manual v1.0
+    does not describe offline issuing, QR codes or PEF visualisation at all („offline” appears only
+    in the glossary entry „Certyfikat KSeF”, s. 7–8); still NOT FOUND.
 
 ### E. Tokens (only for Ania if she uses one)
 
@@ -201,7 +220,13 @@ N1–N10), `CHANGELOG.md` (2026-12-17 and 2026-12-17→21 entries), `WATCHLIST.m
 19. **Login options in the new AP PROD: NOT DOCUMENTED.** v1.1 covers TEST only; login.gov.pl in the
     new AP PROD is NOT FOUND (`logowanie-ksef.md` update note). Old AP login options (login.gov.pl,
     qualified signature, token, KSeF certificate) are in the old AP manual 06.08.2026
-    (`koniec-limitu-10000-zl.md` fact 10). Confidence: n/a.
+    (`koniec-limitu-10000-zl.md` fact 10). Confidence: n/a. **SUPERSEDED 2027-01-01:** the new-AP
+    manual v1.0 documents the login (fact 31): „Zaloguj się przez login.gov.pl” or „Zaloguj się
+    certyfikatem” (qualified certificate), as in the old AP. **KB correction:** the old AP manual
+    (06.08.2026 and 01.01.2027, pkt 4.1) also offers only login.gov.pl and a qualified certificate;
+    token and KSeF certificate are general KSeF authentication means (cz. I), not AP login buttons
+    (`logowanie-ksef.md` facts 1, 3). The sentence above listing „token, KSeF certificate” as old-AP
+    login options was wrong.
 
 ### G. Why 1 January 2027 matters to Ania (context only)
 
@@ -257,6 +282,125 @@ reads „Opublikowano: 16.12.2025”). Tier 3.
     legal effect; the „fikcyjne dane” rule (fact 23) is the only data rule. Confidence: HIGH
     (absence).
 
+### I. Production and the new-AP manual (added 2027-01-01, read live)
+
+Sources for facts 28–38: MF page https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/
+(„Opublikowano: 16.12.2026, Zmodyfikowano: 31.12.2026”, Tier 3); „Podręcznik użytkownika Nowej
+Aplikacji Podatnika KSeF” (cover „KRAJOWY SYSTEM E-FAKTUR – APLIKACJA PODATNIKA, WERSJA 1.0,
+Styczeń, 2027”, 189 pp., „Historia zmian”: „1.0 31.12.2026 Utworzenie dokumentu”),
+https://ksef.podatki.gov.pl/media/bnwbx5di/podrecznik-uzytkownika-nowej-aplikacji-podatnika-ksef_01012027.pdf
+(Tier 2, below „[NAP]”); for comparison the old-AP manual „Podręcznik użytkownika Aplikacji
+Podatnika KSeF” v2.7 („Grudzień, 2026”, 196 pp.),
+https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
+(Tier 2, below „[AP]”). Page numbers = printed page numbers.
+
+28. **PROD is live at https://nowa-ap.ksef.mf.gov.pl.** Page: „Od 1 stycznia 2027 r. udostępniamy
+    Nową Aplikację Podatnika KSeF w wersji produkcyjnej.”; heading „Nowa Aplikacja Podatnika KSeF -
+    wersja produkcyjna”; button „Przejdź do Nowej Aplikacji Podatnika KSeF wersja produkcyjna” →
+    https://nowa-ap.ksef.mf.gov.pl/. [NAP] pkt 4, s. 16: „W celu uruchomienia Aplikacji Podatnika
+    KSeF należy w pasku adresu przeglądarki internetowej wprowadzić adres:
+    https://nowa-ap.ksef.mf.gov.pl”. Host: HTTP 200, web-app shell, 2027-01-01. Confidence: HIGH.
+    Ania: yes.
+29. **PROD = real data, legal effect.** „WAŻNE!!! Środowisko produkcyjne wymaga użycia danych
+    uwierzytelniających zgodnie z rejestrem informacji o właścicielach firm. W celu zalogowania się
+    do usługi konieczne jest posiadanie faktycznych uprawnień.” „Pamiętaj, każda faktura przesłana
+    do KSeF w środowisku produkcyjnym jest dokumentem wprowadzonym do obiegu prawnego.” — MF page.
+    The same two sentences are on the old-AP page
+    https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ (read 2027-01-01). Tier 3. HIGH. Ania: yes
+    (contrast with TEST/DEMO, facts 16, 23–24).
+30. **Downloads and support.** „Zachęcamy do zapoznania się z Podręcznikiem użytkownika Nowej
+    Aplikacji Podatnika KSeF oraz instrukcją logowania, które udostępniliśmy w zakładce Pliki do
+    pobrania KSeF 2.0 w sekcji Nowa Aplikacja Podatnika KSeF.” The section on
+    https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/ lists two files: the manual „(PDF, 7,6
+    MB)” and „Instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF (PDF, 819,63
+    KB)” = `media/l4wh2kel`, v1.1 of 16.12.2026, already in the KB (facts 17–18; re-downloaded
+    2027-01-01, still v1.1, TEST-only). So the „instrukcja logowania” is the TEST instruction; there
+    is no separate PROD login instruction. Support: „formularza zgłoszeniowego KSeF” or „infolinią
+    KAS” („dostępna całodobowo”, 22 330 03 30, 801 055 055). Tier 3. HIGH.
+31. **Login methods in the new AP PROD = same as old AP.** [NAP] pkt 4.1, s. 16–19: „Aby
+    uwierzytelnić się poprzez serwis login.gov.pl należy kliknąć przycisk Zaloguj się przez
+    login.gov.pl, aby uwierzytelnić się poprzez certyfikat kwalifikowany należy kliknąć przycisk
+    Zaloguj się certyfikatem” (sic „sięcertyfikatem”); login.gov.pl: „Profil zaufany, Aplikacja
+    mObywatel, Bankowość elektroniczna, E-dowód”; „Nie jest obsługiwane potwierdzenie tożsamości za
+    pomocą eID (środka, który został wydany w innym państwie Unii Europejskiej).” Context: „NIP
+    podmiotu, Identyfikator wewnętrzny, Identyfikator złożony (samofakturowanie VAT-UE)” → „Przejdź
+    dalej”. Certificate: „Pobierz żądanie autoryzacyjne”, sign with a qualified signature or seal,
+    upload via „Dodaj plik lub upuść tutaj” („.xml lub .xades”), „Zaloguj się” (s. 18–19; old AP:
+    „Dodaj plik”, „Dalej”). Fingerprint helper pkt 4.1.1, s. 20–21. No token or KSeF-certificate
+    login. Tier 2. HIGH. Ania: yes.
+32. **Ambiguity: a „Logowanie testowe” tile in the PROD manual.** The login screenshot [NAP] s. 16
+    shows tiles „Logowanie testowe” („Podpisz się dedykowanym mechanizmem na potrzeby testów”) and
+    „Login.gov.pl” (badge „Zalecany”); the text describes only login.gov.pl and the qualified
+    certificate. The TEST instruction v1.1 (s. 5): „Na środowisku przedprodukcyjnym oraz
+    produkcyjnym opcja uwierzytelnienia testowego nie będzie dostępna.” The screenshot appears to
+    come from TEST; not resolved. Confidence: MEDIUM. Do not tell Ania there is a test login on
+    PROD.
+33. **Anonymous invoice search without login** (pkt 4.2.1, s. 23–25): button „Wyszukaj fakturę”;
+    step 1 „Numer KSeF”; step 2 „Numer faktury nadany przez sprzedawcę”, „Identyfikator podatkowy
+    nabywcy” (NIP, Numer VAT UE, Identyfikator podatkowy inny, Brak identyfikatora), name („należy
+    zaznaczyć „Nie” w polu Faktura zawiera imię i nazwisko lub nazwę nabywcy” if missing, new vs old
+    AP), „Kwota należności ogółem”, „Dalej”; download „XML lub PDF”. Tier 2. HIGH. Ania: yes.
+34. **Issuing in short mode** (pkt 5.2.1–5.2.1.1, s. 29–41). Same scope as the old AP (domestic
+    standard invoice; issue date auto-filled, „Nie ma możliwości zmiany w tym zakresie”; buyer
+    identifier NIP or „Brak identyfikatora”; rates 23%, 8%, 5%, 4%, „zwolnione z opodatkowania”, „0%
+    - krajowe”). Differences vs [AP] pkt 5.2.1.1: Adnotacje moved before the party data; data
+      fetched with button „GUS” (old: „Pobierz dane”); extra column „Towar lub usługa z załącznika
+      15” (s. 36); „Dodatkowe sekcje faktury” with „Dodaj” and a side panel (Stopka, Rejestry)
+      instead of „Pozostałe informacje na fakturze”; send button „Wystaw fakturę” (old: „Wyślij do
+      KSeF”); „Podgląd faktury” side panel with „Pobierz PDF” and „Pobierz XML” (s. 41; old:
+      „Pozostałe akcje” → Pobierz XML, Podgląd, Zrezygnuj); switching back from extended to short
+      mode is possible, „jedynie część danych zostanie przeniesiona” (s. 30). After sending: KSeF
+      number with a copy icon, „Powrót do listy faktur”. Tier 2. HIGH. Ania: yes (button names
+      matter for a how-to).
+35. **Extended mode finalisation** (pkt 5.2.1.2.9, s. 96–98): „Pobierz XML faktury”, „Podgląd
+    faktury”, „Wystaw fakturę”; „System automatycznie zwaliduje wprowadzone dane pod kątem
+    poprawnosci semantycznej, zgodności formatu danych ze schemą oraz wypełnienia pół wymaganych”
+    (sic); errors shown; success shows the KSeF number („Kopiuj”). Tier 2. HIGH.
+36. **Lists, UPO, abuse reports, tokens, certificates, collective identifier.**
+    - Invoice list (pkt 5.3.1–5.3.2, s. 106–114): tabs Podmiot1/Podmiot2/Podmiot3/podmiot
+      upoważniony, default last 30 days; „W jednej operacji można pobrać od 1 do 50 faktur” (s. 113;
+      old AP: „od 1 do 10”); selected invoices → „Generuj zbiorczy identyfikator płatności”.
+    - UPO (pkt 5.4, s. 121–124): „Pobierz UPO zbiorcze” XML or PDF only for closed sessions; single
+      invoice UPO from the context menu. Same as old AP.
+    - Abuse report (pkt 5.3.3, s. 114–121): for „faktur zakupowych, faktur podmiotu innego oraz
+      faktur podmiotu upoważnionego” (old AP: purchase and Podmiot3 invoices only); reasons „Próba
+      wyłudzenia nienależnej zapłaty”, „Niechciane treści reklamowe”, „Podejrzane linki”, „Masowa
+      wysyłka faktur”, „Podszywanie się pod instytucję”, „Inny powód” (s. 116); after two
+      withdrawals no new report; new sentence: the app checks whether „od daty nadania fakturze
+      numeru KSeF nie upłynął termin dopuszczający zgłoszenie oraz wycofanie nadużycia” (s. 121; the
+      period is not stated).
+    - Tokens (pkt 5.7, s. 162–166): field „Data ważności tokena –” with no description (s. 163);
+      scope incl. „obsługa identyfikatorów zbiorczych”; shown once; revoked token „znika z listy
+      tokenów” (s. 166). Old AP v2.7 differs (start/end dates 60/90/365 days, revoked token stays
+      with status „Unieważniony”): `tokeny-ksef-po-2026.md` fact 10. Column „[11] Ważny do” is
+      described as „Data ostatniego wykorzystania tokenu do uwierzytelnienia” (s. 166, apparent copy
+      error). MEDIUM.
+    - Certificates (pkt 5.8, s. 167–174): „Certyfikat KSeF będzie ważny przez 2 lata od wskazanej
+      daty.” (s. 168); option to restrict to one identifier („Tak”/„Nie”; internal identifier only
+      from the list); password 15–32 characters (s. 169), „nie będzie można go zresetować”.
+    - Internal identifiers (pkt 5.6, s. 160–161) and collective payment identifier (pkt 5.9, s.
+      175–181): „Funkcjonalność generowanie identyfikatorów zbiorczych płatności uniemożliwia
+      wskazanie faktur pochodzących od różnych sprzedawców.” (s. 177); amounts of invoices the
+      context is not a party to are shown as „Dane ukryte” (s. 181). Tier 2. HIGH (wording). Ania:
+      partly (list, UPO, IZ).
+37. **What the new-AP manual does not cover.** „Wczytaj fakturę” appears only as menu item [3] (s.
+    28), with no section (old AP: pkt 5.2.3). VAT RR: only „Dane faktury – faktura pierwotna” (pkt
+    5.2.2.1, s. 100–105); the intro says seller, buyer and Podmiot inny „został opisany w
+    dedykowanych podrozdziałach” and corrections „w osobnym podrozdziale” (s. 99), but those
+    subsections are missing (old AP: pkt 5.2.2.2–5.2.2.6). No description of offline issuing, QR
+    codes or PEF visualisation (listed on the MF page). Confidence: HIGH (absence in v1.0). Do not
+    conclude the functions are missing from the app.
+38. **Old AP: still running, new manual, no end date.** Old-AP page
+    https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ still „Aplikacja Podatnika KSeF - wersja
+    produkcyjna” with „Przejdź do Aplikacji Podatnika KSeF” → https://ap.ksef.mf.gov.pl (HTTP 200 on
+    2027-01-01); https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-1/ unchanged („Udostępniamy
+    Aplikację Podatnika KSeF oraz Nową Aplikację Podatnika KSeF”). The old-AP manual v2.7 (pkt 4, s.
+    14: „https://ap.ksef.mf.gov.pl”) adds collective identifiers (pkt 5.8), internal identifiers
+    (pkt 5.5.5), token validity dates and restricted certificates. Neither manual names the other
+    app or an end date; no MF notice or news item of 2027-01-01 announces one (komunikaty
+    techniczne: latest 25.09.2026; podatki.gov.pl Aktualności checked). Confidence: HIGH (absence as
+    of 2027-01-01). Ania: yes.
+
 ## Unsettled Questions (do not answer definitively)
 
 - **Do invoices, permissions and tokens carry over between the apps?** Not stated by MF. Documented
@@ -266,14 +410,22 @@ reads „Opublikowano: 16.12.2025”). Tier 3.
   That invoices and permissions issued in the old AP are visible in the new one is an inference
   (Confidence: LOW). Same for old-AP TEST vs new-AP TEST data (`srodowisko-testowe-ksef.md`
   „Unsettled”).
-- Concrete differences between old and new AP (fact 9).
-- New AP PROD host (fact 5). DEMO host and start resolved 2026-12-31 (facts 3, 5, 23).
+- Concrete differences between old and new AP (fact 9). Partly resolved 2027-01-01 by the two
+  manuals (facts 34–37); MF still publishes no list.
+- ~~New AP PROD host (fact 5).~~ Resolved 2027-01-01: https://nowa-ap.ksef.mf.gov.pl (fact 28). DEMO
+  host and start resolved 2026-12-31 (facts 3, 5, 23).
 - Whether the new AP DEMO talks to the API DEMO or the API TEST environment (fact 26).
-- End date for the old AP, or whether there will be one (fact 6).
-- Login methods in the new AP PROD (login.gov.pl, token, KSeF certificate) (fact 19).
+- End date for the old AP, or whether there will be one (facts 6, 38; none as of 2027-01-01).
+- ~~Login methods in the new AP PROD (fact 19).~~ Resolved 2027-01-01: login.gov.pl or qualified
+  certificate (fact 31). Open: the „Logowanie testowe” tile on the PROD manual screenshot (fact 32).
+- Which token revocation behaviour applies (old-AP manual: status „Unieważniony”; new-AP manual:
+  „znika z listy”) and what the new AP's single „Data ważności tokena” field allows (fact 36).
+- Period within which an abuse report can be filed or withdrawn (fact 36: „termin dopuszczający”,
+  not stated).
+- Whether the new AP supports „Wczytaj fakturę”, VAT RR seller/buyer/corrections, offline, QR and
+  PEF as the MF page says: listed there, not described in the manual v1.0 (fact 37).
 - Whether the new AP issues invoices offline (fact 12).
-- User manual for the new AP: not published (the AP manual 06.08.2026 describes the old app; menu
-  names and screens may differ, `aplikacja-podatnika-ksef-pierwsza-faktura.md` fact 19).
+- ~~User manual for the new AP: not published~~ Resolved 2027-01-01: v1.0 published (section I).
 - Relation to Aplikacja Mobilna KSeF: no source mentions the mobile app in the new-AP context.
 - Which token rules apply to tokens generated in either AP from 1.01.2027 (fact 15).
 
@@ -283,11 +435,18 @@ reads „Opublikowano: 16.12.2025”). Tier 3.
   „nie oznacza jednoczesnego zakończenia funkcjonowania dotychczasowej aplikacji” (fact 6).
 - **„Nowa aplikacja = nowy KSeF (3.0).”** MF: „kolejna odsłona Aplikacji Podatnika KSeF” for KSeF
   2.0 (fact 1).
-- **„Adres to nowa-ap.ksef.mf.gov.pl.”** Not published; a 2026-12-17 probe of that host gave no
-  connection; on 2026-12-22 it answered HTTP 200 with a maintenance placeholder („Trwają prace
-  serwisowe Aplikacji Podatnika KSeF”), still not linked by MF. Official hosts: TEST
-  https://nowa-ap-test.ksef.mf.gov.pl and, since 30.12.2026, DEMO
-  https://nowa-ap-demo.ksef.mf.gov.pl (facts 4–5, 23); PROD not published.
+- ~~**„Adres to nowa-ap.ksef.mf.gov.pl.”**~~ Correct since 1.01.2027: MF links
+  https://nowa-ap.ksef.mf.gov.pl as PROD (fact 28). Until 31.12.2026 it was not published
+  (maintenance placeholder on 2026-12-22). TEST https://nowa-ap-test.ksef.mf.gov.pl, DEMO
+  https://nowa-ap-demo.ksef.mf.gov.pl (facts 4–5, 23).
+- **„Nowa wersja produkcyjna dopiero od jakiejś daty / jeszcze nie działa.”** Stale since 1.01.2027:
+  MF „udostępniamy … w wersji produkcyjnej” (fact 28).
+- **„Od 1 stycznia stara aplikacja ap.ksef.mf.gov.pl została wyłączona.”** Not true as of
+  2027-01-01: still linked, HTTP 200, new manual edition (fact 38).
+- **„W nowej aplikacji zalogujesz się tokenem / certyfikatem KSeF.”** Manual: login.gov.pl or
+  qualified certificate only (fact 31).
+- **„W nowej aplikacji można się logować testowo.”** PROD: no (instruction v1.1 p. 5); only a
+  screenshot in the manual shows the test tile (fact 32).
 - **„Wersja demo jest dopiero planowana.”** Stale since 30.12.2026: MF „udostępniamy” DEMO (fact 3).
 - **„W Demo logujesz się fikcyjnymi danymi jak w teście.”** DEMO needs real login data and
   permissions; only invoice data must be fictitious (fact 24).
@@ -317,6 +476,11 @@ reads „Opublikowano: 16.12.2025”). Tier 3.
   https://ksef.podatki.gov.pl/media/l4wh2kel/instrukcja-uwierzytelnienia-testowego-w-nowej-aplikacji-podatnika-ksef.pdf
 - MF: Aplikacja Podatnika KSeF (dotychczasowa) —
   https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/
+- MF: Podręcznik użytkownika Nowej Aplikacji Podatnika KSeF, wersja 1.0 (01.01.2027) —
+  https://ksef.podatki.gov.pl/media/bnwbx5di/podrecznik-uzytkownika-nowej-aplikacji-podatnika-ksef_01012027.pdf
+- MF: Podręcznik użytkownika Aplikacji Podatnika KSeF, wersja 2.7 (01.01.2027) —
+  https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
+- Nowa Aplikacja Podatnika KSeF (produkcja) — https://nowa-ap.ksef.mf.gov.pl
 - Aplikacja Podatnika KSeF (produkcja) — https://ap.ksef.mf.gov.pl/
 - Nowa Aplikacja Podatnika KSeF (test) — https://nowa-ap-test.ksef.mf.gov.pl
 - Nowa Aplikacja Podatnika KSeF (Demo) — https://nowa-ap-demo.ksef.mf.gov.pl
@@ -325,8 +489,9 @@ reads „Opublikowano: 16.12.2025”). Tier 3.
 
 ## To verify locally before publishing
 
-- https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ — DEMO „udostępniamy” (since
-  30.12.2026), PROD still „1 stycznia 2027”; any PROD link; „Zmodyfikowano” date.
+- https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/ — PROD „udostępniamy” and link to
+  https://nowa-ap.ksef.mf.gov.pl (since 31.12.2026/1.01.2027); WAŻNE notes; „Zmodyfikowano” date.
+- https://nowa-ap.ksef.mf.gov.pl — HTTP 200.
 - https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/nowa-aplikacja-podatnika-ksef-wersja-przedprodukcyjna-demo/
   — link to nowa-ap-demo, real-credentials wording (facts 23–26).
 - https://nowa-ap-demo.ksef.mf.gov.pl — HTTP 200.
@@ -337,23 +502,26 @@ reads „Opublikowano: 16.12.2025”). Tier 3.
   — quote of fact 6; any newer news (DEMO launch, PROD launch, old-AP end date).
 - https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-1/ and
   https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ — wording of fact 2, old-AP status.
-- https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/ — new manual for the new AP, newer
-  instruction version.
+- https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/ — section „Nowa Aplikacja Podatnika KSeF”:
+  manual v1.0 (`media/bnwbx5di`), instruction v1.1 (`media/l4wh2kel`); old-AP manual v2.7
+  (`media/tbtlt1yw`); newer versions.
 - https://ap.ksef.mf.gov.pl/ — still HTTP 200.
 - https://ksef.podatki.gov.pl/komunikaty-techniczne/ — notices on the new AP.
 - https://api.sejm.gov.pl/eli/acts/DU/2025/1815 — token regulation amendment (facts 13, 15).
 
 ## Freshness Tracker
 
-| Claim                                           | Source                         | Recorded   | Review                                |
-| ----------------------------------------------- | ------------------------------ | ---------- | ------------------------------------- |
-| New AP DEMO available since 30.12.2026 (fact 3) | new-AP page                    | 2026-12-31 | Done (was „planujemy” until 30.12)    |
-| New AP PROD from 1.01.2027 (fact 3)             | new-AP page                    | 2026-12-31 | After 2027-01-01; watch PROD host     |
-| DEMO host nowa-ap-demo (facts 5, 23)            | new-AP DEMO page               | 2026-12-31 | Each run (host change)                |
-| PROD host not published (fact 5)                | new-AP page, WATCHLIST         | 2026-12-31 | Each run until published              |
-| DEMO ↔ API TEST sentence (fact 26)              | new-AP DEMO page               | 2026-12-31 | Each run; wording fix by MF           |
-| Old AP no end date, gradual (fact 6)            | podatki.gov.pl news 16.12.2026 | 2026-12-17 | Monthly; any end-date announcement    |
-| No list of differences, no manual (facts 9, 19) | new-AP page, downloads page    | 2026-12-17 | After PROD launch; new AP manual      |
-| Test-login instruction v1.1 (facts 17–18)       | downloads page                 | 2026-12-17 | New version / PROD login description  |
-| Token rules (facts 13–15)                       | ELI, RCL, CIRFMF changelog     | 2026-12-21 | Publication of amending regulation    |
-| Art. 145m ends 31.12.2026 (fact 20)             | Dz.U. 2026 poz. 1263           | 2026-12-19 | Stable (law); recheck only if amended |
+| Claim                                           | Source                          | Recorded   | Review                                |
+| ----------------------------------------------- | ------------------------------- | ---------- | ------------------------------------- |
+| New AP DEMO available since 30.12.2026 (fact 3) | new-AP page                     | 2026-12-31 | Done (was „planujemy” until 30.12)    |
+| New AP PROD from 1.01.2027 (fact 3)             | new-AP page                     | 2027-01-01 | Done (PROD live, fact 28)             |
+| PROD host nowa-ap.ksef.mf.gov.pl (fact 28)      | new-AP page, [NAP] s. 16        | 2027-01-01 | Each run (host change)                |
+| New-AP manual v1.0 gaps (facts 32, 36–37)       | [NAP] 01.01.2027                | 2027-01-01 | New manual version                    |
+| DEMO host nowa-ap-demo (facts 5, 23)            | new-AP DEMO page                | 2026-12-31 | Each run (host change)                |
+| PROD host not published (fact 5)                | new-AP page, WATCHLIST          | 2026-12-31 | Done 2027-01-01 (published)           |
+| DEMO ↔ API TEST sentence (fact 26)              | new-AP DEMO page                | 2026-12-31 | Each run; wording fix by MF           |
+| Old AP no end date, gradual (facts 6, 38)       | news 16.12.2026, pages, manuals | 2027-01-01 | Each run; any end-date announcement   |
+| No list of differences (fact 9)                 | new-AP page                     | 2027-01-01 | Manual published 1.01.2027 (sect. I)  |
+| Test-login instruction v1.1 (facts 17–18)       | downloads page                  | 2026-12-17 | New version / PROD login description  |
+| Token rules (facts 13–15)                       | ELI, RCL, CIRFMF changelog      | 2026-12-21 | Publication of amending regulation    |
+| Art. 145m ends 31.12.2026 (fact 20)             | Dz.U. 2026 poz. 1263            | 2026-12-19 | Stable (law); recheck only if amended |

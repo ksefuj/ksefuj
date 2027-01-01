@@ -268,13 +268,13 @@ Legend: **Live** = fetched from an official host in this run (always „no" here
    button „Zgłoszenie nadużycia" in Aplikacja Podatnika, reports go to KAS; an invoice issued by
    mistake is not reported as fake; hiding still only announced.
    - 2026-12-14 update: reporting is live and hiding is not, per [CZ3] 06.11.2026 pkt 7 (s. 78–80)
-     and AP manual 06.08.2026 pkt 5.3.3 (s. 117–123), verified live 2026-12-14; MF FAQ KSeF 2.0 pyt.
-     26: „Usługa zgłaszania faktur scamowych jest dostępna w Aplikacji Podatnika KSeF 2.0 i stale
-     rozwijana. Usługa ukrywania faktur zostanie udostępniona w kolejnych wersjach systemu." cz. III
-     pkt 7.2 lists „Fakturami wystawionymi przez pomyłkę, w tym na niewłaściwego nabywcę" as NOT
-     scam, which is consistent with cz. II 6.3 now naming only hiding for the wrong-NIP case.
-     Hiding: [CZ3] pkt 8 „zostanie udostępniona w niedługim czasie po uruchomieniu nowej wersji
-     produkcyjnej systemu".
+     and AP manual 06.08.2026 pkt 5.3.3 (s. 117–123), verified live 2026-12-14 (text unchanged in
+     the 01.01.2027 ed., s. 119–124); MF FAQ KSeF 2.0 pyt. 26: „Usługa zgłaszania faktur scamowych
+     jest dostępna w Aplikacji Podatnika KSeF 2.0 i stale rozwijana. Usługa ukrywania faktur
+     zostanie udostępniona w kolejnych wersjach systemu." cz. III pkt 7.2 lists „Fakturami
+     wystawionymi przez pomyłkę, w tym na niewłaściwego nabywcę" as NOT scam, which is consistent
+     with cz. II 6.3 now naming only hiding for the wrong-NIP case. Hiding: [CZ3] pkt 8 „zostanie
+     udostępniona w niedługim czasie po uruchomieniu nowej wersji produkcyjnej systemu".
    - Confidence: HIGH (reporting live, hiding announced). Live: yes (2026-12-14). Ania: yes, but
      **link `/blog/falszywe-faktury-ksef` instead of repeating**.
 

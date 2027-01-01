@@ -99,10 +99,12 @@ electronically, without ZAW-FA (cz. I, p. 57).
    Nadaj uprawnienie; for an office „Podmiotowi do wystawiania i przeglądania faktur” (NIP, full
    name, scope, optional „z prawem do dalszego przekazywania uprawnienia”). Source: FAQ MF
    „Najczęstsze pytania” pyt. 17, https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/; AP
-   manual p. 145,
-   https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+   manual p. 147 (01.01.2027 ed.),
+   https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
    (via `uprawnienia-ksef-ksiegowa.md` fact 4). Tier 3/2. MF guidance. Confidence: HIGH. Ania: yes.
-   Krystyna: yes.
+   Krystyna: yes. Update 2027-01-01: option now „Podmiotowi do wystawiania i przeglądania faktur i
+   do obsługi identyfikatorów zbiorczych” (AP manual 01.01.2027, s. 138, 147), third scope „obsługi
+   identyfikatorów zbiorczych”.
 7. **Permissions can also be granted in a program integrated with API KSeF 2.0; no „account” has to
    be created.** Source: FAQ KSeF 2.0 pyt. 6, 8,
    https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20 (via `uprawnienia-ksef-ksiegowa.md` fact
@@ -234,8 +236,8 @@ electronically, without ZAW-FA (cz. I, p. 57).
   https://api.sejm.gov.pl/eli/acts/DU/2026/169
 - MF: formularz ZAW-FA(3) dostępny w e-US:
   https://www.gov.pl/web/finanse/formularz-zaw-fa3-dostepny-w-e-us
-- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (06.08.2026), pp. 16-17, 139, 145:
-  https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (01.01.2027, v2.7), pp. 17-18, 141, 147:
+  https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
 - FAQ MF KSeF 2.0: https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20
 - FAQ MF „Najczęstsze pytania” (pyt. 17-19):
   https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/
@@ -260,7 +262,7 @@ HTTP 403. Nothing below was re-read today; all facts come from KB briefs verifie
 2026-11-11:
 
 - Podręcznik KSeF 2.0 cz. I (06.08.2026) pp. 20, 26, 33, 53-61, 66, 74-78
-- Podręcznik Aplikacji Podatnika (06.08.2026) pp. 16-17, 139, 145; Podręcznik Aplikacji Mobilnej
+- Podręcznik Aplikacji Podatnika (01.01.2027) pp. 17-18, 141, 147; Podręcznik Aplikacji Mobilnej
   (2026-08-31) pp. 23-24
 - Dz.U. 2025 poz. 1815 § 5 ust. 1, § 6 ust. 1 pkt 3, § 13; Dz.U. 2026 poz. 169
 - Ustawa o VAT art. 106nb (paraphrase only in KB)
@@ -273,7 +275,7 @@ HTTP 403. Nothing below was re-read today; all facts come from KB briefs verifie
 
 Fetched live: Dz.U. 2025 poz. 1815 (text PDF, § 3, § 5, § 6 ust. 4-5, ZAW-FA(3) form and footnotes),
 Dz.U. 2026 poz. 169 (changes only § 13 and § 15, nothing on ZAW-FA), Podręcznik KSeF 2.0 cz. I
-(06.08.2026) pp. 32-34, 56-68, Podręcznik Aplikacji Podatnika (06.08.2026) pp. 16-17, 137-139, 145,
+(06.08.2026) pp. 32-34, 56-68, Podręcznik Aplikacji Podatnika (01.01.2027) pp. 17-18, 138-141, 147,
 MF notice on ZAW-FA(3) in e-US (10.02.2026), FAQ KSeF 2.0, FAQ „Najczęstsze pytania”. Additional
 facts: the electronic grant to an office lets it delegate to staff only with „z prawem do dalszego
 przekazywania uprawnienia” (FAQ „Najczęstsze pytania”); § 5 ust. 4 excludes JST units, VAT group

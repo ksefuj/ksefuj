@@ -279,8 +279,8 @@ Follow official FA(3) specification (§2.6) decimal precision limits:
   `web2te-ksef.mf.gov.pl` does not resolve. MF's second app, "Nowa Aplikacja Podatnika KSeF", has a
   test version at https://nowa-ap-test.ksef.mf.gov.pl since 2026-12-16 (demo since 2026-12-30 at
   https://nowa-ap-demo.ksef.mf.gov.pl, fictitious invoice data but real login data and permissions;
-  production from 2027-01-01, host not published); the current app keeps running, no end date
-  announced. MF portal pages moved from `/aplikacja-podatnika-ksef-20/...` (404) to
+  production since 2027-01-01 at https://nowa-ap.ksef.mf.gov.pl); the current app keeps running, no
+  end date announced. MF portal pages moved from `/aplikacja-podatnika-ksef-20/...` (404) to
   `/aplikacja-podatnika-ksef/...`.
 - Official API spec and changelog: https://github.com/CIRFMF/ksef-api (docs merged from ksef-docs)
 - KSeF tokens: Dz.U. 2026 poz. 1771 (published 2026-12-23) amends Dz.U. 2025 poz. 1815. From

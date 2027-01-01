@@ -495,8 +495,9 @@ formie korekty decyduje obowiązek z dnia jej wystawienia, ale struktura FA(3) i
    `NrFaKorygowanej`.
 7. Rozporządzenie JPK_VAT (MF 7.12.2025) and [NP] pyt. 8/9: markers for sales invoices without KSeF
    number (art. 145m/145n) and for their corrections.
-8. Podręcznik Aplikacji Podatnika (06.08.2026) and the mobile app manual (31.08.2026): correcting an
-   invoice issued outside KSeF (`NrKSeFN`).
+8. Podręcznik Aplikacji Podatnika (06.08.2026; field „Czy faktura korygowana była wystawiona w KSeF?
+   (Tak/Nie)” unchanged in the 01.01.2027 edition, pkt 5.2.1.2.8, s. 75–76) and the mobile app
+   manual (31.08.2026): correcting an invoice issued outside KSeF (`NrKSeFN`).
 9. Art. 86 ust. 19a and ust. 10b (buyer side) in [VAT]; the „dokumentacja" condition for in-minus
    corrections (art. 29a).
 10. [FAQ] and [NP] (current versions after 2026-09-11 / 2026-04-29): any new entry on corrections of

@@ -34,8 +34,9 @@ extract text", section H supersedes it.
   `kurs-waluty-art-31a.md`): https://api.sejm.gov.pl/eli/acts/DU/2025/775/text/T/D20250775L.pdf
 - [NP] MF „Najczęstsze pytania": https://ksef.podatki.gov.pl/ksef-news/najczestsze-pytania/
 - [FAQ] MF FAQ KSeF 2.0: https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/
-- [AP] Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (06.08.2026):
-  https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+- [AP] Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (01.01.2027, v2.7; pkt 4.2.1 unchanged vs
+  06.08.2026):
+  https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
 - [FA3] Broszura FA(3):
   https://ksef.podatki.gov.pl/media/nuclnu0w/broszura-informacyjna-dotyczaca-struktury-logicznej-fa-3.pdf
 - [PDFGEN] MF official visualisation generator (WATCHLIST):
@@ -272,9 +273,10 @@ PDF „pustą fakturą" i nie rozstrzyga, który dokument przeważa przy rozbie�
 
 24. **Dostęp anonimowy bez QR (Aplikacja Podatnika, bez logowania):** numer KSeF, P_2, NIP /
     identyfikator nabywcy lub informacja o braku, imię i nazwisko / nazwa nabywcy lub informacja o
-    braku, P_15 („§ 8 rozporządzenia"). Podgląd anonimowy oferuje XML lub PDF ([AP] s. 21).
-    - Source: [CZ2] pkt 5.7; [AP] s. 21 per `aplikacja-podatnika-ksef-pierwsza-faktura.md` fact 10.
-      Tier 2. Confidence: HIGH. The KB does not confirm which regulation „§ 8" means.
+    braku, P_15 („§ 8 rozporządzenia"). Podgląd anonimowy oferuje XML lub PDF ([AP] s. 22).
+    - Source: [CZ2] pkt 5.7; [AP] s. 22 (01.01.2027 ed.) per
+      `aplikacja-podatnika-ksef-pierwsza-faktura.md` fact 10. Tier 2. Confidence: HIGH. The KB does
+      not confirm which regulation „§ 8" means.
 
 25. **Inference (not an MF statement): a QR code generated from a different XML than the one in KSeF
     would not lead to the KSeF invoice.** Combination of facts 22 and 23 (wyróżnik = SHA-256 of the
@@ -420,9 +422,10 @@ stosowaniem KSeF." (general statement, not specific to visualisations; not used 
 - Same JST section, pyt. 70: „Faktura wystawiona przy użyciu KSeF stanowi plik w formacie XML. Może
   być użyta poza KSeF w innym formacie, np. pdf."
 
-**H12. [AP] s. 19–21 (pkt 4.2.1).** Anonymous search: numer KSeF; then P_2, identyfikator nabywcy
-(NIP / VAT UE / inny / brak), imię i nazwisko lub nazwa, kwota należności ogółem; on success
-„Aplikacja Podatnika umożliwia pobranie faktury w wybranym formacie XML lub PDF" (s. 21).
+**H12. [AP] s. 20–22 (pkt 4.2.1; 01.01.2027 ed., s. 19–21 in 06.08.2026).** Anonymous search: numer
+KSeF; then P_2, identyfikator nabywcy (NIP / VAT UE / inny / brak), imię i nazwisko lub nazwa, kwota
+należności ogółem; on success „Aplikacja Podatnika umożliwia pobranie faktury w wybranym formacie
+XML lub PDF" (s. 21).
 
 ---
 
@@ -475,7 +478,7 @@ Re-checked live on 2026-10-16 against [CZ2], [VAT] and [FAQ] (section H).
   83–86), 5.5 (s. 87–90), 5.7 (s. 91–95), 6.2 (s. 96–97), 6.3 (s. 97–98).
 - [FAQ] live HTML: „Wystawianie i otrzymywanie faktur" pyt. 32, 33, 34, 36, 50; „KSeF w JST" pyt.
   40, 70.
-- [AP] 06.08.2026: pkt 4.2.1, s. 19–21.
+- [AP] 01.01.2027 (v2.7): pkt 4.2.1, s. 20–22.
 - [PDFGEN] https://github.com/CIRFMF/ksef-pdf-generator resolves (HTTP 200); content not reviewed.
 - Not re-read: [NP] „Najczęstsze pytania" (not cited in the post).
 
@@ -486,8 +489,8 @@ Re-checked live on 2026-10-16 against [CZ2], [VAT] and [FAQ] (section H).
 - Ustawa o VAT, t.j. Dz.U. 2026 poz. 1263 (art. 2 pkt 32a, 88 ust. 3a, 106gb, 106j, 106na, 106nf,
   108, 145m, 145n; verbatim in section H): https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf
 - MF, Pytania i odpowiedzi KSeF 2.0: https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/
-- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0, s. 19–21:
-  https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (01.01.2027), s. 20–22:
+  https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
 - (M) Oficjalny generator wizualizacji MF: https://github.com/CIRFMF/ksef-pdf-generator
 
 ## Warning: Common Misconceptions

@@ -244,8 +244,8 @@ bo kończy się limit 10 000 zł z art. 145m, a do jej wystawienia potrzebny jes
     choose the context identifier (e.g. NIP). Podręcznik cz. I pkt 3.2.1 (KB live check 2026-11-02):
     „Podatnik będący osobą fizyczną" gets owner permissions automatically; FAQ (KB verbatim): „Osoba
     fizyczna (podatnik) posiadający NIP ma dostęp do KSeF automatycznie".
-    - Source: Tier 2, Podręcznik AP (06.08.2026) ch. 4.1, pp. 13–15,
-      https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+    - Source: Tier 2, Podręcznik AP (01.01.2027, v2.7) ch. 4.1, pp. 14–16,
+      https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
       ; Podręcznik cz. I (06.08.2026) pkt 3.2.1 / p. 57,
       https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf
       ; Tier 3, FAQ KSeF 2.0 (`logowanie-ksef.md` facts 1, 8, 10; `najem-lokalu-ksef.md` live check

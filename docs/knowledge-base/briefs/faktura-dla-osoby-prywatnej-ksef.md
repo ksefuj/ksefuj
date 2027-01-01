@@ -127,8 +127,8 @@ w sposób z Tobą uzgodniony, z kodem QR (art. 106gb ust. 4; Podręcznik KSeF 2.
    informacja o braku, P_15 (§ 8 rozporządzenia). Dostęp z QR „nie wymaga ręcznego wpisywania numeru
    KSeF ani podawania imienia/nazwiska nabywcy".
    - Source: Podręcznik KSeF 2.0 cz. II, §5.7 (KB extract text); anonymous preview offers XML or PDF
-     (Podręcznik Aplikacji Podatnika, p. 21 — `aplikacja-podatnika-ksef-pierwsza-faktura.md`, fact
-     10). Confidence: HIGH. Ania-relevant: yes.
+     (Podręcznik Aplikacji Podatnika 01.01.2027, p. 22 —
+     `aplikacja-podatnika-ksef-pierwsza-faktura.md`, fact 10). Confidence: HIGH. Ania-relevant: yes.
 
 ### C. Przypadki mieszane
 

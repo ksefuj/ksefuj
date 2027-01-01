@@ -51,13 +51,13 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 
 1. **Kontekst = podmiot, w imieniu którego działasz.** The published guide phrases the AP step as
    „aplikacja pyta, w czyim imieniu chcesz działać”. The KB has no verbatim MF definition (see
-   Unsettled 1). Source: Podręcznik AP (06.08.2026) rozdz. 4.1,
-   https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+   Unsettled 1). Source: Podręcznik AP (01.01.2027, v2.7) rozdz. 4.1,
+   https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
    (via `/guides/logowanie-ksef` § „Jak wygląda logowanie”); FAQ KSeF 2.0 „context question”
    https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20 (text not in KB). KB:
    `logowanie-ksef.md` fact 8. T2/3. C: MEDIUM (paraphrase, no verbatim). A, K.
 2. **Typy identyfikatora kontekstu w AP: NIP, identyfikator wewnętrzny, identyfikator złożony
-   (samofakturowanie VAT-UE).** Source: Podręcznik AP (06.08.2026) rozdz. 4.1 (URL above). KB:
+   (samofakturowanie VAT-UE).** Source: Podręcznik AP (01.01.2027) rozdz. 4.1 (URL above). KB:
    `logowanie-ksef.md` fact 8; `aplikacja-podatnika-ksef-pierwsza-faktura.md` fact 5;
    `samofakturowanie-ksef.md` fact 17 (MEDIUM, KB paraphrase). T2. C: HIGH. A, K.
 3. **API: typy `ContextIdentifier` przy uwierzytelnianiu to NIP, InternalId i „identyfikator złożony
@@ -76,17 +76,17 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 
 4. **Logowanie do AP: „Zaloguj przez login.gov.pl” (Profil Zaufany, mObywatel, bankowość
    elektroniczna, e-dowód) albo „Zaloguj certyfikatem” (kwalifikowany podpis lub pieczęć). Token i
-   certyfikat KSeF nie są metodą logowania w AP.** Source: Podręcznik AP (06.08.2026) rozdz. 4.1, s.
-   13-15; Podręcznik KSeF 2.0 cz. I (06.08.2026) s. 42,
+   certyfikat KSeF nie są metodą logowania w AP.** Source: Podręcznik AP (01.01.2027) rozdz. 4.1, s.
+   14-16; Podręcznik KSeF 2.0 cz. I (06.08.2026) s. 42,
    https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf.
-   KB: `logowanie-ksef.md` facts 1, 3. T2. C: HIGH (AP manual glossary p. 8 lists token/certificate
+   KB: `logowanie-ksef.md` facts 1, 3. T2. C: HIGH (AP manual glossary p. 9 lists token/certificate
    generally; see Contradictions). A, K.
 5. **Kolejność: najpierw metoda logowania, potem typ identyfikatora, numer i „Przejdź dalej”; przy
-   login.gov.pl następuje przekierowanie na jego stronę.** Source: Podręcznik AP rozdz. 4.1, s. 14.
+   login.gov.pl następuje przekierowanie na jego stronę.** Source: Podręcznik AP rozdz. 4.1, s. 15.
    KB: `logowanie-ksef.md` fact 8; published `/guides/aplikacja-podatnika-ksef-pierwsza-faktura` §
    „1. Zaloguj się i wybierz kontekst”. T2. C: HIGH. A.
 6. **Ania (JDG) wybiera NIP i wpisuje własny NIP; „kontekstem logowania jest NIP”.** Source:
-   Podręcznik cz. I s. 21, 26-27; AP manual s. 14. KB: `koniec-limitu-10000-zl.md` fact 10;
+   Podręcznik cz. I s. 21, 26-27; AP manual s. 15. KB: `koniec-limitu-10000-zl.md` fact 10;
    `jak-odebrac-fakture-ksef.md` fact 8. T2. C: HIGH. A.
 7. **Bez aktywnego uprawnienia w wybranym kontekście nie ma dostępu.** API: system checks that the
    authenticating subject has at least one active permission in the chosen context; otherwise no
@@ -118,7 +118,7 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
       `uprawnienia-ksef-ksiegowa.md` fact 13). T2/3. HIGH.
     - **Who holds the „Owner” role in a company's NIP context (e.g. the seal holder): NOT IN KB.**
 11. **„Dodaj administratora” w AP nadaje zarządzanie uprawnieniami w „podmiocie kontekstu
-    bieżącego”** (incl. subordinate units). Source: cz. I s. 53-54, 71; AP s. 127. KB:
+    bieżącego”** (incl. subordinate units). Source: cz. I s. 53-54, 71; AP s. 128. KB:
     `uprawnienia-ksef-ksiegowa.md` fact 10. T2. C: HIGH. K. (Shows that permissions are granted
     within the context you are logged into.)
 
@@ -126,7 +126,7 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 
 12. **Biuro deleguje dostęp pracownikom we własnym kontekście (NIP biura), nie w kontekście klienta;
     przy nadaniu wybiera „do pracy dla klienta” (z identyfikatorem klienta) albo „do pracy dla
-    wszystkich klientów”.** Source: cz. I s. 74-76; AP s. 140-143. KB:
+    wszystkich klientów”.** Source: cz. I s. 74-76; AP s. 142-145. KB:
     `uprawnienia-ksef-ksiegowa.md` facts 6-7; `biuro-rachunkowe-ksef-kto-co-robi.md` B9. T2. C:
     HIGH. K.
 13. **Pracownik biura obsługuje klienta, logując się w kontekście NIP klienta; po odebraniu
@@ -188,7 +188,14 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
       identyfikator wewnętrzny” per unit (Przykład 30); the unit administrator „uwierzytelnia się w
       KSeF w kontekście identyfikatora wewnętrznego” (Przykład 33). Podręcznik AP, Rys. 181: enter
       „5 cyfr identyfikatora wewnętrznego lub utworzyć nowy identyfikator poprzez wprowadzenie 4
-      cyfr oraz naciśnięcie przycisku „Generuj identyfikator”".
+      cyfr oraz naciśnięcie przycisku „Generuj identyfikator”". **SUPERSEDED 2027-01-01** (AP manual
+      01.01.2027, v2.7, pkt 5.5.1.2, s. 131, same Rys. 181): „W polu [1] Identyfikator wewnętrzny
+      należy wybrać z listy identyfikator wewnętrzny jednostki podrzędnej … W przypadku, gdy na
+      liście brakuje identyfikatora wewnętrznego, należy go wcześniej wygenerować.” (button „Przejdź
+      do generowania identyfikatora”). Generation moved to a new menu item and section 5.5.5
+      „Identyfikatory wewnętrzne” (s. 165–167): NIP of the parent unit, „-”, 5 digits, „4 cyfry są
+      dowolne, natomiast 5 cyfra to cyfra kontrolna”; button „Uzupełnij identyfikator”; unit name
+      editable in „Lista identyfikatorów wewnętrznych”. Nowa AP: pkt 5.6 (s. 160–161). Tier 2. HIGH.
 20. **Podmiot3 widzi tylko faktury, w których występuje jako Podmiot3 (gdy wskazano jego NIP lub
     IDWew).** Source: cz. II pkt 5.2. KB: `jak-odebrac-fakture-ksef.md` fact 13. T2. C: HIGH. K.
 21. **JST: przy `JST` = 1 faktura trafia do jednostki podrzędnej, gdy w `Podmiot3` podano jej NIP
@@ -269,7 +276,10 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
       reaches PROD on 1.01.2027 per https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/; the
       old AP stays available („nie oznacza jednoczesnego zakończenia funkcjonowania dotychczasowej
       aplikacji”, podatki.gov.pl news 16.12.2026). Details: `srodowisko-testowe-ksef.md` facts
-      N1–N10. T2/T3. C: HIGH. A.
+      N1–N10. T2/T3. C: HIGH. A. **Update 2027-01-01:** PROD live at https://nowa-ap.ksef.mf.gov.pl;
+      its manual v1.0 (pkt 4.1, s. 17) offers the same three context types („NIP podmiotu,
+      Identyfikator wewnętrzny, Identyfikator złożony (samofakturowanie VAT-UE)”) and „Przejdź
+      dalej”, as the old AP (`nowa-aplikacja-podatnika-ksef.md` fact 31).
 27. **UPO zawiera typ i wartość identyfikatora kontekstu uwierzytelnienia.** Source: Podręcznik cz.
     II §5.4.1 (KB extract, „Elementy UPO” items 2-3); example file
     https://github.com/CIRFMF/ksef-api/blob/main/faktury/upo/przyklady/v4-3/kontekst-nip/upo-faktura-kontekst-id-nip.xml.
@@ -285,7 +295,7 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
   `zwolniony-z-vat-ksef.md`, `ryczalt-ksef.md` and others cite FAQ Q22 for the 10 000 zł sum /
   VAT-exempt taxpayers; `biuro-rachunkowe-ksef-kto-co-robi.md` notes FAQ 2.0 numbering restarts per
   section. Cite the FAQ page URL without a question number.
-- **KSeF certificate in AP.** cz. I s. 42: not usable in AP; AP manual glossary p. 8 lists
+- **KSeF certificate in AP.** cz. I s. 42: not usable in AP; AP manual glossary p. 9 lists
   token/KSeF certificate as general KSeF authentication means (`logowanie-ksef.md` Contradictions).
   Login screen (rozdz. 4.1) supports cz. I.
 - **`koniec-limitu-10000-zl.md` fact 10** lists token and KSeF certificate among a natural person's
@@ -319,8 +329,8 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 
 ## Suggested Sources Section (Źródła)
 
-- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (06.08.2026), rozdz. 4.1, s. 13-15; s. 127,
-  140-143
+- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (01.01.2027, v2.7), rozdz. 4.1, s. 14-16; s.
+  128, 142-145
 - Podręcznik KSeF 2.0 cz. I (06.08.2026), s. 36-38, 42-46, 49, 53-60, 74-78
 - FAQ MF KSeF 2.0
 - CIRFMF: `uwierzytelnianie.md`, `uprawnienia.md`, `auth/context-identifier-nip-vat-ue.md`
@@ -331,7 +341,7 @@ confidence. **KB** = brief the fact is taken from. Persona A / K.
 
 ## Not fetched live (all URLs cited; taken from KB/published posts, none re-read on 2026-11-16)
 
-- https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+- https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
 - https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf
 - https://ksef.podatki.gov.pl/media/rronoxyt/podrecznik-ksef-20-cz-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-06082026.pdf
 - https://ksef.podatki.gov.pl/media/cf0pmve4/podrecznik-uzytkownika-aplikacji-mobilnej-ksef-29102026.pdf

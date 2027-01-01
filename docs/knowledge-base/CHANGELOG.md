@@ -6,6 +6,127 @@ validator, none).
 
 ---
 
+## 2027-01-01 (targeted run: sources flagged by `pnpm check:sources`)
+
+Only the sources reported by `pnpm check:sources` were processed, read live on 2027-01-01 from a
+local machine (ksef.podatki.gov.pl, podatki.gov.pl, zus.pl, the AP hosts). PDFs converted with
+`pdftotext -layout`; the two old-AP editions diffed sentence by sentence and their embedded
+screenshots compared by hash. Not a full weekly run.
+
+### Official guidance (MF)
+
+- **Podręcznik użytkownika Aplikacji Podatnika KSeF, edition 01.01.2027 (v2.7, „Grudzień, 2026”, 196
+  pp.)** replaces 06.08.2026 (v2.6, 181 pp.; still downloadable):
+  https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf.
+  „Historia zmian”: „2.7 28.12.2026 Aktualizacja dokumentu Z, W — W”. Still describes the old AP
+  (pkt 4: https://ap.ksef.mf.gov.pl). Text of ch. 1–5.5.4 unchanged except as listed; pages shift +1
+  (ch. 1–5.3), +2 (ch. 5.5.1.3–5.5.4), +5/+7 (ch. 5.6–5.7); figure numbers unchanged up to Rys. 219.
+  Material changes:
+  - Menu (pkt 5.1, s. 22–24): new items „Generuj identyfikator wewnętrzny”, „Lista identyfikatorów
+    wewnętrznych”, „Generuj identyfikator zbiorczy”, „Wyszukaj identyfikator zbiorczy”, „Moje
+    identyfikatory zbiorcze” (items renumbered [10]–[18]).
+  - New pkt 5.5.5 „Identyfikatory wewnętrzne” (s. 165–167) and pkt 5.8 „Identyfikatory zbiorcze” (s.
+    181–188: generate by KSeF numbers with optional amount/currency/description, or from the invoice
+    list, button active „po zaznaczeniu przynajmniej dwóch faktur od tego samego sprzedawcy”; search
+    both ways; CSV export).
+  - „Dodaj administratora – jednostka podrzędna” (pkt 5.5.1.2, s. 131, Rys. 181): internal
+    identifier chosen from a list („Przejdź do generowania identyfikatora”) instead of typing 5
+    digits or 4 digits + „Generuj identyfikator”.
+  - New permission scope „obsługi identyfikatorów zbiorczych” in all grant forms (pkt
+    5.5.2.1–5.5.2.9), filters and token scope; option renamed „Podmiotowi do wystawiania i
+    przeglądania faktur i do obsługi identyfikatorów zbiorczych” (s. 138, pkt 5.5.2.7 s. 147); for
+    EU-entity permissions the list now reads „Zarządzanie uprawnieniami w ramach podmiotu unijnego,
+    Obsługa identyfikatorów zbiorczych” (pkt 5.5.3.7).
+  - Tokens (pkt 5.6, s. 168–172): „Data początkowa ważności tokena” (default today, ≤ 60 days ahead)
+    and „Data końcowa ważności tokena” (default 90 days, ≤ 365 days); list filters „Status”, „Data
+    ważności”; revoked token now stays listed „w statusie „Unieważniony”” (was: „znika z listy”).
+  - Certificates (pkt 5.7.1, s. 173–176): option to restrict a KSeF certificate to one identifier
+    (NIP or internal identifier); list filter and column for the restricted identifier.
+  - Cosmetic: empty heading „5.3.3.” (s. 118) and body heading „5.3.4.Zgłaszanie nadużycia” (s.
+    119), while the TOC still says 5.3.3; new header „Krajowy System e-Faktur - Aplikacja Podatnika
+    KSeF” on screenshots; abuse-report screens redrawn, text unchanged.
+  - Unchanged (checked): login (pkt 4.1: login.gov.pl or qualified certificate, no token/KSeF
+    certificate, context NIP/IDWew/VAT-UE), fingerprint, anonymous search (XML or PDF), short and
+    extended issuing modes („Wyślij do KSeF”, KSeF number, „Pozostałe akcje”), RR invoices, „Wczytaj
+    fakturę”, invoice list (tabs Podmiot1–3, 1–10 per download), UPO in „Historia sesji”, abuse
+    reporting, permission management.
+  - Impact: briefs with updated URL, edition and page numbers:
+    `biuro-rachunkowe-ksef-kto-co-robi.md`, `dzialalnosc-nierejestrowana-ksef.md`,
+    `faktura-po-angielsku-ksef.md`, `jak-odebrac-fakture-ksef.md` (+ AP list tabs, option rename),
+    `kontekst-logowania-ksef.md` (Rys. 181 superseded), `logowanie-ksef.md`, `najem-lokalu-ksef.md`,
+    `numer-ksef-gdzie-znalezc.md` (fact 18: AP now describes the collective identifier),
+    `przechowywanie-faktur-ksef.md`, `pusta-faktura-pdf-xml.md`, `tokeny-ksef-po-2026.md` (fact 10),
+    `uprawnienia-ksef-ksiegowa.md` (new „Update 2027-01-01”), `zaw-fa-ksef.md`,
+    `aplikacja-podatnika-ksef-pierwsza-faktura.md` (also fact 7 VAT-rate list corrected: the
+    dropdown has 23/8/5/4/zw/0% krajowe, unchanged since 06.08.2026), `faktura-vat-rr-ksef.md`,
+    `faktura-dla-osoby-prywatnej-ksef.md`, `koniec-limitu-10000-zl.md`,
+    `korekta-faktury-spoza-ksef-2027.md`, `terminy-ksef-data-wystawienia.md`,
+    `samofakturowanie-ksef.md`, `srodowisko-testowe-ksef.md`, scam-report notes in
+    `faktury-scamowe.md`, `falszywe-faktury-ksef.md`, `nota-korygujaca-ksef.md`,
+    `usuniecie-faktury-ksef.md`. Posts: 56 files cite the old URL (see `pnpm check:sources` „Stale
+    citations”); cited content still holds except statements that AP cannot generate a collective
+    identifier, that a revoked token disappears from the list, that the internal identifier is typed
+    in „Dodaj administratora”, and the „Podmiotowi do wystawiania i przeglądania faktur” option
+    name. Not edited in this run. Validator: none.
+- **NEW: Podręcznik użytkownika Nowej Aplikacji Podatnika KSeF, v1.0 („Styczeń, 2027”, 189 pp.; „1.0
+  31.12.2026 Utworzenie dokumentu”)**:
+  https://ksef.podatki.gov.pl/media/bnwbx5di/podrecznik-uzytkownika-nowej-aplikacji-podatnika-ksef_01012027.pdf.
+  PROD host „https://nowa-ap.ksef.mf.gov.pl” (pkt 4, s. 16); login login.gov.pl or qualified
+  certificate (s. 16–19); same structure as the old AP with different button names („Wystaw
+  fakturę”, „GUS”, „Podgląd faktury” with „Pobierz PDF”/„Pobierz XML”), bulk download 1–50 invoices,
+  abuse reports also for authorised-entity invoices with a time limit („termin dopuszczający”,
+  period not stated), tokens with one „Data ważności tokena” field. Gaps: no section for „Wczytaj
+  fakturę”, RR seller/buyer/corrections, offline, QR or PEF. Ambiguities: login screenshot shows a
+  „Logowanie testowe” tile; token revocation „znika z listy” contradicts the old-AP v2.7 text. No
+  mention of the old AP or an end date. The downloads section „Nowa Aplikacja Podatnika KSeF” also
+  lists „Instrukcja uwierzytelnienia testowego w Nowej Aplikacji Podatnika KSeF” = `media/l4wh2kel`,
+  v1.1 of 16.12.2026, already in the KB (the „instrukcja logowania” the new-AP page refers to; no
+  PROD login instruction).
+  - Impact: brief `nowa-aplikacja-podatnika-ksef.md` (new section I, facts 28–38; facts 3, 5, 19
+    superseded; fact 19 KB error corrected: the old AP never offered token/KSeF-certificate login);
+    `tokeny-ksef-po-2026.md` fact 10; `logowanie-ksef.md`, `kontekst-logowania-ksef.md`,
+    `aplikacja-podatnika-ksef-pierwsza-faktura.md` fact 19. Posts now outdated:
+    `pl/blog/nowa-aplikacja-podatnika-ksef.mdx` (PROD „będzie dostępna”, host not published, no
+    manual); root `CLAUDE.md` KSeF 2.0 Resources (no new-AP PROD host). Not edited in this run.
+- **Nowa Aplikacja Podatnika KSeF page, modified 31.12.2026**
+  (https://ksef.podatki.gov.pl/nowa-aplikacja-podatnika-ksef/): „Od 1 stycznia 2027 r. udostępniamy
+  Nową Aplikację Podatnika KSeF w wersji produkcyjnej.”; button „Przejdź do Nowej Aplikacji
+  Podatnika KSeF wersja produkcyjna” → **https://nowa-ap.ksef.mf.gov.pl/** (HTTP 200, web-app
+  shell); „WAŻNE!!! Środowisko produkcyjne wymaga użycia danych uwierzytelniających zgodnie z
+  rejestrem informacji o właścicielach firm. W celu zalogowania się do usługi konieczne jest
+  posiadanie faktycznych uprawnień.” „Pamiętaj, każda faktura przesłana do KSeF w środowisku
+  produkcyjnym jest dokumentem wprowadzonym do obiegu prawnego.” (same wording as the old-AP page);
+  new sections „Materiały do pobrania” and „Wsparcie dla użytkowników i integratorów” (form, KAS
+  hotline 24/7). Old AP: https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef/ still links
+  https://ap.ksef.mf.gov.pl (HTTP 200); no end date on any MF page, in either manual, in komunikaty
+  techniczne (latest 25.09.2026) or in podatki.gov.pl Aktualności.
+  - Impact: briefs `nowa-aplikacja-podatnika-ksef.md` (facts 3, 5, 7, 9, 12, 28–30, 38; Unsettled,
+    Misconceptions, Sources, Freshness), `srodowisko-testowe-ksef.md` (new N12, Unsettled,
+    Freshness), `WATCHLIST.md` rows „Aplikacja Podatnika”, „Nowa Aplikacja Podatnika”,
+    „documentation”. Posts: see the manual entry above. Validator: none.
+- **podatki.gov.pl Aktualności, 31.12.2026:**
+  - „Komunikat w sprawie sporządzania oraz wysyłki do szefa KAS sprawozdań finansowych podatników
+    ryczałtu od dochodów spółek (tzw. estoński CIT)”
+    (https://www.podatki.gov.pl/aktualnosci/komunikat-w-sprawie-sporzadzania-oraz-wysylki-do-szefa-kas-sprawozdan-finansowych-podatnikow-ryczaltu-od-dochodow-spolek-tzw-estonski-cit):
+    Dz.U. 2026 poz. 1585 (in force 1.01.2027), art. 5 ust. 1: for companies that chose estoński CIT
+    before 1.01.2027 the financial-statement condition counts as met if the statement is prepared
+    and sent electronically to Szef KAS „w terminie do dnia 31 stycznia 2027 r.”; e-Sprawozdania
+    accepts only current logical structures. Applies to companies (CIT), not JDG. Out of scope; no
+    brief or post covers estoński CIT (grep). Impact: none.
+  - „Prowadź PKPiR i ewidencję przychodów elektronicznie w e-mikrofirmie”: already processed in the
+    2026-12-31 run (PR #318, brief `e-mikrofirma.md`). Impact: none.
+
+### Official guidance (ZUS)
+
+- **ZUS Aktualności, 1.01.2027, „Zakłady pogrzebowe będą mogły elektronicznie przekazywać wnioski o
+  zasiłki pogrzebowe”**
+  (https://www.zus.pl/-/zak%C5%82ady-pogrzebowe-b%C4%99d%C4%85-mog%C5%82y-elektronicznie-przekazywa%C4%87-wnioski-o-zasi%C5%82ki-pogrzebowe):
+  audience funeral homes and families, not JDG/freelancers in general; the change is already noted
+  in brief `skladki-zus-2027.md` (Z-12 via funeral homes from 1.01.2027). Out of scope. Impact:
+  none.
+
+`sources.json` baseline not accepted in this run (`pnpm check:sources --update` not run).
+
 ## 2026-12-31 (targeted run: sources flagged by `pnpm check:sources`)
 
 Only the sources reported by `pnpm check:sources` were processed, read live on 2026-12-31 from a

@@ -112,15 +112,16 @@ URLs used below (all already in the KB or a published post):
     - Source: [CZ3] pkt 7, as stated in the published guide
       `apps/web/content/pl/guides/jak-odebrac-fakture-ksef.mdx`, section „Błędna lub podejrzana
       faktura". **Verified live 2026-12-14:** [CZ3] 06.11.2026 pkt 7 (s. 78–80) and AP manual
-      06.08.2026 pkt 5.3.3 (s. 117–123), verified live 2026-12-14; MF FAQ KSeF 2.0 pyt. 26: „Usługa
-      zgłaszania faktur scamowych jest dostępna w Aplikacji Podatnika KSeF 2.0 i stale rozwijana.
-      Usługa ukrywania faktur zostanie udostępniona w kolejnych wersjach systemu." cz. III pkt 7.1:
-      reporter = „osoba lub podmiot, który posiada w KSeF uprawnienia do dostępu do faktur w danym
-      kontekście (np. nabywca lub jego pracownik)", not the seller; 7.2: not scam = „Fakturami
-      wystawionymi przez pomyłkę, w tym na niewłaściwego nabywcę"; 7.3: Podmiot2 and Podmiot3
-      invoices, one report per invoice; 7.4: KAS does not inform the reporter (tajemnica skarbowa);
-      7.5: withdrawal with justification, max two reports and two withdrawals. AP manual: report
-      window counted from KSeF number assignment (length not stated). Confidence: HIGH.
+      06.08.2026 pkt 5.3.3 (s. 117–123), verified live 2026-12-14 (text unchanged in the 01.01.2027
+      ed., s. 119–124); MF FAQ KSeF 2.0 pyt. 26: „Usługa zgłaszania faktur scamowych jest dostępna w
+      Aplikacji Podatnika KSeF 2.0 i stale rozwijana. Usługa ukrywania faktur zostanie udostępniona
+      w kolejnych wersjach systemu." cz. III pkt 7.1: reporter = „osoba lub podmiot, który posiada w
+      KSeF uprawnienia do dostępu do faktur w danym kontekście (np. nabywca lub jego pracownik)",
+      not the seller; 7.2: not scam = „Fakturami wystawionymi przez pomyłkę, w tym na niewłaściwego
+      nabywcę"; 7.3: Podmiot2 and Podmiot3 invoices, one report per invoice; 7.4: KAS does not
+      inform the reporter (tajemnica skarbowa); 7.5: withdrawal with justification, max two reports
+      and two withdrawals. AP manual: report window counted from KSeF number assignment (length not
+      stated). Confidence: HIGH.
 14. **Ukrywanie faktur: nadal tylko zapowiedziane; ukryta faktura nie znika z KSeF; sprzedawca nie
     dostaje informacji.**
     - Source: [CZ3] pkt 8, 8.3 (s. 81–82, 06.11.2026, read live 2026-12-14): „Usługa ukrywania

@@ -115,22 +115,30 @@ II pkt 3.1, 5.2, 6.2; cz. I s. 20).
 8. **Logowanie w AP: login.gov.pl (Profil Zaufany, mObywatel, bankowość, e-dowód) albo kwalifikowany
    certyfikat; następnie wybór kontekstu (NIP) i „Przejdź dalej". JDG ma uprawnienia właścicielskie
    automatycznie, w tym dostęp do faktur.**
-   - Source: Podręcznik AP (06.08.2026), rozdz. 4.1, s. 13–15; Podręcznik cz. I (06.08.2026), s. 57
-     (per `logowanie-ksef.md` fakty 1, 8, 10). URLs:
-     https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+   - Source: Podręcznik AP (01.01.2027, v2.7), rozdz. 4.1, s. 14–16; Podręcznik cz. I (06.08.2026),
+     s. 57 (per `logowanie-ksef.md` fakty 1, 8, 10). URLs:
+     https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
      ;
      https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf
    - Confidence: HIGH. Ania-relevant: yes. Full topic: link `/guides/logowanie-ksef`.
 
 9. **Lista faktur w AP: zaznacz faktury → „Pobierz" → format; plik nazwany numerem KSeF; 1–10 faktur
-   na operację, przy kilku ZIP.** Dostęp anonimowy oferuje XML lub PDF (AP s. 21).
-   - Source: Podręcznik AP (06.08.2026), s. 116–117, 21 (per
+   na operację, przy kilku ZIP.** Dostęp anonimowy oferuje XML lub PDF (AP s. 22).
+   - Source: Podręcznik AP (01.01.2027), s. 117–118, 22 (per
      `aplikacja-podatnika-ksef-pierwsza-faktura.md` fakt 10). Confidence: HIGH.
    - **NOT SETTLED:** whether the logged-in list „Pobierz" offers PDF (manual says „format"; that
      brief's Unsettled). **NOT IN KB:** the AP menu/filter names for received invoices (e.g.
      „faktury otrzymane", filtering by role Podmiot2/nabywca, search fields). The published guide
      `/guides/pierwsza-faktura-fa3` says „skrzynka odbiorcza" (test env.); that is our output, not
      an MF source. Do not name menu items until the AP manual is re-read.
+   - **Update 2027-01-01 (AP manual 01.01.2027, v2.7, pkt 5.3.1, s. 111–116; same text in the
+     06.08.2026 ed., s. 110–115):** „Lista faktur” has tabs „Faktury sprzedażowe (Podmiot1)”,
+     „Faktury zakupowe (Podmiot2)” („faktury, dla których podmiot kontekstu logowania występuje jako
+     Nabywca (Podmiot2)”), „Faktury podmiotu Innego (Podmiot3)”, „Faktury podmiotu upoważnionego”;
+     default tab „Faktury sprzedażowe (Podmiot1) z fakturami wystawionymi w ostatnich 30 dniach”;
+     „Faktury zakupowe” has a column „Data otrzymania” („Data otrzymania faktury w KSeF”). Tier 2.
+     HIGH. Nowa AP manual pkt 5.3.1–5.3.2 (s. 106–113): same tabs; download „od 1 do 50 faktur” (old
+     AP: „od 1 do 10”).
 
 10. **Numer KSeF: 35 znaków (`NIP-RRRRMMDD-12 znaków hex-2 znaki`), nie ma go w pliku XML, zwraca go
     KSeF (UPO); sprzedawca nie musi Ci go wysyłać, bo „faktura pojawia się w systemie odbiorcy
@@ -148,9 +156,13 @@ II pkt 3.1, 5.2, 6.2; cz. I s. 20).
     faktur").** Ścieżka AP: Uprawnienia → Nadaj uprawnienie → „Podmiotowi do wystawiania i
     przeglądania faktur" (biuro po NIP) albo „Osobie fizycznej do pracy w KSeF". Biuro nie musi
     obsługiwać wystawiania: wystarczy „dostęp do faktur".
-    - Source: FAQ „Najczęstsze pytania" pyt. 17; Podręcznik AP s. 137–138, 145; cz. I s. 20 (per
-      `uprawnienia-ksef-ksiegowa.md` fakty 4, 9, 17). Confidence: HIGH. Ania-relevant: yes. Full
-      topic: link `/guides/uprawnienia-ksef-ksiegowa`.
+    - Source: FAQ „Najczęstsze pytania" pyt. 17; Podręcznik AP (01.01.2027) s. 138–139, 147; cz. I
+      s. 20 (per `uprawnienia-ksef-ksiegowa.md` fakty 4, 9, 17). Confidence: HIGH. Ania-relevant:
+      yes. Full topic: link `/guides/uprawnienia-ksef-ksiegowa`.
+    - Update 2027-01-01: in the AP manual 01.01.2027 the option is listed as „Podmiotowi do
+      wystawiania i przeglądania faktur i do obsługi identyfikatorów zbiorczych” (s. 138, pkt
+      5.5.2.7 s. 147), with a third scope „obsługi identyfikatorów zbiorczych”
+      (`uprawnienia-ksef-ksiegowa.md` „Update 2027-01-01”).
 
 12. **Program księgowy: dostęp przez API (podpis XAdES lub token KSeF / certyfikat KSeF); token i
     certyfikat KSeF nie służą do logowania w AP.** Tokeny: rozporządzenie pozwala do 31.12.2026 (§
@@ -303,16 +315,17 @@ II pkt 3.1, 5.2, 6.2; cz. I s. 20).
     - Source: cz. II pkt 6.3 (06.08.2026, verified 2026-12-14). Confidence: HIGH for the hiding
       announcement; cz. II is no longer a source for scam reporting.
     - **2026-12-14:** reporting is live and hiding is not, per [CZ3] 06.11.2026 pkt 7 (s. 78–80) and
-      AP manual 06.08.2026 pkt 5.3.3 (s. 117–123), verified live 2026-12-14; MF FAQ KSeF 2.0 pyt.
-      26: „Usługa zgłaszania faktur scamowych jest dostępna w Aplikacji Podatnika KSeF 2.0 i stale
-      rozwijana. Usługa ukrywania faktur zostanie udostępniona w kolejnych wersjach systemu." cz.
-      III pkt 7.2 says an invoice issued by mistake („w tym na niewłaściwego nabywcę") is not a scam
-      invoice, which explains why cz. II 6.3 names only hiding for the wrong-NIP case. Start date of
-      reporting: not stated. The published post `/blog/falszywe-faktury-ksef` states „Od 1 kwietnia
-      2026" reporting in AP, one report per invoice, only the buyer, withdrawable — none of this is
-      backed by a KB extract of an MF document. The 06.08.2026 change to §6.3 is the deletion of the
-      scam-reporting phrase (`podrecznik-ksef-20-czesc-ii.md` §6.3). Link the post; do not restate
-      its details as MF facts.
+      AP manual 06.08.2026 pkt 5.3.3 (s. 117–123), verified live 2026-12-14 (text unchanged in the
+      01.01.2027 ed., s. 119–124); MF FAQ KSeF 2.0 pyt. 26: „Usługa zgłaszania faktur scamowych jest
+      dostępna w Aplikacji Podatnika KSeF 2.0 i stale rozwijana. Usługa ukrywania faktur zostanie
+      udostępniona w kolejnych wersjach systemu." cz. III pkt 7.2 says an invoice issued by mistake
+      („w tym na niewłaściwego nabywcę") is not a scam invoice, which explains why cz. II 6.3 names
+      only hiding for the wrong-NIP case. Start date of reporting: not stated. The published post
+      `/blog/falszywe-faktury-ksef` states „Od 1 kwietnia 2026" reporting in AP, one report per
+      invoice, only the buyer, withdrawable — none of this is backed by a KB extract of an MF
+      document. The 06.08.2026 change to §6.3 is the deletion of the scam-reporting phrase
+      (`podrecznik-ksef-20-czesc-ii.md` §6.3). Link the post; do not restate its details as MF
+      facts.
     - Whether a scam invoice in Ania's KSeF has tax effect for her: `faktury-scamowe.md` fakty
       2.1–2.2, MEDIUM, art. 88 not read. NOT SETTLED.
 
@@ -364,9 +377,9 @@ All URLs below already appear in `docs/knowledge-base/` or a published post.
   (section numbers from the 01.02.2026 edition; check they did not shift)
 - Podręcznik KSeF 2.0 cz. I (06.08.2026), s. 20, 26, 57:
   https://ksef.podatki.gov.pl/media/dmrfdixs/podrecznik-ksef-20-cz-i-rozpoczecie-korzystania-z-ksef-06082026.pdf
-- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (06.08.2026), rozdz. 4.1, s. 13–15, 21,
-  116–117, 137–138, 145:
-  https://ksef.podatki.gov.pl/media/qocjn3ai/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20_06082026.pdf
+- Podręcznik użytkownika Aplikacji Podatnika KSeF 2.0 (01.01.2027, v2.7), rozdz. 4.1, s. 14–16, 22,
+  117–118, 138–139, 147:
+  https://ksef.podatki.gov.pl/media/tbtlt1yw/podrecznik-uzytkownika-aplikacji-podatnika-ksef-20-01012027.pdf
 - Ustawa o VAT, tekst jednolity Dz.U. 2026 poz. 1263 (art. 86 ust. 10b, 106ga, 106gb, 106na, 106nda,
   106nf, 106ng, 108g, 112, 112a, 145m, 145n): https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf
 - FAQ KSeF 2.0: https://ksef.podatki.gov.pl/pytania-i-odpowiedzi-ksef-20/
@@ -389,7 +402,7 @@ official hosts not retried). Every item below is cited from the KB or a publishe
 - Podręcznik KSeF 2.0 cz. II PDF (06.08.2026) — all pkt cited; KB extract is of the 01.02.2026
   edition
 - Podręcznik KSeF 2.0 cz. I PDF (06.08.2026) — s. 20, 26, 57
-- Podręcznik Aplikacji Podatnika PDF (06.08.2026) — s. 13–15, 21, 116–117, 137–138, 145
+- Podręcznik Aplikacji Podatnika PDF (01.01.2027, v2.7) — s. 14–16, 22, 117–118, 138–139, 147
 - Podręcznik KSeF 2.0 cz. III — not in KB at all (no URL cited)
 - Mobile app manual (31.08.2026) — via https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/
 - https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf — art. 86 ust. 10b pkt 1, 106ga ust. 2 pkt
